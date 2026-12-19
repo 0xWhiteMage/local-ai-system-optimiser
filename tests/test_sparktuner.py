@@ -4147,6 +4147,85 @@ autorestartatconnect
         self.assertIn("reconnect/reboot may be needed", details["wifi"])
         self.assertIn("Starts now", details["persistence"])
 
+    def make_measurement(self, thermal=None, power=None, throttle=False, max_clock=None, min_clock=None):
+        rows = {}
+        row = {}
+        if power is not None:
+            row["max_power_draw"] = power
+        if throttle:
+            row["throttle_detected"] = True
+            row["throttle_reasons"] = ["sw_thermal"]
+        if max_clock is not None:
+            row["max_graphics_clock_mhz"] = max_clock
+        if min_clock is not None:
+            row["min_graphics_clock_mhz"] = min_clock
+        if row:
+            rows["0"] = row
+        telemetry = {"nvidia": rows} if rows else {}
+        if thermal is not None:
+            telemetry["max_thermal_c"] = thermal
+        return {"telemetry": telemetry}
+
+    def test_cost_analysis_reports_thermal_power_and_efficiency(self):
+        before = self.make_measurement(thermal=60.0, power=100.0)
+        after = self.make_measurement(thermal=62.0, power=90.0)
+        text, warnings = mod.benchmark_cost_analysis(
+            {"tokens_per_second": 40.0}, {"tokens_per_second": 50.0}, before, after)
+        self.assertIn("thermal 60→62°C", text)
+        self.assertIn("power 100→90W (-10%)", text)
+        self.assertIn("efficiency", text)
+        self.assertIn("+", text.split("efficiency")[1])
+        self.assertEqual(warnings, [])
+
+    def test_cost_analysis_warns_on_thermal_rise(self):
+        before = self.make_measurement(thermal=60.0)
+        after = self.make_measurement(thermal=67.0)
+        _, warnings = mod.benchmark_cost_analysis({}, {}, before, after)
+        self.assertTrue(any("temperature rose" in warning for warning in warnings))
+
+    def test_cost_analysis_warns_on_new_throttling(self):
+        before = self.make_measurement(power=100.0)
+        after = self.make_measurement(power=100.0, throttle=True)
+        _, warnings = mod.benchmark_cost_analysis({}, {}, before, after)
+        self.assertTrue(any("throttling appeared" in warning for warning in warnings))
+
+    def test_cost_analysis_does_not_warn_on_preexisting_throttle(self):
+        before = self.make_measurement(throttle=True)
+        after = self.make_measurement(throttle=True)
+        _, warnings = mod.benchmark_cost_analysis({}, {}, before, after)
+        self.assertFalse(any("throttling appeared" in warning for warning in warnings))
+
+    def test_cost_analysis_warns_on_clock_dip_stall(self):
+        after = self.make_measurement(max_clock=2000.0, min_clock=1400.0)
+        _, warnings = mod.benchmark_cost_analysis({}, {}, self.make_measurement(), after)
+        self.assertTrue(any("throttling or stall" in warning for warning in warnings))
+
+    def test_cost_analysis_warns_on_power_without_gain(self):
+        before = self.make_measurement(power=100.0)
+        after = self.make_measurement(power=115.0)
+        _, warnings = mod.benchmark_cost_analysis(
+            {"tokens_per_second": 40.0}, {"tokens_per_second": 39.0}, before, after)
+        self.assertTrue(any("power draw rose without a throughput gain" in warning for warning in warnings))
+
+    def test_cost_analysis_no_power_gain_warning_when_throughput_improves(self):
+        before = self.make_measurement(power=100.0)
+        after = self.make_measurement(power=115.0)
+        _, warnings = mod.benchmark_cost_analysis(
+            {"tokens_per_second": 40.0}, {"tokens_per_second": 50.0}, before, after)
+        self.assertFalse(any("power draw rose" in warning for warning in warnings))
+
+    def test_throttle_states_aggregated_in_summary(self):
+        samples = [{"nvidia": {0: {"power_draw": 90.0, "throttle_active": True, "throttle_reasons": ["sw_power_cap"]}}}]
+        summary = mod.benchmark_telemetry_summary(samples)
+        row = summary["nvidia"]["0"]
+        self.assertTrue(row["throttle_detected"])
+        self.assertIn("sw_power_cap", row["throttle_reasons"])
+
+    def test_telemetry_brief_surfaces_throttling(self):
+        brief = mod.benchmark_telemetry_brief({"nvidia": {"0": {"throttle_detected": True, "throttle_reasons": ["hw_thermal"]}}})
+        self.assertIn("throttling detected", brief)
+        self.assertIn("hw_thermal", brief)
+
     def test_nvidia_power_fan_metrics_parse_optional_fields(self):
         smi = "/usr/bin/nvidia-smi"
         output = "0, 181.50, 72, 43\n1, 38.00, 0, 0\n"

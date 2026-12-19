@@ -62,7 +62,7 @@
 | 🌡️ **Cooler and quieter at the same speed** | Clock caps tuned where thermal throttling was wasting power anyway; never a claim that one wattage fits every card. |
 | 🎯 **Only what fits your exact machine** | The optimiser detects your hardware first and shows only the settings relevant to it — nothing sprayed generically, nothing misapplied. |
 | 🛟 **Undo anything, anytime** | Dry-run preview first, exact before-values recorded per change, best-effort `reset` for everything reversible. |
-| 📈 **Proof, not vibes** | Optional per-target before/after measurements — memory bandwidth, telemetry, even your own tokens/s command — saved for review in `doctor`. |
+| 📈 **Proof, not vibes** | Optional per-target before/after measurements — tokens/s, memory bandwidth, temperature, GPU power, throttling and efficiency — saved for review in `doctor`. |
 | 🌐 **Your whole fleet from one terminal** | Target machines over SSH or roll out to a cluster; each host adapts to its own detected hardware. |
 
 Evidence, measurements, exclusions, and source links live in [docs/research.md](docs/research.md) and the [v0.4 evidence matrix](docs/v0.4-local-ai-evidence.md).
@@ -75,6 +75,7 @@ Evidence, measurements, exclusions, and source links live in [docs/research.md](
 
 - 🔬 **Per-change evidence** — apply measures before/after every target and stores the deltas; `doctor` shows them in plain numbers
 - ⚖️ **Honest by design** — it warns that sequential measurements are noisy rather than overselling causation
+- 🌡️ **The whole trade, not just speed** — every measured target reports its cost too: peak temperature shift, GPU power shift, tokens/s-per-watt efficiency, and warnings when throttling or clock stalls appear — a tweak that costs more heat than it earns in speed is visible in plain numbers
 - 🧰 **Engine-agnostic** — works with llama.cpp, Ollama, vLLM, MLX, or anything that prints tokens/s; the optimiser never touches your engine, only the OS and hardware underneath it
 <p align="center">
   <img src="docs/screenshots/bench-process.gif" alt="Guided benchmark process: detect the harness, review the command, watch each change measured live" width="720"><br>
