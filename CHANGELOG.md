@@ -4,16 +4,6 @@ All notable changes to Local AI System Optimiser (formerly DGX Spark / GB10 Syst
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project intends to follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Dates use UTC.
 
-## [0.4.1] - 2026-12-20
-
-### Added
-
-- **Cost-versus-gain benchmark evidence**: measurements now capture NVIDIA throttle-reason flags per GPU, and every measured apply target gains a cost line alongside the throughput delta — peak temperature shift, GPU power-draw shift, tokens/s-per-watt efficiency change — plus warnings when throttling appears after a change, when the GPU clock dips below 80% of its peak during measurement (possible throttling or stall), when peak temperature rises 5°C or more, or when power draw rises without a throughput gain. Warnings and cost lines persist in the evidence report and surface in `doctor`, so the verdict is never tokens/s alone. Automatic rollback deliberately still keys on throughput only — thermal and power measurements are too noisy for unattended decisions — but the evidence now shows the full trade.
-
-### Fixed
-
-- Evidence-analysis edge cases: zero power-draw readings no longer produce nonsense power comparisons, GPU index keys are normalised so evidence roundtrips cannot false-positive a new-throttle warning, the power-without-gain warning requires tokens/s to actually be measured, and NVIDIA throttle hex bitmasks are parsed correctly.
-
 ## [0.4.0] - 2026-12-19
 
 > **Status:** stable v0.4 release on `main`; builds report `v0.4`. v0.4.0 contains the generic local-AI/RTX generalisation on top of the released v0.3 GB10 work. Physical GB10, RTX, AMD, and Apple Silicon validation remains limited as documented in the detailed notes below.
@@ -22,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 #### v0.4 local-AI generalisation
 
+- **Cost-versus-gain benchmark evidence**: measurements now capture NVIDIA throttle-reason flags per GPU, and every measured apply target gains a cost line alongside the throughput delta — peak temperature shift, GPU power-draw shift, tokens/s-per-watt efficiency change — plus warnings when throttling appears after a change, when the GPU clock dips below 80% of its peak during measurement (possible throttling or stall), when peak temperature rises 5°C or more, or when power draw rises without a throughput gain. Warnings and cost lines persist in the evidence report and surface in `doctor`, so the verdict is never tokens/s alone. Automatic rollback deliberately still keys on throughput only — thermal and power measurements are too noisy for unattended decisions — but the evidence now shows the full trade.
 - **Launch-audit correctness hardening**: `memory`, `memmap`, and `storage` now refuse to overwrite pre-existing user-owned sysctl/udev configuration (matching the refusal long enforced by module configuration, fwupd drop-ins, Docker `daemon.json`, `amdmem`, and `macgpu`); `memmap` never pins a ceiling below a deliberately raised existing value, no longer disturbs memory-watchdog ownership in apply ordering or undo cleanup, and undoing it where never applied is a no-op rather than an error. `doctor` now reports the current `vm.max_map_count` with the zero-cost raise opportunity and whether the macgpu boot-persistence LaunchDaemon is installed.
 - **Hardware-validation promotion pathway**: CONTRIBUTING.md documents the fixed three-tier ladder (experimental → recommended opt-in → default-on) with exact evidence requirements for validation pull requests — hardware/software inventory, exact commands, repeated before/after `bench` measurements, rollback verification, and scope statements. A hardware-validation issue template makes submitting measured evidence (including contradicting results) a first-class contribution, and the README invites community validation prominently.
 - **Apple GPU wired-memory ceiling promotion and boot persistence**: `macgpu` is promoted from experimental to a Recommended explicit opt-in target on Apple Silicon — Apple's own MLX documentation documents the sysctl, independent reproduction is broad, the downside is user-chosen with headroom validation, and rollback is exact. Applies immediately and now persists across reboots through a managed RunAtLoad LaunchDaemon (`/Library/LaunchDaemons/com.systemoptimiser.macgpu-wired-limit.plist`); `default` removes the persistence, rollback restores the exact recorded value and removes or restores the plist, and a user-owned plist at that path is never overwritten. It is never automatic because the ceiling trades memory against macOS/applications when actually used. `doctor` additionally warns when Metal debug/validation environment variables are exported and explains the jetsam/kernel-panic caveat of GPU-wired memory.
@@ -214,6 +205,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - The memory TUI includes expert 4096 MiB selection rather than implying it is a normal recommendation.
 
 ### Fixed
+
+- Evidence-analysis edge cases: zero power-draw readings no longer produce nonsense power comparisons, GPU index keys are normalised so evidence roundtrips cannot false-positive a new-throttle warning, the power-without-gain warning requires tokens/s to actually be measured, and NVIDIA throttle hex bitmasks are parsed correctly.
 
 - **Cross-platform repeat-apply correctness**: `time`, `memory`, `oom`, `storage`, `thp`, `protect`, `wifi`, `persistence`, `headless`, `macgpu`, `macpower`, `amdpower`, `amdpowercap`, `amdmem`, `linuxpower`, and `intelpowercap` now avoid redundant writes/service restarts when the requested state already matches, while preserving necessary watchdog/service reloads when real configuration changes.
 - **Final third-pass safety hardening**: legacy GPU persistent units migrate without dropping temporarily absent stable PCI/UUID entries, static/indirect time/kdump units use stop-only semantics, runtime-enabled SSH sockets count as recovery paths, strict remote validation uses the same sudo capability as apply, key/agent SSH runs in the sudo-invoking user's context, headless rollback keeps irreversible firmware truthfully visible, Linux status reports applied targets, strict SSH trust/discovery honours `known_hosts2`, chrony avoids mutation when `rtcsync` is already absent, and the installer reports user-path temporary-file failures.
