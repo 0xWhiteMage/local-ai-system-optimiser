@@ -1376,7 +1376,15 @@ def nvidia_throttle_states(smi):
 
 
 def throttle_active(value):
-    return str(value or "").strip().lower() in {"active", "yes", "true", "1"}
+    text = str(value or "").strip().lower()
+    if text in {"active", "yes", "true", "1"}:
+        return True
+    if text.startswith("0x"):
+        try:
+            return int(text, 16) != 0
+        except ValueError:
+            return False
+    return False
 
 
 def nvidia_kernel_issue_counts(text):
@@ -9143,7 +9151,7 @@ def telemetry_power_values(rows):
     for row in (rows or {}).values():
         if isinstance(row, dict):
             value = numeric_field(row.get("max_power_draw"))
-            if value is not None:
+            if value is not None and value > 0:
                 values.append(value)
     return values
 
@@ -9164,8 +9172,10 @@ def benchmark_cost_analysis(before_metrics, after_metrics, before_measurement, a
     total_after_power = 0.0
     power_compared = False
     for vendor in ("nvidia", "amd"):
-        before_rows = before_tel.get(vendor, {}) if isinstance(before_tel.get(vendor), dict) else {}
-        after_rows = after_tel.get(vendor, {}) if isinstance(after_tel.get(vendor), dict) else {}
+        before_rows_raw = before_tel.get(vendor, {}) if isinstance(before_tel.get(vendor), dict) else {}
+        after_rows_raw = after_tel.get(vendor, {}) if isinstance(after_tel.get(vendor), dict) else {}
+        before_rows = {str(index): row for index, row in before_rows_raw.items()}
+        after_rows = {str(index): row for index, row in after_rows_raw.items()}
         before_power = telemetry_power_values(before_rows)
         after_power = telemetry_power_values(after_rows)
         if before_power and after_power:
@@ -9193,7 +9203,10 @@ def benchmark_cost_analysis(before_metrics, after_metrics, before_measurement, a
             after_eff = after_tps / total_after_power
             if before_eff > 0:
                 pieces.append("efficiency {:.2f}→{:.2f} tok/s/W ({:+.0f}%)".format(before_eff, after_eff, (after_eff - before_eff) / before_eff * 100))
-        if total_after_power > total_before_power * 1.10 and not (numeric_field((after_metrics or {}).get("tokens_per_second")) and numeric_field((before_metrics or {}).get("tokens_per_second")) and numeric_field(after_metrics.get("tokens_per_second")) > numeric_field(before_metrics.get("tokens_per_second"))):
+        before_gain_tps = numeric_field((before_metrics or {}).get("tokens_per_second"))
+        after_gain_tps = numeric_field((after_metrics or {}).get("tokens_per_second"))
+        if (total_after_power > total_before_power * 1.10 and before_gain_tps is not None and after_gain_tps is not None
+                and after_gain_tps <= before_gain_tps):
             warnings.append("power draw rose without a throughput gain — the trade may not be worth keeping")
     return "; ".join(pieces), warnings
 

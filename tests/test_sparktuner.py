@@ -4226,6 +4226,29 @@ autorestartatconnect
         self.assertIn("throttling detected", brief)
         self.assertIn("hw_thermal", brief)
 
+    def test_throttle_active_parses_hex_bitmask(self):
+        self.assertFalse(mod.throttle_active("0x0000000000000000"))
+        self.assertTrue(mod.throttle_active("0x0000000000000001"))
+        self.assertFalse(mod.throttle_active("[N/A]"))
+
+    def test_cost_analysis_ignores_zero_power_readings(self):
+        before = self.make_measurement(power=100.0)
+        after = self.make_measurement(power=0.0)
+        text, _ = mod.benchmark_cost_analysis({"tokens_per_second": 40.0}, {"tokens_per_second": 50.0}, before, after)
+        self.assertNotIn("power", text)
+
+    def test_cost_analysis_tolerates_mixed_gpu_index_key_types(self):
+        before = {"telemetry": {"nvidia": {0: {"throttle_detected": True}}}}
+        after = {"telemetry": {"nvidia": {"0": {"throttle_detected": True}}}}
+        _, warnings = mod.benchmark_cost_analysis({}, {}, before, after)
+        self.assertFalse(any("throttling appeared" in warning for warning in warnings))
+
+    def test_cost_analysis_power_warning_requires_tokens_measured(self):
+        before = self.make_measurement(power=100.0)
+        after = self.make_measurement(power=115.0)
+        _, warnings = mod.benchmark_cost_analysis({}, {}, before, after)
+        self.assertFalse(any("power draw rose" in warning for warning in warnings))
+
     def test_nvidia_power_fan_metrics_parse_optional_fields(self):
         smi = "/usr/bin/nvidia-smi"
         output = "0, 181.50, 72, 43\n1, 38.00, 0, 0\n"
