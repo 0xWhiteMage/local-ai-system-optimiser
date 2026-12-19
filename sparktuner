@@ -1376,7 +1376,15 @@ def nvidia_throttle_states(smi):
 
 
 def throttle_active(value):
-    return str(value or "").strip().lower() in {"active", "yes", "true", "1"}
+    text = str(value or "").strip().lower()
+    if text in {"active", "yes", "true", "1"}:
+        return True
+    if text.startswith("0x"):
+        try:
+            return int(text, 16) != 0
+        except ValueError:
+            return False
+    return False
 
 
 def nvidia_kernel_issue_counts(text):
@@ -8689,8 +8697,16 @@ def benchmark_telemetry_snapshot():
         rpms = fan_rpms()
         if rpms:
             snapshot["fan_rpm_max"] = max(rpms)
-    nvidia = nvidia_load_metrics(shutil.which("nvidia-smi"))
+    smi = shutil.which("nvidia-smi")
+    nvidia = nvidia_load_metrics(smi)
     if nvidia:
+        throttle_states = nvidia_throttle_states(smi)
+        for index, row in nvidia.items():
+            states = throttle_states.get(index, {}) if isinstance(throttle_states, dict) else {}
+            active_reasons = sorted(key for key, value in states.items() if key != "active" and throttle_active(value))
+            row["throttle_active"] = bool(active_reasons) or throttle_active(states.get("active"))
+            if active_reasons:
+                row["throttle_reasons"] = active_reasons
         snapshot["nvidia"] = nvidia
     amd = amd_load_metrics()
     if amd:
@@ -8751,6 +8767,14 @@ def benchmark_telemetry_summary(samples):
                 if not isinstance(row, dict):
                     continue
                 aggregate = vendor_rows.setdefault(str(index), {})
+                if row.get("throttle_active"):
+                    aggregate["throttle_detected"] = True
+                    reasons = row.get("throttle_reasons")
+                    if isinstance(reasons, list):
+                        existing = aggregate.setdefault("throttle_reasons", [])
+                        for reason in reasons:
+                            if reason not in existing:
+                                existing.append(reason)
                 for key in ("power_draw", "gpu_utilization", "temperature_c", "graphics_clock_mhz", "memory_used_mib", "vram_used_mib", "gtt_used_mib", "fan_speed"):
                     value = numeric_field(row.get(key))
                     if value is None:
@@ -8785,6 +8809,14 @@ def combine_telemetry_summaries(summaries):
                     if not isinstance(row, dict):
                         continue
                     aggregate = target_rows.setdefault(str(index), {})
+                    if row.get("throttle_detected"):
+                        aggregate["throttle_detected"] = True
+                        reasons = row.get("throttle_reasons")
+                        if isinstance(reasons, list):
+                            existing = aggregate.setdefault("throttle_reasons", [])
+                            for reason in reasons:
+                                if reason not in existing:
+                                    existing.append(reason)
                     for key, value in row.items():
                         numeric = numeric_field(value)
                         if numeric is None:
@@ -9067,6 +9099,15 @@ def benchmark_telemetry_brief(summary):
         if isinstance(rows, dict):
             gpu_rows.extend(row for row in rows.values() if isinstance(row, dict))
     if gpu_rows:
+        throttled = [row for row in gpu_rows if row.get("throttle_detected")]
+        if throttled:
+            reasons = []
+            for row in throttled:
+                for reason in row.get("throttle_reasons") or []:
+                    if reason not in reasons:
+                        reasons.append(reason)
+            suffix = (" (" + ", ".join(str(reason) for reason in reasons[:3]) + ")") if reasons else ""
+            pieces.append("GPU throttling detected" + suffix)
         for key, label, unit in (("max_power_draw", "GPU max power", " W"), ("max_gpu_utilization", "GPU max utilisation", "%"), ("max_temperature_c", "GPU max temp", " C"), ("max_graphics_clock_mhz", "GPU max clock", " MHz"), ("min_graphics_clock_mhz", "GPU min clock", " MHz"), ("max_memory_used_mib", "GPU max memory used", " MiB"), ("max_fan_speed", "GPU max fan", "%"), ("max_vram_used_mib", "AMD GPU max VRAM used", " MiB"), ("max_gtt_used_mib", "AMD GPU max GTT used", " MiB")):
             values = [numeric_field(row.get(key)) for row in gpu_rows if numeric_field(row.get(key)) is not None]
             if values:
@@ -9105,6 +9146,71 @@ def benchmark_delta_text(before, after):
     return "; ".join(pieces)
 
 
+def telemetry_power_values(rows):
+    values = []
+    for row in (rows or {}).values():
+        if isinstance(row, dict):
+            value = numeric_field(row.get("max_power_draw"))
+            if value is not None and value > 0:
+                values.append(value)
+    return values
+
+
+def benchmark_cost_analysis(before_metrics, after_metrics, before_measurement, after_measurement):
+    """Cost-versus-gain comparison: thermals, power, throttling, clock stability, efficiency."""
+    before_tel = before_measurement.get("telemetry", {}) if isinstance(before_measurement, dict) else {}
+    after_tel = after_measurement.get("telemetry", {}) if isinstance(after_measurement, dict) else {}
+    pieces = []
+    warnings = []
+    before_temp = numeric_field(before_tel.get("max_thermal_c"))
+    after_temp = numeric_field(after_tel.get("max_thermal_c"))
+    if before_temp is not None and after_temp is not None:
+        pieces.append("thermal {:.0f}→{:.0f}°C".format(before_temp, after_temp))
+        if after_temp - before_temp >= 5:
+            warnings.append("peak temperature rose {:.0f}°C with this change".format(after_temp - before_temp))
+    total_before_power = 0.0
+    total_after_power = 0.0
+    power_compared = False
+    for vendor in ("nvidia", "amd"):
+        before_rows_raw = before_tel.get(vendor, {}) if isinstance(before_tel.get(vendor), dict) else {}
+        after_rows_raw = after_tel.get(vendor, {}) if isinstance(after_tel.get(vendor), dict) else {}
+        before_rows = {str(index): row for index, row in before_rows_raw.items()}
+        after_rows = {str(index): row for index, row in after_rows_raw.items()}
+        before_power = telemetry_power_values(before_rows)
+        after_power = telemetry_power_values(after_rows)
+        if before_power and after_power:
+            total_before_power += sum(before_power)
+            total_after_power += sum(after_power)
+            power_compared = True
+        for index, after_row in after_rows.items():
+            if not isinstance(after_row, dict):
+                continue
+            before_row = before_rows.get(index, {}) if isinstance(before_rows.get(index), dict) else {}
+            if after_row.get("throttle_detected") and not before_row.get("throttle_detected"):
+                reasons = after_row.get("throttle_reasons") or []
+                suffix = (" (" + ", ".join(str(reason) for reason in reasons[:2]) + ")") if reasons else ""
+                warnings.append("{} gpu{} throttling appeared after this change{}".format(vendor, index, suffix))
+            max_clock = numeric_field(after_row.get("max_graphics_clock_mhz"))
+            min_clock = numeric_field(after_row.get("min_graphics_clock_mhz"))
+            if max_clock and min_clock and max_clock > 0 and min_clock < max_clock * 0.8:
+                warnings.append("{} gpu{} clock dipped to {:.0f}% of its peak during measurement — possible throttling or stall".format(vendor, index, min_clock / max_clock * 100))
+    if power_compared and total_before_power > 0:
+        pieces.append("power {:.0f}→{:.0f}W ({:+.0f}%)".format(total_before_power, total_after_power, (total_after_power - total_before_power) / total_before_power * 100))
+        before_tps = numeric_field((before_metrics or {}).get("tokens_per_second"))
+        after_tps = numeric_field((after_metrics or {}).get("tokens_per_second"))
+        if before_tps and after_tps and total_after_power > 0:
+            before_eff = before_tps / total_before_power
+            after_eff = after_tps / total_after_power
+            if before_eff > 0:
+                pieces.append("efficiency {:.2f}→{:.2f} tok/s/W ({:+.0f}%)".format(before_eff, after_eff, (after_eff - before_eff) / before_eff * 100))
+        before_gain_tps = numeric_field((before_metrics or {}).get("tokens_per_second"))
+        after_gain_tps = numeric_field((after_metrics or {}).get("tokens_per_second"))
+        if (total_after_power > total_before_power * 1.10 and before_gain_tps is not None and after_gain_tps is not None
+                and after_gain_tps <= before_gain_tps):
+            warnings.append("power draw rose without a throughput gain — the trade may not be worth keeping")
+    return "; ".join(pieces), warnings
+
+
 def print_benchmark_target_result(entry):
     target = entry.get("target", "target")
     if entry.get("status") == "skipped":
@@ -9113,6 +9219,8 @@ def print_benchmark_target_result(entry):
         print(f"benchmark {target}: service restart or reboot required before a meaningful after measurement")
     elif entry.get("delta_text"):
         detail = entry["delta_text"]
+        if entry.get("cost_text"):
+            detail += "; cost " + entry["cost_text"]
         errors = entry.get("errors", [])
         if isinstance(errors, list) and errors:
             detail += "; " + "; ".join(str(item) for item in errors[:2])
@@ -12767,10 +12875,14 @@ def _apply_targets_unlocked(targets, args):
                         entry["after"] = after
                         entry["telemetry"] = measurement.get("telemetry", {})
                         entry["delta_text"] = benchmark_delta_text(before, after)
+                        cost_text, cost_warnings = benchmark_cost_analysis(before, after, current_measurement, measurement)
+                        if cost_text:
+                            entry["cost_text"] = cost_text
                         errors = benchmark_errors(measurement)
                         if errors:
                             entry["errors"] = errors
                         warnings = benchmark_warnings(measurement)
+                        warnings.extend(cost_warnings)
                         if warnings:
                             entry["warnings"] = warnings
                         current_measurement = measurement
@@ -14296,6 +14408,8 @@ def print_benchmark_report(report):
                 detail = "before " + benchmark_metric_brief(before_metrics) + "; after " + benchmark_metric_brief(after_metrics)
                 if isinstance(row.get("delta_text"), str) and row.get("delta_text"):
                     detail += "; delta " + row["delta_text"]
+                if isinstance(row.get("cost_text"), str) and row.get("cost_text"):
+                    detail += "; cost " + row["cost_text"]
             else:
                 detail = row.get("delta_text") if isinstance(row.get("delta_text"), str) and row.get("delta_text") else benchmark_metric_brief(after_metrics)
             detail += before_error_text + before_warning_text
