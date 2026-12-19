@@ -4,6 +4,16 @@ All notable changes to Local AI System Optimiser (formerly DGX Spark / GB10 Syst
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project intends to follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Dates use UTC.
 
+## [0.4.1] - 2026-12-20
+
+### Added
+
+- **Cost-versus-gain benchmark evidence**: measurements now capture NVIDIA throttle-reason flags per GPU, and every measured apply target gains a cost line alongside the throughput delta — peak temperature shift, GPU power-draw shift, tokens/s-per-watt efficiency change — plus warnings when throttling appears after a change, when the GPU clock dips below 80% of its peak during measurement (possible throttling or stall), when peak temperature rises 5°C or more, or when power draw rises without a throughput gain. Warnings and cost lines persist in the evidence report and surface in `doctor`, so the verdict is never tokens/s alone. Automatic rollback deliberately still keys on throughput only — thermal and power measurements are too noisy for unattended decisions — but the evidence now shows the full trade.
+
+### Fixed
+
+- Evidence-analysis edge cases: zero power-draw readings no longer produce nonsense power comparisons, GPU index keys are normalised so evidence roundtrips cannot false-positive a new-throttle warning, the power-without-gain warning requires tokens/s to actually be measured, and NVIDIA throttle hex bitmasks are parsed correctly.
+
 ## [0.4.0] - 2026-12-19
 
 > **Status:** stable v0.4 release on `main`; builds report `v0.4`. v0.4.0 contains the generic local-AI/RTX generalisation on top of the released v0.3 GB10 work. Physical GB10, RTX, AMD, and Apple Silicon validation remains limited as documented in the detailed notes below.
@@ -187,7 +197,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
-- **Cost-versus-gain benchmark evidence**: measurements now capture NVIDIA throttle-reason flags per GPU, and every measured apply target gains a cost line alongside the throughput delta — peak temperature shift, GPU power-draw shift, tokens/s-per-watt efficiency change — plus warnings when throttling appears after a change, when the GPU clock dips below 80% of its peak during measurement (possible throttling or stall), when peak temperature rises 5°C or more, or when power draw rises without a throughput gain. Warnings and cost lines persist in the evidence report and surface in `doctor`, so the verdict is never tokens/s alone. Automatic rollback deliberately still keys on throughput only — thermal and power measurements are too noisy for unattended decisions — but the evidence now shows the full trade.
 - **Guided-interface redesign**: the splash is now the whitemage face alone with progressive detection lines, and the main menu drops the art entirely in favour of a single scannable recommendation column with full-width rows. The detail section sits below a divider as a two-column panel — classification (Class/Why/Benefit) left, impact (Effect/Trade-off) right — with blank-row separation between entries, adaptive wrap clamping so nothing can overflow into the footer at any terminal height, and a graceful single-column fallback on compact terminals. Effect descriptions are rewritten in consistent plain language ("Applies immediately; persists across reboots") with exact managed file paths moved to the review screen where pre-mutation audit detail belongs, and capitalisation is standardised across the guided screens.
 - **Standard measurement prompt**: harness measurements now use one fixed composite prompt exercising maths, coding, and prose in a single generation — no user prompting needed — with engine token budgets raised so the prose section is not truncated.
 - v0.4 branding/versioning now identifies the utility as Local AI System Optimiser `0.4`; internal compatibility names and rollback-state paths remain unchanged so existing v0.2/v0.3 installations continue to work.
