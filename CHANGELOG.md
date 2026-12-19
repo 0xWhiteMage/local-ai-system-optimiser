@@ -285,8 +285,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Credits
 
-- **malvavisc0** — diagnostics, firmware/fan guards, CPPC/coherent-memory research, earlyoom-preservation prototype, and competing-tuner detection in [PR #25](https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/pull/25). The v0.3 implementation adapts that work to the post-issue-#17 memory architecture.
-- **javierbits** — cross-Spark detection/sync idea in [issue #26](https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/issues/26).
+- **malvavisc0** — diagnostics, firmware/fan guards, CPPC/coherent-memory research, earlyoom-preservation prototype, and competing-tuner detection in [PR #25](https://github.com/0xWhiteMage/local-ai-system-optimiser/pull/25). The v0.3 implementation adapts that work to the post-issue-#17 memory architecture.
+- **javierbits** — cross-Spark detection/sync idea in [issue #26](https://github.com/0xWhiteMage/local-ai-system-optimiser/issues/26).
 - Existing community optimisation credits remain in the README and `docs/research.md`.
 
 ### Hardware-validation status
@@ -488,8 +488,8 @@ The following physical GB10 validation gaps remain even though v0.3.0 has been r
 
 ### Credits
 
-- **malvavisc0** ([@minimalvavisco](https://x.com/minimalvavisco)) — diagnostics, firmware/fan guards, CPPC/coherent-memory research, earlyoom-preservation prototype, and competing-tuner detection in [PR #25](https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/pull/25). The v0.3 implementation adapts that work to the post-issue-#17 memory architecture.
-- **javierbits** — cross-Spark detection/sync idea in [issue #26](https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/issues/26).
+- **malvavisc0** ([@minimalvavisco](https://x.com/minimalvavisco)) — diagnostics, firmware/fan guards, CPPC/coherent-memory research, earlyoom-preservation prototype, and competing-tuner detection in [PR #25](https://github.com/0xWhiteMage/local-ai-system-optimiser/pull/25). The v0.3 implementation adapts that work to the post-issue-#17 memory architecture.
+- **javierbits** — cross-Spark detection/sync idea in [issue #26](https://github.com/0xWhiteMage/local-ai-system-optimiser/issues/26).
 - Existing community optimisation credits remain in the README and `docs/research.md`.
 
 ### Hardware-validation status
@@ -538,11 +538,11 @@ The following still require physical GB10 validation before v0.3 is promoted: NV
 - One-shot cache drop and memory compaction.
 - Initial best-effort rollback state.
 
-[0.4.0]: https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/tree/v0.4.0
-[0.3]: https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/tree/v0.3
-[0.3.3]: https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/commit/6ed60f2c24eabcfdfa3fdc29a247be5f20ea5cbc
-[0.3.2]: https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/commit/8d81cb4cb5e74426b7bcc822ac8309ba7e033734
-[0.3.1]: https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/commit/f8b65940763eb9dececb70de3f679ae810044ec1
-[0.3.0]: https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/commit/635b95d2ce231189a37577d295c08a72a546803f
-[0.2.0]: https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/tree/main
-[0.1.0]: https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/tree/76155f5
+[0.4.0]: https://github.com/0xWhiteMage/local-ai-system-optimiser/tree/v0.4.0
+[0.3]: https://github.com/0xWhiteMage/local-ai-system-optimiser/tree/v0.3
+[0.3.3]: https://github.com/0xWhiteMage/local-ai-system-optimiser/commit/6ed60f2c24eabcfdfa3fdc29a247be5f20ea5cbc
+[0.3.2]: https://github.com/0xWhiteMage/local-ai-system-optimiser/commit/8d81cb4cb5e74426b7bcc822ac8309ba7e033734
+[0.3.1]: https://github.com/0xWhiteMage/local-ai-system-optimiser/commit/f8b65940763eb9dececb70de3f679ae810044ec1
+[0.3.0]: https://github.com/0xWhiteMage/local-ai-system-optimiser/commit/635b95d2ce231189a37577d295c08a72a546803f
+[0.2.0]: https://github.com/0xWhiteMage/local-ai-system-optimiser/tree/main
+[0.1.0]: https://github.com/0xWhiteMage/local-ai-system-optimiser/tree/76155f5
