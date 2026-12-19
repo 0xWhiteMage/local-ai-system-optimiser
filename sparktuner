@@ -44,7 +44,7 @@ BRAND_BYLINE = "by thewhitemage"
 X_URL = "https://x.com/0xWhiteMage"
 COMPANY_URL = "https://kearugalabs.com"
 CONTACT_EMAIL = "mage@kearugalabs.com"
-REPO_SLUG = "0xWhiteMage/DGX-Spark-GB10-SystemOptimiser"
+REPO_SLUG = "0xWhiteMage/local-ai-system-optimiser"
 REPO_URL = f"https://github.com/{REPO_SLUG}"
 RAW_URL = f"https://raw.githubusercontent.com/{REPO_SLUG}"
 STATE_DIR = Path("/var/db/systemoptimiser") if platform.system() == "Darwin" else Path("/var/lib/dgxgb10tweak")

@@ -6,8 +6,8 @@
     One guided command finds what your DGX Spark, RTX box, Apple Silicon Mac, or AMD/Linux machine is leaving on the table for local AI — detects exactly what you run, applies only what is proven safe for it, measures the difference, and lets you undo every single change.
   </p>
   <p>
-    <a href="https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/actions/workflows/test.yml"><img src="https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/actions/workflows/test.yml/badge.svg" alt="CI"></a>
-    <a href="https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/tree/repobeagle"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/repobeagle/badge.json" alt="RepoBeagle security scan"></a>
+    <a href="https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/workflows/test.yml"><img src="https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/workflows/test.yml/badge.svg" alt="CI"></a>
+    <a href="https://github.com/0xWhiteMage/local-ai-system-optimiser/tree/repobeagle"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/0xWhiteMage/local-ai-system-optimiser/repobeagle/badge.json" alt="RepoBeagle security scan"></a>
     <a href="README.md"><img src="https://img.shields.io/badge/version-v0.4-111111?style=for-the-badge" alt="Version"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge" alt="License: MIT"></a>
     <a href="sparktuner"><img src="https://img.shields.io/badge/python-stdlib%20only-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python stdlib"></a>
@@ -219,8 +219,8 @@ It changes the current daemon profile and records the original profile for rollb
 > **Target machine:** Linux with a supported NVIDIA GB10/DGX Spark or RTX GPU, generic Linux for safe baseline/storage guidance, AMD Radeon/Ryzen Linux for explicit `amdpower`/`amdpowercap`/`amdmem`, or Apple Silicon macOS for optional `macheadless` and explicit `macgpu`/`macpower`. Windows and Intel Macs are not tuning targets.
 
 ```bash
-git clone https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser.git
-cd DGX-Spark-GB10-SystemOptimiser
+git clone https://github.com/0xWhiteMage/local-ai-system-optimiser.git
+cd local-ai-system-optimiser
 
 # 1. Inspect the exact plan first. Nothing is written.
 ./systemoptimiser setup --dry-run --yes
@@ -382,7 +382,7 @@ The relay is green-lit first, then every target is probed through it. `systemopt
 If you do not want to install or run the executable directly, give the whole repository to your coding agent and ask it to follow [AGENTS.md](AGENTS.md). Copy this prompt:
 
 ```text
-Audit https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser as a safety review before I use it on my DGX Spark/GB10. Read AGENTS.md and the whole repository. Inventory every system change and network/SSH operation, check for malicious intent or hidden behaviour, compare the implementation with the documentation and rollback claims, and explain the benefits, trade-offs, reboot requirements, and risks in plain language. Run only read-only/local validation. Do not install or apply anything until I explicitly approve the exact plan.
+Audit https://github.com/0xWhiteMage/local-ai-system-optimiser as a safety review before I use it on my DGX Spark/GB10. Read AGENTS.md and the whole repository. Inventory every system change and network/SSH operation, check for malicious intent or hidden behaviour, compare the implementation with the documentation and rollback claims, and explain the benefits, trade-offs, reboot requirements, and risks in plain language. Run only read-only/local validation. Do not install or apply anything until I explicitly approve the exact plan.
 ```
 
 The agent should stop after verification unless you explicitly approve an apply plan. This path does not require installing `systemoptimiser`.
@@ -1226,8 +1226,8 @@ This utility packages community research; it does not claim those discoveries as
 | earlyoom backstop tuning | Adithya Rajendran · Shahizat | [gb10-hardening](https://github.com/Adithya-Rajendran/gb10-hardening) · [Mitigating OOM freezes](https://forums.developer.nvidia.com/t/mitigating-oom-system-freezes-on-uma-based-single-board-computers/362769) |
 | GB10 pressure detection and NVML victim attribution design | X1X1010 memguard | [memguard](https://github.com/X1X1010/memguard) |
 | Critical-service OOM protection | Geeta Chauhan | [Hardening Your DGX Spark for AI Workloads](https://geetachauhan.substack.com/p/hardening-your-dgx-spark-for-ai-workloads) |
-| Diagnostics, firmware/fan guards, CPPC/coherent-memory research | malvavisc0 | [PR #25 research and implementation](https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/pull/25) |
-| Cross-Spark detection/sync idea | javierbits | [issue #26](https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/issues/26) |
+| Diagnostics, firmware/fan guards, CPPC/coherent-memory research | malvavisc0 | [PR #25 research and implementation](https://github.com/0xWhiteMage/local-ai-system-optimiser/pull/25) |
+| Cross-Spark detection/sync idea | javierbits | [issue #26](https://github.com/0xWhiteMage/local-ai-system-optimiser/issues/26) |
 | Fragmentation compaction watchdog | MiaAI Lab community incident analysis | [DeepSeek multi-node fragmentation issue](https://github.com/MiaAI-Lab/DeepSeek-v4.1-Flash-DGX-Sparks/issues/23) |
 | Docker runtime, log, and ulimit hardening | eous · Techno Tim ([@TechnoTimLive](https://x.com/TechnoTimLive)) | [dgx-spark-tune](https://github.com/eous/dgx-spark-tune) · [Ubuntu Server on DGX Spark](https://technotim.com/posts/ubuntu-gb10/) |
 | Wi-Fi power-save disable and NVIDIA persistence mode | eous | [dgx-spark-tune](https://github.com/eous/dgx-spark-tune) |
@@ -1251,8 +1251,8 @@ This utility packages community research; it does not claim those discoveries as
 
 | Release | Status | Notes |
 | --- | --- | --- |
-| v0.4 | Stable release on `main` | Generic local-AI positioning, `systemoptimiser` naming, RTX 20/30/40/50 capability detection, PCIe power/clock experiments, multi-GPU rollback, hardware-adaptive plans, cross-platform memory/idle-power guidance, benchmark evidence, and evidence-matrix documentation. See the [v0.4.0 release](https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/releases/tag/v0.4.0). |
-| v0.3 | Previous stable release | Adaptive preflight detection, UMA-aware memory guarding, cross-Spark sync, friction-reduced TUI review/apply flow, `doctor`, hardware guards, and opt-in driver/CPPC/protect targets. See the [v0.3.0 release](https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser/releases/tag/v0.3.0). |
+| v0.4 | Stable release on `main` | Generic local-AI positioning, `systemoptimiser` naming, RTX 20/30/40/50 capability detection, PCIe power/clock experiments, multi-GPU rollback, hardware-adaptive plans, cross-platform memory/idle-power guidance, benchmark evidence, and evidence-matrix documentation. See the [v0.4.0 release](https://github.com/0xWhiteMage/local-ai-system-optimiser/releases/tag/v0.4.0). |
+| v0.3 | Previous stable release | Adaptive preflight detection, UMA-aware memory guarding, cross-Spark sync, friction-reduced TUI review/apply flow, `doctor`, hardware guards, and opt-in driver/CPPC/protect targets. See the [v0.3.0 release](https://github.com/0xWhiteMage/local-ai-system-optimiser/releases/tag/v0.3.0). |
 | v0.2 | Earlier stable release | Guided TUI, reversible tuning, SSH targets, update checks, rollback hardening, firmware scheduling, and polished documentation. See [CHANGELOG.md](CHANGELOG.md#020---2026-12-10). |
 | v0.1 | Initial release | Dependency-free CLI baseline for clock, memory, display, storage, service, and firmware tuning. See [CHANGELOG.md](CHANGELOG.md#010---2026-12-09). |
 
