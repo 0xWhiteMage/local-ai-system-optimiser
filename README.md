@@ -419,7 +419,9 @@ Rollback is baseline restoration rather than generation-by-generation undo: reap
 <details>
 <summary><strong>📈 How the measure-everything evidence loop works — before/after proof per change</strong></summary>
 
-`bench` is a separate lightweight measurement workflow rather than part of read-only `doctor`. It always runs a small memory-copy test and samples available telemetry such as system temperature, fan speed, memory headroom, and NVIDIA/AMD GPU power/temperature/utilisation/clock/memory use when the driver exposes them. It does not pretend that memory-copy bandwidth is LLM decode throughput.
+`bench` is a separate lightweight measurement workflow rather than part of read-only `doctor`. It always runs a small memory-copy test and samples available telemetry such as system temperature, fan speed, memory headroom, and NVIDIA/AMD GPU power/temperature/utilisation/clock/memory use when the driver exposes them, including per-GPU NVIDIA throttle-reason flags. It does not pretend that memory-copy bandwidth is LLM decode throughput.
+
+Every measured apply target reports the whole trade, not just speed: alongside the throughput delta you get a cost line — peak temperature shift, GPU power-draw shift, and tokens/s-per-watt efficiency — plus plain-language warnings when throttling appears after a change, when the GPU clock dips hard mid-measurement (possible throttling or stall), when peak temperature rises 5°C or more, or when power draw rises without a throughput gain. A tweak that costs more heat or watts than it earns in speed is visible in the evidence rather than hidden behind a tokens/s number.
 
 For real tokens/s, supply your own inference benchmark command. The optimiser deliberately does not choose llama.cpp, Ollama, vLLM, MLX, ROCm, or another runtime for you. Treat the command as a self-contained measurement: background children started in its process group are stopped when the measurement exits so they cannot contaminate later measurements. The command should print one of these forms:
 
