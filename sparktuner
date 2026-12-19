@@ -159,6 +159,12 @@ BASE_SERVICES = [
     "snapd.seeded.service",
     "snapd.snap-repair.timer",
 ]
+# snapd is a centrally-controlled, auto-updating package manager that installs
+# confined but still privileged daemon infrastructure. On local AI workstations
+# it is an unnecessary attack surface and a source of unscheduled change; the
+# tool will skip/disable it when present and ignore it when the user has already
+# removed it.
+SNAPD_UNITS = {unit for unit in BASE_SERVICES if unit.startswith("snapd")}
 DASHBOARD_SERVICES = ["dgx-dashboard.service", "dgx-dashboard-admin.service"]
 EXTRA_SERVICES = [
     "avahi-daemon.service",
@@ -997,6 +1003,15 @@ def unit_reduction_needed(prior):
 
 def unit_exists(unit):
     return probe(["systemctl", "cat", unit]).returncode == 0
+
+
+def snapd_installed():
+    # The snap client is the cheapest, most reliable signal that the snapd
+    # daemon infrastructure is present. Fall back to systemd only in stripped
+    # environments where the client may have been removed separately.
+    if shutil.which("snap") is not None:
+        return True
+    return unit_exists("snapd.service")
 
 
 def unit_state(unit):
@@ -7695,7 +7710,11 @@ def apply_services(mode, keep_dashboard, refresh_time, dry_run, state):
         raise SystemExit("error: --services must be basic, standard, or extended")
     validate_firmware_refresh_choice(refresh_time)
     changed = False
-    for unit in selected_services(mode, keep_dashboard):
+    units = selected_services(mode, keep_dashboard)
+    if not snapd_installed():
+        units = [unit for unit in units if unit not in SNAPD_UNITS]
+        print("note: snapd is not installed; skipping snapd service checks")
+    for unit in units:
         if not unit_exists(unit):
             print(f"skip {unit}: not installed")
             continue
@@ -8265,7 +8284,9 @@ def ssh_recovery_available():
 
 
 def services_affected_text(args):
-    groups = ["Bluetooth", "printing", "Snapd"]
+    groups = ["Bluetooth", "printing"]
+    if snapd_installed():
+        groups.append("Snapd")
     mode = str(getattr(args, "services", "standard"))
     if mode in {"standard", "extended"} and not getattr(args, "keep_dashboard", False) and planned_hardware_kind(args) == "gb10":
         groups.append("DGX Dashboard")
