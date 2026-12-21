@@ -17,18 +17,18 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 28,
-    "seconds": 17.0,
-    "scanned_at": "2026-12-21T14:41:05Z",
+    "seconds": 20.1,
+    "scanned_at": "2026-12-21T15:08:37Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 0.5,
+        "seconds": 0.8,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 2.6,
+        "seconds": 2.9,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,13 +40,13 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.2,
+        "seconds": 2.5,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 18,
-        "seconds": 5.8,
+        "seconds": 6.9,
         "ok": true,
         "files": 28
       },
@@ -785,8 +785,8 @@
     "coverage": {
       "files_total": 28,
       "files_scanned": 15,
-      "bytes_total": 3178303,
-      "bytes_scanned": 1079182,
+      "bytes_total": 3178652,
+      "bytes_scanned": 1079531,
       "bytes_scanned_pct": 34.0,
       "skipped": {
         "archive": 0,
@@ -951,9 +951,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/50824695770",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/50830062558",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "48f4b084e0fc5a8aba25008896c8db2c5b8d57bb"
+    "scanned_sha": "a0ba73597834638056d923f2e5295224fee38dca"
   },
   "privacy_summary": {
     "pii": [
@@ -1486,7 +1486,7 @@
       "severity": "info",
       "rule": "upload-surface",
       "file": ".github/workflows/repobeagle.yml",
-      "line": 21,
+      "line": 25,
       "title": "upload-surface: file upload",
       "snippet": "security-events: write # requested by the reusable workflow even when SARIF upload is unused",
       "meaning": "Accepts user-supplied files or request bodies: data enters the service.",
@@ -1547,7 +1547,7 @@
       "severity": "low",
       "rule": "gha-write-permissions",
       "file": ".github/workflows/repobeagle.yml",
-      "line": 18,
+      "line": 22,
       "title": "gha-write-permissions: workflow token has write permissions",
       "snippet": "contents: write # publish the badge branch",
       "meaning": "A compromised step can push code or publish packages.",
@@ -1568,7 +1568,7 @@
       "severity": "low",
       "rule": "gha-write-permissions",
       "file": ".github/workflows/repobeagle.yml",
-      "line": 20,
+      "line": 24,
       "title": "gha-write-permissions: workflow token has write permissions",
       "snippet": "id-token: write # keyless-sign the report",
       "meaning": "A compromised step can push code or publish packages.",
