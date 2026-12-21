@@ -1254,7 +1254,7 @@ class UtilityTests(unittest.TestCase):
             {"enabled": "static", "active": "active"},
             {"enabled": "enabled", "active": "active"},
         ])
-        with mock.patch.object(mod, "unit_exists", side_effect=[True, True, False]), mock.patch.object(mod, "selected_services", return_value=["static.service", "normal.service"]), mock.patch.object(mod, "unit_state", side_effect=lambda unit: next(states)), mock.patch.object(mod, "run_change") as run:
+        with mock.patch.object(mod, "snapd_installed", return_value=True), mock.patch.object(mod, "unit_exists", side_effect=[True, True, False]), mock.patch.object(mod, "selected_services", return_value=["static.service", "normal.service"]), mock.patch.object(mod, "unit_state", side_effect=lambda unit: next(states)), mock.patch.object(mod, "run_change") as run:
             mod.apply_services("standard", False, "vendor", True, state)
         commands = [call.args[0] for call in run.call_args_list]
         self.assertIn(["systemctl", "stop", "static.service"], commands)
@@ -1264,11 +1264,20 @@ class UtilityTests(unittest.TestCase):
     def test_apply_services_stops_non_disableable_units_without_disable(self):
         for enabled in ("masked", "masked-runtime", "linked", "linked-runtime", "alias"):
             state = {}
-            with self.subTest(enabled=enabled), mock.patch.object(mod, "unit_exists", side_effect=[True, False]), mock.patch.object(mod, "selected_services", return_value=["special.service"]), mock.patch.object(mod, "unit_state", return_value={"enabled": enabled, "active": "inactive"}), mock.patch.object(mod, "run_change") as run:
+            with self.subTest(enabled=enabled), mock.patch.object(mod, "snapd_installed", return_value=True), mock.patch.object(mod, "unit_exists", side_effect=[True, False]), mock.patch.object(mod, "selected_services", return_value=["special.service"]), mock.patch.object(mod, "unit_state", return_value={"enabled": enabled, "active": "inactive"}), mock.patch.object(mod, "run_change") as run:
                 mod.apply_services("standard", False, "vendor", True, state)
             commands = [call.args[0] for call in run.call_args_list]
             self.assertNotIn(["systemctl", "stop", "special.service"], commands)
             self.assertNotIn(["systemctl", "disable", "--now", "special.service"], commands)
+
+    def test_apply_services_skips_snapd_units_when_snapd_not_installed(self):
+        state = {}
+        with mock.patch.object(mod, "snapd_installed", return_value=False), mock.patch.object(mod, "selected_services", return_value=["snapd.service", "snapd.socket", "cups.service"]), mock.patch.object(mod, "unit_exists", return_value=True), mock.patch.object(mod, "unit_state", return_value={"enabled": "enabled", "active": "active"}), mock.patch.object(mod, "run_change") as run, mock.patch.object(mod, "write_change"):
+            mod.apply_services("standard", False, "vendor", True, state)
+        commands = [call.args[0] for call in run.call_args_list]
+        self.assertNotIn(["systemctl", "disable", "--now", "snapd.service"], commands)
+        self.assertNotIn(["systemctl", "disable", "--now", "snapd.socket"], commands)
+        self.assertIn(["systemctl", "disable", "--now", "cups.service"], commands)
 
     def test_apply_services_writes_custom_fwupd_schedule(self):
         state = {}
@@ -5364,6 +5373,14 @@ yes
         self.assertNotIn("dgx-dashboard.service", basic)
         self.assertIn("avahi-daemon.service", extended)
         self.assertNotIn("dgx-dashboard.service", mod.selected_services("standard", keep_dashboard=True))
+
+    def test_services_affected_text_omits_snapd_when_not_installed(self):
+        args = types.SimpleNamespace(services="standard", keep_dashboard=False)
+        with mock.patch.object(mod, "planned_hardware_kind", return_value="gb10"):
+            with mock.patch.object(mod, "snapd_installed", return_value=True):
+                self.assertIn("Snapd", mod.services_affected_text(args))
+            with mock.patch.object(mod, "snapd_installed", return_value=False):
+                self.assertNotIn("Snapd", mod.services_affected_text(args))
 
     def test_block_name_validation(self):
         self.assertTrue(mod.valid_block_name("nvme0n1"))
