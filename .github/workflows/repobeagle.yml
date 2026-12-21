@@ -14,6 +14,10 @@ concurrency:
 
 jobs:
   scan:
+    # Fork pull requests receive neither id-token nor contents write, so the
+    # keyless-signing step inside the reusable workflow can never complete and
+    # the job hangs until timeout. Fork code is scanned when it lands on main.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     permissions:
       contents: write        # publish the badge branch
       statuses: write        # set the repobeagle/scan commit status
