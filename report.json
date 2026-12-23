@@ -7,7 +7,7 @@
     "high": 0,
     "medium": 5,
     "low": 33,
-    "info": 6
+    "info": 7
   },
   "meta": {
     "target": ".",
@@ -17,12 +17,12 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 30,
-    "seconds": 18.4,
-    "scanned_at": "2026-12-23T18:26:30Z",
+    "seconds": 17.7,
+    "scanned_at": "2026-12-23T18:27:04Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 1.0,
+        "seconds": 0.8,
         "ok": true,
         "version": "8.30.1"
       },
@@ -40,13 +40,13 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.6,
+        "seconds": 2.7,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
-        "findings": 18,
-        "seconds": 7.8,
+        "findings": 19,
+        "seconds": 7.9,
         "ok": true,
         "files": 30
       },
@@ -107,7 +107,7 @@
         "high": 0,
         "medium": 5,
         "low": 33,
-        "info": 6
+        "info": 7
       }
     },
     "capabilities": {
@@ -116,7 +116,7 @@
         {
           "value": "github.com",
           "file": "CHANGELOG.md",
-          "line": 403,
+          "line": 404,
           "count": 125,
           "doc": true,
           "test": false,
@@ -166,7 +166,7 @@
         {
           "value": "x.com",
           "file": "CHANGELOG.md",
-          "line": 606,
+          "line": 607,
           "count": 9,
           "doc": true,
           "test": false,
@@ -785,8 +785,8 @@
     "coverage": {
       "files_total": 30,
       "files_scanned": 17,
-      "bytes_total": 3331266,
-      "bytes_scanned": 1218737,
+      "bytes_total": 3332063,
+      "bytes_scanned": 1219534,
       "bytes_scanned_pct": 36.6,
       "skipped": {
         "archive": 0,
@@ -819,7 +819,7 @@
     },
     "evidence": {
       "counts": {
-        "static": 44,
+        "static": 45,
         "manifest": 0,
         "dependency": 0,
         "api": 0,
@@ -832,7 +832,8 @@
     "privacy_summary": {
       "pii": [
         "log line with PII",
-        "logged object likely containing PII"
+        "logged object likely containing PII",
+        "docs:+7.8****0.2"
       ],
       "network": [
         "github.com",
@@ -846,7 +847,7 @@
         "privacy policy present"
       ]
     },
-    "privacy_profile": "Privacy profile: 0 tracker vendor(s), 3 third-party host(s), 2 PII item(s)",
+    "privacy_profile": "Privacy profile: 0 tracker vendor(s), 3 third-party host(s), 3 PII item(s)",
     "checks": {
       "gha-curl-pipe-shell": {
         "evaluated": true,
@@ -951,14 +952,15 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51406391339",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51406475583",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "22e002f57bb275ab586f0197646c09bc1b116b79"
+    "scanned_sha": "1f12121fe1e355af44a3bea4fe5876f5e26d8014"
   },
   "privacy_summary": {
     "pii": [
       "log line with PII",
-      "logged object likely containing PII"
+      "logged object likely containing PII",
+      "docs:+7.8****0.2"
     ],
     "network": [
       "github.com",
@@ -1484,6 +1486,19 @@
     {
       "tool": "privacy",
       "severity": "info",
+      "rule": "pii-phone",
+      "file": "docs/evidence-hunt.md",
+      "line": 851,
+      "title": "pii-phone: docs:+7.8****0.2",
+      "snippet": "451. EEVDF regression measurements (B+ independent controlled): persistent -5.1 to -7.4% throughput and +7.8****0.2% P50 latency versus 6.5 CFS on database worklo",
+      "meaning": "Docs publish a phone number (contact info by design).",
+      "evidence": "static",
+      "remediation": "move the value to config/env, or mark it as an example so the rule can ignore it",
+      "owner": "unowned"
+    },
+    {
+      "tool": "privacy",
+      "severity": "info",
       "rule": "upload-surface",
       "file": ".github/workflows/repobeagle.yml",
       "line": 25,
@@ -1753,7 +1768,7 @@
       }
     }
   ],
-  "raw_findings_count": 55,
+  "raw_findings_count": 56,
   "notes": [
     "guarddog: no python/npm package manifest at repo root (skipped)",
     "suppressed 10 finding(s) via .repobeagleignore: data-retention, gha-write-permissions, pii-email, referrer-policy, upload-limit",
