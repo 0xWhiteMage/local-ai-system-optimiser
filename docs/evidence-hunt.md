@@ -971,3 +971,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 494. cross-platform MoE kernel-boundedness (B+ convergent): mainstream stacks run MoE decode at 38-45% of memory bandwidth on Apple Silicon — matches the RDNA4 finding; MoE decode is kernel-quality-bound everywhere, engine kernels are the lever not OS tuning
 
 495. systemd hardening costs (B measured): each hardening feature adds a seccomp BPF program — 0.6-3.76% TPS depending on rule count, per-syscall so syscall-heavy workloads pay most; compute-bound decode barely notices
+
+## Power-frontier and interrupt evidence (2026-12-24)
+
+496. ELF energy-latency frontier (A- dense sweeps): every GPU-model pair has a measured energy-optimal operating point — the optimal cap is workload-specific not universal, supporting measure-first power-cap design over fixed presets
+
+497. PALS MoE power response (B+ measured sweeps): compute-bound models benefit from power caps, memory-bound decode does not — convergent with the inert-cap finding; power-cap response is architecture-dependent
+
+498. calibrated interrupts (A- peer-reviewed): coalescing heuristics fail without latency semantics — calibrated interrupts gave up to +35% throughput and -37% latency but need device-interface changes; blanket coalescing tuning is workload-dependent
