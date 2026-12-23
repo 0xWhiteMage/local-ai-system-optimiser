@@ -767,3 +767,13 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 420. sampooni GB10 KV-cache appendix (B+ median-of-20, published scripts): achieved streaming bandwidth is 87% of spec (236.5 GB/s), retiring the 50% effective-bandwidth haircut; decode time is two-term not single-roofline; exemplary measurement hygiene — the author retracted their own 15.6x claim when measurements contradicted it
 
 421. mlx#4609/ollama#18744/omlx#5996 wired-residency decay (B+ multiple independent reproductions): macOS unwires GPU memory ~2s after idle and the next request re-wires gigabytes (4-5x cost); the disable_wired_collector sysctl reportedly fails on macOS 26.7; omlx#5996 independently reproduces the entry-386 residency collapse exactly (13 to 68 tok/s on release) — the existing project advisories are corroborated
+
+## Measurement validation and reclaim-stall evidence (2026-12-24)
+
+422. ACM sampling-interval study (A- 588 controlled runs): NVML cumulative-energy counters show stale reads below 100ms and consumer GPUs underestimate energy by a mean 95.4% at 0.5ms sampling versus integrated power — avoid unvalidated energy counters, prefer integrating power at coarse intervals; RAPL stable at 10ms+; validates the bench power-sampling design
+
+423. KICS swap tail-latency (B+ peer-reviewed vLLM): swap activity inflates p95/p99 even when mean throughput is unaffected — tail latency is the sensitive memory-pressure signal; validates the swap diagnostics
+
+424. NILES storage-backed inference (B+ peer-reviewed): the mechanism is read amplification of mmap'd weights not swapping, and write volume is small — the swap-wears-your-SSD folklore unsupported in this configuration
+
+425. Avalon KFD host-reclaim stalls (C+ single-system measured): kernel compaction moving KFD-registered pages stalls every GPU queue 0.5-2.5s per event; compaction_proactiveness=0 plus watermark tuning eliminated eviction across 32 prompts; independently documented in engine repos — watch item below the cross-system bar
