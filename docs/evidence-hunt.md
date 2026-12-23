@@ -911,3 +911,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 474. RDNA3 resident-model idle power (B measured): HIP/ROCm burns 80-87W idle with a resident model, Vulkan settles to the 5W floor — backend choice dominates warm-model idle power; integrated as an amd guidance advisory
 
 475. NUMA binding for offload serving (B+ upstream benchmarks): correct binding gave ~1.5x on offload-heavy GB200; vLLM merged automatic Arm NUMA binding doubling throughput — engine-owned, advisory evidence
+
+## Memory-bandwidth and mitigation-folklore evidence (2026-12-24)
+
+472. RAM-speed decode scaling (B+ controlled plus operational corroboration): 4800 to 6000 MT/s gave +20-23% generation; one operator measured 2.3x after discovering RAM at 2000 MT/s for months — integrated as linux doctor dmidecode detection of below-rated memory speed
+
+473. mitigations=off folklore debunked for inference (A- peer-reviewed): modern CPUs pay ~3% on OS-intensive workloads and compute-intensive single-process workloads — the decode profile — show no significant slowdowns; the folklore is a syscall-heavy-workload relic and the security cost is real

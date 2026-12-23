@@ -184,6 +184,34 @@ def amd_integrated_hint(pci_id, vram_total_mib, gtt_total_mib, apu_sensor=False)
     return bool(apu_sensor) or str(pci_id or "").lower() in AMD_INTEGRATED_PCI_IDS
 
 
+def dimm_speeds():
+    result = probe(["dmidecode", "-t", "memory"], timeout=15)
+    if result.returncode != 0 or not result.stdout:
+        return []
+    speeds = []
+    rated, configured = None, None
+    in_device = False
+    for line in result.stdout.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("Memory Device"):
+            if rated or configured:
+                speeds.append({"rated": rated, "configured": configured})
+            rated, configured = None, None
+            in_device = True
+            continue
+        if not in_device:
+            continue
+        if stripped.startswith("Speed:"):
+            match = re.search(r"(\d+)\s*MT/s", stripped)
+            rated = int(match.group(1)) if match else None
+        elif stripped.startswith("Configured Memory Speed:"):
+            match = re.search(r"(\d+)\s*MT/s", stripped)
+            configured = int(match.group(1)) if match else None
+    if rated or configured:
+        speeds.append({"rated": rated, "configured": configured})
+    return speeds
+
+
 def probe(cmd, timeout=20):
     try:
         return subprocess.run(cmd, text=True, errors="replace", capture_output=True, timeout=timeout, check=False)
@@ -14253,6 +14281,14 @@ def thunderbolt_net_links():
 def print_linux_ai_guidance():
     snapshot = linux_power_snapshot()
     print("\nlinux power guidance:")
+    dimms = dimm_speeds()
+    active = [d for d in dimms if d.get("configured")]
+    if active:
+        best_rated = max((d.get("rated") or 0) for d in active)
+        worst_configured = min(d["configured"] for d in active)
+        if best_rated and worst_configured and worst_configured < best_rated * 0.9:
+            print(f"  warning: system memory is configured at {worst_configured} MT/s but rated for {best_rated} MT/s — measured evidence shows decode scales with memory bandwidth (+20-23% generation from 4800 to 6000 MT/s DDR5 in controlled tests, and one operator measured a 2.3x speedup after discovering their RAM had run at 2000 MT/s for months). Enabling XMP/EXPO is a firmware-owned decision, but a memory-bound decode box running below rated speed is leaving the largest single lever unclaimed")
+
     if snapshot.get("distro"):
         print("  distro: " + snapshot["distro"] + (" (Omarchy detected)" if snapshot.get("omarchy") else ""))
     if snapshot.get("power_profile"):
