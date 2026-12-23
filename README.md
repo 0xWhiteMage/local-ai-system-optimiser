@@ -65,7 +65,7 @@
 | 📈 **Proof, not vibes** | Optional per-target before/after measurements — tokens/s, memory bandwidth, temperature, GPU power, throttling and efficiency — saved for review in `doctor`. |
 | 🌐 **Your whole fleet from one terminal** | Target machines over SSH or roll out to a cluster; each host adapts to its own detected hardware. |
 
-Evidence, measurements, exclusions, and source links live in [docs/research.md](docs/research.md) and the [v0.4 evidence matrix](docs/v0.4-local-ai-evidence.md).
+Evidence, measurements, exclusions, and source links live in [docs/research.md](docs/research.md), the [v0.4 evidence matrix](docs/v0.4-local-ai-evidence.md), and the [graded evidence-hunt ledger](docs/evidence-hunt.md).
 
 <a id="whats-new-v04"></a>
 
