@@ -849,3 +849,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 450. storage-path-bench (C+ community tooling): encodes the measurement-hygiene variables for storage paths (mount/readahead/cache state/mmap-vs-read/NFS nconnect) — methodology reference for the interleaved-measurement proposal
 
 451. EEVDF regression measurements (B+ independent controlled): persistent -5.1 to -7.4% throughput and +7.8-10.2% P50 latency versus 6.5 CFS on database workloads through 6.15, corroborated by Meta production HHVM — kernel scheduler version is a single-digit performance variable, feeding boot-to-boot variance
+
+## I/O scheduler evidence (2026-12-24)
+
+452. ACM NVMe scheduler characterization (A- peer-reviewed): all I/O schedulers hurt throughput versus none on modern NVMe — BFQ 0.43-0.63x, kyber/mq-deadline 14-47% cost; microbenchmark-grade, inference impact unmeasured — watch item below the integration bar
+
+453. ACM kyber configuration space (A- peer-reviewed): write interference drops concurrent read throughput 76.5% and inflates P99 24.2x — write-heavy housekeeping during serving measurably degrades read latency; supports housekeeping-during-idle operational guidance
