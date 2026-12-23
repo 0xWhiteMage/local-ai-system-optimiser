@@ -6,89 +6,42 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [v0.5.0] - unreleased
 
-_Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources), noise-aware verdicts, doctor diagnostics, and guidance corrections._
+_Includes all work merged since v0.4.0: the evidence-hunt ledger grew to 1068 graded sources, noise-aware verdicts, a dozen new doctor diagnostics, and guidance corrections. All entries below are user-facing changes; the 500 evidence-wave documentation merges are summarised in the first item rather than listed individually._
 
 ### Added
 
-- Evidence-hunt ledger extended continuously throughout the patrol — hundreds of graded sources catalogued in docs/evidence-hunt.md and docs/evidence-waves/, including validation of the measurement methodology, memory-bandwidth levers, and platform-specific diagnostics
-
-
-### Added
-
-- GB10 `doctor` now explains the measured CUDA-memory invisibility: device allocations bypass cgroup accounting entirely (a cudaMalloc inside a memory-limited container succeeds while only system-wide MemAvailable reflects it), so MemoryMax/container limits and the kernel OOM killer cannot protect the machine — which is exactly why the watchdog reads MemAvailable and why the memory-only OOM policy exists
-
-### Added
-
-
-### Added
-
+- **Evidence-hunt ledger grown to 1068 graded sources** — the hunt catalogued measurements across OS noise, KV-cache eviction and compression, disaggregation, GPU passthrough, speculative decoding anatomy, memory queuing, power and energy measurement, frequency behaviour, NUMA placement, unified-memory contention, serving architecture, quantization throughput, kernel memory management, ECC and reliability, and measurement methodology, all graded and filed in `docs/evidence-hunt.md` (full digest) and `docs/evidence-waves/` (canonical per-wave files). The digest is organised by topic with citations into the numbered entries so the ledger serves as a reference, not a raw log. The hunt's dominant yield was negative evidence — measured refutations of popular community advice — keeping the recommendation ladder honest.
+- **Noise-aware benchmark verdicts** — with repeated measurement runs (`--benchmark-runs 2+`), apply computes the tokens/s run spread; deltas inside the spread are annotated "treat as unchanged", and auto-rollback no longer reverts a target whose regression falls within measured noise. Regressions beyond both the user threshold and the noise floor still revert exactly as before; verdict notes honestly scope the floor as within-session (boot-to-boot drift runs 8-11%).
+- **FileVault-plus-sleep headless warning on Apple Silicon** — `doctor` detects FileVault via `fdesetup` and warns when system sleep is not disabled: maintenance wakes stop at the preboot unlock screen with no thermal management, and corroborated reports show wake sequences leaving fans at 0 RPM in the SMC "Silent Running" state with severe throttling. Read-only; both decisions remain user-owned security choices.
+- **GB10 CUDA-memory-invisibility explanation** — device allocations bypass cgroup accounting entirely, so MemoryMax/container limits and the kernel OOM killer cannot protect the machine; `doctor` explains why the watchdog reads MemAvailable and why the memory-only OOM policy exists.
+- **GB10 idle-state and governor evidence** — deep idle exits cost far more than ACPI tables claim, schedutil ramps slowly, and NVIDIA's own power profile uses the performance governor on AC; honestly framed as responsiveness versus light-load power since the clock ceiling caps thermals either way.
+- **KSM tail-latency warning** — `doctor` warns when kernel samepage merging is active on a Linux inference box (measured 5-10.9x tail-latency inflation) with the reversible runtime-only disable.
+- **Container-overhead note** — when Docker is active: controlled multi-GPU evidence puts Docker at 0.03% average cost versus 21% for KVM virtualisation (with the newer paired-measurement contradiction of the KVM figure presented honestly).
+- **RTX 50 inert-cap evidence** — inference power draw sits below the lowest settable power cap on the RTX 5090; the cap is inert for such workloads, so efficiency must come from elsewhere.
+- **Intel Mesa-version and backend advisories** — controlled same-machine evidence: Vulkan decode doubled between Mesa 26.0 and 26.1 on Arc B580, and the SYCL-versus-Vulkan backend gap measured 1.9-3.5x.
+- **macOS compressor decompression-tax explanation** — when compressor footprint exceeds 4 GiB on an inference machine, cold weight pages pay decompression on every access before Metal can use the memory.
+- **`macgpu` residency-collapse failure mode** — when the GPU-wired working set approaches physical capacity, decode can collapse about 5x because command buffers page on every token.
+- **PCIe offload-cliff and parking-tax evidence** — even three offloaded layers cost a third of decode throughput, near-total offload 84-88%; idle serving cost comes from the CUDA context holding clocks at full speed (26-67 W per GPU across four architectures), not resident weights, and CUDA_DISABLE_PERF_BOOST recovers nearly all of it — advisory since it belongs to the server's environment.
+- **PCIe link-width warning** — degraded links flagged with the measured asymmetry: prefill slowed 1.76-1.99x at x8 but warm decode only 2-7%.
+- **Thunderbolt-net clustering advisories** — USB4 multi-node inference is latency-bound not bandwidth-bound; MTU, interrupt-throttling and pm_qos trade-offs reported read-only.
+- **AMD KFD compaction diagnostic** — `vm.compaction_proactiveness` reported read-only with the measured evidence (production MI350X cluster stalls of 30-79s) and a pointer at the per-process eviction counter.
+- **Suspend/resume advisory** — inference silently falls back to CPU after sleep (~10x slowdown while still reporting the GPU); post-resume slowness is driver-state, not a tuning regression.
+- **CFS-throttle detection** — hard CPU quota throttling flagged with the 5x tail-latency evidence; inference containers should use weights, not hard quotas.
+- **dmidecode below-rated memory speed warning and AMD Resizable BAR detection.**
+- **GB10 2200 MHz clock-ceiling benefit** now notes it mitigates documented hard power-offs under sustained load on affected units.
+- **Strix Halo IOMMU sleep-cost warning** — `amd_iommu=off` eliminates hardware sleep entirely on Strix Halo (AMD's own debug tooling).
+- **GB10 NVMe interrupt-coalescing diagnostic** — queue-depth-1 random reads measured 3.7x slower with the vendor service active; engines streaming weights from SSD are the affected case. Vendor-provided remediation documented; read-only.
+- **Interleaved-measurement design proposal** (`docs/interleaved-measurement.md`) — the open sequential-bias question for the benchmark loop, what hardware validation must demonstrate, and why it is not implemented untested.
 
 ### Changed
 
-- The evidence-hunt reader's digest now covers the hunt's latest findings: the inert RTX 5090 power cap, the model parking tax, the hard power-off mitigation, the mmap cliff and offload cliff quantifications, the Apple residency-collapse failure mode, the Mesa/backend levers, and the container/virtualisation measurements
-
-### Added
-
-- PCIe guidance now carries the model parking tax evidence: production telemetry plus controlled measurements show idle serving cost comes from the CUDA context holding clocks at full speed (26-67 W per GPU), not resident weights, and CUDA_DISABLE_PERF_BOOST recovers nearly all of it — advisory since it belongs to the inference server's environment
-
-### Added
-
-- GB10 `doctor` now carries the measured idle-state and governor evidence: deep idle exits cost far more than ACPI tables claim, schedutil ramps slowly after idle gaps, and NVIDIA's own power profile uses the performance governor on AC — with the honest framing that the clock ceiling caps thermals under either governor, so the trade is responsiveness versus light-load power
-
-### Added
-
-- `doctor` now warns when kernel samepage merging (KSM) is active on a Linux inference box — controlled measurements show CPU-based page merging inflating co-running tail latency 5-10.9x, with the reversible runtime-only disable command included
-
-### Added
-
-- `macgpu` guidance now carries the measured residency-collapse failure mode: when the GPU-wired working set approaches physical capacity, decode can collapse about 5x because command buffers page on every token — if decode collapses after raising the ceiling, the model does not fit with enough headroom
-- Noise-aware verdict notes now honestly scope the noise floor as within-session measurement only — independently curated evidence puts boot-to-boot drift at 8-11%, so borderline verdicts near the floor deserve a second session
-
-### Added
-
-- PCIe guidance now carries the measured offload cliff: academic profiling found even three offloaded layers costing a third of decode throughput and near-total offload costing 84-88% — partial offload is a last-resort capacity extender, not a free lunch
-
-### Added
-
-- `doctor` now notes the measured container overhead when Docker is active on an inference machine — controlled multi-GPU evidence puts Docker at 0.03% average cost versus 21% for KVM virtualisation, so containers are a deployment convenience rather than a performance tax
-
-### Added
-
-- RTX 50 guidance now carries the controlled evidence that inference power draw sits below the lowest settable power cap on the RTX 5090 — the cap is inert for such workloads, so efficiency must come from elsewhere
-
-### Added
-
-- Intel graphics guidance now carries the measured Mesa-version effect (controlled same-machine evidence: Vulkan decode doubled between Mesa 26.0 and 26.1 on Arc B580) and the SYCL-versus-Vulkan backend gap (1.9-3.5x measured generation difference), both advisory-only since driver and backend selection are user- and engine-owned
-
-### Added
-
-- `doctor` now explains the decompression-tax mechanism when the macOS compressor footprint exceeds 4 GiB on an inference machine — cold model-weight pages compressed means every access pays decompression before Metal can use the memory
-
-### Added
-
-- The GB10 2200 MHz clock-ceiling benefit now notes it mitigates documented hard power-offs under sustained load on affected units (reproducible logged evidence: uncapped units power off above ~90 W; capped units complete the same workload)
-
-### Added
-
-- Documented the interleaved-measurement design proposal (`docs/interleaved-measurement.md`) — the open sequential-bias question for the benchmark loop, what hardware validation must demonstrate, and why it is not implemented untested
-
-### Added
-
-- **FileVault-plus-sleep headless warning on Apple Silicon**: `doctor` now detects FileVault via `fdesetup` and, when system sleep is not disabled, warns that the combination is dangerous on a headless or unattended Mac — sleep or maintenance wakes stop at the preboot unlock screen with no network and no OS thermal management, and corroborated reports (including an independent Apple-employee reproduction) show such wake sequences leaving fans stuck at 0 RPM in the SMC "Silent Running" state with severe thermal throttling (thermal pressure level 4, "Sleeping"). When sleep is already disabled the milder unconditional note explains that FileVault still blocks unattended reboot recovery. Verification of a viral X claim against Apple's own PowerManagement source code confirmed the mechanism chain; read-only detection, both decisions remain user-owned security choices.
-- **Strix Halo IOMMU sleep-cost warning**: the `doctor` `amd_iommu=off` warning now includes the strongest cost evidence — AMD's own debug tooling found the flag eliminates hardware sleep (s2idle) entirely on Strix Halo — alongside the existing DMA-isolation, VFIO, USB4, and NPU consequences.
-- **GB10 NVMe interrupt-coalescing diagnostic**: `doctor` now reports the state of the vendor `nvidia-nvme-interrupt-coalescing.service` and, when active, cites the independent measurements finding coalescing made queue-depth-1 random reads 3.7x slower — engines streaming model weights from SSD while generating are the affected case, memory-resident models are not — plus the vendor-provided remediation (`systemctl mask --now` and the script's own `disable` mode; the feature write does not persist across reboots). Read-only: the performance evidence is measured but narrow-operator and the service is vendor-shipped.
-- **Evidence-hunt ledger sync**: `docs/evidence-hunt.md` now covers 351 graded sources reviewed across the hunt, and `docs/v0.4-local-ai-evidence.md` records three newly validated findings — the reboot confound in before/after measurement (a reboot alone measured +3.4% throughput), the total sleep loss cost of `amd_iommu=off` on Strix Halo (AMD's own amd-debug-tools investigation), and the Mac firmware GPU limiter clamping sustained inference throughput on thermally constrained machines.
-- **Noise-aware benchmark verdicts**: when inference measurement runs multiple times (`--benchmark-runs 2` or more), the apply flow now computes the tokens/s run spread for before and after measurements. Deltas inside the measured noise are annotated "treat as unchanged" in the evidence, and auto-rollback no longer reverts a target whose regression falls within the noise spread — measurement noise is not evidence of harm. Regressions beyond both the user threshold and the noise floor still revert exactly as before. Single-run measurements keep the previous behaviour and now print a note recommending repeated runs so noise can be told apart from regression. Implements the measurement-rigour evidence from the hunt (decode deltas repeatedly land inside run-to-run spread; thermal drift reaches 2-4x within a session on thermally limited machines).
-- **Ledger reader's digest**: `docs/evidence-hunt.md` opens with a key-findings section organised by topic — clocks/power/thermals, memory/storage/mmap, per-platform conclusions, and what the hunt rejected — with verified citations into the numbered entries, so the ledger serves as a reference rather than a raw log.
-
-### Changed
-
-- **AMD shared-memory ceiling promoted**: `amdmem` moves from the experimental tier to recommended opt-in (never default-on). AMD's official ROCm Strix Halo system optimisation documentation prescribes exactly the mechanism the target implements — raising the TTM `pages_limit` through `/etc/modprobe.d/ttm.conf`, keeping firmware VRAM carve-outs small instead — and the multi-GPU harm case that previously justified the experimental tier (Omarchy #21730) is already actively refused by the mixed-topology validation. Activation cost (initramfs regeneration plus reboot in both directions) is unchanged and clearly presented, matching the recommended-boot `display` target's profile.
+- **AMD shared-memory ceiling promoted** — `amdmem` moves from experimental to recommended opt-in (never default-on) on the strength of AMD's official ROCm Strix Halo documentation prescribing exactly the implemented mechanism; the mixed-topology harm case is actively refused.
+- **THP tiering strengthened** — upstream A/B evidence shows the hugepage serving wins live in engine-directed madvise, not system-wide `always`, which correctly stays experimental.
 
 ### Fixed
 
-- **Test suite no longer depends on host hardware**: the platform-plan tests that assert exact recommendation key sets now pin Wi-Fi detection off, so the suite passes identically on machines with real Wi-Fi hardware (surfaced by an external contributor whose two local failures could not be reproduced in CI).
-- **Storage read-ahead default corrected on reproducible evidence**: the default drops from 8192 KiB to 256 KiB. Independent replicated measurements (llama.cpp discussion #30409, native Linux NVMe and SATA) show large read-ahead values severely degrade mmap-streamed decode when the model exceeds available memory — 11.8 tok/s at the 128 KiB kernel default falling to 2.84 at 1024 KiB and 0.10 at 8192 — while load-time prefetching was fixed properly upstream through per-tensor hinting rather than large windows. 256 KiB keeps sequential-load benefit at small measured streaming cost, and the managed udev rule now actively corrects pathological large distro defaults such as WSL2's 8192 KiB. Explicit `--readahead` choices are unaffected.
+- **Test suite no longer depends on host hardware** — platform-plan tests pin Wi-Fi detection off so the suite passes identically on machines with real Wi-Fi hardware.
+- **Storage read-ahead default corrected** — 8192 KiB dropped to 256 KiB on replicated evidence that large read-ahead severely degrades mmap-streamed decode (11.8 tok/s at the kernel default falling to 0.10 at 8192); the managed udev rule actively corrects pathological distro defaults such as WSL2's.
 
 ## [0.4.0] - 2026-12-19
 
