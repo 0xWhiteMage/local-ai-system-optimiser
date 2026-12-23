@@ -683,3 +683,10 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 383. Zenodo edge-of-VRAM floor-and-ceiling (B+ pinned engines, raw rows): engines tie when models fit but diverge dramatically at the boundary — at the edge engine choice dominates everything
 384. LKML THP alignment fix (B+ maintainer validation): kernel 6.6.0 caused 11-32x worse transformer inference from THP-alignment fragmentation; fixed upstream — a kernel-version landmine, mostly historical now
 385. glibc 2MB mTHP default on AArch64 (B+ upstream decision, measured): upstream enables mTHP by default on ARM64 citing consistent low-variance gains — positive evidence for the THP experimental base on GB10's architecture, though via malloc design not the global switch
+
+## Apple wired-limit failure-mode + noise-methodology wave (2026-12-24)
+
+386. omlx issue 5996 residency collapse (B+ sampling evidence, reproducible): wired working set near physical capacity collapses decode ~5x — buffers page on every token; releasing the limit recovered 13→68 tok/s immediately — the quantified failure mode of GPU memory oversubscription; macgpu caution now carries it; documented per contradicting-evidence duty
+387. ollama PR 19527 measured wired-limit benefit (B official engine docs): 24 GB Mac 27B model — raising the ceiling restores 100% GPU residency at higher context — positive counterpart to entry 386
+388. masterfabric production bench (B-/C+ production): 11→23 tok/s from the ceiling raise on Mac mini M4; pitfall documented — lowering context/KV-quant BEFORE raising the ceiling caused Metal OOM, ordering matters
+389. gb10-wiki noise bands (A-/B+ graded curation): boot-to-boot noise ~8-11% dwarfs in-boot run-to-run <2%; decision rule — decode effects below ~8% need repeated boots per arm; noise_note now honestly scopes itself as within-session only
