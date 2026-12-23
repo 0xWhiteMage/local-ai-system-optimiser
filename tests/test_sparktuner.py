@@ -355,6 +355,19 @@ class UtilityTests(unittest.TestCase):
         self.assertEqual(metrics["card0"]["vram_used_mib"], 2048.0)
         self.assertEqual(metrics["card0"]["gtt_used_mib"], 4096.0)
 
+    def test_pcie_guidance_notes_degraded_link_width(self):
+        rows = [{"card": "card0", "pcie_width": 8, "pcie_width_max": 16}]
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            mod.print_pcie_ai_guidance(rows)
+        self.assertIn("x8 of x16", output.getvalue())
+        self.assertIn("prefill", output.getvalue())
+        rows2 = [{"card": "card0", "pcie_width": 16, "pcie_width_max": 16}]
+        output2 = io.StringIO()
+        with contextlib.redirect_stdout(output2):
+            mod.print_pcie_ai_guidance(rows2)
+        self.assertNotIn("link degraded", output2.getvalue())
+
     def test_amd_guidance_reports_compaction_proactiveness(self):
         rows = [{"card": "card0", "integrated_hint": False}]
         values = []

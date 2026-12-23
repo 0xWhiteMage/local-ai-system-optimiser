@@ -783,3 +783,13 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 426. KFD compaction stalls cross-system (B+ three independent operators): LMCache production 8x MI350X cluster — 30-79s freezes, 922s eviction in 8h, vmstat correlation; Strata A/B — compaction_proactiveness=0 cut pauses 22% to 4.5%, kcompactd wakeups 685 to 7; TheRock — same mechanism hangs MES. Upgraded from watch item to cross-system evidence; integrated as read-only doctor diagnostic
 
 427. mlx b8f99ef residency refresh (B vendor engine commit): MLX ships a residency-refresh thread working around the macOS unwiring — engine-owned mitigation confirming the OS behaviour persists
+
+## PCIe link asymmetry and driver-landscape evidence (2026-12-24)
+
+428. llama.cpp #15697 chipset-vs-CPU slot (B+ controlled same-card measurement): ROCm only 3.5% slower on a chipset x4 link, Vulkan 13.8% — mostly a RADV rounding artifact sending command buffers to system RAM below PCIe 3.0 x8, overridden by RADV_PERFTEST=sam; plain bandwidth only ~1.5%; link effects are driver artefacts not bandwidth
+
+429. Infernix#45 RTX 5090 x8 vs x16 (B- measured): prefill slowed 1.76-1.99x at x8 while warm decode cost only 2-7% — asymmetric across phases; integrated as a doctor note on degraded links
+
+430. layer-vs-tensor-parallel bench (B frozen methodology): layer split buys no decode speed; split modes respond oppositely to the link; engine-owned with no universal answer
+
+431. nvdriver vs stock measured (B two independent comparisons): the clean-room Rust kernel module outperformed stock in 73% of RTX 4080 compute tests — kernel-module implementation differences are measurable in inference; driver replacement stays prohibited/user-owned

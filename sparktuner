@@ -14459,6 +14459,13 @@ def print_pcie_ai_guidance(rows, cuda_version=None):
     print("  baseline benchmark: use floating clocks, the board-default/maximum power limit, and `nvidia-smi dmon -s pcu` before comparing any cap or lock")
     print("  experimental: sweep one clock/power variable at a time in small steps; keep it only when tokens/s per watt, TTFT/TPOT, temperature, and stability all remain acceptable")
     print("  measurement: use before/after tokens/s plus `nvidia-smi dmon -s pcu` or equivalent power/clock/temperature logging; short burst benchmarks can hide sustained throttling")
+    degraded = []
+    for row in rows:
+        width, width_max = row.get("pcie_width"), row.get("pcie_width_max")
+        if width is not None and width_max is not None and width < width_max:
+            degraded.append(f"{row.get('card', 'gpu')} at x{width:g} of x{width_max:g}")
+    if degraded:
+        print("  pcie link degraded: " + "; ".join(degraded) + " — measured RTX 5090 evidence shows the cost is asymmetric: prefill slowed 1.76-1.99x at x8 versus x16 while warm decode cost only 2-7%; check seating/lane allocation if prefill is slow, but do not expect decode to care much")
     print("  memory: decode is often VRAM-bandwidth-bound; monitor memory clock/temperature and do not assume lower memory clocks are an efficiency win")
     print("  memory locking: dramatic P8/low-memory-clock split-GPU evidence is primarily Windows/WDDM-specific; on Linux test temporary `-lmc` only if memory clocks stay low during active decode, and reset it after benchmarking")
     print("  clock ceiling: detailed RTX 5090 measurements show a core clock ceiling can cost much more decode speed than an equivalent power cap because it removes burst boost; test both separately")
