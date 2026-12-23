@@ -5019,6 +5019,33 @@ yes
                 mod.print_linux_ai_guidance()
         self.assertNotIn("thunderbolt-net", output2.getvalue())
 
+    def test_linux_guidance_warns_when_memory_below_rated_speed(self):
+        dimms = [{"rated": 6000, "configured": 4800}]
+        with mock.patch.object(mod, "dimm_speeds", return_value=dimms):
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                mod.print_linux_ai_guidance()
+        self.assertIn("configured at 4800 MT/s", output.getvalue())
+        with mock.patch.object(mod, "dimm_speeds", return_value=[{"rated": 6000, "configured": 6000}]):
+            output2 = io.StringIO()
+            with contextlib.redirect_stdout(output2):
+                mod.print_linux_ai_guidance()
+        self.assertNotIn("configured at", output2.getvalue())
+
+    def test_dimm_speeds_parses_dmidecode_output(self):
+        sample = """Memory Device
+\tSpeed: 6000 MT/s
+\tConfigured Memory Speed: 4800 MT/s
+
+Memory Device
+\tSpeed: Unknown
+\tConfigured Memory Speed: Unknown
+"""
+        completed = subprocess.CompletedProcess(["dmidecode"], 0, sample, "")
+        with mock.patch.object(mod, "probe", return_value=completed):
+            speeds = mod.dimm_speeds()
+        self.assertEqual(speeds, [{"rated": 6000, "configured": 4800}])
+
     def test_power_originals_merge_across_subset_applications(self):
         state = {"originals": {}}
         mod.remember_original_mapping(state, "gpu_power_limits", {"0": 350.0})

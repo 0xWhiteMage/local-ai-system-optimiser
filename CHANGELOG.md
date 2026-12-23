@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Linux doctor now detects memory running below its rated speed (dmidecode configured versus rated MT/s) with the measured decode-scaling evidence — the largest single lever for memory-bound decode is often an unenabled XMP/EXPO firmware setting; evidence-hunt ledger extended to 473 graded sources
 - AMD guidance now carries the resident-model idle-power advisory (measured 80-87W HIP versus 5W Vulkan floor for a warm model — backend choice dominates idle power); evidence-hunt ledger extended to 475 graded sources
 - Evidence-hunt ledger extended to 471 graded sources, including the multi-system mmap versus direct-io model-loading measurements
 - Evidence-hunt ledger extended to 469 graded sources, including the LUKS variance measurements and the zswap compressibility caveat for model weights
