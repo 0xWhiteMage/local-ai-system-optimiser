@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Evidence-hunt ledger extended to 499 graded sources, including the quantization memory-locality profiling
 - Evidence-hunt ledger extended to 498 graded sources, including the ELF energy-latency frontier dataset and the PALS power-response measurements
 - Evidence-hunt ledger extended to 495 graded sources, including the cross-platform MoE kernel-boundedness measurements
 - Evidence-hunt ledger extended to 493 graded sources, including the RDNA4 bandwidth-utilization roofline analysis (MoE decode is not bandwidth-bound)
