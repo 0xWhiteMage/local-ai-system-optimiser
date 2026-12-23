@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Evidence-hunt ledger extended to 456 graded sources, including intra-prefill thermal throttling measurements and chassis-position variance evidence
 - Evidence-hunt ledger extended to 453 graded sources, including the NVMe I/O scheduler measurements and write-interference evidence
 - Evidence-hunt ledger extended to 451 graded sources, including the filesystem startup measurements and the EEVDF scheduler regression evidence
 - Evidence-hunt ledger extended to 448 graded sources, including the 144-cell NUMA policy matrix and the idle-dominated server energy measurements
