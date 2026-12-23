@@ -759,3 +759,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 417. llama.cpp b13102 GB10 prefill (B analysis of merged upstream): MMQ stream-k cutoffs sped GB10 prefill up to 25.7% — engine-owned, confirms the upgrades-are-the-biggest-lever pattern
 
 418. llama.cpp PR #33682 sparse flash attention q8_0 (B+ merged upstream measured): 68 to 122 tok/s decode on RTX 5090 Laptop at 128k — engine-owned scope confirmation
+
+## Bandwidth reality and macOS residency corroboration (2026-12-24)
+
+419. NVIDIA forum GB10 bandwidth contention (B measured): copy bandwidth drops 55-60% during active decode with an ~80-90 GB/s floor regardless of model size — contention is kernel-access-pattern driven; static weights cost only 2%; co-running bandwidth-hungry work during decode costs real throughput
+
+420. sampooni GB10 KV-cache appendix (B+ median-of-20, published scripts): achieved streaming bandwidth is 87% of spec (236.5 GB/s), retiring the 50% effective-bandwidth haircut; decode time is two-term not single-roofline; exemplary measurement hygiene — the author retracted their own 15.6x claim when measurements contradicted it
+
+421. mlx#4609/ollama#18744/omlx#5996 wired-residency decay (B+ multiple independent reproductions): macOS unwires GPU memory ~2s after idle and the next request re-wires gigabytes (4-5x cost); the disable_wired_collector sysctl reportedly fails on macOS 26.7; omlx#5996 independently reproduces the entry-386 residency collapse exactly (13 to 68 tok/s on release) — the existing project advisories are corroborated
