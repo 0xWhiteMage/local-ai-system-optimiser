@@ -17,18 +17,18 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 30,
-    "seconds": 15.1,
-    "scanned_at": "2026-12-23T18:30:29Z",
+    "seconds": 17.2,
+    "scanned_at": "2026-12-23T18:31:24Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 0.7,
+        "seconds": 0.6,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 2.4,
+        "seconds": 2.6,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,13 +40,13 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.2,
+        "seconds": 2.1,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 19,
-        "seconds": 5.4,
+        "seconds": 7.0,
         "ok": true,
         "files": 30
       },
@@ -116,7 +116,7 @@
         {
           "value": "github.com",
           "file": "CHANGELOG.md",
-          "line": 406,
+          "line": 407,
           "count": 125,
           "doc": true,
           "test": false,
@@ -166,7 +166,7 @@
         {
           "value": "x.com",
           "file": "CHANGELOG.md",
-          "line": 609,
+          "line": 610,
           "count": 9,
           "doc": true,
           "test": false,
@@ -785,8 +785,8 @@
     "coverage": {
       "files_total": 30,
       "files_scanned": 17,
-      "bytes_total": 3333735,
-      "bytes_scanned": 1221206,
+      "bytes_total": 3335436,
+      "bytes_scanned": 1222389,
       "bytes_scanned_pct": 36.6,
       "skipped": {
         "archive": 0,
@@ -952,9 +952,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51407214563",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51407390583",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "de2a3b5e942b1450ee720b701c8817698ed0ad4b"
+    "scanned_sha": "8cd575b799b98b715d58c994835277d3d54c5f4b"
   },
   "privacy_summary": {
     "pii": [
@@ -1436,7 +1436,7 @@
       "severity": "low",
       "rule": "pii-log",
       "file": "sparktuner",
-      "line": 14474,
+      "line": 14475,
       "title": "pii-log: log line with PII",
       "snippet": "print(\" platform: mobile/workstation cards may reject `nvidia-smi -pl` depending on driver/VBIOS/platform design; use the vendor platform profile instead of for",
       "meaning": "A log/print statement names personal data: it can end up in log files, log shippers and crash reports.",
