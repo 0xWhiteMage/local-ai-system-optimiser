@@ -979,3 +979,7 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 497. PALS MoE power response (B+ measured sweeps): compute-bound models benefit from power caps, memory-bound decode does not — convergent with the inert-cap finding; power-cap response is architecture-dependent
 
 498. calibrated interrupts (A- peer-reviewed): coalescing heuristics fail without latency semantics — calibrated interrupts gave up to +35% throughput and -37% latency but need device-interface changes; blanket coalescing tuning is workload-dependent
+
+## Quantization memory-locality evidence (2026-12-24)
+
+499. quantization memory-locality profiling (A- hardware counters): FP16 shows the worst cache miss rate (40% vs 17-23%) and highest TLB miss rate (13%) — quantization wins twice for decode, once on raw bytes and once on memory-system efficiency; explains superlinear lower-bit speedups beyond naive bandwidth math
