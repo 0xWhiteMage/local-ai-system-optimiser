@@ -728,3 +728,10 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 403. TokenPowerBench AAAI 2026 (A-/B+ peer-reviewed, six families): energy/token falls steeply batch 32→256 then flattens — batching is the dominant serving energy lever, engine-owned but reference-grade
 404. arxiv 2601.22076 Where Do the Joules Go (A-/B+ production-grade): energy/token differs 2.1x by task type at max batch; steady-state is the honest denominator — single-request energy numbers meaningless without batch context
 405. BEAM MLSys 2026 (A-/B+ peer-reviewed): SLO-aware DVFS used 49% of vanilla vLLM energy — intelligent frequency scaling beats static caps in datacenter serving; static caps are the home-user approximation of a richer design space
+
+## GB10 memory-protection wave (2026-12-24)
+
+406. zenodo 24239250 CUDA memory invisible to cgroup accounting (A-/B+ controlled + two real freezes): cudaMalloc inside a 4 GiB container succeeds with 0.1 GiB charged while MemAvailable drops 8.74 — MemoryMax/container limits/OOM killer CANNOT protect GB10 from CUDA workloads; validates the watchdog-reads-MemAvailable design; doctor now explains the mechanism
+407. evanwtf OOM incident post-mortem (B+ real incident measured): earlyoom ANDed memory+swap thresholds never fired because swap stayed 91% free while unswappable device memory exhausted RAM — the exact hole in default threshold semantics; memory-only policy exists for this reason
+408. tenhkspark 4-node 1M-context ring (B three runs within 0.5%): 64 KiB kernel pages required for 1M context; clock floor raises resting temperature — floor-cost consistent with 0-floor design
+409. yoyo-sama + trevtravtrev independent cap corroboration (C+/B-): crashes are over-current protection from 14→85 W spikes not thermal (consistent with 365); 2200 cap cost 1% decode/3.9% prefill; CPU cap cuts zone temps 86→56°C flat tok/s and saves 10-15 W sharing one budget with the GPU

@@ -13879,6 +13879,7 @@ def print_status():
         print("oom: earlyoom=" + (probe(["systemctl", "is-active", "earlyoom"]).stdout.strip() or "unknown") + "; args=" + running_earlyoom_args())
         print("memory watchdog: " + (probe(["systemctl", "is-active", MEMORY_WATCHDOG_UNIT.name]).stdout.strip() or "unknown") + f"; mode={memory_watchdog_mode_text()}")
         print("systemd-oomd: " + (probe(["systemctl", "is-active", "systemd-oomd"]).stdout.strip() or "unknown"))
+        print("  note: measured on GB10 — CUDA device allocations are invisible to cgroup memory accounting: a cudaMalloc inside a memory-limited container succeeds while the charge shows up neither in the container nor the process, only in system-wide MemAvailable. MemoryMax/container limits and the kernel OOM killer therefore cannot protect this machine from a CUDA workload; the watchdog reads MemAvailable precisely because it is the signal that does see device memory, and earlyoom's default ANDed swap threshold can stay silent while unswappable device memory fills RAM — the memory-only policy exists for exactly this reason")
     try:
         thp_enabled = thp_mode_from_sysfs(THP_ENABLED_PATH.read_text()) if THP_ENABLED_PATH.exists() else "unavailable"
     except OSError:
