@@ -833,3 +833,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 444. arxiv 2508.20274 predictable serving (B+ 16-GPU cluster, CI-measured): bounded cgroup io.max windows plus MPS quotas and PCIe-aware placement cut p99 20.0 to 16.5ms — measurement-guided guardrails echo CoTail
 
 445. vllm-metal capture cost (B+ documented measurement): Metal frame capture runs inference 50-100x slower — thousands of dispatches per token magnify instrumentation catastrophically; quantifies the Metal debug-environment warning
+
+## NUMA policy matrix and idle-power evidence (2026-12-24)
+
+446. NUMA-Torch policy matrix (A-/B+ 144 cells): interleave geomean 1.08x but worse than default in 44/144 cells; localalloc 1.12x; single-socket binding catastrophic 0.59x — default placement near-optimal, manual policies as likely to hurt as help; strongest evidence yet for no-NUMA-automation
+
+447. llama.cpp #11733 dual-socket analysis (B numatop-instrumented): prefill doubles across sockets, decode flat or worse — weight pages resident on the wrong socket (RMA/LMA 1.4 vs 0.0); placement engine/workload-specific
+
+448. Watt Counts energy benchmark (B+ multi-GPU): server deployments idle-dominated (96% idle at low load) — TDP a poor proxy, idle power drives efficiency rankings; validates the idle-power measurement emphasis
