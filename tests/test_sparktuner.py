@@ -383,6 +383,20 @@ class UtilityTests(unittest.TestCase):
         self.assertIn("compaction_proactiveness: 20", output.getvalue())
         self.assertIn("KFD evicts", output.getvalue())
 
+    def test_amd_guidance_warns_when_rebar_appears_disabled(self):
+        rows = [{"card": "card0", "integrated_hint": False, "vram_total_mib": 16368.0, "vis_vram_total_mib": 256.0}]
+        with mock.patch.object(mod, "amd_gpu_inventory", return_value=rows):
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                mod.print_amd_ai_guidance()
+        self.assertIn("Resizable BAR", output.getvalue())
+        rows2 = [{"card": "card0", "integrated_hint": False, "vram_total_mib": 16368.0, "vis_vram_total_mib": 16368.0}]
+        with mock.patch.object(mod, "amd_gpu_inventory", return_value=rows2):
+            output2 = io.StringIO()
+            with contextlib.redirect_stdout(output2):
+                mod.print_amd_ai_guidance()
+        self.assertNotIn("Resizable BAR", output2.getvalue())
+
     def test_amd_current_clock_mhz_reads_active_dpm_state(self):
         with tempfile.TemporaryDirectory() as td:
             device = Path(td)
