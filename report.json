@@ -17,18 +17,18 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 30,
-    "seconds": 13.4,
-    "scanned_at": "2026-12-23T16:38:29Z",
+    "seconds": 16.4,
+    "scanned_at": "2026-12-23T17:04:53Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 0.8,
+        "seconds": 0.9,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 2.2,
+        "seconds": 3.3,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,13 +40,13 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.0,
+        "seconds": 3.0,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 18,
-        "seconds": 5.9,
+        "seconds": 9.0,
         "ok": true,
         "files": 30
       },
@@ -116,7 +116,7 @@
         {
           "value": "github.com",
           "file": "CHANGELOG.md",
-          "line": 365,
+          "line": 369,
           "count": 125,
           "doc": true,
           "test": false,
@@ -166,7 +166,7 @@
         {
           "value": "x.com",
           "file": "CHANGELOG.md",
-          "line": 568,
+          "line": 572,
           "count": 9,
           "doc": true,
           "test": false,
@@ -276,7 +276,7 @@
         {
           "value": "arxiv.org",
           "file": "docs/evidence-hunt.md",
-          "line": 123,
+          "line": 130,
           "count": 3,
           "doc": true,
           "test": false,
@@ -336,7 +336,7 @@
         {
           "value": "blogs.oracle.com",
           "file": "docs/evidence-hunt.md",
-          "line": 139,
+          "line": 146,
           "count": 2,
           "doc": true,
           "test": false,
@@ -486,7 +486,7 @@
         {
           "value": "ardecode.github.io",
           "file": "docs/evidence-hunt.md",
-          "line": 71,
+          "line": 78,
           "count": 1,
           "doc": true,
           "test": false,
@@ -496,7 +496,7 @@
         {
           "value": "ark.marianposaceanu.com",
           "file": "docs/evidence-hunt.md",
-          "line": 100,
+          "line": 107,
           "count": 1,
           "doc": true,
           "test": false,
@@ -516,7 +516,7 @@
         {
           "value": "blog.lo0.es",
           "file": "docs/evidence-hunt.md",
-          "line": 125,
+          "line": 132,
           "count": 1,
           "doc": true,
           "test": false,
@@ -616,7 +616,7 @@
         {
           "value": "gigagpu.com",
           "file": "docs/evidence-hunt.md",
-          "line": 108,
+          "line": 115,
           "count": 1,
           "doc": true,
           "test": false,
@@ -666,7 +666,7 @@
         {
           "value": "keepmacawake.com",
           "file": "docs/evidence-hunt.md",
-          "line": 134,
+          "line": 141,
           "count": 1,
           "doc": true,
           "test": false,
@@ -696,7 +696,7 @@
         {
           "value": "modelpiper.com",
           "file": "docs/evidence-hunt.md",
-          "line": 101,
+          "line": 108,
           "count": 1,
           "doc": true,
           "test": false,
@@ -785,9 +785,9 @@
     "coverage": {
       "files_total": 30,
       "files_scanned": 17,
-      "bytes_total": 3301122,
-      "bytes_scanned": 1192707,
-      "bytes_scanned_pct": 36.1,
+      "bytes_total": 3305491,
+      "bytes_scanned": 1197076,
+      "bytes_scanned_pct": 36.2,
       "skipped": {
         "archive": 0,
         "binary": 0,
@@ -951,9 +951,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51383888047",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51389476646",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "f9f80eb879ab76fa69b8a311539acf11a7a00ce5"
+    "scanned_sha": "07e2a78f8ade635c930e22c0928eba176324486e"
   },
   "privacy_summary": {
     "pii": [
@@ -1461,7 +1461,7 @@
       "rule": "Coverage-low",
       "file": "(repo)",
       "line": 0,
-      "title": "Coverage-low: only 36.1% of source bytes were inspected",
+      "title": "Coverage-low: only 36.2% of source bytes were inspected",
       "snippet": "17/30 files",
       "meaning": "Large or unsupported files are skipped, so a GREEN verdict over them is not evidence of safety.",
       "evidence": "static",
