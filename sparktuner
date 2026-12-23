@@ -14391,6 +14391,7 @@ def print_linux_ai_guidance():
         print("  warning: kernel samepage merging (KSM) is active — controlled measurements show CPU-based page merging inflating co-running workload tail latency 5-10.9x; on a dedicated inference box it buys memory deduplication you rarely need at a latency cost you feel. Disable with `echo 0 | sudo tee /sys/kernel/mm/ksm/run` (runtime-only, resets at boot) if inference latency matters more than dedup savings")
     print("  hugepage advisory: independent measured evidence (upstream llama.cpp A/B plus a serving-vendor report) found the glibc allocator asking for huge pages cutting page faults per request from ~124k to under 2k and raising throughput up to 21% — GLIBC_TUNABLES=glibc.malloc.hugetlb=1 in the inference server's environment is zero-cost and reversible, glibc 2.43+ already does this by default, and it belongs to the server environment rather than system-wide policy, so it is advisory rather than automated")
     print("  memory-policy advisory: compressed RAM swap/zswap can avoid slow disk I/O, while disabling it or changing swappiness/cache pressure is workload-specific and not automated")
+    print("  zram compressibility: measured KV-cache and model-weight data compresses very poorly (0.2-9.3% in one controlled study) — compressed RAM swap does little for inference working sets specifically, though it still helps ordinary compressible memory")
     tb_links = thunderbolt_net_links()
     if tb_links:
         for link in tb_links:
@@ -14571,9 +14572,12 @@ def print_pcie_ai_guidance(rows, cuda_version=None):
     print("  phase: power caps often cost much more prefill/prompt-processing speed than decode; memory-bound decode may never reach the cap, so compare actual draw rather than assuming the cap is active")
     print("  platform: mobile/workstation cards may reject `nvidia-smi -pl` depending on driver/VBIOS/platform design; use the vendor platform profile instead of forcing unsupported settings")
     print("  mps: multiple small model processes can improve aggregate utilisation, but measured vLLM latency can worsen sharply; compare TTFT/TPOT, not only total throughput")
+    print("  engine energy: controlled same-hardware measurements found energy per token spreading 25x across engines for the same model (vLLM 0.143 J versus Transformers 3.658 J at batch 256) — engine choice dominates every OS power lever combined for serving energy")
     print("  pcie: resident decode may tolerate a narrow link, while model load, CPU offload, and MoE expert streaming can be directly PCIe-bandwidth-bound")
     print("  offload cliff: measured on an 8 GB consumer GPU, offloading even three layers cut decode throughput by about a third and near-total offload cost 84-88% in exchange for up to 2.54x context — partial offload is a last-resort capacity extender, not a free lunch")
     print("  advisory: batching/concurrency, model datatype, KV-cache format, flash-attention support, speculative decoding, NUMA placement, CPU thread count, and application allocator settings usually matter more than universal OS presets")
+    print("  cuda graphs: measured workload sweeps found CUDA graphs helping most batch-1 latency-bound cases but hurting about a quarter of workloads — capture eliminates launch overhead yet constrains memory planning, so measure per workload rather than enabling unconditionally")
+    print("  kv compression: production measurements found published KV-cache compression gains shrinking sharply outside research settings (kernels unoptimised, and compression can even lengthen outputs by biasing generation) — treat headline compression ratios as upper bounds and measure end-to-end")
     if len(rows) > 1:
         print("  multi-gpu: check `nvidia-smi topo -m`, peer-to-peer support, per-card PCIe width, and per-card temperatures before tensor splitting; a chipset x4/no-P2P or hotter card can set the pace")
         print("  multi-gpu power: tensor-parallel cards usually work in lock-step, so benchmark matched power/clock settings before asymmetric per-GPU experiments")
