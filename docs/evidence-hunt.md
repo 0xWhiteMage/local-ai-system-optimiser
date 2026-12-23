@@ -893,3 +893,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 466. dkiiv LXC boundary measurement (B careful methodology): -0.12% tok/s — the container boundary is below measurement noise when measured properly
 
 467. TEE/memory-encryption overhead (B+ multi-study): H100 TEE under 9% average; memory bandwidth drops ~50% with SEV/SME — memory-bound decode cannot escape the encryption bandwidth tax
+
+## Storage-encryption and compression evidence (2026-12-24)
+
+468. LUKS/dm-crypt variance (B+ multi-datapoint): cost ranges from 4.8% to a 90% collapse depending on configuration — dm-crypt thread-offloading is the mechanism; encrypted-storage inference boxes must measure their own model-load path rather than trusting either folklore direction
+
+469. zswap compressor measurements (B+ kernel-dev plus structured benchmark): zstd ratio 7.25x vs lz4 1.99x but execution-time differences marginal; zswap helps only when the working set compresses — quantised model weights are high-entropy and compress poorly, so compression cannot manufacture model capacity
