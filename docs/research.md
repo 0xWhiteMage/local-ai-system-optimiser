@@ -318,13 +318,18 @@ Sources:
 
 ### Read-ahead
 
-The utility sets `/sys/block/<disk>/queue/read_ahead_kb` to 8192 KiB and installs a udev rule so the setting is reapplied when the disk appears. Larger read-ahead can improve long sequential reads, which are common when model shards are loaded eagerly.
+The utility sets `/sys/block/<disk>/queue/read_ahead_kb` to 256 KiB and installs a udev rule so the setting is reapplied when the disk appears. The default was 8192 KiB until reproducible 2026 measurements showed that large read-ahead is catastrophic for mmap-streamed inference when the model exceeds available memory: decode fell from 11.8 tok/s at the 128 KiB kernel default to 2.84 tok/s at 1024 KiB and 0.10 tok/s at 8192 KiB on native Linux NVMe, replicated across SATA SSD and EC2 instance store. At 256 KiB the measured streaming penalty is small (about 16% in the worst measured case) while sequential load benefit is retained, and the udev rule actively corrects pathological large distro defaults such as WSL2's 8192 KiB. Upstream llama.cpp meanwhile fixed model-load prefetching properly by hinting in 128 KiB steps rather than relying on large read-ahead, which further weakens the case for big values.
 
 Caveats:
 
-- 8192 KiB is aggressive for mixed random I/O and can waste bandwidth.
+- Large read-ahead values harm mmap streaming of models larger than free memory; users who only ever load models that fit in RAM may raise it with `--readahead` for faster eager loads.
 - The disk containing `/` is not necessarily the disk containing model files. Use `lsblk` and pass `--disk`.
 - The correct value depends on queue depth, filesystem layout, compression, encryption, and whether the model loader uses mmap.
+
+Additional sources:
+
+- [llama.cpp discussion #30409: read-ahead size vs mmap streaming decode, replicated native Linux measurements](https://github.com/ggml-org/llama.cpp/discussions/30409)
+- [llama.cpp PR #32515: MADV_WILLNEED is clamped to one readahead window; per-tensor hinting merged](https://github.com/ggml-org/llama.cpp/pull/32515)
 
 ### mmap behaviour is a separate issue
 
