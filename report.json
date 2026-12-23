@@ -16,9 +16,9 @@
     "fetched_via": "local path (copied)",
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
-    "files": 30,
-    "seconds": 16.6,
-    "scanned_at": "2026-12-23T19:01:38Z",
+    "files": 31,
+    "seconds": 15.5,
+    "scanned_at": "2026-12-23T19:03:27Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
@@ -28,7 +28,7 @@
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 3.5,
+        "seconds": 3.2,
         "ok": true,
         "version": "1.188.0"
       },
@@ -46,9 +46,9 @@
       },
       "agent-checks": {
         "findings": 19,
-        "seconds": 9.0,
+        "seconds": 9.1,
         "ok": true,
-        "files": 30
+        "files": 31
       },
       "osv-scanner": {
         "findings": 0,
@@ -111,12 +111,12 @@
       }
     },
     "capabilities": {
-      "files": 30,
+      "files": 31,
       "network": [
         {
           "value": "github.com",
           "file": "CHANGELOG.md",
-          "line": 424,
+          "line": 377,
           "count": 125,
           "doc": true,
           "test": false,
@@ -166,7 +166,7 @@
         {
           "value": "x.com",
           "file": "CHANGELOG.md",
-          "line": 627,
+          "line": 580,
           "count": 9,
           "doc": true,
           "test": false,
@@ -276,7 +276,7 @@
         {
           "value": "arxiv.org",
           "file": "docs/evidence-hunt.md",
-          "line": 130,
+          "line": 135,
           "count": 3,
           "doc": true,
           "test": false,
@@ -336,7 +336,7 @@
         {
           "value": "blogs.oracle.com",
           "file": "docs/evidence-hunt.md",
-          "line": 146,
+          "line": 151,
           "count": 2,
           "doc": true,
           "test": false,
@@ -486,7 +486,7 @@
         {
           "value": "ardecode.github.io",
           "file": "docs/evidence-hunt.md",
-          "line": 78,
+          "line": 83,
           "count": 1,
           "doc": true,
           "test": false,
@@ -496,7 +496,7 @@
         {
           "value": "ark.marianposaceanu.com",
           "file": "docs/evidence-hunt.md",
-          "line": 107,
+          "line": 112,
           "count": 1,
           "doc": true,
           "test": false,
@@ -516,7 +516,7 @@
         {
           "value": "blog.lo0.es",
           "file": "docs/evidence-hunt.md",
-          "line": 132,
+          "line": 137,
           "count": 1,
           "doc": true,
           "test": false,
@@ -616,7 +616,7 @@
         {
           "value": "gigagpu.com",
           "file": "docs/evidence-hunt.md",
-          "line": 115,
+          "line": 120,
           "count": 1,
           "doc": true,
           "test": false,
@@ -666,7 +666,7 @@
         {
           "value": "keepmacawake.com",
           "file": "docs/evidence-hunt.md",
-          "line": 141,
+          "line": 146,
           "count": 1,
           "doc": true,
           "test": false,
@@ -696,7 +696,7 @@
         {
           "value": "modelpiper.com",
           "file": "docs/evidence-hunt.md",
-          "line": 108,
+          "line": 113,
           "count": 1,
           "doc": true,
           "test": false,
@@ -783,11 +783,11 @@
       "storage": []
     },
     "coverage": {
-      "files_total": 30,
-      "files_scanned": 17,
-      "bytes_total": 3354843,
-      "bytes_scanned": 1238222,
-      "bytes_scanned_pct": 36.9,
+      "files_total": 31,
+      "files_scanned": 18,
+      "bytes_total": 3347835,
+      "bytes_scanned": 1231214,
+      "bytes_scanned_pct": 36.8,
       "skipped": {
         "archive": 0,
         "binary": 0,
@@ -851,7 +851,7 @@
     "checks": {
       "gha-curl-pipe-shell": {
         "evaluated": true,
-        "files": 30,
+        "files": 31,
         "hits": 0,
         "suppressed": 0,
         "negative": "no workflow pipes a downloaded script into a shell",
@@ -860,7 +860,7 @@
       },
       "gha-unpinned-action": {
         "evaluated": true,
-        "files": 30,
+        "files": 31,
         "hits": 0,
         "suppressed": 0,
         "negative": "no action is referenced by a moving tag/branch instead of a commit SHA",
@@ -869,7 +869,7 @@
       },
       "gha-pwn-request": {
         "evaluated": true,
-        "files": 30,
+        "files": 31,
         "hits": 0,
         "suppressed": 0,
         "negative": "no pull_request_target/workflow_run workflow checks out the PR head with secrets",
@@ -878,7 +878,7 @@
       },
       "npm lifecycle script 'postinstall' runs automatically on install": {
         "evaluated": true,
-        "files": 30,
+        "files": 31,
         "hits": 0,
         "suppressed": 0,
         "negative": "no npm lifecycle hook runs automatically on install",
@@ -887,7 +887,7 @@
       },
       "Download-and-execute": {
         "evaluated": true,
-        "files": 30,
+        "files": 31,
         "hits": 0,
         "suppressed": 0,
         "negative": "no installer/script is downloaded and executed",
@@ -896,7 +896,7 @@
       },
       "gguf-chat-template-command": {
         "evaluated": true,
-        "files": 30,
+        "files": 31,
         "hits": 0,
         "suppressed": 0,
         "negative": "no GGUF chat template makes the model print a shell command",
@@ -905,7 +905,7 @@
       },
       "Code reads secrets/credentials near a network call": {
         "evaluated": true,
-        "files": 30,
+        "files": 31,
         "hits": 0,
         "suppressed": 0,
         "negative": "no credential file is read next to a network sink",
@@ -914,7 +914,7 @@
       },
       "import-time-network": {
         "evaluated": true,
-        "files": 30,
+        "files": 31,
         "hits": 0,
         "suppressed": 0,
         "negative": "no network call runs at module scope",
@@ -923,7 +923,7 @@
       },
       "third-party-script": {
         "evaluated": true,
-        "files": 30,
+        "files": 31,
         "hits": 0,
         "suppressed": 0,
         "negative": "no script is loaded from a third-party host",
@@ -932,7 +932,7 @@
       },
       "cookie-flags": {
         "evaluated": true,
-        "files": 30,
+        "files": 31,
         "hits": 0,
         "suppressed": 0,
         "negative": "no cookie is written without Secure/SameSite where it matters",
@@ -941,7 +941,7 @@
       },
       "pii-in-url": {
         "evaluated": true,
-        "files": 30,
+        "files": 31,
         "hits": 0,
         "suppressed": 0,
         "negative": "no PII is placed in URL query parameters",
@@ -952,9 +952,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51413444168",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51413843044",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "51163a729db552d2b2ed39e51f716162ccb9456c"
+    "scanned_sha": "90e4a1fd809e04d67a018769936ae7c41d3e47bb"
   },
   "privacy_summary": {
     "pii": [
@@ -1463,8 +1463,8 @@
       "rule": "Coverage-low",
       "file": "(repo)",
       "line": 0,
-      "title": "Coverage-low: only 36.9% of source bytes were inspected",
-      "snippet": "17/30 files",
+      "title": "Coverage-low: only 36.8% of source bytes were inspected",
+      "snippet": "18/31 files",
       "meaning": "Large or unsupported files are skipped, so a GREEN verdict over them is not evidence of safety.",
       "evidence": "static",
       "remediation": "inspect the large or unsupported files manually; the verdict does not cover them",
@@ -1488,7 +1488,7 @@
       "severity": "info",
       "rule": "pii-phone",
       "file": "docs/evidence-hunt.md",
-      "line": 851,
+      "line": 856,
       "title": "pii-phone: docs:+7.8****0.2",
       "snippet": "451. EEVDF regression measurements (B+ independent controlled): persistent -5.1 to -7.4% throughput and +7.8****0.2% P50 latency versus 6.5 CFS on database worklo",
       "meaning": "Docs publish a phone number (contact info by design).",
