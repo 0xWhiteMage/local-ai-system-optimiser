@@ -14335,6 +14335,8 @@ def print_intel_ai_guidance():
     if any(row.get("driver") == "i915" for row in rows):
         print("  xe driver: independent Arc A770 measurements show meaningful host-overhead reductions and some LLM gains with xe versus i915, but stability is kernel/device-specific; do not treat force-probe boot flags as a safe automatic default")
     print("  power: experimental intelpowercap writes reversible runtime-only xe power1_max values within the rated limit, but Intel-specific local-AI benefit evidence is still limited and firmware may clamp arbitrary values")
+    print("  mesa version: controlled same-machine measurements show Vulkan decode throughput doubling between Mesa 26.0 and 26.1 on Arc B580 (~30 to ~67 tok/s, kernel unchanged) — before tuning anything else, check the Mesa version; driver/runtime upgrades are user-owned, not automated")
+    print("  backend: independent measurements show llama.cpp's SYCL backend generating 1.9-3.5x faster than its Vulkan backend on Arc B580 across models; backend selection is engine-owned, but the gap is large enough to verify before blaming the hardware")
     print("  not automated: xe/i915 force-probe boot flags, firmware/BIOS changes, ACS or IOMMU weakening, runtime SYCL/Vulkan/OpenVINO selection, fan control, disabling power protection, or universal clock/power presets")
 
 
