@@ -4,7 +4,9 @@ All notable changes to Local AI System Optimiser (formerly DGX Spark / GB10 Syst
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project intends to follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Dates use UTC.
 
-## [Unreleased]
+## [v0.5.0] - unreleased
+
+_Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources), noise-aware verdicts, doctor diagnostics, and guidance corrections._
 
 ### Added
 
