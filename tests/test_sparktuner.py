@@ -1122,7 +1122,6 @@ class UtilityTests(unittest.TestCase):
         self.assertIsNone(mod.engine_benchmark_command({"id": "ollama", "port": 11434, "models": []}))
 
     def test_engine_commands_survive_real_shell_execution(self):
-        import shutil as real_shutil
         import stat as real_stat
         with tempfile.TemporaryDirectory() as td:
             curl = Path(td) / "curl"
