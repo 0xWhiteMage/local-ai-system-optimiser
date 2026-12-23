@@ -989,3 +989,7 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 500. memory-channel decode scaling (A- one-variable controlled): dual-channel versus single-channel gave +52-58% token generation, corroborated at ~3x on Core Ultra — the largest hardware-configuration lever for CPU decode after XMP; detection unreliable cross-vendor, advisory evidence
 
 501. writeback tunable mechanics (B measured): dirty_ratio is a share of dirtyable memory not installed RAM — a common misreading corrected; write-path only, irrelevant to decode but affects model downloads on slow storage
+
+## CFS-throttling evidence (2026-12-24)
+
+504. CFS bandwidth throttling (A- peer-reviewed): CPU limits degrade tail latency 5x even at unchanged utilization — throttling adds up to 100ms dead time per period boundary; inference containers should use weights not hard quotas, validating the resource-policy design
