@@ -817,3 +817,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 438. ACM 25k-configuration storage study (A- systematic): io_uring achieves the lowest latency for inference small random I/O on NVMe; phase-aware I/O demands differ across training/inference; the measurements define what the OS layer must not obstruct
 
 439. isolation myth-check (B+ controlled): isolcpus/nohz_full target microsecond-scale jitter in packet processing — three orders of magnitude below the inference noise floor; combined with the CoTail evidence that blanket isolation loses to measured protection, core isolation stays out of scope
+
+## Strix Halo negative results and kernel landscape (2026-12-24)
+
+440. Damen Knight Strix Halo negative results (B measured): decode is bandwidth-PINNED at 95% of the read ceiling; memory/fabric overclock architecturally locked — SKU-binned, rate-matched fabric, BIOS unlock fails requiring SPI programmer recovery; validates the memory-overclocking prohibition
+
+441. AMD ROCm Strix Halo vendor documentation (A): GART/GTT mapped-not-partitioned semantics confirmed; memory physically shared with no discrete-VRAM distinction; strengthens the amdmem promotion base
+
+442. Linux 6.18/7.2 memory landscape (A- kernel reporting): per-process THP opt-out, automatic mTHP, MGLRU reclaim improvements up to 30% — the kernel keeps absorbing what manual memory tuning used to provide; reinforces read-only diagnostics
