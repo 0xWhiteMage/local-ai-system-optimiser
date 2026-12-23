@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- Evidence-hunt ledger extended to 410 graded sources, including the upstream dmem cgroup controller state (xe/amdgpu/nouveau adopted, NVIDIA proprietary absent — consistent with the measured GB10 invisibility)
+
+### Added
+
 - GB10 `doctor` now explains the measured CUDA-memory invisibility: device allocations bypass cgroup accounting entirely (a cudaMalloc inside a memory-limited container succeeds while only system-wide MemAvailable reflects it), so MemoryMax/container limits and the kernel OOM killer cannot protect the machine — which is exactly why the watchdog reads MemAvailable and why the memory-only OOM policy exists
 - Evidence-hunt ledger extended to 409 graded sources
 
