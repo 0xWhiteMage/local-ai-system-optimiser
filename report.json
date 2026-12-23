@@ -17,18 +17,18 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 175,
-    "seconds": 17.5,
-    "scanned_at": "2026-12-23T20:40:32Z",
+    "seconds": 16.0,
+    "scanned_at": "2026-12-23T20:40:35Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 0.8,
+        "seconds": 0.7,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 2.7,
+        "seconds": 2.5,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,13 +40,13 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.2,
+        "seconds": 2.3,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 19,
-        "seconds": 7.2,
+        "seconds": 7.3,
         "ok": true,
         "files": 175
       },
@@ -276,7 +276,7 @@
         {
           "value": "arxiv.org",
           "file": "docs/evidence-hunt.md",
-          "line": 163,
+          "line": 145,
           "count": 3,
           "doc": true,
           "test": false,
@@ -336,7 +336,7 @@
         {
           "value": "blogs.oracle.com",
           "file": "docs/evidence-hunt.md",
-          "line": 179,
+          "line": 161,
           "count": 2,
           "doc": true,
           "test": false,
@@ -486,7 +486,7 @@
         {
           "value": "ardecode.github.io",
           "file": "docs/evidence-hunt.md",
-          "line": 111,
+          "line": 93,
           "count": 1,
           "doc": true,
           "test": false,
@@ -496,7 +496,7 @@
         {
           "value": "ark.marianposaceanu.com",
           "file": "docs/evidence-hunt.md",
-          "line": 140,
+          "line": 122,
           "count": 1,
           "doc": true,
           "test": false,
@@ -516,7 +516,7 @@
         {
           "value": "blog.lo0.es",
           "file": "docs/evidence-hunt.md",
-          "line": 165,
+          "line": 147,
           "count": 1,
           "doc": true,
           "test": false,
@@ -616,7 +616,7 @@
         {
           "value": "gigagpu.com",
           "file": "docs/evidence-hunt.md",
-          "line": 148,
+          "line": 130,
           "count": 1,
           "doc": true,
           "test": false,
@@ -666,7 +666,7 @@
         {
           "value": "keepmacawake.com",
           "file": "docs/evidence-hunt.md",
-          "line": 174,
+          "line": 156,
           "count": 1,
           "doc": true,
           "test": false,
@@ -696,7 +696,7 @@
         {
           "value": "modelpiper.com",
           "file": "docs/evidence-hunt.md",
-          "line": 141,
+          "line": 123,
           "count": 1,
           "doc": true,
           "test": false,
@@ -785,9 +785,9 @@
     "coverage": {
       "files_total": 175,
       "files_scanned": 162,
-      "bytes_total": 3401865,
-      "bytes_scanned": 1283010,
-      "bytes_scanned_pct": 37.7,
+      "bytes_total": 3397385,
+      "bytes_scanned": 1278530,
+      "bytes_scanned_pct": 37.6,
       "skipped": {
         "archive": 0,
         "binary": 0,
@@ -952,9 +952,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51433068681",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51433072207",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "8b8314c9a3084a9249779d39727307b3c22d47fb"
+    "scanned_sha": "01e61e5c92c468dd314c1c28e26848209106a9a6"
   },
   "privacy_summary": {
     "pii": [
@@ -1463,7 +1463,7 @@
       "rule": "Coverage-low",
       "file": "(repo)",
       "line": 0,
-      "title": "Coverage-low: only 37.7% of source bytes were inspected",
+      "title": "Coverage-low: only 37.6% of source bytes were inspected",
       "snippet": "162/175 files",
       "meaning": "Large or unsupported files are skipped, so a GREEN verdict over them is not evidence of safety.",
       "evidence": "static",
@@ -1488,7 +1488,7 @@
       "severity": "info",
       "rule": "pii-phone",
       "file": "docs/evidence-hunt.md",
-      "line": 884,
+      "line": 866,
       "title": "pii-phone: docs:+7.8****0.2",
       "snippet": "451. EEVDF regression measurements (B+ independent controlled): persistent -5.1 to -7.4% throughput and +7.8****0.2% P50 latency versus 6.5 CFS on database worklo",
       "meaning": "Docs publish a phone number (contact info by design).",
