@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Evidence-hunt ledger extended to 485 graded sources, including the frequency-cap CPU-inference energy measurements strengthening the linuxpower evidence base
 - Evidence-hunt ledger extended to 481 graded sources, including the randomized-order thread-scaling artifact corroborating the interleaved-measurement proposal
 - Evidence-hunt ledger extended to 479 graded sources, including the serving CPU-overhead decomposition measurements
 - AMD doctor now detects cards whose CPU-visible VRAM is a fraction of the total (Resizable BAR apparently disabled) with the measured decode evidence — 2.7x on an RX 7900 XTX; evidence-hunt ledger extended to 477 graded sources
