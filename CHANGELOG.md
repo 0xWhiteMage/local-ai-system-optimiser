@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Evidence-hunt ledger extended to 503 graded sources, including the SMT-efficiency measurements debunking the disable-hyperthreading folklore for inference
 - Evidence-hunt ledger extended past 500 graded sources in the new-sources hunt, including the one-variable memory-channel decode-scaling measurement (+52-58% from a second DIMM)
 - Evidence-hunt ledger extended to 499 graded sources, including the quantization memory-locality profiling
 - Evidence-hunt ledger extended to 498 graded sources, including the ELF energy-latency frontier dataset and the PALS power-response measurements

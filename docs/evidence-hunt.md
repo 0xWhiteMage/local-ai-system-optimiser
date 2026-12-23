@@ -989,3 +989,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 500. memory-channel decode scaling (A- one-variable controlled): dual-channel versus single-channel gave +52-58% token generation, corroborated at ~3x on Core Ultra — the largest hardware-configuration lever for CPU decode after XMP; detection unreliable cross-vendor, advisory evidence
 
 501. writeback tunable mechanics (B measured): dirty_ratio is a share of dirtyable memory not installed RAM — a common misreading corrected; write-path only, irrelevant to decode but affects model downloads on slow storage
+
+## RT-kernel and SMT evidence (2026-12-24)
+
+502. PREEMPT_RT measurements (B+ multi-board): worst-case scheduling latency improves ~294x at roughly 1% throughput cost — inference serving has no hard deadlines, so RT kernels are the wrong hammer; validates never touching kernel replacement
+
+503. SMT efficiency for ML workloads (B+ multi-study): SMT efficiency 80-100%; disabling costs 13% geomean on Zen 5 EPYC and up to 33% on some Xeon workloads — the disable-hyperthreading folklore is backwards for throughput-bound inference
