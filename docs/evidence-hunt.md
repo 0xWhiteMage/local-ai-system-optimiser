@@ -923,3 +923,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 476. ReBAR-off Vulkan decode penalty (A- upstream multi-card): decode 13.9 to 37.1 tok/s on RX 7900 XTX without Resizable BAR, +110% on RX 6600M — buffers overflow the 256MiB BAR window into system memory; integrated as amd guidance detection of the visible-VRAM ratio
 
 477. ECC bandwidth costs (A- peer-reviewed): DDR5 ECC parity costs 25% of bandwidth capacity, GPU in-band ECC adds 41.9% memory accesses — hardware-fixed context for why memory-bound decode underperforms bandwidth specifications on ECC hardware
+
+## Serving CPU-overhead evidence (2026-12-24)
+
+478. vLLM CPU-overhead decomposition (B+ vendor profiling plus peer-reviewed): pre-v1 serving spent 33% on HTTP, 29% on scheduling, 38% on actual GPU execution — CPU-side dominates small/fast-model serving; validates the protect target focus
+
+479. small-model saturation failure (B- controlled sweep): a 1B model cannot saturate an A40 at any concurrency while 7-8B models saturate rapidly — OS CPU tuning yields most on small-model multi-tenant serving
