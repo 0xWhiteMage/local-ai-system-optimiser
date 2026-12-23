@@ -14298,6 +14298,7 @@ def print_linux_ai_guidance():
     ksm = ksm_active()
     if ksm:
         print("  warning: kernel samepage merging (KSM) is active — controlled measurements show CPU-based page merging inflating co-running workload tail latency 5-10.9x; on a dedicated inference box it buys memory deduplication you rarely need at a latency cost you feel. Disable with `echo 0 | sudo tee /sys/kernel/mm/ksm/run` (runtime-only, resets at boot) if inference latency matters more than dedup savings")
+    print("  hugepage advisory: independent measured evidence (upstream llama.cpp A/B plus a serving-vendor report) found the glibc allocator asking for huge pages cutting page faults per request from ~124k to under 2k and raising throughput up to 21% — GLIBC_TUNABLES=glibc.malloc.hugetlb=1 in the inference server's environment is zero-cost and reversible, glibc 2.43+ already does this by default, and it belongs to the server environment rather than system-wide policy, so it is advisory rather than automated")
     print("  memory-policy advisory: compressed RAM swap/zswap can avoid slow disk I/O, while disabling it or changing swappiness/cache pressure is workload-specific and not automated")
     tb_links = thunderbolt_net_links()
     if tb_links:

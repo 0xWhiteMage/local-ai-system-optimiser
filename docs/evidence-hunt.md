@@ -871,3 +871,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 458. loFT EPYC thread scaling (C+ operational): bandwidth saturation onset at 14 of 16 threads, sweet spot 13 — beyond-bandwidth threads are pure contention; engine-owned, no universal number
 
 459. distro/platform comparisons (B- standardised harness): measurable llama.cpp differences across distros on identical hardware; Windows beating Linux on Snapdragon X2 due to disabled cpufreq boost — platform/kernel maturity is a real performance variable
+
+## Allocator and hugepage-environment evidence (2026-12-24)
+
+460. Tensward glibc hugetlb measurement (B measured): GLIBC_TUNABLES=glibc.malloc.hugetlb=1 cut page faults per request ~124k to ~1.85k, throughput up to +21%, TTFT a fifth sooner — engine-environment-owned, zero-cost, integrated as a linux guidance advisory
+
+461. allocator evidence (B-/B): mimalloc +133% on 96-core Arm PyTorch, jemalloc +1.4-2.4% at high concurrency — the allocator can cost more than the math; engine-owned
+
+462. GB10 December landscape (B forum multi-report): R580/Secure Boot update-path questions, CVE-2026-65152 applicability unresolved, SEC2 GPU init failures ending in RMA, USB-PD firmware discrepancies — firmware updates carry real stability risk, consistent with the hands-off stance

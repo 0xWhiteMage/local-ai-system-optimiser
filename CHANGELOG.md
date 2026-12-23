@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Linux guidance now carries the glibc hugepage-environment advisory (measured up to +21% serving throughput from GLIBC_TUNABLES hugetlb, engine-environment-owned); evidence-hunt ledger extended to 462 graded sources
 - Evidence-hunt ledger extended to 459 graded sources, including the DDR5 memory-clock leverage measurements and platform-maturity evidence
 - Evidence-hunt ledger extended to 456 graded sources, including intra-prefill thermal throttling measurements and chassis-position variance evidence
 - Evidence-hunt ledger extended to 453 graded sources, including the NVMe I/O scheduler measurements and write-interference evidence
