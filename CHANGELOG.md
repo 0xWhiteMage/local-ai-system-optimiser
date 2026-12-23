@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- Intel graphics guidance now carries the measured Mesa-version effect (controlled same-machine evidence: Vulkan decode doubled between Mesa 26.0 and 26.1 on Arc B580) and the SYCL-versus-Vulkan backend gap (1.9-3.5x measured generation difference), both advisory-only since driver and backend selection are user- and engine-owned
+- Evidence-hunt ledger extended to 374 graded sources, including academic NUMA evidence that synchronisation rather than weight placement binds multi-socket inference
+
+### Added
+
 - `doctor` now explains the decompression-tax mechanism when the macOS compressor footprint exceeds 4 GiB on an inference machine — cold model-weight pages compressed means every access pays decompression before Metal can use the memory
 - Evidence-hunt ledger extended to 370 graded sources, including controlled Apple memory-compression measurements and a 110-cell GB10 distributed-inference networking study validating the no-fabric-tuning stance
 
