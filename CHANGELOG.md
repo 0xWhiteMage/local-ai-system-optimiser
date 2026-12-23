@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Linux `doctor` now reports thunderbolt-net links with the measured RPC-clustering evidence (MTU 9000, USB4 interrupt throttling, pm_qos latency trade-offs) as read-only advisories; evidence-hunt ledger extended to 418 graded sources
 - Evidence-hunt ledger extended to 413 graded sources, including academic validation of the protect target's premise (measured host-CPU co-location interference: 78.8% throughput loss unprotected, up to 4.4x recovery with measured OS-level protection)
 
 - Evidence-hunt ledger extended to 410 graded sources, including the upstream dmem cgroup controller state (xe/amdgpu/nouveau adopted, NVIDIA proprietary absent — consistent with the measured GB10 invisibility)

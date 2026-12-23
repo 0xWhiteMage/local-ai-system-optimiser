@@ -747,3 +747,15 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 412. arxiv 2606.16106 edge-inference governors (B+ academic): DVFS governor decisions that ignore memory-clock state produce deadline-miss clustering — frequency governance must account for memory clocks, consistent with the phase-aware power guidance
 
 413. SIGCOMM host network stack latency (A- peer-reviewed): Linux network tail latency is dominated by CPU resource management for networking, not packet processing — interrupt-tuning folklore addresses the wrong layer; context for why the project does not automate IRQ affinity
+
+## Thunderbolt clustering and engine confirmations (2026-12-24)
+
+414. llama.cpp discussion #32797 (B controlled ladder): 2-node RPC over USB4 was bottlenecked by the thunderbolt driver's 128us interrupt throttle (224us to 80us round trips when removed) — latency not bandwidth; -26% vs one box stock became +26% after throttle removal, direct small-tensor reads and dual-cable splitting
+
+415. hogeheer499 USB4 cluster tuning (C+ single-operator measured): pm_qos_resume_latency_us=100 cut RTT ~600-700us to ~134us at 1.4-1.6W idle per box; MTU 9000 measured best; now reported read-only in doctor when thunderbolt-net links are present
+
+416. arxiv 2612.03838 MiniMesh (A-/B+ academic): macOS software L3 forwarding imposes 25.9-59.1x bandwidth cliffs at 2-3 hops — multi-hop Apple Silicon clusters need direct-connect topologies
+
+417. llama.cpp b13102 GB10 prefill (B analysis of merged upstream): MMQ stream-k cutoffs sped GB10 prefill up to 25.7% — engine-owned, confirms the upgrades-are-the-biggest-lever pattern
+
+418. llama.cpp PR #33682 sparse flash attention q8_0 (B+ merged upstream measured): 68 to 122 tok/s decode on RTX 5090 Laptop at 128k — engine-owned scope confirmation
