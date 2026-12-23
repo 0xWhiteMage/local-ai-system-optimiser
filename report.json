@@ -17,18 +17,18 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 30,
-    "seconds": 16.1,
-    "scanned_at": "2026-12-23T18:35:07Z",
+    "seconds": 18.5,
+    "scanned_at": "2026-12-23T18:35:31Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 0.8,
+        "seconds": 0.9,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 3.4,
+        "seconds": 2.8,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,13 +40,13 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 3.3,
+        "seconds": 2.3,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 19,
-        "seconds": 9.4,
+        "seconds": 7.0,
         "ok": true,
         "files": 30
       },
@@ -116,7 +116,7 @@
         {
           "value": "github.com",
           "file": "CHANGELOG.md",
-          "line": 409,
+          "line": 410,
           "count": 125,
           "doc": true,
           "test": false,
@@ -166,7 +166,7 @@
         {
           "value": "x.com",
           "file": "CHANGELOG.md",
-          "line": 612,
+          "line": 613,
           "count": 9,
           "doc": true,
           "test": false,
@@ -785,8 +785,8 @@
     "coverage": {
       "files_total": 30,
       "files_scanned": 17,
-      "bytes_total": 3336862,
-      "bytes_scanned": 1223815,
+      "bytes_total": 3338365,
+      "bytes_scanned": 1224910,
       "bytes_scanned_pct": 36.7,
       "skipped": {
         "archive": 0,
@@ -952,9 +952,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51408185423",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51408261059",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "e27e19977ac616eeeca05542fdd4c85c8762f837"
+    "scanned_sha": "d29d57713e405bec13cb1eab694cf54f27d90fd1"
   },
   "privacy_summary": {
     "pii": [
