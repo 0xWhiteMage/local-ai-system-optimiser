@@ -855,3 +855,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 452. ACM NVMe scheduler characterization (A- peer-reviewed): all I/O schedulers hurt throughput versus none on modern NVMe — BFQ 0.43-0.63x, kyber/mq-deadline 14-47% cost; microbenchmark-grade, inference impact unmeasured — watch item below the integration bar
 
 453. ACM kyber configuration space (A- peer-reviewed): write interference drops concurrent read throughput 76.5% and inflates P99 24.2x — write-heavy housekeeping during serving measurably degrades read latency; supports housekeeping-during-idle operational guidance
+
+## Thermal measurement evidence (2026-12-24)
+
+454. Tri-serve intra-prefill throttling (B+ Nsight-instrumented): clocks fall ~1300 to ~1000 MHz WITHIN a single prefill losing ~20% — thermal confounding exists inside one inference phase, not just across targets; idle periods keep SM clocks pinned at 2500MHz/60W+, corroborating the parking tax
+
+455. DGX-2 thermal evaluation (B+ 16-GPU): position-dependent throttling and up to 23% power variation across identical GPUs — cross-system variance exists within one chassis
+
+456. thermal-aware scheduling literature (B+ production-trace): inlet temperature 28-41C measurably changes inference throughput — ambient temperature is an uncontrolled variable in most community comparisons
