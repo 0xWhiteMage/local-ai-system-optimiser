@@ -14424,6 +14424,7 @@ def print_pcie_ai_guidance(rows, cuda_version=None):
     print("  platform: mobile/workstation cards may reject `nvidia-smi -pl` depending on driver/VBIOS/platform design; use the vendor platform profile instead of forcing unsupported settings")
     print("  mps: multiple small model processes can improve aggregate utilisation, but measured vLLM latency can worsen sharply; compare TTFT/TPOT, not only total throughput")
     print("  pcie: resident decode may tolerate a narrow link, while model load, CPU offload, and MoE expert streaming can be directly PCIe-bandwidth-bound")
+    print("  offload cliff: measured on an 8 GB consumer GPU, offloading even three layers cut decode throughput by about a third and near-total offload cost 84-88% in exchange for up to 2.54x context — partial offload is a last-resort capacity extender, not a free lunch")
     print("  advisory: batching/concurrency, model datatype, KV-cache format, flash-attention support, speculative decoding, NUMA placement, CPU thread count, and application allocator settings usually matter more than universal OS presets")
     if len(rows) > 1:
         print("  multi-gpu: check `nvidia-smi topo -m`, peer-to-peer support, per-card PCIe width, and per-card temperatures before tensor splitting; a chipset x4/no-P2P or hotter card can set the pace")

@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- PCIe guidance now carries the measured offload cliff: academic profiling found even three offloaded layers costing a third of decode throughput and near-total offload costing 84-88% — partial offload is a last-resort capacity extender, not a free lunch
+- Evidence-hunt ledger extended to 385 graded sources
+
+### Added
+
 - `doctor` now notes the measured container overhead when Docker is active on an inference machine — controlled multi-GPU evidence puts Docker at 0.03% average cost versus 21% for KVM virtualisation, so containers are a deployment convenience rather than a performance tax
 - Evidence-hunt ledger extended to 381 graded sources
 

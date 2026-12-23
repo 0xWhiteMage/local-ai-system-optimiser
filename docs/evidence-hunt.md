@@ -676,3 +676,10 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 379. dev.to DDR5 speed vs inference (C+/B- controlled RAM sweep): 4800→6000 MT/s = +20-23% generation on CPU-offloaded inference; 4-DIMM configs often can't reach XMP — capacity vs speed trade; firmware/purchase-owned, advisory only
 380. llama.cpp discussion 19037 dual-Xeon scaling wall (B detailed measurements): double the memory channels yields 15% decode speedup; bandwidth efficiency falls 64%→35% of peak even with numactl — independent corroboration of entry 374 synchronisation-dominates-placement
 381. Zenodo Price of Fitting (B+ pre-committed protocol, 132 trials): pre-registration-style measurement methodology for consumer LLM hardware — methodological reference for the validation pathway
+
+## Offload-cliff + kernel-memory wave (2026-12-24)
+
+382. KTH thesis RTX 5060 long-context profiling (B+ academic, Nsight timelines): capacity limit is prefill latency divergence not OOM under WDDM paging; 3 layers offloaded costs a third of decode; near-total offload 84-88% for 2.54x context — quantifies the offload cliff; now in doctor PCIe guidance
+383. Zenodo edge-of-VRAM floor-and-ceiling (B+ pinned engines, raw rows): engines tie when models fit but diverge dramatically at the boundary — at the edge engine choice dominates everything
+384. LKML THP alignment fix (B+ maintainer validation): kernel 6.6.0 caused 11-32x worse transformer inference from THP-alignment fragmentation; fixed upstream — a kernel-version landmine, mostly historical now
+385. glibc 2MB mTHP default on AArch64 (B+ upstream decision, measured): upstream enables mTHP by default on ARM64 citing consistent low-variance gains — positive evidence for the THP experimental base on GB10's architecture, though via malloc design not the global switch
