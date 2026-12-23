@@ -2,8 +2,9 @@
 
 > **Structure note (December 2026):** wave entries from number 506 onward live as
 > individual files in [evidence-waves/](evidence-waves/) — one file per wave — so
-> concurrent contributions never conflict. This file holds the digest and entries
-> through 505.
+> concurrent contributions never conflict. This file holds the full digest: curated
+> entries through 503, then the wave-504-to-1068 digest organised by topic below.
+> The wave files remain the canonical per-entry records.
 
 A graded log of external evidence sources reviewed for this project, beyond the
 curated set in [v0.4-local-ai-evidence.md](v0.4-local-ai-evidence.md) and
@@ -1010,3 +1011,622 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 502. PREEMPT_RT measurements (B+ multi-board): worst-case scheduling latency improves ~294x at roughly 1% throughput cost — inference serving has no hard deadlines, so RT kernels are the wrong hammer; validates never touching kernel replacement
 
 503. SMT efficiency for ML workloads (B+ multi-study): SMT efficiency 80-100%; disabling costs 13% geomean on Zen 5 EPYC and up to 33% on some Xeon workloads — the disable-hyperthreading folklore is backwards for throughput-bound inference
+
+## NUMA and memory-placement evidence — waves 504-1068 (2026-12-24)
+
+513. PACER power-excursion variability (A- first-of-kind characterization): LLM kernels fluctuate two orders of magnitude at sub-millisecond timescales, faster than power management responds — excursions trigger throttling producing intra-GPU run-to-run variance on identical workloads; same-GPU benchmark variance is partly power-management-induced, corroborating the interleaved-measurement need
+537. dual-socket EPYC NUMA measurements (B+ controlled, likwid-verified): 78-80% of theoretical bandwidth per socket; dual-socket token generation falls far short of 200% theoretical scaling — the synchronisation-over-placement finding corroborated with bandwidth evidence
+538. dual-socket slowdown with default threading (B reproduced): naive dual-socket runs SLOWER than single (253 vs 146 ms/token) despite double cores and bandwidth — threads split across sockets contend for remote memory; measured demonstration of why NUMA pinning is advisory rather than automated
+601. NVMe APST latency trap (A- controlled interleaved, inference-specific): 100ms default bound silently picks deepest sleep — cold reads after idle pay 33ms p90 vs 3.6ms at 25ms bound; model-weight staging is the motivating workload; one-shot cold-access cost invisible in steady-state benchmarks
+617. NUMA interleaving recovers virtualisation losses (A- IPDPS controlled): recovers most SEV loss and improves even native HPC — but prior work found single-node best for virtualised workloads; outcomes invert across workload classes
+618. NUMA bandwidth channel-matching (A- controlled scaling): bandwidth peaks when threads match memory channels; 1.5x oversubscription can help slightly, beyond degrades — thread-count vs memory channels is a first-order dimension
+619. NUMA placement policies measured (B+ multi-policy counters): first-touch vs interleave vs localalloc — consolidation congests interconnects and controllers; tension intrinsic, no universal policy
+620. AutoNUMA balancing evaluation (B+ controlled): automatic migration can help or hurt by workload phase — itself a benchmark noise source and production latency risk for stable large-memory workloads
+700. AutoNUMA harm systematic (A peer-reviewed): default config 86% slower than interleave+disabled despite HIGHER locality — locality is not performance
+701. NUMA migration cost (A- vendor measured): kernel migration time vanishes when disabled; geomean speedup 2.4x interleave — migration machinery itself first-order cost
+702. AutoNUMA application-dependent (B+ peer-reviewed): same app improved or hurt by invisible characteristics — no universally safe config
+703. local access ratio invalid proxy (A- peer-reviewed): higher LAR configs 86% slower — NUMA tooling optimising locality chases the wrong objective
+704. AutoNUMA tuning deprecated (B docs): kernel 5.10 removed scan-period parameters — guides advising them obsolete
+829. NUMA penalty smaller in inference (A- 30-trial): 48% STREAM penalty shrinks in real inference — microbenchmarks do not transfer linearly
+830. NUMA-aware TP 2.63x prefill (A- multi-platform): socket-local enforcement transformative — but compiler-level not OS-level
+831. default allocation NUMA-unaware (B+ analysis): multi-socket CPU inference misconfigured out of the box
+832. llama.cpp NUMA persistent problem (C+ community): engine-level allocation behavior dominates — OS pinning must defer to the engine
+950. tail latency systemic (A- production): background, reordering, interrupts, power, NUMA interact — never single-fix
+1049. NUMA process policies inconsistent (A 144-config): interleave worse than default 44/144 cases, single-socket 0.59x — naive policy helps less than half the time
+1050. cross-socket penalty measured (A- controlled): 38% Ice Lake, interleave 48-55% of bandwidth — real but smaller than naive models
+1051. runtimes reach half bandwidth (A- controlled): interleave 2.08x distribute 2.44x of 4x theoretical — synchronisation dominates placement at scale
+1052. first-touch fails in practice (B+ analysis): NUMA-oblivious thread pools break allocation-time locality
+
+## Interconnect and PCIe evidence — waves 504-1068 (2026-12-24)
+
+533. PCIe transfer overhead in on-demand loading (A- peer-reviewed what-if analysis): copy-free comparison isolates pure transfer cost — data transfer inflates TTFT 1.7-3.0x in pipelined layer loading since loading dominates the critical path
+534. real-world bandwidth hierarchy measurements (B+ measured characterisation): PCIe 5.0 x16 delivers 52-60 of 64 GB/s, host memory 600-700 of 922, HBM 3.6-3.8 of 4.0 TB/s — real-world is 82-95% of theoretical across the hierarchy, the corrections needed for roofline reasoning about offload paths
+567. IOMMU translation overhead on NVMe (A- controlled, repeat-validated): at most 0.6% throughput cost below saturation with signs flipping across queue depths — no consistent translation cost in this path; IOMMU overhead is path-dependent, so universal claims in either direction are wrong
+568. amd_iommu off-vs-passthrough on Strix Halo (B+ controlled repeated suite): off beats pt consistently — tg +2-3% but pp +5-12% scaling with batch; ROCm/HSA queue traffic pays real cost even in passthrough. Platform-specific and phase-specific; the trade-off is now measured on both sides (gain here, total sleep-loss documented earlier) — the prohibition on IOMMU weakening stays intact
+569. the hundred-wave milestone (meta): one hundred waves of continuous evidence hunting shipped detection integrations (CFS throttling, memory speed, ReBAR, KSM, compaction, PCIe width) and validated prohibitions (compressed swap for KV data, partial isolation, memory-clock locking, IOMMU weakening, speculative-decoding defaults, UMA carve-out enlargement); the dominant yield was negative evidence — measured refutations of popular community advice — exactly what an evidence-first tuning tool needs
+610. amd_iommu=off quantified on Strix Halo (B+ honest magnitude): 6% memory reads but only ~2% or less on actual inference tg; iommu=pt gives NO benefit — the real-workload effect is small even where measurable
+649. TPP CXL tiered memory (A- production fleet, upstreamed): within 1% of all-local baseline but requires hot/cold separation — inference weights are uniformly hot so tiering cannot help weight memory; demoted weight pages cost per-token latency
+652. CXL latency tolerance (B+ workshop measurements): 19% degradation with prefetching on CXL where DRAM unaffected — prefetcher interactions differ across tiers
+881. IOTLB wall caps throughput (A peer-reviewed): 150 versus 185 Gbps — not CPU-caused, translation-bound; IOMMU cost structural at high rates
+882. IOTLB wall self-reinforcing (A- analysis): drops destroy locality causing more misses — small MTU multiplies pressure
+1026. PCIe offload utilisation 8-27% (A controlled): bursty phase-alternating — most link capacity structurally idle
+1036. CXL premium inverts under load (A- analysis): prohibitive unloaded, net gain loaded — interconnect evaluation must be at realistic load
+
+## KV-cache evidence — waves 504-1068 (2026-12-24)
+
+508. batch-size energy trade-offs (A- peer-reviewed): decode-heavy workloads gain nothing energetically from batching; prefix-shared workloads gain up to 2.6x at batch 8 — energy-optimal batching is workload-shaped, reinforcing measure-first
+516. KV-cache perplexity kernel-path effects (B+ controlled paired measurements): at 64K context the apparent quality drop of q8_0 KV cache comes from the flash-attention kernel path (1.66% with FA on vs 0.12% off), not the quantisation rounding — quality attributions are kernel-path-confounded
+532. zRAM compression ratios on KV-cache data (B+ peer-reviewed): lz4/zstd achieve only 0.2-9.3% savings on KV tensors — high-entropy data barely compresses, unlike the anonymous-memory averages compressed swap assumes; measured refutation of a common community suggestion
+540. cgroup memory pitfalls + memory.high production throttling (A- two independent organisations): cgroup memory limits are not reservations — anon memory evicts page cache within a cgroup; Neon's production experience: memory.high throttling is hard to avoid and counts tmpfs/page-cache, abandoned for polling. Soft memory limits behave unlike operators expect
+553. context-depth decode decay measurements (B+ controlled depth ladder): decode at depth 8192 is only 15% of depth-0 — worse than the pure-bandwidth prediction (35%) because attention compute itself becomes bottleneck; speed claims must state context depth
+554. sparse-attention decode depth decay (B detailed multi-GPU reproduction): even hybrid sparse/linear architectures show near-linear decode decay with depth — 54 tok/s halving every ~50k before engine fixes; depth-decay is architecture-independent in direction though not magnitude
+586. mmap on-device LLM IO behaviour (A- peer-reviewed ftrace): mmap execution is a repeated large sequential scan of weights — the bottleneck is DRAM available for page cache, not the IO interface; eviction causes repeated major faults
+677. KV compression workload-aware benchmark (A- controlled cross-mechanism): compression ratio poorly predicts end-to-end performance; SnapKV can surpass uncompressed throughput while KIVI4 keeps stable quality — rankings are workload-dependent
+678. prefix eviction inversion (B+ multi-trace controlled): LRU wins multi-turn, LFU wins single-turn, and each actively harms the other — no universal eviction policy exists
+679. joint compression-eviction (B+ controlled): 2.0-3.6x higher request rate at equal TTFT — compression and eviction interact; optimising either alone leaves throughput behind
+680. cache budget first-order (B+ controlled sweep): prefix hit ratios vary strongly with KV cache budget fraction — squeezing cache memory costs prefill recompute
+743. occupancy-saturation conflict (B+ controlled): compute utilization and KV-cache capacity trade off fundamentally — optimisation is a constrained surface
+769. kernel LRU fails model loading (A peer-reviewed FAST): 38% loading latency increase at 45% cache availability — kernel cannot detect accelerator transfers; eviction overhead on critical path
+781. decode attention is KV-cache loading (A ICLR definitive): bandwidth-saturating partitioning yields 28x over naive — decode IO-bound even inside the GPU
+783. IO-aware exact attention principle (A NeurIPS foundational): IO minimisation alone multi-x without approximation
+784. decode kernel shape differs (A- analysis): query-length-1 attention needs bandwidth-saturating parallelism — training-optimal kernels wrong-shaped for decode
+797. KV compression production gap (A MLSys): attention kernels not optimised for compressed KV; compression lengthens responses — published gains don't survive production
+808. Mooncake production disaggregation (A production at scale): KVCache-centric architecture hyperscale-proven — storage hierarchy a first-class serving resource
+841. attention-sink quantization sensitivity (A ablations): models disproportionately sensitive to first-token error — fp16 first token yields benefits especially at low bits
+842. pivot tokens critical (A peer-reviewed): initial tokens attract most attention — lossless pivot KV improves every quantization method
+843. initial-token eviction catastrophic (A controlled): perplexity explodes exactly when initial tokens leave cache — positions asymmetric
+844. sinks mathematically necessary (A- analysis): softmax forces aggregation — sinks exist in any softmax-attention model
+872. mmap pages evictable (B+ implementation analysis): page cache IS the weight store — memory pressure can evict active weights mid-inference
+878. PagedAttention 1.7-8x over ORCA (A multi-model): KV fragmentation the next bottleneck — memory management lever as large as scheduling
+900. prefix caching 5-6.5x TTFT (A cross-runtime): reuse converts prefill into lookup — the largest TTFT lever for RAG/agent workloads
+929. reclaim success-reporting false (A phase-resolved): kernel evicts hot pages while reporting success — 3.5x slowdowns with success status
+932. refault detection eviction quality (A- peer-reviewed): kernel admitting wrong evictions — available on every Linux system
+945. PagedAttention kernel tax 37-42% (A- kernel measurements): block-table indirection not free — memory efficiency has a compute price
+974. prefix caching confounds prefill benchmarks (A- methodological): repeated prompts become cache hits — order-of-magnitude understatement trap
+979. flash attention regression ROCm (C+ community): feature parity in name not performance — kernel quality beneath API compatibility
+1017. eviction policy spread (A multi-model): H2O 62 versus random 42 R-1 — policy choice first-order, and naive eviction worse than chance
+1018. window eviction loses to random (A- evaluation): structured-but-wrong worse than no structure — recency discards important distance
+1019. attention-based eviction dominates (A- evaluation): importance measurable from model behavior itself
+1020. SnapKV observation window (A NeurIPS): head attention predictable — 3.6x speed, 8.2x memory at comparable accuracy
+1021. importance head-specific (A- analysis): uniform eviction discards head-specific information — compression must be head-aware
+1054. LRU eviction suboptimal (A production): frequency closes 14-27% of gap, 1.9x hit rate — default eviction measurably wrong
+1055. frequency eviction live gains (A- live): 25-31% hit rate, 10.5% throughput — but loses on recency-heavy workloads
+1056. eviction workload-dependent (B+ analysis): no universal winner — the right policy is a per-deployment measurement question
+
+## Power and energy evidence — waves 504-1068 (2026-12-24)
+
+507. TCP host tuning evidence (B+ measured): for high-bandwidth WAN flows only a few sysctls matter; the SMT-off recommendation is single-flow-latency context not throughput — nuance versus the SMT-efficiency entry; local inference serving moves tiny per-token streams where buffer tuning is irrelevant outside multi-node fabric
+514. lm-Meter governor-constrained measurements (B+ peer-reviewed mobile): powersave-vs-performance governor effects on decode throughput quantified; heavy profiling overhead interacts badly with governor headroom (93% decode loss under powersave) — corroborates governor evidence
+520. vLLM CuMem sleep internals (B+ source-level): sleep mode only controls tagged weight/KV pools — CUDA context state, NCCL buffers, compiled kernels remain resident; corroborates the irreducible context/communicator floor behind the idle-power parking tax
+526. persistence-mode restore measurements (B+ controlled): model-restore turns 6.84s with persistence on vs 21.63s off — each idle-GPU query re-pays ~2s reinit; quantifies the vendor-documented cost in a real serving path
+541. DGX Spark measured power behaviour (A- independent review): idle 40-45W, CPU-only 120-130W, full stress under 200W of the 240W adapter; LLM inference specifically 60-90W and quiet — independent corroboration that memory-bound decode sits far below power caps on GB10 too
+542. Dell Pro Max GB10 power measurements (A- reproducible): idle 31.5W wall but 38W with a 200Gbps link connected — the ConnectX link itself costs ~6.5W; idle-power comparisons across GB10 systems are configuration-confounded, corroborating the ConnectX hotplug rationale
+546. GGUF-metadata throughput prediction model (B+ formal model, three systems): decode throughput as bytes-per-token over measured bandwidth with per-host-per-format efficiency factors — decode is bandwidth-shaped but efficiency factors don't transfer across quantisation formats on one host
+547. Headroom voltage-frequency efficiency dataset (A registered predictions, 1088 sweeps): best-efficiency clocks sit at the end of the V/F floor — verified with pre-registered curve edits on four cards across three architectures; best-clock vs highest-clock gives mean efficiency gains of 55.9% (RTX 5060 Ti) and 38.9% (3070 Ti). Strongest evidence yet for clock ceilings, with per-workload variation explaining why the project measures rather than presets
+548. ELF energy-latency frontier dataset (A- dense open dataset, 6488 windows): power-cap and DVFS sweeps across 20 inference models on four datacenter GPUs; methodological contribution — NVML power readings after cap changes are contaminated by settling and the first window must be discarded
+559. Apple Silicon inference power measurements (B+ peer-reviewed, direct powermetrics): M4 Pro GPU power during sustained 7B inference only 115-167 mW average-peak — decode being bandwidth-bound means GPU compute barely engages on unified memory; energy-per-token work must account for the memory subsystem, not compute units
+561. AMD CDNA3 inference energy characterisation (A- peer-reviewed SC25): efficiency ordering is concurrency-dependent and non-obvious — MI300X wins at concurrency 1-2, MI325X variants above 8; single-number GPU efficiency comparisons are meaningless without stating the operating point
+562. cross-accelerator energy methodology (B+ multi-platform controlled): energy-per-token spans 100x across accelerator families for the same model; coarse sampling requires looping benchmarks, and assuming constant peak power overestimates — harness design directly shapes energy conclusions
+572. filesystem power/performance trade-offs (A- peer-reviewed): ext4 competitive throughput with up to 65% lower power than XFS/Btrfs in some workloads; filesystem choice is a measurable power trade even on identical NVMe — but marginal for inference where weights load once then mmap
+578. XDNA2 NPU vs Radeon 890M inference (A- controlled 288-request study): Vulkan iGPU median request duration 4.9-49.2% lower across ALL twelve comparisons; NPU lower power but not consistently lower energy — runtime maturity dominates the silicon label
+583. kernel security energy/performance divergence (A- peer-reviewed RAPL): retbleed IBPB cost 0.4% runtime but SAVED 7.1% energy — mitigations not uniformly costly; performance-only measurement misjudges them
+591. irqbalance decision quality (A- Bayesian factor analysis): sometimes assigns six ring buffers of one interface to the same CPU while others idle — daemon IRQ placement is statistical, not a guarantee
+602. host-side NVMe power management (A- peer-reviewed instrumented): fixed idle timeouts wrong abstraction — device-calibrated control cuts power 34.9% AND exit-latency 61.5% simultaneously; the trade is structureable but OS defaults don't structure it
+603. SSD power-cap asymmetry (A- peer-reviewed multi-device): random-write tail latency inflates up to 6.19x at aggressive caps while reads unaffected at low queue depth — weight loading tolerates caps, writeback does not
+604. C-state wake latency on bursty workloads (A- warehouse-scale): deep idle saves 80% idle power but mispredicted sleeps add wake latency to the critical path — inference serving is exactly a bursty workload; tension is intrinsic
+613. decode memory-bound but NOT bandwidth-limited on fast GPUs (A- 44-cell cross-GPU): R_floor 0.7-0.8 on L4 but 0.21-0.31 on H100 — fixed overheads dominate on fast hardware; the bandwidth-roofline framing is correct on low-end and wrong on high-end. CUDA Graphs capture much of the gap
+625. GB10 clock-cap two-node measurements (A- controlled sustained with drift-check): 2200 cap — thermals 90→78C, power -36%, decode within noise, prefill +3.9%; decode-only benchmarks wrongly report caps as free; stock is ~2455 not the 3003 spec
+626. GB10 clock curve seven-arm sweep (A- 21 runs repeated arms): 1900MHz measured knee saves a quarter of energy for 4% time; below it energy STOPS falling and rises at 1600 — the efficiency curve is non-monotone
+628. edge inference battery ceiling (B+ controlled honest framing): laptop inference on battery sits at ~35W soft ceiling — 45% of TGP; battery benchmarks measure power management, not the GPU
+637. governor efficiency inversion (B+ upstream controlled): performance governor sometimes BOTH faster and more efficient — frequency switching has energy cost; perfgov wins tbench 1.58x on Rome. Efficiency claims invert naive expectations
+638. governor-driver interaction matrix (B+ upstream controlled HWP matrix): outcomes depend on governor x driver-mode interaction, not the governor alone; proposed improvements measured worse in both performance and efficiency
+647. on-die ECC costs (A- HPCA controlled): 2-3% performance, 4-14% DRAM energy — DDR5 mandatory on-die ECC is not free; energy cost proportionally larger
+648. bandwidth efficiency vs capacity (B+ peer-reviewed analysis): effective utilisation diverges from nominal as parity/refresh/ECC consume the channel — corroborates 84-90%-of-spec real-hardware measurements
+657. RDNA4 undervolt dose-response (B- controlled quantitative): voltage does not work independently of power limit and frequency — the knobs interact; moderate -135mV costs 3.6% score for -14.75% power. Per-chip variance requires per-card search, validating the undervolting prohibition
+658. RDNA4 sweet-spot measurements (C+ single-card honest method): voltage reserve removal gains 7.7% efficiency at same compute — but correct search is per-card and hours-long; cannot be automated generically
+661. inference energy methodology (B+ controlled): energy-per-token must aggregate across full jobs not instantaneous power — small-batch inference is energy-inefficient in ways instantaneous power hides
+662. production inference energy synthesis (A- peer-reviewed): per-query energy across independent deployments falls in a consistent band — inference energy now constrained by production evidence
+663. non-GPU system power share (A- 100-run component measurements): motherboard/storage/fans/conversion losses are 20-25% of total — GPU-only measurements miss a quarter of the energy budget
+664. steady-state energy methodology (A- production-grade): energy per token meaningful only in batch-saturated steady state — ramp-up/drain distort
+667. phase-change thermal material (B- long-term comparison): 3K cooler while +82MHz higher clocks AND +9W power AND slower fans — thermal quality compounds in every direction
+673. amd_pstate mode matrix (B+ exhaustive cross-product): the ACPI platform profile dominates performance, power, and efficiency more than governor choice; schedutil unexpectedly BEATS performance governor in active mode — governor folklore does not generalise across pstate modes
+682. inlet temperature efficiency loss (A- controlled statistics): every server loses 1-2% efficiency from 20C to 30C inlet — small ambient differences produce measurable shifts
+687. IO latency depends on CPU (A- controlled): CPU-busy machines degrade IO tail latency even with idle devices — cross-domain interference channel
+696. utilisation-latency coupling (B synthesis): tail latency inflates nonlinearly near capacity — utilisation targets ARE latency targets; serving capacity needs headroom
+709. throttLLeM frequency throttling (A- controlled SLO-constrained): 36.3% higher energy efficiency meeting latency SLOs, up to 44.3% tokens per joule — frequency is the reliable control
+710. power capping reactive (A ASPLOS production-informed): prompt-phase peaks exceed caps because enforcement lags; frequency locking reliable — 30% more servers deployable via oversubscription
+711. inference power headroom (A production cluster data): clusters never sustain nameplate power — provisioning to nameplate wastes capital
+712. cap enforcement lag (A- controlled): capped GPUs spike past caps in prompt phase; cap readings understate true peaks
+714. core sleep dominates interrupt latency (B+ controlled): idle power management directly conflicts with latency-sensitive networking
+721. motherboard vendors ignore power limits (B+ controlled review): boards ignore Intel PL1/PL2/Tau and even the 70C thermal condition — sustained performance is a board-vendor decision not a chip spec
+723. undervolting raises sustained performance (B+ controlled): 15% more sustained performance on thermally-limited laptops — voltage reduction converts directly to frequency headroom
+726. ECC metadata overhead (A- analysis): SEC-DED costs 12.5% extra memory — reliability costs real capacity and bandwidth
+734. batch knee at 128 (B+ controlled): throughput improvements plateau around 128 for most models — capacity advice must find the knee per model
+736. tail determines experience (B+ production traces): P99 under trace-driven load is the capacity measure; averages hide queue collapse
+738. undervolting soft-error dimension (A peer-reviewed): reduced voltage margins increase soft-error susceptibility — validation requires correctness testing not just stability
+739. RDNA3 undervolting curve-based (C+ practitioner consensus): classic offset undervolting ineffective on RDNA3 — older-architecture guides mislead
+741. saturation workload-dependent (A- controlled): long-context saturates at 100-200 vs 500 concurrent — capacity numbers without workload context meaningless
+744. bandwidth-bound architecture-independent (B+ synthesis): H100 and MI325X both saturate on memory with idle compute at scale — the decode-not-bandwidth-limited finding applies to single-user scenarios, not saturated serving
+754. kernel improvement with lower power (A- controlled): 24% faster at 83% power across generations — kernel upgrades the rare free lunch
+761. C-state idle power measured (A- peer-reviewed): core C-states save up to ~80% processor power idle — largest single idle lever; package states add savings at exit latency
+762. C-state harm load-dependent (A- controlled): 2x tail latency at low RPS but ~20% power saving; harm diminishes with load — neither always-on nor always-off universal
+766. MoE-CAP trilemma (A NeurIPS): systems optimise two of cost/accuracy/performance sacrificing the third — no dominant configuration exists
+789. idle P8 thermal trade (B+ ten-week production): 44W idle saving but hot-idle cards throttle 13% within one prefill — idle policy determines sustained clock ceiling
+801. PSU efficiency peaks at 50% load (A certification): lightly-loaded oversized PSUs waste 4-8% in conversion — right-sizing is an efficiency measure
+802. conversion losses invisible to telemetry (A- certification): even Titanium loses 4% peak, lower tiers 10-20% — wall measurement required for system energy
+803. no-load PSU draw (B+ certification detail): 6.5kW supply draws 15.64W idle — provisioning headroom has constant cost
+814. small-model efficiency paradox (B+ peer-reviewed): 256M draft 22x slower than expected — fixed costs dominate when compute shrinks
+816. engines capture 85% of bandwidth (B+ controlled): memory-path efficiency varies by engine — first-order decode variable independent of hardware
+820. fan power history (A- peer-reviewed): pre-2005 fans 10-20% of server power, modern PWM 2-4% — control quality determines cost
+821. fan consolidation halves power (A- rack experiments): larger shared fans save 50-54% — airflow consolidation is architecture-level saving
+822. cooling 3% of server power (B+ direct measurement): nonlinear in utilisation — must enter realistic power profiles
+823. fan speed power proxy (B- characterisation): aggressive thermal curves cost measurable power beyond the compute they protect
+824. airflow rate drives power (B+ 12-unit): consumption rises with airflow independent of CPU — thermal headroom is not free
+825. undervolt plus overclock best (A peer-reviewed): efficiency optimum off default in BOTH dimensions — 18% gain at low voltage high clock
+826. undervolt margins temperature-dependent (A- controlled): correctness fails above 70C at aggressive undervolts — idle-temperature validation worthless
+827. energy valley mid-frequency (A- multi-GPU): datacenter GPUs save 18-28% inference energy at middle clocks — corroborates VF floor evidence
+833. NVML temporal resolution (A oscilloscope-validated): accurate only at 200ms+ timescales — decode-level power dynamics below resolution
+834. NVML samples 25% of runtime (A 70-GPU SC): A100/H100 sensor sampling sparse — energy numbers carry architecture-dependent artifacts
+836. hardware-software resolution gap (B+ methodology): 1MHz oscilloscope versus 10-100ms sensors — all in-process power is filtered reality
+845. thermal time lag exploitable (B+ measurements): capacitance buffers transients — cyclic boosting with cool-down intervals possible
+850. fleet fragmentation 22% (A fleet-scale): a fifth of memory capacity lost to allocator behavior — invisible to application accounting
+859. refresh highest-current DRAM operation (A multi-vendor): 72-89% of spec across vendors — dominant power cost invisible to activity models
+860. refresh doubles at high temp (A peer-reviewed): DDR3 doubles at 85-95C — memory power temperature-dependent even when idle
+861. retention-aware refresh (A- peer-reviewed): most rows retain far longer than worst-case — uniform refresh wastes power on weak cells
+862. self-refresh keeps refresh energy (B+ peer-reviewed): memory power floors structural even in sleep states
+863. temperature-power measurement difficulty (B- negative result): active loops mask leakage — infrastructure shapes what can be observed
+867. MoE memory multiples (B+ measurements): 3-8.6x dense memory — capacity cost is the price of sparse compute
+880. capacity cliff sharp (B+ traces): latency explodes without bound past capacity — headroom is binary protection
+886. DVFS 23% worse under power caps (A controlled): budget distribution wrong-by-default — corroborates memory-clock-first evidence
+887. power capping microsecond-oscillatory (B reverse engineering): effective frequency time-multiplexed average not stable clock
+888. tensor-core TDP insufficiency (A- controlled): better kernels hit TDP more — optimisation moves you into power-limited regime
+898. idle-to-boost milliseconds (B+ cross-platform): ~5ms even with hardware control — short bursts finish before full boost
+903. workload-aware policy 8-24% better (A- production): matters most when capacity constrained
+904. cache hierarchy capacity-relative (B+ production): when HBM fits, tiering adds little — value workload-size-dependent
+909. token energy accounting mismatch (A decomposition): per-token falls while total rises — efficiency metrics can mask increasing consumption
+911. MoE fixed energy amortises (B+ controlled): disadvantage is a low-concurrency artifact
+912. unmetered 20-25% of power (A- decomposition): component telemetry misses a quarter of wall power — accounting understates cost
+925. production arrivals bursty (A peer-reviewed): CV over 1 with no universal distribution — Poisson capacity planning wrong
+926. burstiness non-stationary (A- production): shifts between bursty and stable across days — capacity must handle regime change
+927. diurnal extreme shifts (B+ production): utilization strongly time-varying — idle power management large real impact
+934. decode cycles increase with frequency (A- validated): fixed memory time spans more cycles — frequency dimensionally incapable of helping
+935. frequency-energy non-monotonic (A- peer-reviewed): high frequency can reduce total energy via static savings — both extremes can beat the middle
+936. SRAM leakage dominates static (B+ analysis): on-chip capacity an energy cost independent of use
+955. ECC 12.5% metadata capacity cost (A- production): protection not free capacity-wise
+957. batch-1 wastes most GPU (B+ controlled): 1669 idle cores, 65% utilisation — concurrency unlocks 24x
+972. power cap illusion decode (A four-architecture): decode draws under half TDP — caps never engage, cosmetic for the dominant phase
+973. SM locking recovers 32% decode energy (A controlled): power down without slowing — flagship confirmation of locking over capping
+985. governor decisions measurably wrong (A controlled): load metrics misleading — workload-aware saves 18% energy without performance cost
+986. HWP power QoS violations (A serving measurements): 12.2% savings with 3% violations versus 10.9% with 0.01% — control quality determines trade
+992. activation energy per access (B measurements): memory energy depends on pattern efficiency not just bytes
+997. leakage super-linear in temperature (A- validated): 30C affects 30%, voltage exponential — thermal state compounds power through leakage
+998. leakage toward half of power (A- technology analysis): idle floors structural and rising — clock gating cannot remove
+999. dynamic power voltage-squared (A foundational): frequency-only capping yields linear savings — why DVFS pairs them
+1000. leakage spatially nonuniform (B+ analysis): hotspots leak disproportionately — thermal-power feedback loop localised
+1006. GPU demands exceed 1000A (B+ vendor analysis): power delivery a first-order scaling constraint
+1014. storage order 3-6x small models (A- controlled): layout determines fetch efficiency when overheads dominate
+1016. bit-width vector constraint (B+ implementation): 3-bit needs bit-slicing — arithmetic savings eaten by access inefficiency
+1033. memory latency nonlinear (A controlled): 3x at 50% load, p90 7.1x at 60% — queueing starts at 20% in tails; idle latency meaningless under load
+1041. parking tax cross-architecture (A statistical): +26-67W context overhead, VRAM slope zero — over 99% context confirmed across architectures
+1042. context raises idle clocks (A- controlled): 120-345MHz bare versus 1410-2520MHz with context — context existence defeats idle states
+1043. HBM idle power substantial (A- real-chip): measurable fraction independent of access
+1048. idle draw wide spread (C+ community): 23-40W same model — configuration-dependent even at stock
+1062. engine energy spread 25x (A controlled): vLLM 0.143J versus Transformers 3.658J per token same hardware — software dominates hardware power optimisation
+1064. GPU roughly half energy (B+ measurements): CPU significant minority — host power optimisation matters for total energy
+1065. Apple inference milliwatt scale (B+ powermetrics): GPU 30mW idle to 115-167mW sustained — remarkably small absolute power
+1068. energy needs 100 runs (B+ methodology): single-run energy is noise — measurement burden exceeds performance studies
+
+## Clock and frequency evidence — waves 504-1068 (2026-12-24)
+
+535. ThermE sustained-inference throttling (A- controlled chamber, 150-minute traces): first GPU reduction at 22 minutes/98.56C, TTFT degrades to 2.43x over 45-150 minutes, and frequency recovers only after RESTART — a throttled machine may stay slow after load ends, confounding before/after comparisons
+565. memory-clock as first-order DVFS state (A- deployed measured governor): stepping memory clock 665.6 to 204 MHz raises latency +163-224% for EVERY workload including L2-resident compute — even DRAM-free kernels slow several-fold; EMC-blind DVFS misses 25-28% of deadline cycles vs 0.9% EMC-aware. Validates the prohibition on persistent memory-clock locking with measured cross-workload costs
+579. CORE unified mobile scheduling (A- MLSys peer-reviewed): mobile LLM inference mis-served by default governors — CPU/GPU/memory-interconnect frequencies must be coordinated jointly; memory-interface frequency is first-order even on mobile
+580. Linux measurement methodology (A- widely cited): reproducible benchmarking requires isolcpus (CPU0 excluded), HT off, pinned frequency — and the warning: pinned clocks are a MEASUREMENT methodology, not production tuning
+581. benchmark variance guidance (B+ vendor docs): frequency scaling, shared-cache effects, neighbour processes contaminate results — controlling the environment matters as much as repetition count
+599. MGLRU characterisation (A- IISWC controlled): vs Clock LRU highly variable across configurations; parameter tweaks no panacea — reclaim tuning is system-specific, validating read-only posture
+621. tuned profile composition (B+ vendor production bundles): throughput-performance changes a dozen interacting knobs as one unit — swappiness, readahead, THP, governor, scheduler granularity; adopting bundles wholesale imports workload-specific decisions
+650. tiered memory beyond hotness (A OSDI): hotness is the wrong metric — amortised offcore latency predicts true impact, beating hotness-based tiering up to 12.4x; frequency-based kernel policies misplace data
+665. thermal interface degradation dataset (B+ controlled pre/post): paste aging degrades hotspot, fan behaviour, sustained clocks, benchmark performance — a two-year-old machine benchmarks slower partly because hardware aged
+674. amd_pstate mode semantics (A vendor kernel docs): active mode hardware picks frequency within OS bounds given a hint — the same governor name means different things per mode; tooling must read mode before setting policy
+675. amd-pstate schedutil poor decisions (B+ Phoronix): distro-default scaling produced much lower performance at times — defaults are not validated optima
+676. governor comparisons need mode context (B synthesis): contradictory community governor evidence traces largely to unreported pstate-mode differences
+681. thermal chamber study (A controlled -10C to 60C): servers throttle CPU frequency, memory bus speed, and ECC escalation invisibly as ambient rises — thermal protection activates well within rated envelopes
+755. multi-GPU P8 memory-clock trap (B+ controlled A/B): memory clock pinned at 405MHz yields 7 tok/s vs 108.7 locked — memory clock THE decode lever; core locking alone only 15.1
+756. utilization misleading under clock collapse (B+ measured): busy-looking GPUs deliver 15x-reduced throughput in P8 — clock state must precede utilization interpretation
+757. prefill masks decode clock state (B methodology): default benchmark structure wakes GPUs before decode measurement — 67 reported vs 7 actual
+758. decode compute-frequency insensitive (A- controlled): academic confirmation memory clock not SM clock is the decode control
+759. governors need memory-clock state (B+ controlled): DVFS controlling only core clock misses the binding decode constraint
+792. maximum-performance setting ineffective (B+ negative measured): Windows driver preference does not change CUDA P-state — only locked clocks or keepalive work
+818. swap viability frequency-bound (B+ production): every switch pays a full cold start — NVMe seconds, network minutes; weight location decides economics
+828. consumer curve shape differs (B+ controlled): 2080Ti benefits from higher clocks without the datacenter cliff — VF guidance cannot transfer across families
+866. decoder temporal locality (A- analysis): experts stay active consecutive batches — frequency-based caching effective
+868. LFU beats LRU 84% (A- multi-hardware): expert popularity stable-frequency — cache replacement policy first-order
+884. frequency retention waste (A- controlled): max clocks 20s+ after use or indefinitely with CUDA context — 20-50W pure waste
+897. frequency transition time-dependent (A 20k samples): 38.7us initially then periodic 69-272us — neither instant nor constant-latency
+899. frequency behavior OS-dependent (B cross-OS): Windows significantly more variable — cross-OS guidance cannot transfer
+917. turbo duration EWMA-determined (A- multi-arch): boost is workload-history-dependent — non-stationary even for identical work
+933. decode frequency-insensitive confirmed (A full sweep): 180-2842MHz flat on Blackwell — phase asymmetry fundamental
+965. mobile DVFS 100-600ms (A- device measurements): tens of frames per transition — management timescale mismatched to workloads
+966. regulator technology DVFS floor (A- analysis): microseconds off-chip versus nanoseconds integrated — five orders of magnitude
+967. reactive DVFS fundamentally lags (A- peer-reviewed): prediction required — corroborates reactive-versus-locking at hardware level
+968. ring buffer async staleness (B documentation): utilisation signals lag execution — DVFS decisions on stale state by construction
+975. memory clock independent DVFS domain (A- multi-SKU): separate lockable points — clocks not one dimension
+982. tail mitigation active-response (A- production): reissue, incomplete results, boost laggards — tails cannot be configured away
+987. userspace governor overhead (B+ measurements): sysfs actuation cost eats benefit — control paths have their own cost
+1029. turbo benchmarking errors 8% (A demonstration): every uncontrolled measurement an artifact of duration and history
+1030. processor frequency variance 16% (A four-machine): no two identical chips perform identically — cross-machine noise inherent
+
+## Thermal evidence — waves 504-1068 (2026-12-24)
+
+536. edge sustained-load thermal degradation (B+ multi-platform controlled): iPhone 16 Pro loses ~40% of peak throughput within three iterations, S24 Ultra ~15% over 20 — thermal management supersedes peak compute within minutes; short benchmarks systematically overstate sustained throughput
+627. thermal-aware scheduling (A- peer-reviewed RTX 4090): throttling is ambient/cooling-regime-dependent; thermal-aware scheduling gains 20-31%; cooling headroom is a first-order variable
+668. thermal aging invisibility (B methodological): degradation visible only through consequences — long-term assessments must control for hardware aging
+683. thermal protection undocumented (B+ analysis): server manuals purposely vague about when throttling activates — only direct measurement reveals hidden thermal costs
+846. sensor displacement (B controlled): temperature not proportional to activity — spatial and temporal displacement both matter
+847. thermal constants scale-dependent (B- analysis): fine versus coarse intervals differ — single-constant models approximate
+848. die spatial variation (B design analysis): hotspot locations design-dependent — thermal protection inherently conservative
+916. sustained thermal degradation (A- long-run): 16 to 10 fps over 1000s — short benchmarks miss the steady state entirely
+918. thermally adaptive benchmark pitfalls (A- methodology): results depend on starting thermal state — systematic bias in short benchmarks
+919. modest cooling eliminates throttling (B+ comparison): fan hysteresis unlocks sustained envelope — headroom cheap relative to cost
+980. tail fan-out arithmetic (A production): p99 of n-way needs p99.99 of individuals — requirements amplify quadratically
+981. tail linear in fan-out (A- mathematical): each parallel dependency linearly inflates end-to-end tails
+983. fan-out tail explosion measured (A- sweep): median 9x but p99 19x across 56 subscribers — tails first
+1063. unmonitored 20-25% (A- methodology): motherboard fans conversion losses — component-sum studies miss a quarter of wall draw
+
+## Quantization evidence — waves 504-1068 (2026-12-24)
+
+515. Ollama K/V context quantisation (B implementer-authored, reproducible): Q8_0 halves context VRAM with minimal quality impact, Q4_0 cuts to a third with noticeable loss — engine-environment-owned, advisory-only
+545. dequantization penalties on prosumer GPUs (A- peer-reviewed): on RTX 3090 without native INT4, interactive 4-bit decoding is 1.3-2.2x SLOWER than FP16 despite 2.4x less VRAM — kernel-design-dominated, not hardware; naive bandwidth arithmetic overstates quantisation wins where low-bit kernels are immature
+633. KV-quant three-way trade on Graviton (A- controlled sweep PMU): prefill roughly DOUBLES at 8k+ but decode DROPS — the GPU free-win folklore does not transfer to CPU; dequant costs the decode critical path
+635. llama.cpp quantisation unified evaluation (B+ controlled): gains come primarily from reduced memory-bandwidth pressure — largest where bandwidth binds
+636. 8-bit KV on Apple Silicon (B+ controlled): platform-specific quantisation economics differ from CUDA and ARM server — hardware-dependence corroborated
+666. GA102 repaste quantified (B+ multimodal 450-channel): hotspot reductions up to 18.1C and VRAM junction up to 16.0C — identical-spec machines can differ by double-digit degrees
+729. zram cost quantified (B+ controlled): memory footprint -32.9% but fault time 3ns to 38ns with 53% more faults — compression taxes every access
+745. quantization large-scale empirical (A 500k evaluations): FP8 lossless at all scales, INT8 loses 1-3%, but best format is deployment-dependent — quantization is a deployment decision not a quality decision
+746. quantization long-context catastrophic (A systematic): 4-bit drops up to 59% on long context, model-dependent on the same method — Llama 70B -32% where Qwen 72B robust; short-context benchmarks understate harm
+748. quantization method x model x task interaction (A- analysis): no uniformly safest method — generic quantization advice unfounded
+815. decode reads 83-88% of time (A- byte accounting): quantised size ratios translate directly into rate ratios — decode arithmetic is memory arithmetic
+871. GGUF mmap alignment requirement (B implementation): format layout determines zero-copy feasibility — format design is memory-hierarchy design
+889. quantization TG kernel-dependent (A- full ladder): monotonic but nonlinear — Q5 slower than Q4; byte counts cannot predict ranking
+890. prefill U-shaped in quantization (A- controlled): F16 fastest prefill — phase-dependent preferences mean no single optimal format
+891. FP16 bandwidth anomaly (B+ profiling): dequant-free execution beats lower bits — dequant is real arithmetic not free
+969. mixed batch interference quantified (A controlled): 250ms versus 15ms, kernels 10x, TBT 8x — co-scheduling phases measurably destructive
+991. precision-aware placement (B+ simulation): quantised layouts interact with bank structure — placement below application layer
+1012. dequant persistent bottleneck (A peer-reviewed): significant at ALL batch sizes — HBM-integrated removal cuts latency 83% proving the tax size
+1013. weight byte floor per token (A- floor analysis): large models within a fifth of floor, small far — small-model decode non-bandwidth-dominated
+1015. LUT access pathology (A- kernel analysis): scattered lookups degrade memory subsystem — quantisation creates micro-architectural costs
+
+## Serving-system evidence — waves 504-1068 (2026-12-24)
+
+504. CFS bandwidth throttling (A- peer-reviewed): CPU limits degrade tail latency 5x even at unchanged utilization — throttling adds up to 100ms dead time per period boundary; inference containers should use weights not hard quotas, validating the resource-policy design
+505. THP both-directions production evidence (B+ multi-measurement): always-on cut TLB misses 6x for a large-heap JVM but databases disable it — direct compaction in the fault path causes sporadic 100ms-to-5s stalls; explains the project tiering exactly: deliberate application opt-in helps, system-wide forcing hurts latency-sensitive fault paths
+512. allocator arena contention literature (B peer-reviewed): caching allocators cut DNN inference latency ~20% average through reduced syscall and contention costs — engine-environment-owned, corroborates the allocator measurements without adding integration surface
+517. Redis THP fork/CoW latency evidence (A- vendor documentation + measured): fork-persistence through hugepages CoW-copies nearly the whole process memory — 0.25ms per 2M hugepage fault measured; workload-specific mechanism that doesn't transfer to inference engines, confirming the madvise-tiering for mixed workloads
+519. vLLM sleep-mode production measurements (B+ controlled): level-1 sleep freed 11.5 GiB of GPU but host memory rose 14.1 GiB — more than the card freed; the memory moves, it doesn't vanish. Wake 0.8s L1, 2.0s L2 warm, 16.9s cold
+521. Strix Halo speculative-decoding draft-depth interaction (A- controlled, sharp optimum): model-card DFlash depth n_max=15 causes a 2.5x slowdown on bandwidth-bound hardware (8.1 vs 20.55 tok/s); n_max=3 gives 1.36x — speculative defaults tuned for compute-bound datacenter GPUs invert on unified memory; engine-owned, advisory-only
+522. UMA carve-out enlargement null result (A- controlled): enlarging the dedicated-VRAM carve-out does not improve throughput on Strix Halo unified memory and would starve the host OS — directly validates the refusal to automate BIOS carve-out changes; the community-standard advice is measured-null on the hardware it targets most
+523. macOS mlock/cold-start null result (B+ multi-operator reproduction): first query ~5x slower even without prompt cache; --mlock keeps memory wired but has zero measurable latency effect — cold-start cost is not paging, unexplained upstream; wired-residency effects are subtler than the simple story
+524. MoE pinned-expert crossover curve (B+ frozen traceable data): pinned-expert serving doubles concurrent users only above a ~2-3x RAM-to-model ratio — advantage gone by 1.8x, tie at 0.9x; memory-ratio thresholds decide whether tiering strategies pay at all
+528. AWS EKS hugepage guidance for ML (A- vendor documentation): a single 1GiB hugepage replaces 262,144 4KiB entries — TLB pressure is an unpredictable-latency source for large-footprint model servers; explicitly not universal since pinned memory is unavailable to other workloads, reinforcing the madvise-tiering
+531. swap-induced tail latency in LLM serving (B+ controlled peer-reviewed): regulated memory pressure experiments show swap activity and disk wait correlate with tail-latency amplification — swap on a serving machine is a measured tail amplifier, corroborating the memory-pressure diagnostics
+539. memory-reclaim impact on latency-critical services (A- peer-reviewed): even with sufficient memory, OS reclaim severely degrades tail latency — eliminating reclaim impact cuts p99 by up to 92% and raises throughput up to 4.75x; reclaim pressure is invisible in average utilization
+549. Linux I/O scheduler overhead characterisation (A- peer-reviewed): schedulers cost up to 36.7% throughput on modern NVMe — controllers implement internal scheduling for thousands of in-flight requests, so kernel reordering is a second uncoordinated layer; relevant to mmap-streamed inference where storage throughput bounds cold decode
+555. earlyoom swap-threshold calibration on DGX Spark (B+ production operator experience on target hardware): stock earlyoom triggered during vLLM startup initialisation peaks that swap would have absorbed — transient startup allocation differs from steady-state leaks, and over-eager killing costs availability; widening the threshold fixed it
+557. goodput-centric serving benchmark (B+ controlled, reproducible): peak goodput across six serving stacks spans 15.7x driven almost entirely by batching policy and KV management while TPOT varies only 2.5x on the same hardware — serving throughput is dominated by engine software, not hardware
+558. large-batch decode scaling measurements (B+ peer-reviewed): throughput rises only 33.8x at 256x batch — 7.8x short of linear; decode dominates at all batch sizes with prefill under 5%; batch scaling saturates memory bandwidth well before compute
+560. production Apple inference engine comparison (B+ peer-reviewed comparative): MLX saturates GPU >90% with low CPU and ~12ms p99 — engine behaviour differs fundamentally across five engines on identical hardware, corroborating engine-dominance on Apple Silicon specifically
+570. BBR production deployment evidence (A- production at scale): 2-25x throughput over CUBIC across Google's B4 WAN, up to 133x on a lossy intercontinental path once buffers stopped masking it — buffer sizing confounds congestion-control comparisons
+571. congestion control workload-dependence (A- controlled multi-workload): Cubic wins aggregate throughput at high parallelism, BBR single-stream — no universal best even in one datacenter, validating no-automation for network tuning
+576. EEVDF latency evaluation (B+ controlled synthetic + real-world): improves tail latencies over CFS but median sometimes regresses — the kernel 6.6+ default trades median for tail; scheduler outcomes workload-specific
+577. EEVDF tunable sensitivity (B+ upstream measurements): input latency 206ms with eligibility vs 104ms with 6ms base_slice — a 2x swing from tunables within one scheduler; tunables dominate scheduler choice
+587. the ingestion tax (B+ controlled framework analysis): file-backed weights carry framework-level ingestion costs; memory-path choices in the framework dominate what the OS can do — engine-dominance corroborated
+590. IRQ affinity tail latency (A- peer-reviewed controlled): irqbalance OVERRIDES manual affinity harmfully; dedicated-core IRQ affinity gives lowest tail latency for latency-sensitive services — but configuration is workload-specific
+592. calibrated interrupts OSDI (A top-tier venue): interrupt timing is a latency/throughput trade by design; default heuristics are not inference-aware — corroborates the NVMe coalescing mechanism
+594. CPU interference collapses serving (A- controlled vLLM H100): colocated pbzip2 drops throughput 3.8x and inflates P99 TTFT up to 139x despite GPU inference — strongest academic corroboration for protect-target co-location protections
+598. Android MGLRU evaluation (B+ production measurements): kswapd CPU halves and direct-reclaim count falls 81%, but super-high-latency reclaims rise 513% — improvements redistribute into rare-but-worse stalls
+600. production MGLRU imbalance (A SIGOPS ATC 30K device-hours): stock MGLRU reclaims imbalancedly across memcgs hurting tail latency; reclaim correctness is active research frontier in 2026
+605. Redis THP fork-latency documentation (B+ vendor measured harm): fork-COW across huge pages replicates almost whole process memory — the canonical counter-example, but the harm mechanism is fork-specific not universal
+614. mind the memory gap (A- controlled counter analysis): DRAM reads high but compute below 20% through decode; average utilisation below 50% at large batch — peak-vs-average divergence means spec arithmetic overestimates throughput
+615. Limoncello prefetcher fleet study (A ISCA Google production): prefetchers increase memory latency at high bandwidth utilisation; disabling cut latency 15% and raised throughput 10% fleet-wide — the benefit inverts exactly in the decode-saturating regime
+622. tuned throughput-performance measurements (C+ limited methodology): beats balanced on netperf but the bundle confound applies — no attribution to any single knob, exactly why per-knob evidence is the project standard
+623. gKSM GPU memory dedup (A- controlled A100 cluster): multi-instance inference duplicates weights per instance; dedup requires driver-layer work since GPU memory lacks COW — engine/driver-owned, corroborating scope
+629. same-hardware engine gaps (B+ controlled vendor-affiliated): gaps reach +51% and INVERT by workload shape — vLLM wins sharegpt, loses 11% at 30k context; rankings shift with host CPU. No universal engine recommendation exists
+630. four-engine L4 comparison (B- controlled single-config): 87.5 to 59.7 tok/s spread (1.47x) same model same hardware; memory footprints 14.3-20.4GB — engine dominates throughput AND memory
+631. expert-parallel within-engine gap (B+ controlled): EP vLLM loses up to 39.7% to non-EP at long shapes — parallelism strategy within one engine is first-order
+632. TGI memory/throughput trade (B- controlled): least memory but slowest — the trade is engine-architectural, not hardware
+634. KV quality-memory frontier (A- controlled paired CIs): perplexity-preserving compression is NOT behaviour-preserving — perplexity slightly improves while GSM8K falls 2.81 points; likelihood-behaviour mismatch measurable
+642. Tux database networking (A- VLDB multi-system): kernel-bypass improves throughput 2.3x and p99 4.7x but requires application-specific transport — largest benefits where the application cooperates
+644. io_uring batching limits (B+ peer-reviewed analysis): async batched submission reduces crossings but leaves structural copies between storage and network — gains are engine-implementational
+646. ECC performance overheads (A- ASPLOS controlled): only ~1% with ECC DIMMs, most applications under 0.5% — reliability costs almost nothing in throughput
+654. PSI unreliability before stalls (B- detailed field report): memory-pressure signals barely rise before the stall — too small for reliable thresholds; multi-signal detection needed, validating MemAvailable-based watchdog
+659. distributed inference compute-not-wire (B+ heterogeneous cluster): per-node compute governs throughput, not the activation wire — removing a network hop measured slightly SLOWER; latency effects dominate bandwidth arithmetic
+669. speculative decoding illusion analysis (A- systematic controlled): gains shrink and invert as batch grows — verification dominates when compute-bound; acceptance rate does NOT predict benefit, the draft/target cost ratio does: 81% acceptance still loses when the draft costs 37.5% of a forward pass
+671. verification dominates at scale (A- systematic): speculative decoding is a small-batch technique — serving at scale can lose throughput to it
+685. IO scheduler characterisation (A controlled 3.4M IOPS): on modern NVMe schedulers are a latency-throughput-CPU trade-off with no universal winner — Kyber throughput near none, BFQ/mq-deadline distinct CPU costs; defaults not validated optima
+694. end-host queueing dominates tail (B+ peer-reviewed): server queue waiting is a major tail-latency contributor — TCP flow control oblivious to application load
+695. RTT congestion signal (B+ SIGCOMM production): NIC microsecond RTT measurement estimates switch queueing — application latency reflects in-network state invisible to host tuning
+705. memory.high direct reclaim stalls (A- production plus kernel fix): container memory limits inject synchronous reclaim into allocation paths causing SLA misses — limits silently tax tail latency before any OOM
+713. coalescing disable halves throughput (B+ peer-reviewed): zeroing interrupt coalescing collapses small-message rate 2x — per-interrupt CPU dominates at high packet rates
+716. network tuning LAN-only (B vendor testing): low-latency network modifications produce very poor WAN results — path-dependent advice
+717. writeback dirty-page stalls (B+ controlled): database stalls exceed 40-80 seconds when writeback triggers — dirty-page writeback is a tail-latency landmine
+718. writeback tuning inverts across filesystems (B+ controlled): dirty_bytes helped ext3 4x but halved XFS throughput AND raised latency; filesystem choice dominated at 3x throughput 6-25x latency
+720. writeback tradeoff inherent (B+ controlled): latency-improving tuning costs 10-15% throughput — buffering writes IS the throughput optimisation
+733. batch throughput plateau (A- controlled H100): 33.8x throughput at 256x batch with 6x execution slowdown — memory bandwidth saturates; batch scaling strongly sublinear
+735. dynamic batching modest (B+ controlled): memory-aware scheduling gains only 6.5-8.2% — big levers are elsewhere
+749. scheduler metrics framework (B+ practitioner): throughput, latency, tail latency need different optimisations — averages can worsen tails
+750. task-chain delay accumulation (B+ analysis): interactive experience is a chain-tail phenomenon — per-task scheduling quality does not predict chain latency
+763. C-state latency methodology (A- tracepoint-controlled): exit latency is C-state x P-state dependent — fixed-cost assumptions invalid
+764. deep sleep harms microsecond workloads (B+ analysis): sleep harm scales with exit-to-service-time ratio — worst exactly where latency matters most
+767. expert routing determines bandwidth (A- analysis): batch composition sets the bandwidth footprint — MoE decode bandwidth input-dependent
+773. cache partitioning tail isolation (A OSDI): CAT way-partitioning protects microsecond latency SLOs without complex controllers
+777. SSD field study 2M drives (A large-scale): median 0.36 DWPD — most drives die of age — but 7% exceed 3 DWPD where endurance binds; write-intensive workloads land in the tail
+780. LLM serving write amplification (B+ trace-driven): flash-backed inference tiers wear drives — serving lifetime is a wear-management concern
+787. hugepage allocation failure after migration (A- analysis): latency cost sunk regardless of outcome — fragmentation makes allocation cost unbounded
+791. keepalive kernel engine fix (B+ merged engineering): tiny sleep kernels keep driver active — engines absorbing system-policy functions
+798. compression lengthens outputs (A- empirical): behavioural side effect invisible in perplexity can negate latency gains — compression is behaviour-modifying
+804. disaggregation sustainable-rate gains (A- production traces): 3.6-7.8x higher sustainable rates — phases interfere when co-located; architecture dominates tuning at scale
+805. disaggregation cost-neutral (A- peer-reviewed): 2x hardware at 2x speed equals 1.4x perf-per-dollar — throughput-adjusted cost is the right denominator
+806. KV transfer bottleneck (B+ controlled): disaggregation trades compute interference for interconnect pressure — benefits fabric-dependent
+807. prefill-decode interference structural (B+ analysis): co-location costs both latency dimensions simultaneously
+809. passthrough statistical equivalence (A- seven-platform TOST): inference throughput equivalent within 5% across all hypervisors with exclusive GPU — virtualisation overhead myths stale
+837. cache contention 5x tail (A- controlled): CAT reduces but cannot eliminate — bandwidth contention is the harder residual
+852. critical context length (A- formal): beyond 1.4K tokens 70B decode memory-bound at EVERY batch — production decoding never compute-bound at real contexts
+853. critical batch thousand-scale (B+ formal): interactive use orders of magnitude below crossover — memory-bound by construction
+873. calibrated interrupts semantic signaling (A OSDI): 35% throughput, 37% latency, 30% CPU — interrupt layer needs application intent
+876. dedicated IRQ cores improve tails (B+ controlled): magnitude depends on NIC queue architecture — matters when threads share softirq cores
+877. ORCA iteration scheduling 36.9x (A OSDI): batching granularity the original massive lever — algorithmic before hardware
+879. serving progress layered (B+ synthesis): fix scheduling then memory binds — sequential bottleneck removal not single-fix
+896. wear degrades latency first (B+ field): erasure-cycle errors cause retries — aging storage is a latency variable
+901. cache effectiveness runtime-independent (A- statistical): 65-92% cached regardless of engine — workload-determined
+905. compaction allocation latency (A- controlled): unmapping, flushes, copying synchronous — fragmented systems make allocation itself a latency event
+907. fault handler descheduling (B+ analysis): memory-management and scheduler latency interact — cannot isolate
+910. batching gain context-bounded (A- controlled): 6.31x at 512-context versus 1.17x at 4K — playbook context-dependent
+913. launch-bound small-batch inference (A- controlled): 3268 launches per token — fusion plus graphs yields 11.26x at batch 1
+914. 75% latency CPU launch (A- analysis): 740 kernels 3.4ms GPU versus 14ms end-to-end — host overhead dominates small batch
+937. bandwidth knee at 60% (A controlled): latency linear then exponential past knee — small increases cause large jumps near saturation
+938. transient contention amplifies (A- public-cloud): short interference causes large tail fluctuations through queuing dependencies
+940. MIG tails beat MPS (A- benchmark): hardware partitioning buys predictability at utilization cost
+948. CFS produces LCFS ordering (A kernel measurements): worst ordering for tails — default scheduling structurally tail-hostile
+951. FCFS minimises variability (B+ theory): scheduling ORDER determines tails — fairness sacrifices tail performance by design
+953. correctable-error avalanches catastrophic (A fault-injection): batch 2.5x slower, interactive up to 3746x — the REPORTING path causes the damage
+954. error logging millisecond detours (A controlled): 700us software, 7ms firmware SMI per error — invisible latency injections
+958. memory-bound not bandwidth-limited (A- analysis): latency-bound access not saturated streaming — independent corroboration
+959. decode dominates all batch sizes (A- controlled): prefill under 5% even at maximum — serving optimization is decode optimization
+960. intra-GPU disaggregation (A- design): phase conflict exists inside one device — partitioning a continuous spectrum
+961. vLLM startup decomposition (A- instrumentation): 117s cold, compilation dominates — warm starts near zero; cold cost is compile-cost
+971. stall-free batching possible (A- design): chunked prefill fills decode slack without pausing — interference a scheduling-design problem
+984. tail predictable black-box (B+ validated): 15-20% accuracy — proactive mitigation possible
+990. row-open policy latency-determining (A- peer-reviewed): hot rows dominate back-to-back access
+993. generation cost super-linear (A systematic): per-token cost rises as output grows even in optimised engines — nonlinear economics with profitability threshold
+995. generation length nondeterministic (B+ analysis): kernel floating-point variance — throughput not wall time for comparison
+1001. serving software aging measured (A 36-hour): all deployments leak 1.8-157 KB/h — aging real everywhere, small monthly
+1010. cross-zone 100x penalty (B+ controlled): topology dominates latency budgets before engine optimization
+1034. bandwidth-latency coupling (A peer-reviewed): loaded latency hundreds of ns above lead-off — single-number memory specs fictions
+1040. dedup fault costs at access time (B+ analysis): write faults copy — latency paid at access not scan
+1044. greedy nondeterministic across hardware (A NeurIPS): GPU type, count, batch size all change outputs — deterministic settings not deterministic
+1045. hardware config hidden variable (A- analysis): batch size in shared serving varies outputs — reproducibility needs pinning
+1060. interference latency 45x (A cross-platform): unified contention dominates — worst for latency-sensitive sequential access
+
+## Speculative-decoding evidence — waves 504-1068 (2026-12-24)
+
+660. MoltenVK speculative 30x regression (B+ measured failure): translation-layer overheads feature-dependent and catastrophic — API translation is not free
+670. acceptance-accuracy decorrelation (A- NAACL): token acceptance correlates little with task accuracy — speculative metrics measure the wrong thing
+672. draft pretraining determines acceptance (B+ comparative): method rankings are model-family-dependent — universal speculative defaults wrong
+812. draft-must-be-faster constraint (A- decomposition): a draft slower than target loses at ANY acceptance — framework overhead dominates small models
+813. verification dominates speculative wall (A- decomposition): draft cheap wins even at 43% acceptance — echoing the scale inversion
+996. speculative acceptance grows within responses (B+ controlled): repetitive structure accumulates — benefit position-dependent
+
+## MoE evidence — waves 504-1068 (2026-12-24)
+
+573. postgres-filesystems practitioner synthesis (B+ expert benchmarks): ext4/xfs differences ~10% — nice but not go/no-go; kernel version matters more than filesystem choice; stress-test benchmarks overstate differences vs production
+765. Fiddler MoE expert placement (A ICLR): strategic CPU-GPU co-execution up to 11.57x beam search — inactive experts need no GPU memory; benefit scenario-dependent 10x
+768. adaptive expert splitting (B+ controlled): offloading must respond to available memory — static tiering suboptimal
+865. MoE activation imbalanced (A multi-domain): hot experts dominate, hot set varies by domain — uniform streaming assumptions fail
+869. routing consistency varies (A- cross-model): not all MoE suit offloading — benefit is model-architecture-dependent
+
+## DRAM and memory-system evidence — waves 504-1068 (2026-12-24)
+
+518. in-band ECC performance impact (B+ peer-reviewed): ECC on GDDR costs bandwidth structurally through separate redundancy transfers — datacenter-vs-consumer bandwidth comparisons are ECC-state-confounded, and decode being bandwidth-bound makes ECC state a real cross-hardware variable
+684. memory bus throttling hidden response (A controlled): hot machines lose memory bandwidth invisibly — memory-bound decode hit hardest with no software-visible event
+724. DRAM errors in the wild (A fleet 2.5yr): correctable errors affect substantial DIMM fractions with 10x platform variance — memory reliability hardware-variable not binary
+742. DRAM saturated in plateau (A- instrumented): 80-100% DRAM bandwidth vs under 30% tensor cores at plateau — direct evidence bandwidth binds decode
+771. mmap IO syscall-invisible (A- kernel tracing): page-fault-driven loading with 500MB-3GB working sets — DRAM residency not I/O interface is the bottleneck
+921. unified memory bandwidth measured (A cross-generation): 59-103 GB/s, 15x below A100 — bandwidth IS the system constraint
+976. bandwidth fraction falls as peak rises (A cross-GPU): faster HBM smaller fractions — bandwidth upgrades diminishing for single-stream
+988. row hit rates pattern-dependent (A- controlled): sequential 90% versus stride 51% — scattered access halves effective bandwidth
+1035. writes saturate sooner (A cross-platform): consistent across all platforms and memory types — write-heavy hits the wall earlier
+
+## Kernel memory-management evidence — waves 504-1068 (2026-12-24)
+
+510. production OOM incidents validating the memory-only policy (B+ post-mortems): FlashInfer JIT ate 44 GiB in 61 seconds; MemoryMax never applied because CUDA allocations are not cgroup-charged and earlyoom never fired because its ANDed swap threshold stayed satisfied — the exact failures the project's design addresses
+527. TensorRT-LLM THP compaction stall (A- vendor production incident + fix): madvise-hugepage pools on fragmented hosts enter synchronous direct compaction per fault — population collapses from GB/s to GB/min and the host-wide NVIDIA driver lock stalls all CUDA startups; at 300GB/rank the server could not start at all. Long-running fragmentation + madvise + sync defrag is a measured production trap
+556. earlyoom wrong-process kills (B documented defect): oom_score_adj weighting doesn't track actual consumption — important system processes die instead of the memory hog; userspace OOM killers have victim-selection failure modes distinct from the kernel's
+574. swappiness kernel documentation (A kernel docs): a RELATIVE IO COST knob (0-200), not a swap-eagerness dial — values beyond 100 correct for zram/zswap; the folklore always-1/10 is mechanism-blind, validating read-only advisory
+575. swappiness kubernetes stress tests (A- controlled production-grade): swap behaviour is a multi-parameter interaction; cgroup-scoped memory.swap.max=0 beats global swappiness for protecting critical services
+588. HugeTLB vmemmap reclamation (B+ measured practitioner): HVO frees struct-page metadata — 1.75 GiB on 128 GiB systems, enough to turn OOM into working; THP does NOT help because it remaps without freeing metadata
+593. Redis TLB collapse with THP (A- perf-counter measurements): data-load TLB misses fall 71M to 315K (225x); but THP often matches static hugepages and some TLB-sensitive memory cannot be hugepage-mapped — allocation-path-dependent
+597. page reclamation assessed (A- peer-reviewed 7-app study): MGLRU makes better decisions at higher cost, but benefits diminish under severe memory constraint — exactly the inference regime; reclaim gains are pressure-dependent
+606. THP fragmentation degradation (A- peer-reviewed controlled): Redis degrades 19% at 80% fragmentation, utilization collapses to 11%; khugepaged/kcompactd background activity is itself a benchmark noise source
+607. MongoDB THP advice reversal (B+ vendor version-conditional): disable through 7.0, reversed in 8.0 after TCMalloc upgrade — THP folklore encodes allocator behaviour; evidence can invert across versions
+608. THP empirical ambiguity formal analysis (B survey): theoretical benefit established for contiguous workloads but empirical record ambiguous — validates madvise-tiering over system-wide always
+624. parallelised KSM measurements (A- USENIX ATC controlled): KSM savings take minutes to converge — scan cost immediate while savings lag; corroborates the KSM caution diagnostic
+653. kernel OOM ineffectiveness (B+ Facebook production): hosts churn pages unboundedly before kernel kill — 30-minute lockups eliminated by userspace oomd acting early; corroborates the watchdog design
+655. low-memory thrashing analysis (B+ maintainer): reclaiming pages the workload needs is thrashing regardless of policy — the only fixes are killing or adding memory
+656. distro OOM-manager absence (C+ reproduced test): stock distributions ship no userspace OOM manager — trivial memory exhaustion freezes systems a minute-plus; default systems unprotected
+689. KSM CPU profile (B+ peer-reviewed): comparison 28.77% and checksum 26.14% of scan cycles — dedup is inherently CPU-expensive scaling with memory size regardless of duplicates found
+690. KSM copy-on-write costs (B+ empirical): every write to a shared page triggers a measurable COW break — the CPU tax recurs for write-heavy workloads
+691. KSM convergence tradeoff (B+ peer-reviewed): dedup systems suffer either slow convergence or high CPU — no configuration where dedup is cheap
+692. KSM timing side channel (B+ security peer-reviewed): cross-VM page-existence detection via write timing — dedup is a confidentiality trade-off on multi-tenant hosts
+697. Redis vendor THP mechanism (A vendor docs): fork persistence plus hugepages triggers copy-on-write of nearly whole process memory — vendor says never; cross-validates project tiering
+698. MongoDB THP reversal (A vendor docs): disable through 7.0, REVERSED in 8.0 after TCMalloc upgrade — tuning recommendations expire with software versions
+699. Oracle THP availability harm (A vendor docs): memory-access delays severe enough to restart cluster nodes — static HugePages avoid the dynamic stall path
+706. memory limit invisible harm (B+ controlled): reclaim consumes execution time invisible in raw usage; removing tenant limits caused 5.7x cache-thrash slowdown — boundaries necessary but costly
+707. swapless containment failure (B+ kernel report): memory.high can fail completely without swap causing OOM outside the cgroup without warning
+719. dirty_ratio outdated (B practitioner): percentage tuning meaningless on large-memory machines — bytes interface exists because ratio broke down
+730. MGLRU nondeterministic (A- peer-reviewed): high performance variation across identical runs — inherently confounds benchmarking; validates read-only posture
+731. zswap kernel evolution (B+ kernel measurements): large-folio swap-out active development with hardware offload — tuning guidance ages quickly
+785. khugepaged blocks the region it promotes (A peer-reviewed): faults stall across the entire 2MB range during preparation — asynchronous hugepage formation not transparent
+786. LIU migration compaction waste (A ASPLOS): unmovable-page blocks migrate 511 pages uselessly adding 2.5ms per allocation often failing anyway — overhead reduction 62-99% possible
+794. exascale noise recipe (A production SC25): dedicated system CPUs, interrupts offloaded, RCU offloaded, THP off, compaction off — validated composite
+817. swap cold versus warm (A- controlled): 235B 41s cold versus 11s warm — file-cache residency halves-to-quarters swap cost; loading always the expensive direction
+849. hugepage fragmentation doubles (A production-trace): 2.15x versus 1.03x for 4KB and worsens over time — long-lived objects pin hugepages
+851. average fragmentation misleads (B+ analysis): rapid fluctuations not waste — time scale determines whether freeing is churn or saving
+906. faults worse on fragmented systems (A instrumented): significantly worse for ALL workloads — fresh-boot benchmarks misrepresent production
+908. THP fault amplification (A- analysis): many small cheap faults become fewer large expensive ones — redistribution not elimination
+930. hotness fragmentation limits reclaim (A- analysis): shared pages unreclaimable — placement property invisible to statistics
+946. KV block size tradeoff (A- design analysis): reuse versus fragmentation — no universally correct answer
+947. OS paging transfers to KV (A peer-reviewed): non-contiguous storage eliminates external fragmentation at indirection cost
+1003. bookkeeping lifecycle leak class (B+ production): unbounded growth masquerading as fragmentation — recurring production pattern
+1037. KSM scanning significant (A- controlled): continuous CPU consumption scaling with memory and aggressiveness — dedup not free
+1038. CoW thrashing nullifies dedup (B+ analysis): merge-then-unmerge pure overhead — value depends on page stability inference lacks
+1039. no universal KSM config (A- empirical): workload-dependent — corroborates read-only stance with mechanism evidence
+1057. THP vicious cycle (A OSDI): promotion consumes contiguity then compaction thrashes — aggressive THP self-destructs what it depends on
+1058. hugepage allocation fails (A- stress): 0% success fragmented, re-accumulates after compaction — continuous degradation not one-time state
+1059. kernel placement controls fragmentation (B+ analysis): tainted count necessary not sufficient — scattered unmovables block hugepages regardless
+
+## OS and scheduling evidence — waves 504-1068 (2026-12-24)
+
+543. WSL2 inference penalty measured (B+ controlled, 30 runs per configuration): systematic WSL2 penalty vs native Windows and Linux across models and prompt complexities — CPU-only inference pays a measurable virtualisation tax in WSL2, complementing the KVM/Docker evidence with the desktop-hypervisor case
+550. scheduler benchmark variance (B+ controlled multi-workload): no single scheduler wins — `none` best for random/concurrent, mq-deadline/BFQ/Kyber edge ahead on io_uring sequential; workload-dependent even on one device, validating read-only advisory over automated scheduler switching
+551. Retbleed mitigation performance cost (A- controlled + production bisect): 14-39% per researcher characterisation, up to -70% compute in virtualised environments per VMware's bisect — but generation-specific (Zen1-2, Skylake-Coffee Lake affected, Zen3+ not); mitigation costs are real yet bounded to specific generations and workload types, adding nuance to the inference-specific debunking
+563. OS noise characterisation and isolation tuning (A- peer-reviewed rtla osnoise): nohz_full + rcu offload + IRQ housekeeping migration measurably cuts OS noise — but measured for NFV/real-time, not inference; transfer to decode is plausible-directional, unproven, advisory-only
+564. isolation jitter reduction measurements (B+ controlled): system-level isolation cuts jitter 2.4x, but OS interrupts still hit isolated cores with ~20us spikes without the full stack — partial isolation is measurably worse than complete or none; half-measures are a configuration trap, reinforcing the no-partial-presets design
+752. sched_ext experimentation platform (B+ conference): BPF scheduling enables production-safe experiments — scheduler conclusions age fast
+793. OS noise 50000x reducible (A controlled): 0.5484% to 0.00001% primarily through CPU isolation — noise floor real but requires deliberate architecture
+795. GPU IRQs need dedicated CPUs (A- production): accelerator interrupt load is first-class interference for application cores
+810. hypervisor small differences (A- peer-reviewed): KVM 98-100%, Xen/VMware 96-99% — passthrough itself not the overhead source
+811. VM overhead outside accelerator (B+ controlled): training-time overhead persists with passthrough — costs live in IO/memory/CPU paths
+835. NVML 100ms update floor (A- cross-device): faster sampling returns 79-93% stale values — below-floor sampling is noise not resolution
+883. map-unmap exceeds DMA time (B+ measurements): translation dominates small transfers — passthrough eliminates most cost
+943. virtualization isolation incomplete (A- survey): memory subsystem never fully isolated — co-located inference inherits neighbor noise
+1022. noise spatially nonuniform (A- measurements): varies by core and thread — synchronisation amplifies disproportionately
+1023. noise floor residual (B+ controlled): mitigation reduces but never eliminates — benchmarks always carry interference floor
+1024. noise includes userspace (A- formalization): any non-application instruction time — isolation must account for all contention
+1046. no consistent repeatability (A- multi-model): nondeterminism pervasive — single-run evaluation is noise sampling
+
+## Measurement-methodology evidence — waves 504-1068 (2026-12-24)
+
+530. deriving effective bandwidth from decode timings (B methodology): seconds-per-token = fixed cost + bytes/bandwidth fitted over a dense-model ladder recovers effective delivered bandwidth without vendor counters — a reproducible measurement-methodology candidate for bench
+552. retbleed=stuff recovery measurements (B+ controlled geomean): call depth tracking recovers 15% geomean over default IBRS while retaining mitigation — 89% of unmitigated performance; the security/performance trade-off is not binary, but generation-bounded
+582. Arc B580 backend depth-dependence (A- controlled same-commit): SYCL 1.9-3.5x faster decode corroborated; Vulkan prompt lead halves with context depth — backend rankings are depth-dependent, single-depth benchmarks overstate
+688. kernel IO path cost (B+ measurement context): Linux stack peaks 3.4M vs SPDK 5.9M IOPS — kernel bypass worth ~40% at extreme queue depths
+747. perplexity-benchmark relationship unclear (A- peer-reviewed): perplexity preservation does not certify task preservation — validate the actual workload
+799. per-sample variance hidden (A- analysis): aggregate accuracy hides severe per-task degradation — validate distributions not means
+800. 4-bit cliff replicated (A- replication): independent group confirms up to 16% drops regardless of method — reproducible across teams
+857. warmup discipline with convergence gate (B+ methodology): three discarded runs plus CV-below-5% gate — cold-start variance outlasts fixed warmup counts
+920. manufacturing performance variance (A- multi-node): identical models differ — homogeneous-cluster assumptions fail at scale
+922. blit copy overhead 75x small transfers (A- benchmark): command submission dominates small copies — zero-copy benefits size-dependent
+924. MPS versus naive shader 5x (B+ measurements): library maturity dominates achieved compute
+1005. voltage droop inherent (A- measurements): 75-92mV even optimised — supply never truly constant during transients
+1008. mitigation partial (B measurements): auxiliary circuits reduce only 25-36% — voltage variation persistent operating condition
+1011. protobuf versus JSON 2-3x (B+ benchmark): serialization format measurable per-request CPU cost
+1031. performance counters nondeterministic (A 11-CPU): even retired instructions vary — measurement infrastructure carries irreducible variance
+1047. probability-level variance (B+ analysis): instability continuous not binary — variance even when tokens match
+1061. contention measurement care (A- methodology): both units must run throughout — bandwidth share depends on both kernels' intensities
+1066. package versus wall divergence (B+ methodology): system 15-25x package on Apple Silicon — measurement boundaries determine comparability
+1067. phase-resolved measurement needed (B+ methodology): prefill decode different signatures — single numbers mix unlike regimes
+
+## Reliability and storage evidence — waves 504-1068 (2026-12-24)
+
+525. NVIDIA driver persistence vendor documentation (A vendor): GPU init costs 1-3s per GPU from ECC scrubbing; headless Linux deinitialises the GPU when the last client exits and non-persistent driver state reverts — persistence mode matters for intermittent inference servers
+686. SSD preconditioning degradation (A- controlled): drives rated 1M IOPS deliver ~770K after preconditioning — spec-sheet numbers assume fresh state
+725. Facebook error incidence (A entire fleet): monthly correctable incidence 1.5-2.6% of servers, uncorrectable near zero — errors are constant background varying month to month
+727. error rates platform-variable (A fleet comparison): correctable rates vary 10x across platforms — cannot infer reliability from technology generation
+728. correctable errors early warning (B+ synthesis): CE telemetry precedes uncorrectable failures — rising counts flag DIMMs for replacement
+778. checkpoint SSD wear (B+ peer-reviewed): TB-scale periodic writes are real lifetime challenges; redundancy exploitation cuts writes 31%
+779. QLC reliability comparable when mitigated (A- first field data): controller mitigation closes the gap — but trades performance and endurance visibly
+819. fastsafetensors parallel loading (A- controlled): default deserialisers leave SSD bandwidth unused — the load path is software-limited first
+874. coalescing heuristics disaster potential (A- analysis): device-level adaptivity fundamentally limited — corroborates NVMe coalescing advisory
+892. wear leveling causes WA (A controlled): up to 5.4x of total 11.49 — the protection mechanism is itself a wear source
+893. sequential allocation near-ideal WAF (A- peer-reviewed): 1.02 versus 1.4 spec — allocation pattern not volume determines wear
+894. SSD aging accelerates (B+ analysis): WA rises with age — endurance consumption superlinear
+895. wear leveling fundamentally hard (A- field study): workload skew makes ideal leveling impossible — genuine trade-off
+956. memory errors common (A field data): when-not-if operational reality — correction rates a health signal
+
+## AMD-platform evidence — waves 504-1068 (2026-12-24)
+
+584. post-barrier Spectre attacks (A IEEE S&P): IBPB flawed in BOTH Intel microcode and AMD kernel application — deployed mitigations can be quietly ineffective; sysfs presence does not imply working protection
+611. gfx1151 backend asymmetries (B+ published case study): ROCm/HIP vs RADV Vulkan is a first-order performance term on unified-memory AMD
+612. TTM/GTT sizing for UMA inference (B practitioner): gttsize/pages_limit determine how much of a 128GB system the GPU can use — validates amdmem's mechanism; memory then unavailable to the system
+737. NAVIgator RDNA3 voltage characterization (A peer-reviewed two boards per model): voltage limits per-card even within a model — validates no-automation with academic rigor
+977. ROCm maturity leap (B vendor): 76-213% claims selective but the historical gap was software maturity not silicon
+978. ROCm CI parity below 10% (A- independent): not competitive with H200 mostly, eval accuracy worse — gap is infrastructure and numerics
+
+## Apple-Silicon evidence — waves 504-1068 (2026-12-24)
+
+506. GPU utilization metric misleadingness (A- peer-reviewed convergent): nvidia-smi utilization means any-kernel-active — a single thread block can read 90%; SMACT/SMOCC measure actual SM usage; utilization-based tuning decisions built on nvidia-smi measure the wrong thing, and memory-bandwidth utilization is the decode-relevant signal
+529. Apple Silicon decode bandwidth profiling (B+ peer-reviewed): ~85% of theoretical peak utilised in decode; the LM head dominates read bandwidth (up to 471 GB/s on M2 Ultra) — decode is bandwidth-shaped end to end with the head a disproportionate consumer
+651. tiered memory thrashing (A- controlled emulation): working sets larger than fast tier plus uniform hotness cause promotion/demotion thrash — exactly the inference-machine pathology
+923. GPU-ANE co-scheduling breaks roofline (A- calibrated): 12.39 versus 9.42 TFLOPS — heterogeneous compute untapped on Apple Silicon
+
+## Offload and transfer evidence — waves 504-1068 (2026-12-24)
+
+770. fadvise DONTNEED releases model pages (A- peer-reviewed): explicit release after device transfer prevents cache pollution — kernel cannot infer weight lifecycles
+796. six-year interference experience (B+ operational): nohz_full, isolcpus, RCU offload durable — but a system-architecture commitment not a tweak
+856. real overlap imperfect (B- caveat): roofline bounds optimistic — measured sits below theoretical max even in correct regime
+1025. offload transfer-compute ratio 2400x (A peer-reviewed): 240ms transfer versus 0.1ms compute per layer — naive offloading hopeless without overlap
+1027. pinned versus pageable 2.8x (A- controlled): host allocation type swings transfer cost — copy stage dominates pageable
+1028. overlap recovers utilization (A- controlled): 85 to 99% — offload penalty is scheduling failure not inherent cost
+
+## General systems evidence — waves 504-1068 (2026-12-24)
+
+544. WSL2 Vulkan backend collapse (B reproduced): same GPU/build/model — WSL2 generated 4.6-18x slower than native Windows Vulkan with segfaults on larger models; GPU-accelerated paths degrade catastrophically through the translation layer, far worse than the CPU-only tax
+566. decode microarchitectural stall decomposition (B+ systematic kernel-level): FFN-Up is memory-bound (58% memory dependency) while O-Proj/FFN-Down are execution-dependency-bound (51%, register-pressure-limited) — decode is memory-bound in aggregate but false kernel-by-kernel; kernel-quality findings corroborated at microarchitectural depth
+585. Spectre/Meltdown HPC impact (B+ controlled multi-config): mitigation costs are compositional — PTI, retpoline, microcode interact; measuring one knob at a time misattributes cost
+589. mlock inference rationale (B technical docs): a page fault mid-matrix-multiply costs milliseconds per token — interactive decode requires resident weights
+595. dynamic cache allocation (A- EuroSys controlled): static CAT partitioning underutilises cache; dynamic reallocation gains 25% on memory-intensive SPEC and 57.6% on Redis — the right cache allocation is workload-dynamic, validating no-automation
+596. LLC partitioning in clouds (A- Microsoft SoCC): cache contention is a priced resource problem; on single-tenant inference boxes the noisy neighbour is the user's own background workload
+609. Strix Halo backend sweeps (B+ controlled 5-run llama-bench): 215 GB/s of 256 theoretical (84%); backend choice swings pp and tg materially — corroborates the 85-90%-of-spec bandwidth rule
+616. prefetcher aggressiveness workload-dependence (B+ controlled): prefetch-friendly gain with more prefetching cores, unfriendly do best with all off — binary decision is workload-class-dependent
+639. memory-bandwidth thread-scaling (B+ measured honest): one thread 119 GB/s, plateau 225 (0.827 vendor) at four threads, 14 threads DROP to 149 on E-cores — decode stops scaling after a handful; E-core inclusion can be slower
+640. ggml barrier cost per token (B+ code-level analysis): 653 barriers per token on a small model; prefill amortises, decode does not — explains decode thread-scaling saturation
+641. kernel-bypass demystified (A peer-reviewed iterative ablation): bypass itself neither sufficient nor necessary — syscall elimination only ~5% of the 3.81x gap; feature specialization (shed security) 49%, data locality 35%. Speed sacrifices generality/security/sharing
+643. ChainIO eBPF chaining (A- peer-reviewed): each disk-read-plus-network-send incurs separate crossings and redundant copies — POSIX-path overhead is structural
+645. DDR5 parity bandwidth overhead (A- HPCA): parity accounts for 25% of channel bandwidth — a quarter of nominal DDR5 bandwidth is reliability infrastructure, invisible in spec comparisons
+693. network metrics limited prediction (A- production large-scale): no single network metric universally predicts application performance — tuning advice built on one metric unreliable
+708. PSI stall semantics (B+ analysis): PSI measures stall exposure not allocation — the correct memory-pressure demand signal; raw usage is not
+715. adaptive moderation vendor-validated (B+ controlled): hardware-managed adaptive coalescing beats hand-tuning — validates non-automation
+722. PL1/PL2/Tau mechanics (A- integrator testing): PL1 is time-averaged over Tau; Intel now ships PL1=PL2 on K chips removing the sustained/burst distinction — same chips differ by firmware defaults
+732. compression verification cost (B kernel docs): integrity checking decompresses every compression internally — doubles compression work
+740. cross-model saturation consistency (A- controlled cluster): four architectures spanning 4x parameters all saturate at ~500 concurrent — saturation set by bandwidth not architecture
+751. system tasks dominate scheduling (B+ measured): half the scheduling load is system work not the application — the OS is a major co-runner
+753. kernel four-year improvement (A- controlled same-hardware): 37% geometric-mean gain across kernel versions — kernel version is a first-order performance variable; old LTS kernels forgo large free gains
+772. fadvise SEQUENTIAL doubles readahead (A- production pytorch): one-line hint doubles cold-load read sizes — first-order loading impact
+774. noisy neighbor slice-wide (B+ controlled): shared-cache systems have no isolation by default
+775. CAT cross-workload confirmation (B+ controlled): significant benefits across network-function scenarios — real primitive requiring manual configuration
+776. way-partitioning coarse granularity (B+ analysis): cache allocated in 5% associativity units — fine-grained allocation impossible on commodity hardware
+782. FA2 only 35% H100 utilisation (A peer-reviewed): FA3 reaches 85% with generation-specific async — software maturity lags hardware years
+788. memory zeroing first-order fault cost (A- instrumented): zeroing and allocation dominate fault paths — costs policy-dependent invisibly
+790. driver load detection fails inference (B+ production): card stayed P8 at 100% utilisation — bursty inference invisible to driver heuristics
+838. static CAT wrong both ways (A- peer-reviewed): underutilises and starves simultaneously — dynamic management needed beyond OS tooling
+839. contention model-dependent (A- multi-model): worker-scaling walls model-specific — co-location guidance must be per-workload
+840. partitioning preserves not creates (B+ peer-reviewed): isolation is harm-reduction never performance-add
+854. arithmetic intensity contextual (A- formal): the memory wall moves with workload — regime classification must be workload-aware
+855. roofline turning point hardware-specific (B+ demonstration): 200 OPs/byte on A6000 FP16 — regime boundaries differ across hardware
+858. spread is the significance floor (B consensus): a change smaller than run-to-run spread is not a result
+864. correctness gates precede speed (B reference): a fast broken model looks very fast — verify outputs before measuring
+870. adaptive prefetch beats fixed (A- peer-reviewed): predictability layer-dependent — static policies lose
+875. IRQ affinity evidence mixed (B inconsistent): benefits workload-and-topology-dependent not universal
+885. undocumented memory throttling (A- vendor-confirmed): A5000 throttles 5% below max even when configured otherwise — hidden paths exist
+902. system prompts dominate hits (A production at scale): identical hardcoded prompts — hit rates are workload-property
+915. CUDA graphs hurt 25% (A 116-graph): performance feature with negative cases — must measure not assume
+928. workload drift orders of magnitude (A- large-scale): worst for small dense models — static tuning decays as usage drifts
+931. PSI measures lost work (A production): stall-based framework validated at datacenter scale — pressure as lost-work percentage
+939. vGPU 1ms timeslice (A- controlled): interference kernel-duration-dependent — aware scheduling cuts overhead 24%
+941. fine-grained sharing works (A- controlled): thread-block scheduling isolates — coarse time-slicing cannot
+942. GPU underutilization real (B+ production): sharing incentive genuine — isolation determines the price
+944. noisy neighbors catastrophic (B+ analysis): few hungry applications saturate for everyone — impact not proportional
+949. nice dilutes not isolates (A- controlled): proportional shares fluctuate with background demand — priorities unpredictable
+952. application membership invisible to kernel (B+ analysis): generic scheduling cannot know which threads serve which request
+962. startup bottleneck flips (A- production): compile dominates under 100GiB, weights above — target the right bottleneck per size
+963. compile caching pure win (B+ production): identical output recompiles every time by default — waste elimination
+964. cold start 277 to 41s (B case study): pre-warmed caches — mitigation operational not architectural
+970. interference linear in TPOT (A R²0.99): 0.2ms per unit — degradation predictable from admixture
+989. address mapping swings 19% (A- comparison): memory-controller mapping a hidden performance variable
+994. elephant requests self-penalising (A- systematic): occupy GPUs past normal traffic yet barely affect neighbours — cost concentrates on the elephant
+1002. wrapper dominates leak rate (A- comparison): Triton-wrapped 87x standalone — packaging a stability variable
+1004. transients 250A at 1250A/us (A peer-reviewed): infrastructure dimensioned for averages undersized for transients
+1007. transient theoretical limits (B+ analysis): droop minimizable not eliminable — fundamental constraint
+1009. localhost RPC overhead (A- repeated): gRPC 6.5x transport cost — framework floor tens of microseconds per call
+1032. steady-state divergence widening (A- analysis): peak-sustainable gap grows per generation — short-run extrapolation structurally wrong
+1053. production reuse skewed (A production): single-turn equals multi-turn — synthetic studies miss the pattern
