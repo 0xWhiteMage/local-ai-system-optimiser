@@ -17,18 +17,18 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 564,
-    "seconds": 14.6,
-    "scanned_at": "2026-12-23T22:48:27Z",
+    "seconds": 17.2,
+    "scanned_at": "2026-12-23T22:48:30Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 0.6,
+        "seconds": 0.9,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 2.1,
+        "seconds": 3.3,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,13 +40,13 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 1.8,
+        "seconds": 3.1,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 19,
-        "seconds": 5.2,
+        "seconds": 9.8,
         "ok": true,
         "files": 564
       },
@@ -785,9 +785,9 @@
     "coverage": {
       "files_total": 564,
       "files_scanned": 551,
-      "bytes_total": 3470644,
-      "bytes_scanned": 1351789,
-      "bytes_scanned_pct": 38.9,
+      "bytes_total": 3470701,
+      "bytes_scanned": 1351846,
+      "bytes_scanned_pct": 39.0,
       "skipped": {
         "archive": 0,
         "binary": 0,
@@ -952,9 +952,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51456785815",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51456782483",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "dcb073b4b942acf8653f5f6f78243620920c9a53"
+    "scanned_sha": "361abf40334688707b5745b09e7ff1bc776d2af9"
   },
   "privacy_summary": {
     "pii": [
@@ -1463,7 +1463,7 @@
       "rule": "Coverage-low",
       "file": "(repo)",
       "line": 0,
-      "title": "Coverage-low: only 38.9% of source bytes were inspected",
+      "title": "Coverage-low: only 39.0% of source bytes were inspected",
       "snippet": "551/564 files",
       "meaning": "Large or unsupported files are skipped, so a GREEN verdict over them is not evidence of safety.",
       "evidence": "static",
