@@ -983,3 +983,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 ## Quantization memory-locality evidence (2026-12-24)
 
 499. quantization memory-locality profiling (A- hardware counters): FP16 shows the worst cache miss rate (40% vs 17-23%) and highest TLB miss rate (13%) — quantization wins twice for decode, once on raw bytes and once on memory-system efficiency; explains superlinear lower-bit speedups beyond naive bandwidth math
+
+## Memory-channel-count evidence (2026-12-24)
+
+500. memory-channel decode scaling (A- one-variable controlled): dual-channel versus single-channel gave +52-58% token generation, corroborated at ~3x on Core Ultra — the largest hardware-configuration lever for CPU decode after XMP; detection unreliable cross-vendor, advisory evidence
+
+501. writeback tunable mechanics (B measured): dirty_ratio is a share of dirtyable memory not installed RAM — a common misreading corrected; write-path only, irrelevant to decode but affects model downloads on slow storage
