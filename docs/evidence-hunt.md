@@ -957,3 +957,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 489. driver-version variance (B+ controlled plus upstream counterpoint): within 5% across 550/580/595 — but nvidia-580 caused a 23x GGUF regression upstream; usually noise, occasionally catastrophic, so measure after any driver update
 
 490. small-form-factor throttling (B+ microbenchmarked): power-limit throttling is continuous and workload-dependent, thermal throttling a sharp step at the ceiling — sustained inference often stays clear where training loads would not
+
+## RDNA bandwidth-utilization and cold-start evidence (2026-12-24)
+
+491. RDNA4 bandwidth utilization (A- roofline analysis): dense models reach 79-83% of memory bandwidth on Vulkan, MoE only 56-61% — MoE decode is latency/occupancy-bound, not bandwidth-bound, so bandwidth levers yield less for MoE serving
+
+492. LMCache bimodal page-cache cost (B+ trace-measured): KV-cache offloading is free only while resident in page cache — the cost model is bimodal zero-or-storage-bound; more cache-state-honesty corroboration
+
+493. ollama cold-start measurements (B repeated pairs): 9.6GB model cold loads 9.7s versus 0.37s warm (26x); default five-minute eviction means idle interactions always pay cold costs — engine lifecycle policy, advisory
