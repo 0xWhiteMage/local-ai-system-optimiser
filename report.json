@@ -17,18 +17,18 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 30,
-    "seconds": 15.8,
-    "scanned_at": "2026-12-23T17:17:31Z",
+    "seconds": 14.8,
+    "scanned_at": "2026-12-23T17:46:52Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 1.0,
+        "seconds": 0.6,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 3.1,
+        "seconds": 2.0,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,19 +40,19 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.9,
+        "seconds": 1.6,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 18,
-        "seconds": 7.7,
+        "seconds": 4.8,
         "ok": true,
         "files": 30
       },
       "osv-scanner": {
         "findings": 0,
-        "seconds": 0.1,
+        "seconds": 0.0,
         "ok": true,
         "version": "2.7.0"
       }
@@ -116,7 +116,7 @@
         {
           "value": "github.com",
           "file": "CHANGELOG.md",
-          "line": 386,
+          "line": 390,
           "count": 125,
           "doc": true,
           "test": false,
@@ -166,7 +166,7 @@
         {
           "value": "x.com",
           "file": "CHANGELOG.md",
-          "line": 589,
+          "line": 593,
           "count": 9,
           "doc": true,
           "test": false,
@@ -785,8 +785,8 @@
     "coverage": {
       "files_total": 30,
       "files_scanned": 17,
-      "bytes_total": 3310872,
-      "bytes_scanned": 1201817,
+      "bytes_total": 3312402,
+      "bytes_scanned": 1203347,
       "bytes_scanned_pct": 36.3,
       "skipped": {
         "archive": 0,
@@ -951,9 +951,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51392147394",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51398268620",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "1c7712d70bb9d43f9ab59971c2144a7e8e4dcab9"
+    "scanned_sha": "b4f3d62a40fadf84d39ae6d9b27bd07a3f60d3af"
   },
   "privacy_summary": {
     "pii": [
