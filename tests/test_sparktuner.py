@@ -2431,6 +2431,13 @@ class UtilityTests(unittest.TestCase):
         self.assertFalse(mod.throttle_active("Not Active"))
         self.assertFalse(mod.throttle_active("[N/A]"))
 
+    def test_nvme_coalescing_note_only_when_active(self):
+        self.assertEqual(mod.nvme_coalescing_note({"active": "inactive"}), "")
+        self.assertEqual(mod.nvme_coalescing_note({"active": "activating"}), "")
+        note = mod.nvme_coalescing_note({"active": "active"})
+        self.assertIn("3.7x", note)
+        self.assertIn("before/after measurement", note)
+
     def test_nvidia_driver_version_mismatch_is_detected_only_when_versions_conflict(self):
         rows = [{"driver_version": "580.1"}]
         self.assertIsNone(mod.nvidia_driver_version_mismatch(rows, "580.1"))

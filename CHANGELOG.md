@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- **GB10 NVMe interrupt-coalescing diagnostic**: `doctor` now reports the state of the vendor `nvidia-nvme-interrupt-coalescing.service` and, when active, cites the independent measurement finding coalescing made queue-depth-1 random reads 3.7x slower — mmap-streamed model loading is random-read heavy — so users can weigh masking it after their own before/after measurement. Read-only: the evidence is single-operator and the service is vendor-shipped.
+- **Evidence-hunt ledger sync**: `docs/evidence-hunt.md` now covers 351 graded sources reviewed across the hunt, and `docs/v0.4-local-ai-evidence.md` records three newly validated findings — the reboot confound in before/after measurement (a reboot alone measured +3.4% throughput), the total sleep loss cost of `amd_iommu=off` on Strix Halo (AMD's own amd-debug-tools investigation), and the Mac firmware GPU limiter clamping sustained inference throughput on thermally constrained machines.
+
 ### Changed
 
 - **AMD shared-memory ceiling promoted**: `amdmem` moves from the experimental tier to recommended opt-in (never default-on). AMD's official ROCm Strix Halo system optimisation documentation prescribes exactly the mechanism the target implements — raising the TTM `pages_limit` through `/etc/modprobe.d/ttm.conf`, keeping firmware VRAM carve-outs small instead — and the multi-GPU harm case that previously justified the experimental tier (Omarchy #21730) is already actively refused by the mixed-topology validation. Activation cost (initramfs regeneration plus reboot in both directions) is unchanged and clearly presented, matching the recommended-boot `display` target's profile.

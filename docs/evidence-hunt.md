@@ -390,3 +390,207 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 224. omacom/omarchy PR 20033 (B- measured 2 systems): zram=ram+zstd death spiral 600-923ms freezes on Strix Halo and Arc; cap 8GiB lzo-rle fix — cross-system zram-sizing evidence, validates read-only stance
 225. escholarship Perlmutter pJ/bit (B+): PCIe GPU active tax ~50W uncore wake from idle — measurement infrastructure reference
 226. foci.uw.edu cal23-gpupower (B+ datacenter measured): memory-bound workloads lose only 1.6% at fixed low frequency; peak power -20% avg — datacenter cross-validation of clock-cap approach
+
+## Wave 31 additions (2026-12-23)
+
+227. doi 10.1109/icpads60453.2023.00327 PMR (B academic): adaptive watermark configuration reduces P99 latency up to 92% — mechanism support for memory-floor tuning
+228. linux-kernel tunable watermark thread (B kernel devs): larger watermark delta eliminates direct reclaim stalls — validates memory target min-free approach
+229. zenodo 20112033 STAP (B-): semantic tensor-aware paging kernel patch 7.5x P99 — kernel-patch research, out of scope, direction signal
+
+## Wave 32 additions (2026-12-23)
+
+230. doi 10.1109/sc41406.2024.00028 (B+ SC24, 97 citations): NVIDIA built-in power sensor internals — A100/H100 only 25% of runtime sampled, drastic energy under/overestimation; mitigations -35% error — CRITICAL measurement caveat for tok/s/W reporting
+231. doi 10.1145/3177754 RAPL in Action (B+): RAPL highly correlated with plug power, negligible overhead; counter overflow ~60s under load requires polling — CPU power measurement validation
+232. dl.acm.org 2989081.2989088 DRAM RAPL validation (B): DRAM RAPL constant offset, weak when idle or iGPU active — measurement caveat
+233. publications.rwth-aachen 959647 (B): reading GPU power sensors CAUSES clock throttling — observer-effect evidence; bench polling cost is real
+234. hotcarbon 2026 paper-46 — DUPLICATE of #90 (dedupe note)
+
+## Wave 33 additions (2026-12-23)
+
+235. shawnbot.org gb10-display-carveout-reclaim (B- thorough): 2046 MiB display reserve reclaim techniques analyzed — kernel reclaim needs PATCHED nvidia driver (prohibited territory); DRM-buffer path CUDA-allocatable at reduced bandwidth; author says "not enough for primetime", zero replication — CORRECTLY EXCLUDED, validates project not attempting it
+236. MiaAI-Lab display-reserve.md (B- measured): DRM dumb buffer backing CPU row cache; uncached reads ~1 GB/s vs 28 GB/s — engine-scope custom allocator
+237. forums.developer.nvidia.com 384621 jontaylor ram-reclaim (C self-reported): MemTotal +2046 MiB via patched driver — below bar, prohibited mechanism
+238. proceedings.mlr.press v306 PinTok (B MLSys): isolcpus+nohz_full+rcu_nocbs+irqaffinity pinning for tokenizers — boot-param invasive, serving-scope, validates not automating
+239. doi 10.1109/tc.2022.3187351 osnoise (B): OS noise measurement methodology rtla — measurement reference
+
+## Wave 34 additions (2026-12-23)
+
+240. phoronix.com ryzen-9950x-amd-pstate (C+ 111 benchmarks): EPP/governor choices flat performance on desktop, powersave+balance_performance lowest power — validates cppcepp experimental tier (marginal desktop effect)
+241. doi 10.3390/computers15080483 gpu-passthrough-comparison (B): exclusive-GPU inference throughput effectively independent of virtualization platform — neutral for docker service-reduction target
+242. jurnal.itscience 6794 docker gpu passthrough (C): small docker overhead on matmul — reference
+243. mdpi 2076-3417/13/21/11654 container deep learning analysis (B-): container effect characterization — reference
+
+## Wave 35 additions (2026-12-23)
+
+244. cs.jhu.edu yawn cpuidle governor (B academic): menu governor ignores network arrival rate — exit latency worsens tail latency up to 40% P99 memcached — mechanism reference, serving-scope
+245. tu-dresden powernightmares (B): c-state selection heuristics analysis — reference
+246. phoronix amd-ryzen9-ddr5-ecc (C+ 242 benchmarks): ECC on/off no measurable geomean difference — hardware context
+247. phoronix amd-ryzen-ecc-ddr5-5200 (C+ 120 benchmarks): llama.cpp/llamafile 4-6% faster with DDR5-5200 vs 4800 — memory speed matters for inference, hardware not tunable
+248. doi 10.1109/hpca68181.2026.11408447 ASPA (B): DDR5 parity bandwidth 25% overhead reallocation research — reference
+
+## Wave 36 additions (2026-12-23)
+
+249. csdl ieee sc-w 122100a167 GB10 4-node edge cluster (B+ directly on-platform!): decode memory-bandwidth bound 0.69-0.86 of roofline; TP over RDMA ACCELERATES decode up to 2.5x — reverse of datacenter trade-off; link bandwidth not bottleneck — key multi-node GB10 evidence
+250. arxiv 2507.14392 comm patterns distributed inference (B): TPOT degrades badly inter-node decode (communication-bound) — validates single-node preference
+251. dl.acm.org 3786335.3813165 NVRAR (B): NVLink-aware TP 1.86x over NCCL — datacenter engine scope
+252. chipsandcheese strix-halo-memory-subsystem (B+ deep hardware analysis): 16 memory controllers, cross-CCX latency 100-120ns — hardware characterization reference
+253. chipsandcheese infinity-cache-strix-halo (B+): Infinity Cache memory-side cache behavior — hardware reference
+254. chipsandcheese chiplet-apu-strix-halo (B+): 123ns DRAM latency, 175GB/s+ CPU bandwidth — hardware reference
+
+## Wave 37 additions (2026-12-23) — target matrix: wifi/services
+
+255. people.csail.mit.edu wireless_psm (B measured): PSM on inflates initial RTTs to 100ms vs 5ms — VALIDATES wifi-power explicit opt-in-only rule
+256. scale.eecs.berkeley wireless_psm-winet05 (B measured): same PSM latency inflation, bounded-slowdown mitigation — confirms opt-in design
+257. dl.acm.org 10.1007/978-3-540-30582-8_5 802.11 PSM experiments (B): throughput/response-time energy tradeoff measurements — reference
+258. kilabit.info reducing-idle-services (C measured): socket-activation service reduction memory/boot measurements — services-target context: modest benefits, matches opt-in presentation
+259. she-devel ELC systemd embedded (B-): minimal systemd build memory analysis — embedded scope reference
+
+## Wave 38 additions (2026-12-23) — target matrix: kdump + apple power
+
+260. static.sched.com kdump-memory-usage devconf (B Red Hat): crashkernel pre-reserves memory for capture kernel — mechanism of cost
+261. awh.hu almalinux kdump recovery (C measured): 256MB reserved on 2GB machine — kdump real memory cost evidence, validates non-default separate target
+262. access.redhat.com 100413 (A vendor): kdump performance impact statement — reference
+263. jeffgeerling.com m4-mac-mini-efficiency (C+ measured): M4 mini idle 3-4W total system, HPL 6.74 Gflops/W — Apple efficiency baseline
+264. geerlingguy/ai-benchmarks issue 2 (C+ measured): llama3.2 3b 41 tok/s at 31.4W peak on M4 mini GPU; 10GbE costs measurable idle watts — Apple inference power reference
+
+## Wave 39 additions (2026-12-23)
+
+265. ollama issue 16020 (B- detailed reproduction): ReBAR multi-GPU auto-context spills weights to sysmem fallback — 18→0.9 tok/s collapse — engine-owned but validates doctor memory-pressure warning value
+266. irst-institute t2-egpu-paper (C measured): Intel Mac T2 eGPU MMIO — exotic, Intel Macs not tuning targets, reference only
+267. rfjakob/earlyoom (B widely-deployed): userspace OOM prevention design, MemAvailable semantics — oom-target evidence base
+268. hakavlad/nohang (C+): PSI-based userspace OOM prevention — oom-target context
+269. doi 10.1145/3361525.3361534 user-assisted OOM killer (B academic): kernel OOM limitations under inference-like pressure — supports oom experimental tier
+
+## Wave 40 additions (2026-12-23)
+
+270. arxiv 2605.11999 Illusion of Power Capping in LLM Decode (B+ phase-aware, H200, 10-20 reps): power capping ENTIRELY INEFFECTIVE for memory-bound decode energy; NVML energy counters unreliable <200ms — INTEGRATION CANDIDATE: power-target copy should reflect decode-phase ineffectiveness
+271. arxiv 2605.23918 full read (B+): CUDA CONTEXT creation alone raises idle power (boost-on-context 121.7 vs 71.8W H100); VRAM allocation itself <1W — parking tax is the context not the memory (extends #192)
+272. arxiv 2007.09822 UVMBench (B): oversubscription 2-3x streaming slowdown, >100x thrashing — validates never-oversubscribe doctor guidance
+273. link.springer 10.1007/s11227-019-02966-8 UM oversubscription evaluation (B): prefetching mitigates page-fault cost — engine-scope reference
+274. research.spec.org icpe2022 UVM oversubscription implications (B): characterization + suggestions — reference
+
+## Wave 41 additions (2026-12-23)
+
+275. docs.nvidia.com dgx-spark-release-notes (A vendor): kernel 7.0 memory management improvements, July 2026 OOM-handling enhancement for unified memory, multi-Spark regression fix in 7.4 — vendor baseline evolution evidence
+276. docs.nvidia.com dgx-os-7-release-notes (A vendor): DGX OS 7.6 kernel/driver version matrix — reference
+277. forums.developer.nvidia.com 348760 griffith.mark (C+ detailed): loaded-but-idle models raise thermal floor; zone4 SoC sensor 15-20C above GPU die is binding constraint; concurrency reduction insufficient — validates thermal-zone doctor analysis + parked-model cost
+278. forums.developer.nvidia.com 365302 fan placement testing (C): front-facing external fan 6-9C better than bottom — placement guidance, hardware scope
+279. storagereview dgx-spark-thermal-test (B- systematic): vLLM prefill/decode-heavy thermal methodology across OEM designs — measurement reference
+
+## Wave 42 additions (2026-12-23)
+
+280. arxiv 2501.08219 (B+ controlled A100 DVFS): decode insensitive to SM frequency — clock cut 2842→180 MHz saves 42% energy with only 1-6% latency increase — KEY academic validation of clock-cap value proposition
+281. arxiv 2512.22066 SRAM-frequency tradeoffs (B): decode latency unaffected above 400MHz — confirms mechanism
+282. ieee-dataport kubernetes-cpu-limits-inference (B- 50-run dataset): llama.cpp decode throughput vs cgroup CPU limits, quota-verified methodology — measurement reference
+283. adgonzalez2018 OS_LLM PSI-gated admission (B): static cgroup limits cause 20-40x p95 degradation; PSI-aware admission 6.8x better — validates NOT imposing static resource limits on inference
+284. anshul-kumar golgi overcommitment (B): CFS bandwidth throttling mechanism, period-boundary dead time — mechanism reference
+
+## Wave 43 additions (2026-12-23)
+
+285. evanwtf/local-llm dgx-spark-nvme-coalescing (C+ rigorous A/B 6 arms): NVIDIA's nvidia-nvme-interrupt-coalescing.service makes QD1 4K random reads 3.7x SLOWER (197.6 vs 53.5µs p50) — service masked by operator — INTEGRATION CANDIDATE: GB10 storage experimental target or doctor advisory (reversible, bounded; single-operator below promotion bar)
+286. forums.developer.nvidia.com 389603 nvme substitution (C measured): stock Micron QLC p50 137µs vs Corsair TLC 82µs random reads; drives run Gen4 x4 — hardware context for storage workload
+287. lkml audit speedup patch (B kernel): audit-disabled syscall overhead eliminated by fast path — historical reference
+288. yangxiao.cs.ua.edu audit overhead evaluation (B academic): audit logging overhead characterization — reference
+289. huichen-cs linux-auditing-overhead (B): audit adaptation analysis — reference
+
+## Wave 44 additions (2026-12-23)
+
+290. localllmlabs.com it-was-the-reboot (B+ rigorous control): apparent +3.4% update improvement was REBOOT effect — kernel-only update with reboot held constant: +0.33% = nothing — CRITICAL measurement-trap evidence: before/after spanning a reboot is confounded — INTEGRATION CANDIDATE: bench/doctor methodology note
+291. localllmlabs.com dgx-spark-update-3-percent (B-): original measurement, six-components-changed attribution impossible — methodological honesty reference
+292. forums.developer.nvidia.com 592382 multi-monitor idle (C+ multiple reports): RTX idle P0 memory-max 80W with 3 monitors vs 9W screen-off — display-driven memory clock pinning, idle waste evidence (Windows mostly; desktop Linux context)
+293. forums.developer.nvidia.com 518298 triple-monitor idle (C): 2080ti 16W single → 55W triple monitor idle — same mechanism
+294. forums.developer.nvidia.com 371037 driver regression report (D confounded): post-update 25 vs 60 tok/s with clock stuck 565MHz — anecdote, unresolved
+
+## Wave 45 additions (2026-12-23)
+
+295. docs.kernel.org multigen_lru (A): MGLRU design, runtime ABI, component switches — authoritative reference for reclaim behavior evidence chain
+296. bugs.launchpad.net ubuntu 2023629 (B): MGLRU default-enabled across distros since 2023 — establishes mmap-cliff evidence applies to current kernels
+297. lpc.events mglru-lpc2024 (B maintainer): MGLRU updates, tiered memory direction — reference
+298. iggy.apache.org linux-tuning (B- measured): dirty writeback bursts delay fsync; byte-limits smooth writeback on 128GiB hosts — big-memory writeback trap evidence
+299. maxdoubin.com dirty-ratio-analysis (B- kernel source cited): vm.dirty_ratio is % of dirtyable memory not RAM — misconception correction, writeback tuning reference
+
+## Wave 46 additions (2026-12-23)
+
+300. ROCm/amd-debug-tools issue 45 (B measured, re-verified): amd_iommu=off — WIDELY RECOMMENDED in Strix Halo community for inference — causes 0% hardware sleep (no s0ix residency at all); iommu=pt restores 96.5% — DECISIVE validation of project's IOMMU-weakening prohibition: hidden cost is total sleep power loss
+301. CachyOS/linux-cachyos issue 972 (C+): s2idle regression kernel-version-dependent on Strix Halo — platform fragility evidence
+302. strixhalo.wiki C-States guide (C): corefreq kernel-cmdline hacks for C-state access — prohibited-territory evidence of platform immaturity
+303. phoronix nvidia-555-open (C+ benchmarks): open kernel modules at parity with proprietary — validates no driver-variant tuning needed
+304. bismigel.dev nvdriver-comparison (C): rust reimplementation measurements — hobbyist reference
+
+## Wave 47 additions (2026-12-23)
+
+305. baldlawyer/strix-halo-iommu-benchmark (B+ controlled 10-boot): amd_iommu=off recovers up to +32% Vulkan prefill on dense models; decode unaffected; NOT power/clock — the community tweak's gain is REAL but bounded to prefill
+306. boxwrench/REM strix-halo-iommu-npu (B+ measured): iommu=pt still costs -7.9% prefill (ATS/PASID active); NPU REQUIRES IOMMU (ENODEV without); pci=noats BREAKS amdgpu entirely; AMD PerfOpt series (Limonciello, queued kernel 7.4, on-by-default) removes cost legitimately — COMPLETE causal chain validating prohibition + doctor's PerfOpt advisory
+307. thefrontierlab.ai strix-halo-tuning-part-two (C+ measured): original +37% dense-model iommu-off claim — source measurement of community recommendation
+308. lhl/strix-halo-testing llm-bench (C+): amd_iommu=off 6% faster memtest reads but <2% tg — counter-evidence showing decode-null
+309. sleepyquant.rest memory-compression-mlx (C+ detailed): model weights compressed/decompressed between inferences costs latency drift — mac memory-pressure mechanism evidence for macgpu headroom
+310. locara.dev macos-memory-management (B- documented): memory pressure NORMAL/WARN/CRITICAL semantics, kernel thresholds — reference for mac diagnostics
+
+## Wave 48 additions (2026-12-23)
+
+311. lpc.events mthp-lpc2024 arm64 (B kernel): multi-sized THP benefits on arm64 +17-23% ops in kv stores — large-folio infrastructure reference
+312. lists.ubuntu.com generic-64k flavour (B Canonical): 64K pages +22-24.5% throughput but 3.2-3.6x memory usage — the real trade of GB10's 64K kernel variant
+313. scinet.supercomputing.org Manas GB10 network paper (B+ on-platform, extends #249): NCCL picks wrong LL128 protocol at 256KB-1MB dip; second rail only helps >64MB messages; TCP decode ~1ms vs RoCE tens of µs — fabric evidence detail
+314. assets.kad8.com ByteExpress RDMA deployment (B production): RDMA parameter-fetch latency -35.7%/-43.7% P99 — datacenter scope reference
+315. doi 10.1145/3651890.3672233 Meta RoCE at scale (B): production RoCE network design — reference
+
+## Wave 49 additions (2026-12-23)
+
+316. lkml atime measurement thread (B kernel devs): noatime vs atime ~2.3% cold-cache compile, negligible warm — validates project not touching atime
+317. usenix fast17 storage variation (B+): >10% run-to-run storage variation in 25% of configs, no single root cause — measurement-methodology caution for storage benches
+318. doi 10.29007/1j1p dm-crypt performance study (B): AES-XTS encryption 33% throughput cost on NVMe — security trade reference
+319. blog.nyman.re luks-nvme (C+ measured): LUKS caused 90% throughput collapse on high-end NVMe RAID, kernel fix partial — encryption-cost evidence, user-choice trade
+
+## Wave 50 additions (2026-12-23)
+
+320. doi 10.7840/kics.2026.51.8.1692 swap-induced tail latency LLM serving (B measured): swap activity inflates p95/p99 substantially while average throughput stays flat — KEY measurement insight: throughput-only benches miss tail damage; validates swap caution
+321. adgonzalez2018 OS_LLM detail (B): full read — static cgroup mismatch quantified (extends #283)
+322. doi 10.1109/iccnc.2017.7876184 LinkedIn cgroup memory pitfalls (B production): page cache eviction dynamics across cgroups — reference
+323. arxiv 2606.15555 service-induced congestion (B): memory-constrained serving admission control — reference
+324. vweaver fastpath2013 perf overhead (B): perf monitoring can add up to 20% context-switch overhead — observer-effect measurement caution
+
+## Wave 51 additions (2026-12-23)
+
+325. cyberq.tw gb10 model-weights storage-path testing (B- careful multi-protocol measurement on GB10): readahead 1MB vs 128KB — sequential throughput +133% but vLLM load time UNCHANGED (deserialization-bound, 3% of drive bandwidth); single-GGUF llama.cpp loader warming 53.5→19.2s with 1MB — LOADER-DEPENDENT readahead benefit; consistent with merged decision: large readahead helps one-time load but cliffs decode steady-state
+326. llama.cpp PR 7420 ggerganov direct-io measurements (B maintainer): 85GB model load — direct-io 7.3s vs mmap 20.8s vs no-mmap 46.2s — engine-owned direct-io mechanism evidence
+327. docs.kernel.org psi (A): PSI some/full semantics, trigger API — authoritative reference for memory-pressure diagnostics
+328. facebookmicrosites psi overview (A-): PSI design intent, cgroup integration — reference
+329. kubernetes.io psi-metrics docs (B): PSI operationalized in kubelet — adoption reference
+
+## Wave 52 additions (2026-12-23)
+
+330. docs.kernel.org amdgpu thermal power_dpm (A): authoritative semantics of high/low/auto/manual/profile levels — amdpower mechanism grounding
+331. torvalds/linux amdgpu_pm.c (B source): power_dpm implementation, profile mode clock-gating disabling — implementation reference
+332. rocm.docs.amd.com amdsmi perf-determinism (A vendor): full PMFW/SMU chain for performance levels — vendor mechanism chain
+333. apple-oss-distributions PowerManagement pmset.1 (A vendor source): pmset settings semantics authoritative — macpower/macheadless grounding
+334. keepmacawake.com pmset-explained (B- source-cited analysis): lid-close vs idle sleep, assertion semantics AC vs battery — macheadless boundary validation
+
+## Wave 53 additions (2026-12-23)
+
+335. kernel.org xe_gt_freq documentation (A): xe frequency management sysfs freq0 API — intelpowercap-adjacent reference
+336. torvalds/linux xe_hwmon.c (B source): PL1/PL2 hwmon implementation, pcode mailbox vs MMIO paths — implementation reference
+337. lists.freedesktop.org intel-xe power1_max_interval patch (B upstream): PL1 tau exposure — reference
+338. LeoRodrigues05/LLM-Frag (B- rigorous measurement chain): GGUF cold-load — mmap default 624 MB/s vs io_uring 4201 MB/s near device ceiling; fallocate single-extent matters — mmap load-path inefficiency evidence (engine-owned)
+339. JustVugg/colibri issue 119 mbolt (C+): MoE expert-layout readahead geometry, co-activation packing — engine research reference
+
+## Wave 54 additions (2026-12-23)
+
+340. kernel.org cpufreq admin-guide (A): schedutil PELT formula, IO-wait boosting to max freq — mechanism explains mmap-streaming decode keeps CPUs boosted; RT/deadline pins max — validates schedutil design fit
+341. lkml latency-multiplier thread (B kernel devs): bursty-task frequency/rate-limit interaction — reference
+342. docs.nvidia.com nvml power smoothing API (A vendor): Blackwell datacenter power smoothing feature scope — reference, not consumer/GB10-applicable
+343. developer.nvidia.com gb300 power smoothing blog (A vendor): grid-level synchronized workload power fluctuation problem — context for datacenter power features
+
+## Wave 55 additions (2026-12-23)
+
+344. omar.sg mac-studio-firmware-gpu-limiter (B- rigorous paired measurement): M3 Ultra firmware clamps GPU to 338MHz after ~3min sustained LLM load — throughput drops to 1/5-1/12, fans never exceed 70%; max fans double sustained throughput byte-identical — MAJOR mac sustained-inference evidence; fan control stays prohibited but thermal-clamp detection is a doctor candidate
+345. bohemiansilicon.com m5-ultra-thermal-stress (B- systematic): M5 Ultra GPU-only 155W Heavy pressure but only -3% perf — generational improvement reference
+346. blog.nikosbaxevanis three-macs placement (C+): thermal pressure vs placement measurement — mac thermal context
+347. docs.kernel.org sysctl/vm compaction_proactiveness (A): non-trivial system-wide impact, latency spikes possible — validates not tuning compaction
+348. lwn.net 817905 proactive compaction (B): hugepage allocation latency reduction measurements — mechanism reference
+
+## Wave 56 additions (2026-12-23) — volume crossing
+
+349. lwn.net 933095 zswap shrink-until-accept (B kernel): zswap stuck-state — hot pages to disk while cold stay, LRU inverted — zswap failure-mode evidence
+350. lwn.net 960484 zswap lru optimization (B kernel): 7% sys CPU improvement kernel-build test — zswap evolution reference
+351. linux-surface kernel e31c38e zswap second-chance (B): dynamic shrinker protection fix — swapins -64%, build time -10.3% — zswap tuning complexity evidence
+352. lore-kernel zswap compression batching (B): IAA crypto batching framework — hardware-offload direction reference
