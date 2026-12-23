@@ -917,3 +917,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 472. RAM-speed decode scaling (B+ controlled plus operational corroboration): 4800 to 6000 MT/s gave +20-23% generation; one operator measured 2.3x after discovering RAM at 2000 MT/s for months — integrated as linux doctor dmidecode detection of below-rated memory speed
 
 473. mitigations=off folklore debunked for inference (A- peer-reviewed): modern CPUs pay ~3% on OS-intensive workloads and compute-intensive single-process workloads — the decode profile — show no significant slowdowns; the folklore is a syscall-heavy-workload relic and the security cost is real
+
+## ReBAR and ECC evidence (2026-12-24)
+
+476. ReBAR-off Vulkan decode penalty (A- upstream multi-card): decode 13.9 to 37.1 tok/s on RX 7900 XTX without Resizable BAR, +110% on RX 6600M — buffers overflow the 256MiB BAR window into system memory; integrated as amd guidance detection of the visible-VRAM ratio
+
+477. ECC bandwidth costs (A- peer-reviewed): DDR5 ECC parity costs 25% of bandwidth capacity, GPU in-band ECC adds 41.9% memory accesses — hardware-fixed context for why memory-bound decode underperforms bandwidth specifications on ECC hardware

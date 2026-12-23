@@ -4002,6 +4002,7 @@ def amd_gpu_inventory():
             "driver": driver,
             "performance_level": sysfs_text(device / "power_dpm_force_performance_level"),
             "vram_total_mib": sysfs_mib(device / "mem_info_vram_total"),
+            "vis_vram_total_mib": sysfs_mib(device / "mem_info_vis_vram_total"),
             "vram_used_mib": sysfs_mib(device / "mem_info_vram_used"),
             "gtt_total_mib": sysfs_mib(device / "mem_info_gtt_total"),
             "gtt_used_mib": sysfs_mib(device / "mem_info_gtt_used"),
@@ -14355,6 +14356,11 @@ def print_amd_ai_guidance():
     for row in rows:
         print("  inventory: " + amd_inventory_line(row))
     print("  rocm: " + rocm_installation_summary())
+
+    for row in rows:
+        total, visible = row.get("vram_total_mib"), row.get("vis_vram_total_mib")
+        if total and visible and visible < total * 0.5:
+            print(f"  warning: {row.get('card', 'gpu')} exposes only {visible:.0f} MiB of {total:.0f} MiB VRAM to the CPU — Resizable BAR appears disabled; measured Vulkan-backend evidence shows decode falling to a third of its rate without ReBAR (13.9 to 37.1 tok/s on an RX 7900 XTX, +110% on an RX 6600M) because buffers overflow the small BAR window into system memory. Enabling Resizable BAR/above-4G decoding is a firmware-owned change, but for memory-bandwidth-bound decode this is one of the largest measured levers on AMD")
     print("  resident-model idle power: measured RDNA3 evidence shows the backend choice dominating idle draw when a model stays loaded — llama.cpp's HIP/ROCm server held 80-87 W with zero requests in flight while the Vulkan build fell back to the 5 W empty-card floor, and ollama spinning a resident MoE model at 110 W/95C indefinitely; if you keep models warm for latency reasons the backend choice is a power decision, and Vulkan's post-generation settle is paced rather than instant (90s to 4min in measurements)")
     integrated = any(row.get("integrated_hint") for row in rows)
     if integrated:
