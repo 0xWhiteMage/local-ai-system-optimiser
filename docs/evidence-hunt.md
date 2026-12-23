@@ -26,6 +26,38 @@ and rollback. Entries that confirm an existing tier assignment are recorded as
 validation, not as promotion candidates. Rejected promotions keep their documented
 cause in the assessment log at the end.
 
+## What the evidence says — key findings by topic
+
+A reader's digest of the hunt's conclusions. Entry numbers refer to the numbered
+sources below.
+
+### Clocks, power, and thermals
+
+- **Decode is memory-bandwidth-bound almost everywhere**: power caps and clock ceilings cost far less decode throughput than prefill throughput, and memory-bound decode often sits *below* a configured power cap entirely — a cap can be inert while the user believes it is working (entries 24, 31, 226, 270). Measure per-phase, never one tokens/s number.
+- **Clock ceilings beat power caps for inference efficiency**: memory clocks stay high while core clocks fall, preserving bandwidth; the dose-response is consistent across RTX 3090/5090, H200, and datacenter studies (23, 31, 215, 226).
+- **Elevated minimum clocks cost decode with no thermal gain** — the project's 0-floor ceiling design is correct (215).
+- **Power caps are a user-preference energy/speed trade, never a default**: optimum differs by card, cooling, model, batch, and prefill/decode ratio (58, 60).
+- **Sustained inference on thermally constrained machines is thermal-limited**: a Mac firmware limiter clamped an M3 Ultra GPU to 338 MHz after ~3 minutes of sustained load with fans never passing 70% — interleaved repeated measurement is mandatory because run-to-run drift reached 2-4x within one session (344).
+
+### Memory, storage, and mmap
+
+- **Large storage readahead catastrophically degrades mmap-streamed decode** when the model exceeds RAM — 11.8 tok/s at 128 KiB falling to 0.10 at 8192 KiB, replicated; upstream engines now prefetch properly, so the project's default was corrected back to 256 KiB (9, 10, 11, 325).
+- **THP evidence genuinely conflicts**: +21% in one llama.cpp workload vs upstream opt-in caution and tail-latency inflation in formal analysis — `madvise` is the defensible middle and the target stays experimental (1-8, 218).
+- **KSM must never run on inference hosts**: 5-10.9x co-running tail-latency inflation measured (124); zram/zswap stay read-only because sizing failure modes are real and cross-system (222-224).
+- **The GB10 vendor NVMe interrupt-coalescing service measurably harms random reads** (3.7x slower at queue depth 1) — mmap model loading is random-read heavy — but evidence is single-operator, so the project reports rather than mutates (285).
+- **A reboot alone measurably improves throughput (~+3.4%)**: before/after comparisons spanning a reboot are confounded by the reboot itself (290).
+
+### Platform-specific
+
+- **GB10**: the definitive 5-repetition dataset validates the project's exact 2200 MHz GPU cap and 3000 MHz CPU cap designs — decode cost inside noise, prefill small, power and temperature gains large (215). `-pl` power capping is documented N/A on GB10; clock ceilings are the correct mechanism (wiki deep-reads). ConnectX hotplug power saving is automatic when uncabled.
+- **AMD Strix Halo**: AMD's own documentation prescribes the TTM `pages_limit` raise `amdmem` implements (promoted to recommended opt-in); `amd_iommu=off` has a real prefill gain but AMD's own debug tooling found it eliminates hardware sleep entirely and breaks the NPU — kernel 7.4 PerfOpt is the legitimate path (300, 305-308). RDNA4 `power_dpm` `high` pins clocks *low* — the direction inverts by generation (PR #63 evidence).
+- **Apple Silicon**: the GPU wired-memory ceiling is the one capacity unlock with vendor documentation; power mode is the largest throughput lever; the firmware thermal limiter (344) means sustained throughput depends on cooling more than any OS tunable (20, 21, 197, 198).
+- **Intel Arc/Xe**: the 210W-class efficiency knee is reproducible on Arc B70-class hardware — 98.6% of decode at -11.6% energy/token — but evidence remains too thin for promotion (72).
+
+### What the hunt rejected
+
+Engine-owned levers (flash attention, speculative decoding, SYCL/XMX kernels, NCCL tuning, io_uring loaders) dominate the performance landscape but are out of project scope — the project tunes OS/hardware, never engines. Prohibited items keep resurfacing in community guides (IOMMU weakening, deprecated `gttsize`, memory-clock locking, fan control), which validates their exclusion. The lone promotion evaluated and rejected with documented cause was `linuxpower`, on a power-source confound in its evidence base.
+
 ---
 
 
