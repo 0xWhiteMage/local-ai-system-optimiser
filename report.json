@@ -7,7 +7,7 @@
     "high": 0,
     "medium": 5,
     "low": 33,
-    "info": 7
+    "info": 6
   },
   "meta": {
     "target": ".",
@@ -17,18 +17,18 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 30,
-    "seconds": 14.2,
-    "scanned_at": "2026-12-23T18:26:07Z",
+    "seconds": 18.4,
+    "scanned_at": "2026-12-23T18:26:30Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 0.6,
+        "seconds": 1.0,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 2.2,
+        "seconds": 3.0,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,13 +40,13 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 1.9,
+        "seconds": 2.6,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
-        "findings": 19,
-        "seconds": 6.0,
+        "findings": 18,
+        "seconds": 7.8,
         "ok": true,
         "files": 30
       },
@@ -107,7 +107,7 @@
         "high": 0,
         "medium": 5,
         "low": 33,
-        "info": 7
+        "info": 6
       }
     },
     "capabilities": {
@@ -785,8 +785,8 @@
     "coverage": {
       "files_total": 30,
       "files_scanned": 17,
-      "bytes_total": 3331354,
-      "bytes_scanned": 1218825,
+      "bytes_total": 3331266,
+      "bytes_scanned": 1218737,
       "bytes_scanned_pct": 36.6,
       "skipped": {
         "archive": 0,
@@ -819,7 +819,7 @@
     },
     "evidence": {
       "counts": {
-        "static": 45,
+        "static": 44,
         "manifest": 0,
         "dependency": 0,
         "api": 0,
@@ -832,8 +832,7 @@
     "privacy_summary": {
       "pii": [
         "log line with PII",
-        "logged object likely containing PII",
-        "docs:+7.8****0.2"
+        "logged object likely containing PII"
       ],
       "network": [
         "github.com",
@@ -847,7 +846,7 @@
         "privacy policy present"
       ]
     },
-    "privacy_profile": "Privacy profile: 0 tracker vendor(s), 3 third-party host(s), 3 PII item(s)",
+    "privacy_profile": "Privacy profile: 0 tracker vendor(s), 3 third-party host(s), 2 PII item(s)",
     "checks": {
       "gha-curl-pipe-shell": {
         "evaluated": true,
@@ -952,15 +951,14 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51406268043",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51406391339",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "3939550f5572b4b4fd242cb4b82f352a295f124d"
+    "scanned_sha": "22e002f57bb275ab586f0197646c09bc1b116b79"
   },
   "privacy_summary": {
     "pii": [
       "log line with PII",
-      "logged object likely containing PII",
-      "docs:+7.8****0.2"
+      "logged object likely containing PII"
     ],
     "network": [
       "github.com",
@@ -1486,19 +1484,6 @@
     {
       "tool": "privacy",
       "severity": "info",
-      "rule": "pii-phone",
-      "file": "docs/evidence-hunt.md",
-      "line": 851,
-      "title": "pii-phone: docs:+7.8****0.2",
-      "snippet": "451. EEVDF regression measurements (B+ independent controlled): persistent -5.1 to -7.4% throughput and +7.8****0.2% P50 latency versus 6.5 CFS on database worklo",
-      "meaning": "Docs publish a phone number (contact info by design).",
-      "evidence": "static",
-      "remediation": "move the value to config/env, or mark it as an example so the rule can ignore it",
-      "owner": "unowned"
-    },
-    {
-      "tool": "privacy",
-      "severity": "info",
       "rule": "upload-surface",
       "file": ".github/workflows/repobeagle.yml",
       "line": 25,
@@ -1768,7 +1753,7 @@
       }
     }
   ],
-  "raw_findings_count": 56,
+  "raw_findings_count": 55,
   "notes": [
     "guarddog: no python/npm package manifest at repo root (skipped)",
     "suppressed 10 finding(s) via .repobeagleignore: data-retention, gha-write-permissions, pii-email, referrer-policy, upload-limit",
