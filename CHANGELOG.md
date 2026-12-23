@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Evidence-hunt ledger extended to 451 graded sources, including the filesystem startup measurements and the EEVDF scheduler regression evidence
 - Evidence-hunt ledger extended to 448 graded sources, including the 144-cell NUMA policy matrix and the idle-dominated server energy measurements
 - Evidence-hunt ledger extended to 445 graded sources, including the cgroup I/O control design space and the measured Metal capture cost
 - Evidence-hunt ledger extended to 442 graded sources, including the Strix Halo memory-overclock negative results and the 6.18/7.2 kernel memory landscape
