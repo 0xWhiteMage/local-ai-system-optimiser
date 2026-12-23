@@ -811,3 +811,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 ## Hybrid-core affinity myth-check (2026-12-24)
 
 437. llama.cpp #13079 P/E core measurements (B+ controlled cpu-mask): mixed P/E teams are barrier-bound — 2 slow cores cost 35% prefill, 6 become a 10% gain, and the comparison inverts between models; no universal affinity rule exists; validates the refusal to automate affinity
+
+## Storage datapaths and isolation myth-check (2026-12-24)
+
+438. ACM 25k-configuration storage study (A- systematic): io_uring achieves the lowest latency for inference small random I/O on NVMe; phase-aware I/O demands differ across training/inference; the measurements define what the OS layer must not obstruct
+
+439. isolation myth-check (B+ controlled): isolcpus/nohz_full target microsecond-scale jitter in packet processing — three orders of magnitude below the inference noise floor; combined with the CoTail evidence that blanket isolation loses to measured protection, core isolation stays out of scope
