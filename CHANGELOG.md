@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- Documented the interleaved-measurement design proposal (`docs/interleaved-measurement.md`) — the open sequential-bias question for the benchmark loop, what hardware validation must demonstrate, and why it is not implemented untested
+
+### Added
+
 - **FileVault-plus-sleep headless warning on Apple Silicon**: `doctor` now detects FileVault via `fdesetup` and, when system sleep is not disabled, warns that the combination is dangerous on a headless or unattended Mac — sleep or maintenance wakes stop at the preboot unlock screen with no network and no OS thermal management, and corroborated reports (including an independent Apple-employee reproduction) show such wake sequences leaving fans stuck at 0 RPM in the SMC "Silent Running" state with severe thermal throttling (thermal pressure level 4, "Sleeping"). When sleep is already disabled the milder unconditional note explains that FileVault still blocks unattended reboot recovery. Verification of a viral X claim against Apple's own PowerManagement source code confirmed the mechanism chain; read-only detection, both decisions remain user-owned security choices.
 - **Strix Halo IOMMU sleep-cost warning**: the `doctor` `amd_iommu=off` warning now includes the strongest cost evidence — AMD's own debug tooling found the flag eliminates hardware sleep (s2idle) entirely on Strix Halo — alongside the existing DMA-isolation, VFIO, USB4, and NPU consequences.
 - **GB10 NVMe interrupt-coalescing diagnostic**: `doctor` now reports the state of the vendor `nvidia-nvme-interrupt-coalescing.service` and, when active, cites the independent measurements finding coalescing made queue-depth-1 random reads 3.7x slower — engines streaming model weights from SSD while generating are the affected case, memory-resident models are not — plus the vendor-provided remediation (`systemctl mask --now` and the script's own `disable` mode; the feature write does not persist across reboots). Read-only: the performance evidence is measured but narrow-operator and the service is vendor-shipped.

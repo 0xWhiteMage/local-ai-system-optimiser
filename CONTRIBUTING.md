@@ -26,7 +26,7 @@ Most targets ship without validation on physical GB10, RTX, AMD, Intel, or Apple
 - **Exact hardware**: board/GPU/chip name, memory size and topology (integrated/discrete, unified memory), firmware version where relevant.
 - **Exact software**: OS and version, kernel version (`uname -r`), driver version, the systemoptimiser commit used.
 - **Exact commands run**, including the apply command and every flag.
-- **Before/after measurements** with `systemoptimiser bench` (memory bandwidth plus `--benchmark-command` tokens-per-second where possible) across enough repetitions to show noise — a single pair of numbers is not evidence of causation.
+- **Before/after measurements** with `systemoptimiser bench` (memory bandwidth plus `--benchmark-command` tokens-per-second where possible) across enough repetitions to show noise — a single pair of numbers is not evidence of causation. See `docs/interleaved-measurement.md` for the open methodology question (sequential bias versus interleaved A/B/A/B measurement) — validating or refuting sequential bias with a null-change experiment is one of the highest-value measurements this project can receive.
 - **Rollback verification**: output showing `reset` restored the exact original values.
 - **Scope statement**: which systems the evidence does and does not generalise to (one laptop model is not all laptops).
 
