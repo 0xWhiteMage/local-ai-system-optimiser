@@ -2437,6 +2437,9 @@ class UtilityTests(unittest.TestCase):
         note = mod.nvme_coalescing_note({"active": "active"})
         self.assertIn("3.7x", note)
         self.assertIn("before/after measurement", note)
+        self.assertIn("nvidia-nvme-interrupt-coalescing.sh disable", note)
+        self.assertIn("mask --now", note)
+        self.assertIn("memory-resident", note)
 
     def test_nvidia_driver_version_mismatch_is_detected_only_when_versions_conflict(self):
         rows = [{"driver_version": "580.1"}]

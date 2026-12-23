@@ -13300,7 +13300,9 @@ def fan_rpms():
 def nvme_coalescing_note(state):
     if state.get("active") != "active":
         return ""
-    return "; note: an independent measurement found coalescing made queue-depth-1 random reads 3.7x slower, and mmap-streamed model loading is random-read heavy — weigh masking it after your own before/after measurement"
+    return ("; note: independent measurements found coalescing made queue-depth-1 random reads 3.7x slower — engines streaming model weights from SSD while generating feel it, memory-resident models do not. "
+            "To revert after your own before/after measurement: sudo systemctl mask --now nvidia-nvme-interrupt-coalescing.service && sudo /usr/bin/nvidia-nvme-interrupt-coalescing.sh disable "
+            "(undo with systemctl unmask; the feature write is not persistent across reboots)")
 
 
 def hottest_thermal_c():
