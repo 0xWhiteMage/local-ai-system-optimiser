@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Evidence-hunt ledger extended to 469 graded sources, including the LUKS variance measurements and the zswap compressibility caveat for model weights
 - The docker doctor note now presents the virtualisation evidence honestly — newer paired equivalence-tested measurements contradict the earlier 21% KVM figure (passthrough within 2% of bare metal); evidence-hunt ledger extended to 467 graded sources
 - Evidence-hunt ledger extended to 464 graded sources, including the Nagle streaming-latency measurements and the MemoryMax anti-pattern documentation
 - Linux guidance now carries the glibc hugepage-environment advisory (measured up to +21% serving throughput from GLIBC_TUNABLES hugetlb, engine-environment-owned); evidence-hunt ledger extended to 462 graded sources
