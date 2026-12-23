@@ -899,3 +899,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 468. LUKS/dm-crypt variance (B+ multi-datapoint): cost ranges from 4.8% to a 90% collapse depending on configuration — dm-crypt thread-offloading is the mechanism; encrypted-storage inference boxes must measure their own model-load path rather than trusting either folklore direction
 
 469. zswap compressor measurements (B+ kernel-dev plus structured benchmark): zstd ratio 7.25x vs lz4 1.99x but execution-time differences marginal; zswap helps only when the working set compresses — quantised model weights are high-entropy and compress poorly, so compression cannot manufacture model capacity
+
+## Model-loading and cpu-isolation evidence (2026-12-24)
+
+470. mmap vs direct-io loading (A- multi-system): direct-io cold loads 16-76% faster than default on five NVMe systems; warm loads favour mmap up to 29x — dio is an NVMe cold-start optimisation, runtime-owned, advisory evidence only
+
+471. OS-noise isolation measurements (B+ peer-reviewed): tuned isolcpus/nohz_full cut OS noise 0.5484% to 0.00001% — designed for latency-critical networking, inference magnitude unmeasured, boot-parameter-owned
