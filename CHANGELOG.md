@@ -4,6 +4,12 @@ All notable changes to Local AI System Optimiser (formerly DGX Spark / GB10 Syst
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project intends to follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Dates use UTC.
 
+## [Unreleased]
+
+### Fixed
+
+- **Storage read-ahead default corrected on reproducible evidence**: the default drops from 8192 KiB to 256 KiB. Independent replicated measurements (llama.cpp discussion #30409, native Linux NVMe and SATA) show large read-ahead values severely degrade mmap-streamed decode when the model exceeds available memory — 11.8 tok/s at the 128 KiB kernel default falling to 2.84 at 1024 KiB and 0.10 at 8192 — while load-time prefetching was fixed properly upstream through per-tensor hinting rather than large windows. 256 KiB keeps sequential-load benefit at small measured streaming cost, and the managed udev rule now actively corrects pathological large distro defaults such as WSL2's 8192 KiB. Explicit `--readahead` choices are unaffected.
+
 ## [0.4.0] - 2026-12-19
 
 > **Status:** stable v0.4 release on `main`; builds report `v0.4`. v0.4.0 contains the generic local-AI/RTX generalisation on top of the released v0.3 GB10 work. Physical GB10, RTX, AMD, and Apple Silicon validation remains limited as documented in the detailed notes below.

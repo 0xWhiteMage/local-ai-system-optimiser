@@ -9627,7 +9627,7 @@ def wizard_target_line(args):
     if "time" in baseline:
         print("  • time     stop EFI RTC writes; keep NTP time")
     if "storage" in baseline:
-        print("  • storage  8192 KiB read-ahead for faster model loads")
+        print("  • storage  256 KiB read-ahead: fast model loads without harming mmap streaming")
     if not baseline:
         print("  • none automatic on this platform")
     print()
@@ -10228,7 +10228,7 @@ def wizard_customise_value(args, key):
         "wifi": (f"Wi-Fi power saving on/off [{getattr(args, 'wifi_power', 'off')}]", str(getattr(args, "wifi_power", "off"))),
         "power": (f"GPU power watts or percent [{getattr(args, 'power_limit', '90%')}]", str(getattr(args, "power_limit", "90%"))),
         "thp": (f"THP mode never/madvise/always [{getattr(args, 'thp_mode', 'never')}]", str(getattr(args, "thp_mode", "never"))),
-        "storage": (f"disk readahead KiB [{getattr(args, 'readahead', 8192)}]", str(getattr(args, "readahead", 8192))),
+        "storage": (f"disk readahead KiB [{getattr(args, 'readahead', 256)}]", str(getattr(args, "readahead", 256))),
         "macgpu": (f"Apple GPU memory MiB/percent/default [{getattr(args, 'mac_gpu_limit', '80%')}]", str(getattr(args, "mac_gpu_limit", "80%"))),
         "macpower": (f"Mac charger power automatic/low/high [{getattr(args, 'mac_power', 'high')}]", str(getattr(args, "mac_power", "high"))),
         "amdpower": (f"AMD GPU power auto/low/high [{getattr(args, 'amd_power', 'high')}]", str(getattr(args, "amd_power", "high"))),
@@ -10247,7 +10247,7 @@ def wizard_customise_value(args, key):
         raise SystemExit("aborted") from None
     if not entered or entered == current:
         return
-    old = (args.cpu, args.gpu, args.min_free_mb, args.watermark, getattr(args, "oom_policy", "backstop"), getattr(args, "oom_term_mib", None), getattr(args, "oom_kill_mib", None), args.display, args.services, getattr(args, "power_limit", "90%"), getattr(args, "thp_mode", "never"), getattr(args, "readahead", 8192), getattr(args, "mac_gpu_limit", "80%"), getattr(args, "mac_power", "high"), getattr(args, "amd_power", "high"), getattr(args, "amd_power_cap", "90%"), getattr(args, "amd_memory_limit", "65%"), getattr(args, "linux_power", "performance"), getattr(args, "intel_power_cap", "90%"), getattr(args, "cppc_epp", "1"))
+    old = (args.cpu, args.gpu, args.min_free_mb, args.watermark, getattr(args, "oom_policy", "backstop"), getattr(args, "oom_term_mib", None), getattr(args, "oom_kill_mib", None), args.display, args.services, getattr(args, "power_limit", "90%"), getattr(args, "thp_mode", "never"), getattr(args, "readahead", 256), getattr(args, "mac_gpu_limit", "80%"), getattr(args, "mac_power", "high"), getattr(args, "amd_power", "high"), getattr(args, "amd_power_cap", "90%"), getattr(args, "amd_memory_limit", "65%"), getattr(args, "linux_power", "performance"), getattr(args, "intel_power_cap", "90%"), getattr(args, "cppc_epp", "1"))
     try:
         if key in {"cpu", "gpu"}:
             value = entered.lower()
@@ -10719,7 +10719,7 @@ TUI_ADJUST_STEPS = {
     "memory": ("min_free_mb", [256, 512, 1024, 2048, 4096]),
     "oom": ("oom_policy", ["backstop", "ram-only"]),
     "thp": ("thp_mode", ["never", "madvise", "always"]),
-    "storage": ("readahead", [1024, 2048, 4096, 8192, 16384, 32768]),
+    "storage": ("readahead", [128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768]),
     "display": ("display", ["auto", "0.5", "1", "2", "4"]),
     "services": ("services", ["basic", "standard", "extended"]),
     "wifi": ("wifi_power", ["off", "on"]),
@@ -15683,7 +15683,7 @@ def add_tune_options(parser):
     parser.add_argument("--cpu", "--cpu-mhz", default="3000", help="P-core ceiling in MHz, or uncapped (default: 3000)")
     parser.add_argument("--governor", type=lowercase_choice, choices=["schedutil", "performance", "powersave", "conservative", "ondemand", "userspace"], default="schedutil", help="CPU governor (default: schedutil)")
     parser.add_argument("--disk", "--readahead-device", help="disk for readahead, such as nvme0n1")
-    parser.add_argument("--readahead", "--readahead-kb", type=int, default=8192, help="disk readahead in KiB, 128-32768 (default: 8192)")
+    parser.add_argument("--readahead", "--readahead-kb", type=int, default=256, help="disk readahead in KiB, 128-32768 (default: 256; large values hurt mmap-streamed inference, see docs/research.md)")
     parser.add_argument("--min-free-mb", type=int, default=512, help="kernel free-memory floor in MiB (default: 512)")
     parser.add_argument("--watermark", type=int, default=100, help="vm.watermark_scale_factor (default: 100)")
     parser.add_argument("--oom-policy", type=lowercase_choice, choices=["backstop", "ram-only"], default="backstop", help="OOM policy when applying oom (default: backstop)")

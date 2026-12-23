@@ -305,9 +305,9 @@ The guided interface uses a heavy visual hierarchy rather than one undifferentia
 
 | Detected setup | Automatic low-impact baseline | Default-on recommendation | Optional high-impact choices | Measurement-gated experiments |
 | --- | --- | --- | --- | --- |
-| GB10 / DGX Spark | `time` + 8192 KiB storage read-ahead | CPU 3000 MHz, GPU 2200 MHz, memory reserve 512 MiB/watermark 100, display Auto for desktop or 0.5 GiB when headless is chosen | Headless boot, idle-service reduction, DGX Dashboard removal | THP, UMA memory guard, coherent NUMA driver mode, CPPC/CPPC energy preference, Linux power profile |
-| PCIe NVIDIA / RTX Linux | 8192 KiB storage read-ahead | NVIDIA persistence daemon when that driver unit is detected | Headless boot, idle-service reduction | Power limit, clock ceiling, THP, Linux power profile |
-| Generic Linux, including AMD/Intel systems | 8192 KiB storage read-ahead | No additional universal recommendation | Headless boot, idle-service reduction | THP, Linux power profile, AMD power/cap/shared memory, Intel xe power cap only when the hardware interface is detected |
+| GB10 / DGX Spark | `time` + 256 KiB storage read-ahead | CPU 3000 MHz, GPU 2200 MHz, memory reserve 512 MiB/watermark 100, display Auto for desktop or 0.5 GiB when headless is chosen | Headless boot, idle-service reduction, DGX Dashboard removal | THP, UMA memory guard, coherent NUMA driver mode, CPPC/CPPC energy preference, Linux power profile |
+| PCIe NVIDIA / RTX Linux | 256 KiB storage read-ahead | NVIDIA persistence daemon when that driver unit is detected | Headless boot, idle-service reduction | Power limit, clock ceiling, THP, Linux power profile |
+| Generic Linux, including AMD/Intel systems | 256 KiB storage read-ahead | No additional universal recommendation | Headless boot, idle-service reduction | THP, Linux power profile, AMD power/cap/shared memory, Intel xe power cap only when the hardware interface is detected |
 | Apple Silicon macOS | None | No automatic recommendation | `macheadless` always-on power behaviour only when `pmset` reports support | `macpower` charger mode and `macgpu` wired-memory ceiling only when supported |
 | Unknown or unsupported | None | No mutation recommended until identified | None | None |
 
@@ -573,7 +573,7 @@ Expand your platform, then the individual optimisation. Every entry names its be
 <details>
 <summary><strong>`storage` — persistent read-ahead (automatic baseline)</strong></summary>
 
-- **What it does:** Raises sequential read-ahead to 8192 KiB on the root disk and persists it through a managed udev rule.
+- **What it does:** Sets sequential read-ahead to 256 KiB on the root disk and persists it through a managed udev rule — fast model loads without the severe mmap-streaming decode penalty reproducibly measured at large values (1024 KiB and above).
 - **Benefit:** Large-model files load faster from disk; a production eight-Spark baseline and RTX evidence both support larger read-ahead for sequential model loads.
 - **Trade-offs:** Slightly more aggressive read-ahead for small random reads; bounded and reversible.
 - **Customise:** `--disk nvme0n1 --readahead 8192`
