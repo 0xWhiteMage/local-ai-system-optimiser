@@ -995,3 +995,7 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 502. PREEMPT_RT measurements (B+ multi-board): worst-case scheduling latency improves ~294x at roughly 1% throughput cost — inference serving has no hard deadlines, so RT kernels are the wrong hammer; validates never touching kernel replacement
 
 503. SMT efficiency for ML workloads (B+ multi-study): SMT efficiency 80-100%; disabling costs 13% geomean on Zen 5 EPYC and up to 33% on some Xeon workloads — the disable-hyperthreading folklore is backwards for throughput-bound inference
+
+## THP production evidence (2026-12-24)
+
+505. THP both-directions production evidence (B+ multi-measurement): always-on cut TLB misses 6x for a large-heap JVM but databases disable it — direct compaction in the fault path causes sporadic 100ms-to-5s stalls; explains the project tiering exactly: deliberate application opt-in helps, system-wide forcing hurts latency-sensitive fault paths
