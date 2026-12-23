@@ -841,3 +841,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 447. llama.cpp #11733 dual-socket analysis (B numatop-instrumented): prefill doubles across sockets, decode flat or worse — weight pages resident on the wrong socket (RMA/LMA 1.4 vs 0.0); placement engine/workload-specific
 
 448. Watt Counts energy benchmark (B+ multi-GPU): server deployments idle-dominated (96% idle at low load) — TDP a poor proxy, idle power drives efficiency rankings; validates the idle-power measurement emphasis
+
+## Filesystem and scheduler evidence (2026-12-24)
+
+449. JKIOTS filesystem startup study (B+ peer-reviewed 5-rep): cold-cache ext4/XFS/Btrfs differences real, warm-cache gap small; latency driven by model-loading not generation — startup-only effect, below any recommendation bar
+
+450. storage-path-bench (C+ community tooling): encodes the measurement-hygiene variables for storage paths (mount/readahead/cache state/mmap-vs-read/NFS nconnect) — methodology reference for the interleaved-measurement proposal
+
+451. EEVDF regression measurements (B+ independent controlled): persistent -5.1 to -7.4% throughput and +7.8-10.2% P50 latency versus 6.5 CFS on database workloads through 6.15, corroborated by Meta production HHVM — kernel scheduler version is a single-digit performance variable, feeding boot-to-boot variance
