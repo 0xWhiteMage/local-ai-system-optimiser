@@ -460,6 +460,40 @@ class UtilityTests(unittest.TestCase):
         self.assertNotIn("MTL_DEBUG_LAYER", clean.getvalue())
 
 
+    def test_mac_filevault_status_parsing(self):
+        with mock.patch.object(mod.shutil, "which", return_value="/usr/bin/fdesetup"), mock.patch.object(mod, "probe", return_value=subprocess.CompletedProcess([], 0, "FileVault is On.\n", "")):
+            self.assertTrue(mod.mac_filevault_status())
+        with mock.patch.object(mod.shutil, "which", return_value="/usr/bin/fdesetup"), mock.patch.object(mod, "probe", return_value=subprocess.CompletedProcess([], 0, "FileVault is Off.\n", "")):
+            self.assertFalse(mod.mac_filevault_status())
+        with mock.patch.object(mod.shutil, "which", return_value="/usr/bin/fdesetup"), mock.patch.object(mod, "probe", return_value=subprocess.CompletedProcess([], 1, "", "err")):
+            self.assertIsNone(mod.mac_filevault_status())
+        with mock.patch.object(mod.shutil, "which", return_value=None):
+            self.assertIsNone(mod.mac_filevault_status())
+
+    def test_apple_guidance_warns_filevault_sleep_combination(self):
+        patches = {
+            "mac_total_memory_mb": lambda: 65536,
+            "mac_wired_limit_mb": lambda: 0,
+            "mac_charger_power_mode": lambda: None,
+            "mac_headless_status_text": lambda status: "unsupported",
+            "mac_low_power_mode": lambda: None,
+            "mac_swap_usage_mb": lambda: None,
+            "mac_vm_stat_memory_mb": dict,
+            "mac_filevault_status": lambda: True,
+        }
+        with mock.patch.multiple(mod, **patches), mock.patch.object(mod, "mac_headless_status", return_value={"sleep": 10}):
+            with contextlib.redirect_stdout(io.StringIO()) as out:
+                mod.print_apple_ai_guidance()
+        text = out.getvalue()
+        self.assertIn("dangerous combination", text)
+        self.assertIn("Silent Running", text)
+        with mock.patch.multiple(mod, **patches), mock.patch.object(mod, "mac_headless_status", return_value={"sleep": 0}):
+            with contextlib.redirect_stdout(io.StringIO()) as out2:
+                mod.print_apple_ai_guidance()
+        text2 = out2.getvalue()
+        self.assertNotIn("dangerous combination", text2)
+        self.assertIn("blocks unattended reboot recovery", text2)
+
     def test_memmap_apply_refuses_user_owned_sysctl_conf(self):
         state = {}
         original_lexists = mod.path_lexists
