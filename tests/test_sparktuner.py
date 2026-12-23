@@ -494,6 +494,25 @@ class UtilityTests(unittest.TestCase):
         self.assertNotIn("dangerous combination", text2)
         self.assertIn("blocks unattended reboot recovery", text2)
 
+    def test_apple_guidance_notes_large_compressor_footprint(self):
+        patches = {
+            "mac_total_memory_mb": lambda: 65536,
+            "mac_wired_limit_mb": lambda: 0,
+            "mac_charger_power_mode": lambda: None,
+            "mac_headless_status_text": lambda status: "unsupported",
+            "mac_low_power_mode": lambda: None,
+            "mac_swap_usage_mb": lambda: None,
+            "mac_filevault_status": lambda: False,
+        }
+        with mock.patch.multiple(mod, **patches), mock.patch.object(mod, "mac_vm_stat_memory_mb", return_value={"compressed": 8000}):
+            with contextlib.redirect_stdout(io.StringIO()) as out:
+                mod.print_apple_ai_guidance()
+        self.assertIn("decompression", out.getvalue())
+        with mock.patch.multiple(mod, **patches), mock.patch.object(mod, "mac_vm_stat_memory_mb", return_value={"compressed": 1000}):
+            with contextlib.redirect_stdout(io.StringIO()) as out2:
+                mod.print_apple_ai_guidance()
+        self.assertNotIn("decompression", out2.getvalue())
+
     def test_memmap_apply_refuses_user_owned_sysctl_conf(self):
         state = {}
         original_lexists = mod.path_lexists
