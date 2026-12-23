@@ -696,3 +696,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 390. omarchy PR 17264 GB10 idle/governor measurements (B+ measured tables, GB10-specific): real idle-state exits cost ~300us+ regardless of ACPI claims; schedutil ramped a fixed chunk 18.2ms vs 6.4ms on performance — NVIDIA's own Spark power profile uses performance on AC; corroborates the sparkgov watch item, resolving it toward "ramp latency real"; ceiling remains orthogonal — doctor note added
 391. ardecode TTFT governor doubling (B controlled A/B): TTFT 84→167ms performance→powersave, decode unmoved — phase-dependent CPU sensitivity
 392. eunomia eBPF CPU-noise measurement (B, 51k launches): preemption penalty real (15.3ms median) but hits only 0.1% of launches; 97.6% of tail outliers application-caused — scheduler preemption is rarely the bottleneck; the real frequency effect is ramping not preemption
+
+## Idle-power + mmap-cliff wave (2026-12-24)
+
+393. arxiv 2605.23918 Model Parking Tax (A- production telemetry 335k samples + 4-architecture controlled): idle cost is the CUDA context holding clocks at full speed (26-67 W/GPU) not resident weights — VRAM effect unmeasurable; CUDA_DISABLE_PERF_BOOST recovers 95-100% with no measured penalty — the biggest measured idle lever in the ledger; PCIe guidance now carries it
+394. ollama PR 19788 keep-alive idle power (B 4 board types measured): independent replication — loaded model holds P0 at 0% utilisation, unloading returns within 2 W of baseline
+395. Moayad717 memory cliff of mmap'd inference (B+ six models, tools published): THE CLIFF QUANTIFIED — losing 6-9% of needed memory removes 70-90% of decode speed; LRU eviction fights sequential decode order, reading 1.7-3.3x more per token than missing; "just barely doesn't fit" is the worst case

@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- PCIe guidance now carries the model parking tax evidence: production telemetry plus controlled measurements show idle serving cost comes from the CUDA context holding clocks at full speed (26-67 W per GPU), not resident weights, and CUDA_DISABLE_PERF_BOOST recovers nearly all of it — advisory since it belongs to the inference server's environment
+- Evidence-hunt ledger extended to 395 graded sources, including the quantified mmap memory cliff (losing 6-9% of needed memory removes 70-90% of decode speed)
+
+### Added
+
 - GB10 `doctor` now carries the measured idle-state and governor evidence: deep idle exits cost far more than ACPI tables claim, schedutil ramps slowly after idle gaps, and NVIDIA's own power profile uses the performance governor on AC — with the honest framing that the clock ceiling caps thermals under either governor, so the trade is responsiveness versus light-load power
 - Evidence-hunt ledger extended to 392 graded sources
 

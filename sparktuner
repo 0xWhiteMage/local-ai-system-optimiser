@@ -14427,6 +14427,7 @@ def print_pcie_ai_guidance(rows, cuda_version=None):
         print("  cuda driver api: " + cuda_version)
     print("  stable: enable the NVIDIA persistence daemon when available; keep driver/CUDA capability visible before changing anything")
     print("  idle power: persistence trades a small idle cost for lower repeated initialisation latency, while fixed clocks can increase idle power; power caps mainly trade energy under load, so measure actual watts before changing either")
+    print("  idle serving: production telemetry across 14 H100s plus controlled four-architecture measurements found a loaded model's idle cost comes from the CUDA context holding clocks at full speed (26-67 W per GPU), not from resident weights — allocated VRAM had no measurable power effect. The CUDA_DISABLE_PERF_BOOST environment variable recovered 95-100% of the overhead with no measured latency or throughput penalty on H100/A100; it belongs to the inference server's environment, so it is advisory rather than automated")
     print("  baseline benchmark: use floating clocks, the board-default/maximum power limit, and `nvidia-smi dmon -s pcu` before comparing any cap or lock")
     print("  experimental: sweep one clock/power variable at a time in small steps; keep it only when tokens/s per watt, TTFT/TPOT, temperature, and stability all remain acceptable")
     print("  measurement: use before/after tokens/s plus `nvidia-smi dmon -s pcu` or equivalent power/clock/temperature logging; short burst benchmarks can hide sustained throttling")
