@@ -9057,8 +9057,25 @@ def validate_benchmark_options(args):
             raise SystemExit("error: --rollback-unproven requires benchmark measurement (--benchmark or --benchmark-command)")
         if not command:
             print("note: --rollback-unproven only acts on tokens/s regressions; without --benchmark-command no target can be auto-reverted")
+        if command and int(getattr(args, "benchmark_runs", 1)) < 2:
+            print("note: single-run measurements cannot tell noise from regression; --benchmark-runs 2 or more lets auto-rollback skip regressions that are inside the measured noise spread")
         if getattr(args, "host", None):
             print("note: --rollback-unproven is not forwarded to SSH targets; remote regressions are reported in the evidence for manual review instead")
+
+
+def benchmark_tokens_noise_pct(measurement):
+    inference = measurement.get("inference", {}) if isinstance(measurement, dict) else {}
+    rows = inference.get("measurements", [])
+    if not isinstance(rows, list):
+        return None
+    values = [numeric_field(row.get("tokens_per_second")) for row in rows if isinstance(row, dict) and row.get("ok")]
+    values = [value for value in values if value is not None]
+    if len(values) < 2:
+        return None
+    centre = median_positive(values)
+    if not centre:
+        return None
+    return (max(values) - min(values)) / centre * 100
 
 
 def benchmark_metric_values(measurement):
@@ -9242,6 +9259,8 @@ def print_benchmark_target_result(entry):
         detail = entry["delta_text"]
         if entry.get("cost_text"):
             detail += "; cost " + entry["cost_text"]
+        if entry.get("noise_note"):
+            detail += "; " + entry["noise_note"]
         errors = entry.get("errors", [])
         if isinstance(errors, list) and errors:
             detail += "; " + "; ".join(str(item) for item in errors[:2])
@@ -12908,6 +12927,16 @@ def _apply_targets_unlocked(targets, args):
                         after = benchmark_metric_values(measurement)
                         entry["after"] = after
                         entry["telemetry"] = measurement.get("telemetry", {})
+                        noise_floor = None
+                        for noise in (benchmark_tokens_noise_pct(current_measurement), benchmark_tokens_noise_pct(measurement)):
+                            if noise is not None:
+                                noise_floor = noise if noise_floor is None else max(noise_floor, noise)
+                        if noise_floor is not None:
+                            entry["noise_floor_pct"] = noise_floor
+                            before_tps_value = numeric_field(before.get("tokens_per_second"))
+                            after_tps_value = numeric_field(after.get("tokens_per_second"))
+                            if before_tps_value and after_tps_value and abs(after_tps_value - before_tps_value) / before_tps_value * 100 <= noise_floor:
+                                entry["noise_note"] = f"tokens/s delta is within measurement noise (run spread {noise_floor:.1f}%) — treat as unchanged"
                         entry["delta_text"] = benchmark_delta_text(before, after)
                         cost_text, cost_warnings = benchmark_cost_analysis(before, after, current_measurement, measurement)
                         if cost_text:
@@ -12940,7 +12969,11 @@ def _apply_targets_unlocked(targets, args):
                         after_tps = numeric_field(after.get("tokens_per_second"))
                         regression = (before_tps - after_tps) / before_tps * 100 if before_tps and before_tps > 0 else 0.0
                         if regression > rollback_pct:
-                            if args.host:
+                            noise_floor = numeric_field(entry.get("noise_floor_pct"))
+                            if noise_floor is not None and regression <= noise_floor:
+                                entry["auto_rollback"] = f"skipped: tokens/s regression {regression:.1f}% is within measurement noise (run spread {noise_floor:.1f}%) — not evidence the change caused harm"
+                                print(f"auto-rollback {target}: tokens/s regression {regression:.1f}% is within measurement noise (run spread {noise_floor:.1f}%); keeping the change — noise is not evidence of harm")
+                            elif args.host:
                                 entry["auto_rollback"] = "skipped: regression beyond threshold, but automatic rollback is not performed over SSH; run reset on the target after reviewing the evidence"
                                 print(f"auto-rollback {target}: tokens/s regressed {regression:.1f}% (threshold {rollback_pct}%); remote targets are not rolled back automatically — review and reset manually")
                             else:

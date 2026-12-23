@@ -879,6 +879,42 @@ class UtilityTests(unittest.TestCase):
         finally:
             mod.ACTIVE_CANCEL_EVENT = previous
 
+    def test_benchmark_tokens_noise_pct(self):
+        self.assertIsNone(mod.benchmark_tokens_noise_pct({}))
+        self.assertIsNone(mod.benchmark_tokens_noise_pct({"inference": {"measurements": []}}))
+        single = {"inference": {"measurements": [{"ok": True, "tokens_per_second": 10.0}]}}
+        self.assertIsNone(mod.benchmark_tokens_noise_pct(single))
+        tight = {"inference": {"measurements": [{"ok": True, "tokens_per_second": 10.0}, {"ok": True, "tokens_per_second": 10.5}, {"ok": True, "tokens_per_second": 9.5}]}}
+        noise = mod.benchmark_tokens_noise_pct(tight)
+        self.assertIsNotNone(noise)
+        self.assertAlmostEqual(noise, 10.0, places=1)
+        with_failures = {"inference": {"measurements": [{"ok": True, "tokens_per_second": 10.0}, {"ok": False}, {"ok": True, "tokens_per_second": 11.0}]}}
+        self.assertAlmostEqual(mod.benchmark_tokens_noise_pct(with_failures), (11.0 - 10.0) / 10.5 * 100, places=1)
+
+    def test_auto_rollback_skips_regression_within_measurement_noise(self):
+        args = self.wizard_args(dry_run=False, benchmark=True, benchmark_command="echo tokens_per_second=10", rollback_unproven=1.0)
+        before = {"memory_copy": {"copy_mib_s": 100.0, "ok": True}, "inference": {"tokens_per_second": 10.0, "measurements": [{"ok": True, "tokens_per_second": 10.0}, {"ok": True, "tokens_per_second": 10.6}, {"ok": True, "tokens_per_second": 9.5}]}, "telemetry": {}}
+        after = {"memory_copy": {"copy_mib_s": 100.0, "ok": True}, "inference": {"tokens_per_second": 9.8, "measurements": [{"ok": True, "tokens_per_second": 9.8}, {"ok": True, "tokens_per_second": 10.3}]}, "telemetry": {}}
+        measurements = iter([before, after])
+        output = io.StringIO()
+        with mock.patch.object(mod, "validate_targets_for_platform"), mock.patch.object(mod, "validate_experiment_values"), mock.patch.object(mod, "print_preflight"), mock.patch.object(mod, "load_state", return_value={}), mock.patch.object(mod, "save_state"), mock.patch.object(mod, "validate_benchmark_options"), mock.patch.object(mod, "save_benchmark_report"), mock.patch.object(mod, "execute_benchmark", side_effect=lambda a: next(measurements)), mock.patch.object(mod, "apply_storage", return_value=True), mock.patch.object(mod, "_undo_unlocked") as undo, contextlib.redirect_stdout(output):
+            mod._apply_targets_unlocked(["storage"], args)
+        undo.assert_not_called()
+        self.assertIn("within measurement noise", output.getvalue())
+        self.assertIn("keeping the change", output.getvalue())
+
+    def test_auto_rollback_still_reverts_regression_beyond_noise(self):
+        args = self.wizard_args(dry_run=False, benchmark=True, benchmark_command="echo tokens_per_second=10", rollback_unproven=5.0)
+        before = {"memory_copy": {"copy_mib_s": 100.0, "ok": True}, "inference": {"tokens_per_second": 10.0, "measurements": [{"ok": True, "tokens_per_second": 10.0}, {"ok": True, "tokens_per_second": 10.1}]}, "telemetry": {}}
+        after = {"memory_copy": {"copy_mib_s": 100.0, "ok": True}, "inference": {"tokens_per_second": 8.0, "measurements": [{"ok": True, "tokens_per_second": 8.0}, {"ok": True, "tokens_per_second": 8.1}]}, "telemetry": {}}
+        measurements = iter([before, after])
+        undone = []
+        def fake_undo(undo_args):
+            undone.append(list(undo_args.targets or []))
+        with mock.patch.object(mod, "validate_targets_for_platform"), mock.patch.object(mod, "validate_experiment_values"), mock.patch.object(mod, "print_preflight"), mock.patch.object(mod, "load_state", return_value={}), mock.patch.object(mod, "save_state"), mock.patch.object(mod, "validate_benchmark_options"), mock.patch.object(mod, "save_benchmark_report"), mock.patch.object(mod, "execute_benchmark", side_effect=lambda a: next(measurements)), mock.patch.object(mod, "apply_storage", return_value=True), mock.patch.object(mod, "_undo_unlocked", side_effect=fake_undo), contextlib.redirect_stdout(io.StringIO()):
+            mod._apply_targets_unlocked(["storage"], args)
+        self.assertEqual(undone, [["storage"]])
+
     def test_auto_rollback_reverts_target_when_tokens_regress_beyond_threshold(self):
         args = self.wizard_args(dry_run=False, benchmark=True, benchmark_command="echo tokens_per_second=10", rollback_unproven=5.0)
         before = {"memory_copy": {"copy_mib_s": 100.0, "ok": True}, "inference": {"tokens_per_second": 10.0}, "telemetry": {}}
