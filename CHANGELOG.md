@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Evidence-hunt ledger extended to 445 graded sources, including the cgroup I/O control design space and the measured Metal capture cost
 - Evidence-hunt ledger extended to 442 graded sources, including the Strix Halo memory-overclock negative results and the 6.18/7.2 kernel memory landscape
 - Evidence-hunt ledger extended to 439 graded sources, including the 25,000-configuration storage datapath study and the core-isolation myth-check
 - Evidence-hunt ledger extended to 437 graded sources, including the hybrid P/E-core affinity myth-check
