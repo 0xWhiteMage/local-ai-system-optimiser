@@ -885,3 +885,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 463. Nagle/token-streaming measurements (B+ A/B plus academic corroboration): TCP_NODELAY cut mean TTFT 66% and P99 ITL 79% in token-streamed serving; independently 17x lower token-gap tail — socket-option-owned, no OS automation exists; explains a class of slow-streaming reports
 
 464. ollama hardening-guide anti-pattern (C+ operational guides): popular production guides recommend MemoryMax on inference services — but measured GB10 evidence proves cgroup limits cannot contain CUDA memory; the guides yield false confidence and validate the MemoryMin design
+
+## Virtualisation evidence correction (2026-12-24)
+
+465. Computers journal passthrough study (A-/B+ paired TOST): all six virtualisation platforms within ±5% of bare metal (max spread 2.0%) — contradicts the earlier 21% KVM figure; configuration quality the likely explanation; doctor note updated to present both honestly
+
+466. dkiiv LXC boundary measurement (B careful methodology): -0.12% tok/s — the container boundary is below measurement noise when measured properly
+
+467. TEE/memory-encryption overhead (B+ multi-study): H100 TEE under 9% average; memory bandwidth drops ~50% with SEV/SME — memory-bound decode cannot escape the encryption bandwidth tax
