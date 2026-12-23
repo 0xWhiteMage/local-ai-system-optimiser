@@ -14365,6 +14365,8 @@ def print_apple_ai_guidance():
     compressed = vm_memory.get("compressed")
     if compressed is not None:
         print(f"  compressed memory: {compressed:.0f} MiB (macOS automatically compresses inactive memory when useful; it is not a tunable overhead switch)")
+        if compressed > 4096:
+            print("  note: a large compressor footprint on a machine serving inference can mean model-weight pages went cold and were compressed — every access then pays decompression before Metal can use the memory, a reported cause of sluggishness that is hard to attribute. Compression absorbing other applications' memory is healthy design; the signal is compression growing while inference is resident")
     if total:
         reserve = 8192 if total <= 65536 else 16384
         print(f"  memory headroom guidance: leave roughly {reserve // 1024} GiB or more for macOS/applications; measured default GPU ceilings vary from about 74% of 24 GB systems to about 90% of 512 GB systems")

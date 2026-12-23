@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- `doctor` now explains the decompression-tax mechanism when the macOS compressor footprint exceeds 4 GiB on an inference machine — cold model-weight pages compressed means every access pays decompression before Metal can use the memory
+- Evidence-hunt ledger extended to 370 graded sources, including controlled Apple memory-compression measurements and a 110-cell GB10 distributed-inference networking study validating the no-fabric-tuning stance
+
+### Added
+
 - The GB10 2200 MHz clock-ceiling benefit now notes it mitigates documented hard power-offs under sustained load on affected units (reproducible logged evidence: uncapped units power off above ~90 W; capped units complete the same workload)
 - Evidence-hunt ledger extended to 367 graded sources, including measurement-integrity methodology (Secure Enclave-signed benchmarks) and academic mmap-loading evidence
 
