@@ -777,3 +777,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 424. NILES storage-backed inference (B+ peer-reviewed): the mechanism is read amplification of mmap'd weights not swapping, and write volume is small — the swap-wears-your-SSD folklore unsupported in this configuration
 
 425. Avalon KFD host-reclaim stalls (C+ single-system measured): kernel compaction moving KFD-registered pages stalls every GPU queue 0.5-2.5s per event; compaction_proactiveness=0 plus watermark tuning eliminated eviction across 32 prompts; independently documented in engine repos — watch item below the cross-system bar
+
+## KFD compaction corroboration (2026-12-24)
+
+426. KFD compaction stalls cross-system (B+ three independent operators): LMCache production 8x MI350X cluster — 30-79s freezes, 922s eviction in 8h, vmstat correlation; Strata A/B — compaction_proactiveness=0 cut pauses 22% to 4.5%, kcompactd wakeups 685 to 7; TheRock — same mechanism hangs MES. Upgraded from watch item to cross-system evidence; integrated as read-only doctor diagnostic
+
+427. mlx b8f99ef residency refresh (B vendor engine commit): MLX ships a residency-refresh thread working around the macOS unwiring — engine-owned mitigation confirming the OS behaviour persists

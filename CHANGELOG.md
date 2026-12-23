@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- AMD `doctor` now reports vm.compaction_proactiveness with the cross-system measured evidence that kernel compaction migrating GPU-registered pages stalls GPU queues via KFD eviction (read-only; the sysctl trade-off stays user-owned); evidence-hunt ledger extended to 427 graded sources
 - Evidence-hunt ledger extended to 425 graded sources, including the peer-reviewed validation of coarse-interval power measurement and the KFD host-reclaim stall watch item
 - Evidence-hunt ledger extended to 421 graded sources, including GB10 decode-bandwidth contention measurements and independent corroboration of the macOS wired-residency advisories
 - Linux `doctor` now reports thunderbolt-net links with the measured RPC-clustering evidence (MTU 9000, USB4 interrupt throttling, pm_qos latency trade-offs) as read-only advisories; evidence-hunt ledger extended to 418 graded sources
