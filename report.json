@@ -16,19 +16,19 @@
     "fetched_via": "local path (copied)",
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
-    "files": 29,
-    "seconds": 18.2,
-    "scanned_at": "2026-12-23T12:31:49Z",
+    "files": 28,
+    "seconds": 15.3,
+    "scanned_at": "2026-12-23T12:33:21Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 0.6,
+        "seconds": 1.2,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 2.6,
+        "seconds": 3.5,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,15 +40,15 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.3,
+        "seconds": 3.0,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 18,
-        "seconds": 6.8,
+        "seconds": 8.5,
         "ok": true,
-        "files": 29
+        "files": 28
       },
       "osv-scanner": {
         "findings": 0,
@@ -111,13 +111,13 @@
       }
     },
     "capabilities": {
-      "files": 29,
+      "files": 28,
       "network": [
         {
           "value": "github.com",
           "file": "CHANGELOG.md",
-          "line": 291,
-          "count": 121,
+          "line": 297,
+          "count": 105,
           "doc": true,
           "test": false,
           "verified": false,
@@ -127,7 +127,7 @@
           "value": "forums.developer.nvidia.com",
           "file": "README.md",
           "line": 1225,
-          "count": 30,
+          "count": 28,
           "doc": true,
           "test": false,
           "verified": false,
@@ -137,7 +137,7 @@
           "value": "docs.nvidia.com",
           "file": "README.md",
           "line": 477,
-          "count": 29,
+          "count": 24,
           "doc": true,
           "test": false,
           "verified": false,
@@ -147,7 +147,7 @@
           "value": "docs.kernel.org",
           "file": "README.md",
           "line": 479,
-          "count": 17,
+          "count": 13,
           "doc": true,
           "test": false,
           "verified": false,
@@ -166,7 +166,7 @@
         {
           "value": "x.com",
           "file": "CHANGELOG.md",
-          "line": 494,
+          "line": 500,
           "count": 9,
           "doc": true,
           "test": false,
@@ -177,7 +177,7 @@
           "value": "support.apple.com",
           "file": "README.md",
           "line": 481,
-          "count": 8,
+          "count": 7,
           "doc": true,
           "test": false,
           "verified": false,
@@ -187,27 +187,7 @@
           "value": "www.phoronix.com",
           "file": "README.md",
           "line": 485,
-          "count": 7,
-          "doc": true,
-          "test": false,
-          "verified": false,
-          "source": "static"
-        },
-        {
-          "value": "rocm.docs.amd.com",
-          "file": "README.md",
-          "line": 484,
-          "count": 5,
-          "doc": true,
-          "test": false,
-          "verified": false,
-          "source": "static"
-        },
-        {
-          "value": "www.kernel.org",
-          "file": "README.md",
-          "line": 478,
-          "count": 5,
+          "count": 6,
           "doc": true,
           "test": false,
           "verified": false,
@@ -217,16 +197,6 @@
           "value": "al-engr.com",
           "file": "README.md",
           "line": 1228,
-          "count": 4,
-          "doc": true,
-          "test": false,
-          "verified": false,
-          "source": "static"
-        },
-        {
-          "value": "doi.org",
-          "file": "docs/cross-hardware-ai-optimisation-audit.md",
-          "line": 328,
           "count": 4,
           "doc": true,
           "test": false,
@@ -244,9 +214,9 @@
           "source": "static"
         },
         {
-          "value": "technotim.com",
+          "value": "rocm.docs.amd.com",
           "file": "README.md",
-          "line": 1235,
+          "line": 484,
           "count": 4,
           "doc": true,
           "test": false,
@@ -254,9 +224,9 @@
           "source": "static"
         },
         {
-          "value": "tensward.com",
+          "value": "technotim.com",
           "file": "README.md",
-          "line": 479,
+          "line": 1235,
           "count": 4,
           "doc": true,
           "test": false,
@@ -274,10 +244,10 @@
           "source": "static"
         },
         {
-          "value": "arxiv.org",
-          "file": "docs/evidence-hunt.md",
-          "line": 91,
-          "count": 3,
+          "value": "www.kernel.org",
+          "file": "README.md",
+          "line": 478,
+          "count": 4,
           "doc": true,
           "test": false,
           "verified": false,
@@ -324,19 +294,19 @@
           "source": "static"
         },
         {
-          "value": "adithya-rajendran.com",
+          "value": "tensward.com",
           "file": "README.md",
-          "line": 1228,
-          "count": 2,
+          "line": 479,
+          "count": 3,
           "doc": true,
           "test": false,
           "verified": false,
           "source": "static"
         },
         {
-          "value": "blogs.oracle.com",
-          "file": "docs/evidence-hunt.md",
-          "line": 107,
+          "value": "adithya-rajendran.com",
+          "file": "README.md",
+          "line": 1228,
           "count": 2,
           "doc": true,
           "test": false,
@@ -484,19 +454,9 @@
           "source": "static"
         },
         {
-          "value": "ardecode.github.io",
-          "file": "docs/evidence-hunt.md",
-          "line": 39,
-          "count": 1,
-          "doc": true,
-          "test": false,
-          "verified": false,
-          "source": "static"
-        },
-        {
-          "value": "ark.marianposaceanu.com",
-          "file": "docs/evidence-hunt.md",
-          "line": 68,
+          "value": "arxiv.org",
+          "file": "docs/v0.4-local-ai-evidence.md",
+          "line": 225,
           "count": 1,
           "doc": true,
           "test": false,
@@ -507,16 +467,6 @@
           "value": "aurorainfra.ai",
           "file": "docs/cross-hardware-ai-optimisation-audit.md",
           "line": 325,
-          "count": 1,
-          "doc": true,
-          "test": false,
-          "verified": false,
-          "source": "static"
-        },
-        {
-          "value": "blog.lo0.es",
-          "file": "docs/evidence-hunt.md",
-          "line": 93,
           "count": 1,
           "doc": true,
           "test": false,
@@ -576,7 +526,7 @@
         {
           "value": "clig.dev",
           "file": "docs/research.md",
-          "line": 537,
+          "line": 542,
           "count": 1,
           "doc": true,
           "test": false,
@@ -604,6 +554,16 @@
           "source": "static"
         },
         {
+          "value": "doi.org",
+          "file": "docs/cross-hardware-ai-optimisation-audit.md",
+          "line": 328,
+          "count": 1,
+          "doc": true,
+          "test": false,
+          "verified": false,
+          "source": "static"
+        },
+        {
           "value": "doug.sh",
           "file": "docs/v0.4-local-ai-evidence.md",
           "line": 231,
@@ -614,19 +574,9 @@
           "source": "static"
         },
         {
-          "value": "gigagpu.com",
-          "file": "docs/evidence-hunt.md",
-          "line": 76,
-          "count": 1,
-          "doc": true,
-          "test": false,
-          "verified": false,
-          "source": "static"
-        },
-        {
           "value": "git.harivan.sh",
           "file": "docs/research.md",
-          "line": 347,
+          "line": 352,
           "count": 1,
           "doc": true,
           "test": false,
@@ -664,16 +614,6 @@
           "source": "static"
         },
         {
-          "value": "keepmacawake.com",
-          "file": "docs/evidence-hunt.md",
-          "line": 102,
-          "count": 1,
-          "doc": true,
-          "test": false,
-          "verified": false,
-          "source": "static"
-        },
-        {
           "value": "ko-fi.com",
           "file": "README.md",
           "line": 20,
@@ -694,9 +634,9 @@
           "source": "static"
         },
         {
-          "value": "modelpiper.com",
-          "file": "docs/evidence-hunt.md",
-          "line": 69,
+          "value": "modelscope.ai",
+          "file": "README.md",
+          "line": 19,
           "count": 1,
           "doc": true,
           "test": false,
@@ -704,9 +644,69 @@
           "source": "static"
         },
         {
-          "value": "modelscope.ai",
+          "value": "networkmanager.dev",
+          "file": "docs/v0.4-local-ai-evidence.md",
+          "line": 286,
+          "count": 1,
+          "doc": true,
+          "test": false,
+          "verified": false,
+          "source": "static"
+        },
+        {
+          "value": "pkillsleep.dev",
+          "file": "docs/cross-hardware-ai-optimisation-audit.md",
+          "line": 322,
+          "count": 1,
+          "doc": true,
+          "test": false,
+          "verified": false,
+          "source": "static"
+        },
+        {
+          "value": "purinda.com",
+          "file": "docs/cross-hardware-ai-optimisation-audit.md",
+          "line": 318,
+          "count": 1,
+          "doc": true,
+          "test": false,
+          "verified": false,
+          "source": "static"
+        },
+        {
+          "value": "racksandwatts.com",
+          "file": "docs/v0.4-local-ai-evidence.md",
+          "line": 208,
+          "count": 1,
+          "doc": true,
+          "test": false,
+          "verified": false,
+          "source": "static"
+        },
+        {
+          "value": "ratatoskr.run",
+          "file": "docs/v0.4-local-ai-evidence.md",
+          "line": 281,
+          "count": 1,
+          "doc": true,
+          "test": false,
+          "verified": false,
+          "source": "static"
+        },
+        {
+          "value": "raw.githubusercontent.com",
           "file": "README.md",
-          "line": 19,
+          "line": 10,
+          "count": 1,
+          "doc": true,
+          "test": false,
+          "verified": false,
+          "source": "static"
+        },
+        {
+          "value": "reddit.sentinel-team.org",
+          "file": "docs/v0.4-local-ai-evidence.md",
+          "line": 209,
           "count": 1,
           "doc": true,
           "test": false,
@@ -783,11 +783,11 @@
       "storage": []
     },
     "coverage": {
-      "files_total": 29,
-      "files_scanned": 16,
-      "bytes_total": 3223876,
-      "bytes_scanned": 1124755,
-      "bytes_scanned_pct": 34.9,
+      "files_total": 28,
+      "files_scanned": 15,
+      "bytes_total": 3180768,
+      "bytes_scanned": 1081547,
+      "bytes_scanned_pct": 34.0,
       "skipped": {
         "archive": 0,
         "binary": 0,
@@ -850,7 +850,7 @@
     "checks": {
       "gha-curl-pipe-shell": {
         "evaluated": true,
-        "files": 29,
+        "files": 28,
         "hits": 0,
         "suppressed": 0,
         "negative": "no workflow pipes a downloaded script into a shell",
@@ -859,7 +859,7 @@
       },
       "gha-unpinned-action": {
         "evaluated": true,
-        "files": 29,
+        "files": 28,
         "hits": 0,
         "suppressed": 0,
         "negative": "no action is referenced by a moving tag/branch instead of a commit SHA",
@@ -868,7 +868,7 @@
       },
       "gha-pwn-request": {
         "evaluated": true,
-        "files": 29,
+        "files": 28,
         "hits": 0,
         "suppressed": 0,
         "negative": "no pull_request_target/workflow_run workflow checks out the PR head with secrets",
@@ -877,7 +877,7 @@
       },
       "npm lifecycle script 'postinstall' runs automatically on install": {
         "evaluated": true,
-        "files": 29,
+        "files": 28,
         "hits": 0,
         "suppressed": 0,
         "negative": "no npm lifecycle hook runs automatically on install",
@@ -886,7 +886,7 @@
       },
       "Download-and-execute": {
         "evaluated": true,
-        "files": 29,
+        "files": 28,
         "hits": 0,
         "suppressed": 0,
         "negative": "no installer/script is downloaded and executed",
@@ -895,7 +895,7 @@
       },
       "gguf-chat-template-command": {
         "evaluated": true,
-        "files": 29,
+        "files": 28,
         "hits": 0,
         "suppressed": 0,
         "negative": "no GGUF chat template makes the model print a shell command",
@@ -904,7 +904,7 @@
       },
       "Code reads secrets/credentials near a network call": {
         "evaluated": true,
-        "files": 29,
+        "files": 28,
         "hits": 0,
         "suppressed": 0,
         "negative": "no credential file is read next to a network sink",
@@ -913,7 +913,7 @@
       },
       "import-time-network": {
         "evaluated": true,
-        "files": 29,
+        "files": 28,
         "hits": 0,
         "suppressed": 0,
         "negative": "no network call runs at module scope",
@@ -922,7 +922,7 @@
       },
       "third-party-script": {
         "evaluated": true,
-        "files": 29,
+        "files": 28,
         "hits": 0,
         "suppressed": 0,
         "negative": "no script is loaded from a third-party host",
@@ -931,7 +931,7 @@
       },
       "cookie-flags": {
         "evaluated": true,
-        "files": 29,
+        "files": 28,
         "hits": 0,
         "suppressed": 0,
         "negative": "no cookie is written without Secure/SameSite where it matters",
@@ -940,7 +940,7 @@
       },
       "pii-in-url": {
         "evaluated": true,
-        "files": 29,
+        "files": 28,
         "hits": 0,
         "suppressed": 0,
         "negative": "no PII is placed in URL query parameters",
@@ -951,9 +951,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51332787789",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51333067898",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "a46b56edc87b7f6664b16e7c8c395ab7529a6ab2"
+    "scanned_sha": "39565e95ac8e6cf6d3c029eb6416807ce32f6485"
   },
   "privacy_summary": {
     "pii": [
@@ -1461,8 +1461,8 @@
       "rule": "Coverage-low",
       "file": "(repo)",
       "line": 0,
-      "title": "Coverage-low: only 34.9% of source bytes were inspected",
-      "snippet": "16/29 files",
+      "title": "Coverage-low: only 34.0% of source bytes were inspected",
+      "snippet": "15/28 files",
       "meaning": "Large or unsupported files are skipped, so a GREEN verdict over them is not evidence of safety.",
       "evidence": "static",
       "remediation": "inspect the large or unsupported files manually; the verdict does not cover them",
