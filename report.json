@@ -17,18 +17,18 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 30,
-    "seconds": 13.3,
-    "scanned_at": "2026-12-23T17:08:41Z",
+    "seconds": 16.7,
+    "scanned_at": "2026-12-23T17:09:18Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 0.8,
+        "seconds": 1.1,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 2.2,
+        "seconds": 3.3,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,13 +40,13 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 1.9,
+        "seconds": 3.0,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 18,
-        "seconds": 5.9,
+        "seconds": 9.1,
         "ok": true,
         "files": 30
       },
@@ -116,7 +116,7 @@
         {
           "value": "github.com",
           "file": "CHANGELOG.md",
-          "line": 373,
+          "line": 377,
           "count": 125,
           "doc": true,
           "test": false,
@@ -166,7 +166,7 @@
         {
           "value": "x.com",
           "file": "CHANGELOG.md",
-          "line": 576,
+          "line": 580,
           "count": 9,
           "doc": true,
           "test": false,
@@ -785,9 +785,9 @@
     "coverage": {
       "files_total": 30,
       "files_scanned": 17,
-      "bytes_total": 3306512,
-      "bytes_scanned": 1198097,
-      "bytes_scanned_pct": 36.2,
+      "bytes_total": 3307933,
+      "bytes_scanned": 1199518,
+      "bytes_scanned_pct": 36.3,
       "skipped": {
         "archive": 0,
         "binary": 0,
@@ -951,9 +951,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51390241066",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51390425470",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "37ef0a8e0f60823a7f0b0511c289b1c12d93e7ec"
+    "scanned_sha": "1e1e9e19cf9b46a62a5a07224e6884ea982fd401"
   },
   "privacy_summary": {
     "pii": [
@@ -1461,7 +1461,7 @@
       "rule": "Coverage-low",
       "file": "(repo)",
       "line": 0,
-      "title": "Coverage-low: only 36.2% of source bytes were inspected",
+      "title": "Coverage-low: only 36.3% of source bytes were inspected",
       "snippet": "17/30 files",
       "meaning": "Large or unsupported files are skipped, so a GREEN verdict over them is not evidence of safety.",
       "evidence": "static",
