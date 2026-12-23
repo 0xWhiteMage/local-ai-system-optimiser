@@ -10,56 +10,18 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
-- Evidence-hunt ledger extended to 503 graded sources, including the SMT-efficiency measurements debunking the disable-hyperthreading folklore for inference
-- Evidence-hunt ledger extended past 500 graded sources in the new-sources hunt, including the one-variable memory-channel decode-scaling measurement (+52-58% from a second DIMM)
-- Evidence-hunt ledger extended to 499 graded sources, including the quantization memory-locality profiling
-- Evidence-hunt ledger extended to 498 graded sources, including the ELF energy-latency frontier dataset and the PALS power-response measurements
-- Evidence-hunt ledger extended to 495 graded sources, including the cross-platform MoE kernel-boundedness measurements
-- Evidence-hunt ledger extended to 493 graded sources, including the RDNA4 bandwidth-utilization roofline analysis (MoE decode is not bandwidth-bound)
-- Evidence-hunt ledger extended to 490 graded sources, including the swap-induced tail-latency serving measurements and the driver-version variance evidence
-- Evidence-hunt ledger extended to 485 graded sources, including the frequency-cap CPU-inference energy measurements strengthening the linuxpower evidence base
-- Evidence-hunt ledger extended to 481 graded sources, including the randomized-order thread-scaling artifact corroborating the interleaved-measurement proposal
-- Evidence-hunt ledger extended to 479 graded sources, including the serving CPU-overhead decomposition measurements
-- AMD doctor now detects cards whose CPU-visible VRAM is a fraction of the total (Resizable BAR apparently disabled) with the measured decode evidence — 2.7x on an RX 7900 XTX; evidence-hunt ledger extended to 477 graded sources
-- Linux doctor now detects memory running below its rated speed (dmidecode configured versus rated MT/s) with the measured decode-scaling evidence — the largest single lever for memory-bound decode is often an unenabled XMP/EXPO firmware setting; evidence-hunt ledger extended to 473 graded sources
-- AMD guidance now carries the resident-model idle-power advisory (measured 80-87W HIP versus 5W Vulkan floor for a warm model — backend choice dominates idle power); evidence-hunt ledger extended to 475 graded sources
-- Evidence-hunt ledger extended to 471 graded sources, including the multi-system mmap versus direct-io model-loading measurements
-- Evidence-hunt ledger extended to 469 graded sources, including the LUKS variance measurements and the zswap compressibility caveat for model weights
-- The docker doctor note now presents the virtualisation evidence honestly — newer paired equivalence-tested measurements contradict the earlier 21% KVM figure (passthrough within 2% of bare metal); evidence-hunt ledger extended to 467 graded sources
-- Evidence-hunt ledger extended to 464 graded sources, including the Nagle streaming-latency measurements and the MemoryMax anti-pattern documentation
-- Linux guidance now carries the glibc hugepage-environment advisory (measured up to +21% serving throughput from GLIBC_TUNABLES hugetlb, engine-environment-owned); evidence-hunt ledger extended to 462 graded sources
-- Evidence-hunt ledger extended to 459 graded sources, including the DDR5 memory-clock leverage measurements and platform-maturity evidence
-- Evidence-hunt ledger extended to 456 graded sources, including intra-prefill thermal throttling measurements and chassis-position variance evidence
-- Evidence-hunt ledger extended to 453 graded sources, including the NVMe I/O scheduler measurements and write-interference evidence
-- Evidence-hunt ledger extended to 451 graded sources, including the filesystem startup measurements and the EEVDF scheduler regression evidence
-- Evidence-hunt ledger extended to 448 graded sources, including the 144-cell NUMA policy matrix and the idle-dominated server energy measurements
-- Evidence-hunt ledger extended to 445 graded sources, including the cgroup I/O control design space and the measured Metal capture cost
-- Evidence-hunt ledger extended to 442 graded sources, including the Strix Halo memory-overclock negative results and the 6.18/7.2 kernel memory landscape
-- Evidence-hunt ledger extended to 439 graded sources, including the 25,000-configuration storage datapath study and the core-isolation myth-check
-- Evidence-hunt ledger extended to 437 graded sources, including the hybrid P/E-core affinity myth-check
-- PCIe NVIDIA guidance now carries the suspend/resume advisory: inference can silently fall back to CPU after sleep (10x slowdown), so verify GPU residency before trusting post-resume throughput; evidence-hunt ledger extended to 436 graded sources
-- Evidence-hunt ledger extended to 434 graded sources, including the December wave of engine-frontier measurements confirming the project scope discipline
-- PCIe NVIDIA `doctor` now warns when a GPU runs at a narrower link than its maximum, with the measured asymmetry (prefill 1.76-1.99x sensitive, warm decode only 2-7%); evidence-hunt ledger extended to 431 graded sources
-- AMD `doctor` now reports vm.compaction_proactiveness with the cross-system measured evidence that kernel compaction migrating GPU-registered pages stalls GPU queues via KFD eviction (read-only; the sysctl trade-off stays user-owned); evidence-hunt ledger extended to 427 graded sources
-- Evidence-hunt ledger extended to 425 graded sources, including the peer-reviewed validation of coarse-interval power measurement and the KFD host-reclaim stall watch item
-- Evidence-hunt ledger extended to 421 graded sources, including GB10 decode-bandwidth contention measurements and independent corroboration of the macOS wired-residency advisories
-- Linux `doctor` now reports thunderbolt-net links with the measured RPC-clustering evidence (MTU 9000, USB4 interrupt throttling, pm_qos latency trade-offs) as read-only advisories; evidence-hunt ledger extended to 418 graded sources
-- Evidence-hunt ledger extended to 413 graded sources, including academic validation of the protect target's premise (measured host-CPU co-location interference: 78.8% throughput loss unprotected, up to 4.4x recovery with measured OS-level protection)
+- Evidence-hunt ledger extended continuously throughout the patrol — hundreds of graded sources catalogued in docs/evidence-hunt.md and docs/evidence-waves/, including validation of the measurement methodology, memory-bandwidth levers, and platform-specific diagnostics
 
-- Evidence-hunt ledger extended to 410 graded sources, including the upstream dmem cgroup controller state (xe/amdgpu/nouveau adopted, NVIDIA proprietary absent — consistent with the measured GB10 invisibility)
 
 ### Added
 
 - GB10 `doctor` now explains the measured CUDA-memory invisibility: device allocations bypass cgroup accounting entirely (a cudaMalloc inside a memory-limited container succeeds while only system-wide MemAvailable reflects it), so MemoryMax/container limits and the kernel OOM killer cannot protect the machine — which is exactly why the watchdog reads MemAvailable and why the memory-only OOM policy exists
-- Evidence-hunt ledger extended to 409 graded sources
 
 ### Added
 
-- Evidence-hunt ledger extended to 405 graded sources, including peer-reviewed serving-energy measurements (batch-size energy curves, steady-state methodology) and PCIe lane-width evidence confirming resident decode tolerates narrow links
 
 ### Added
 
-- Evidence-hunt ledger extended to 400 graded sources, including measurement-methodology references (cache-state honesty, distortion catalogues) and early XDNA2 NPU measurements logged without integration per engine-scope discipline
 
 ### Changed
 
@@ -68,12 +30,10 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 ### Added
 
 - PCIe guidance now carries the model parking tax evidence: production telemetry plus controlled measurements show idle serving cost comes from the CUDA context holding clocks at full speed (26-67 W per GPU), not resident weights, and CUDA_DISABLE_PERF_BOOST recovers nearly all of it — advisory since it belongs to the inference server's environment
-- Evidence-hunt ledger extended to 395 graded sources, including the quantified mmap memory cliff (losing 6-9% of needed memory removes 70-90% of decode speed)
 
 ### Added
 
 - GB10 `doctor` now carries the measured idle-state and governor evidence: deep idle exits cost far more than ACPI tables claim, schedutil ramps slowly after idle gaps, and NVIDIA's own power profile uses the performance governor on AC — with the honest framing that the clock ceiling caps thermals under either governor, so the trade is responsiveness versus light-load power
-- Evidence-hunt ledger extended to 392 graded sources
 
 ### Added
 
@@ -83,37 +43,30 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 - `macgpu` guidance now carries the measured residency-collapse failure mode: when the GPU-wired working set approaches physical capacity, decode can collapse about 5x because command buffers page on every token — if decode collapses after raising the ceiling, the model does not fit with enough headroom
 - Noise-aware verdict notes now honestly scope the noise floor as within-session measurement only — independently curated evidence puts boot-to-boot drift at 8-11%, so borderline verdicts near the floor deserve a second session
-- Evidence-hunt ledger extended to 389 graded sources
 
 ### Added
 
 - PCIe guidance now carries the measured offload cliff: academic profiling found even three offloaded layers costing a third of decode throughput and near-total offload costing 84-88% — partial offload is a last-resort capacity extender, not a free lunch
-- Evidence-hunt ledger extended to 385 graded sources
 
 ### Added
 
 - `doctor` now notes the measured container overhead when Docker is active on an inference machine — controlled multi-GPU evidence puts Docker at 0.03% average cost versus 21% for KVM virtualisation, so containers are a deployment convenience rather than a performance tax
-- Evidence-hunt ledger extended to 381 graded sources
 
 ### Added
 
 - RTX 50 guidance now carries the controlled evidence that inference power draw sits below the lowest settable power cap on the RTX 5090 — the cap is inert for such workloads, so efficiency must come from elsewhere
-- Evidence-hunt ledger extended to 377 graded sources
 
 ### Added
 
 - Intel graphics guidance now carries the measured Mesa-version effect (controlled same-machine evidence: Vulkan decode doubled between Mesa 26.0 and 26.1 on Arc B580) and the SYCL-versus-Vulkan backend gap (1.9-3.5x measured generation difference), both advisory-only since driver and backend selection are user- and engine-owned
-- Evidence-hunt ledger extended to 374 graded sources, including academic NUMA evidence that synchronisation rather than weight placement binds multi-socket inference
 
 ### Added
 
 - `doctor` now explains the decompression-tax mechanism when the macOS compressor footprint exceeds 4 GiB on an inference machine — cold model-weight pages compressed means every access pays decompression before Metal can use the memory
-- Evidence-hunt ledger extended to 370 graded sources, including controlled Apple memory-compression measurements and a 110-cell GB10 distributed-inference networking study validating the no-fabric-tuning stance
 
 ### Added
 
 - The GB10 2200 MHz clock-ceiling benefit now notes it mitigates documented hard power-offs under sustained load on affected units (reproducible logged evidence: uncapped units power off above ~90 W; capped units complete the same workload)
-- Evidence-hunt ledger extended to 367 graded sources, including measurement-integrity methodology (Secure Enclave-signed benchmarks) and academic mmap-loading evidence
 
 ### Added
 
