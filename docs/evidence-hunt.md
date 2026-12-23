@@ -905,3 +905,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 470. mmap vs direct-io loading (A- multi-system): direct-io cold loads 16-76% faster than default on five NVMe systems; warm loads favour mmap up to 29x — dio is an NVMe cold-start optimisation, runtime-owned, advisory evidence only
 
 471. OS-noise isolation measurements (B+ peer-reviewed): tuned isolcpus/nohz_full cut OS noise 0.5484% to 0.00001% — designed for latency-critical networking, inference magnitude unmeasured, boot-parameter-owned
+
+## RDNA idle-power and numa-binding evidence (2026-12-24)
+
+474. RDNA3 resident-model idle power (B measured): HIP/ROCm burns 80-87W idle with a resident model, Vulkan settles to the 5W floor — backend choice dominates warm-model idle power; integrated as an amd guidance advisory
+
+475. NUMA binding for offload serving (B+ upstream benchmarks): correct binding gave ~1.5x on offload-heavy GB200; vLLM merged automatic Arm NUMA binding doubling throughput — engine-owned, advisory evidence

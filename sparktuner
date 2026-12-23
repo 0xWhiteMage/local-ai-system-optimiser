@@ -14319,6 +14319,7 @@ def print_amd_ai_guidance():
     for row in rows:
         print("  inventory: " + amd_inventory_line(row))
     print("  rocm: " + rocm_installation_summary())
+    print("  resident-model idle power: measured RDNA3 evidence shows the backend choice dominating idle draw when a model stays loaded — llama.cpp's HIP/ROCm server held 80-87 W with zero requests in flight while the Vulkan build fell back to the 5 W empty-card floor, and ollama spinning a resident MoE model at 110 W/95C indefinitely; if you keep models warm for latency reasons the backend choice is a power decision, and Vulkan's post-generation settle is paced rather than instant (90s to 4min in measurements)")
     integrated = any(row.get("integrated_hint") for row in rows)
     if integrated:
         status, detail = amd_rdna35_kernel_status()
