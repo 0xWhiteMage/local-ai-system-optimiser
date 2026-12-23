@@ -14236,6 +14236,20 @@ def ksm_active():
         return None
 
 
+def thunderbolt_net_links():
+    links = []
+    try:
+        for entry in sorted(Path("/sys/class/net").iterdir()):
+            if not entry.name.startswith("thunderbolt"):
+                continue
+            mtu_text = sysfs_text(entry / "mtu")
+            mtu = numeric_field(mtu_text or "")
+            links.append({"name": entry.name, "mtu": int(mtu) if mtu is not None else None})
+    except OSError:
+        return []
+    return links
+
+
 def print_linux_ai_guidance():
     snapshot = linux_power_snapshot()
     print("\nlinux power guidance:")
@@ -14285,6 +14299,13 @@ def print_linux_ai_guidance():
     if ksm:
         print("  warning: kernel samepage merging (KSM) is active — controlled measurements show CPU-based page merging inflating co-running workload tail latency 5-10.9x; on a dedicated inference box it buys memory deduplication you rarely need at a latency cost you feel. Disable with `echo 0 | sudo tee /sys/kernel/mm/ksm/run` (runtime-only, resets at boot) if inference latency matters more than dedup savings")
     print("  memory-policy advisory: compressed RAM swap/zswap can avoid slow disk I/O, while disabling it or changing swappiness/cache pressure is workload-specific and not automated")
+    tb_links = thunderbolt_net_links()
+    if tb_links:
+        for link in tb_links:
+            mtu_note = f"mtu {link['mtu']}" if link["mtu"] else "mtu unknown"
+            small = link["mtu"] is not None and link["mtu"] < 9000
+            print(f"  thunderbolt-net: {link['name']} ({mtu_note})" + (" — measured 2-node RPC inference evidence found MTU 9000 measurably better than 1500 for thunderbolt-net clustering" if small else ""))
+        print("  thunderbolt-net note: community-measured RPC clustering evidence (single-operator grade) found USB4 interrupt throttling and device pm_qos latency dominating small-message round trips — a 128us throttle cut round trips from 224us to 80us when removed, and pm_qos_resume_latency_us=100 cut ping RTT from ~600-700us to ~134us at a cost of about 1.4-1.6W idle per box. These are host network-configuration choices with latency/idle-power trade-offs, so they are reported rather than automated")
     print_numa_topology_guidance()
     print("  measurement: compare pp/tg tokens/s, TTFT/TPOT, CPU/GPU frequency, temperature, power, swap, and memory bandwidth before changing kernels, THP, zram, affinity, or runtime flags")
 

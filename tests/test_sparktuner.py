@@ -4976,6 +4976,21 @@ yes
                 mod.print_linux_ai_guidance()
         self.assertNotIn("samepage merging", output2.getvalue())
 
+    def test_linux_guidance_notes_thunderbolt_net_links(self):
+        snapshot = {"distro": "ubuntu", "power_profile": None, "platform_profile": None, "cpu_governors": [], "energy_preferences": [], "amd_power": {}}
+        links = [{"name": "thunderbolt0", "mtu": 1500}]
+        with mock.patch.object(mod, "linux_power_snapshot", return_value=snapshot), mock.patch.object(mod, "thunderbolt_net_links", return_value=links):
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                mod.print_linux_ai_guidance()
+        self.assertIn("thunderbolt-net", output.getvalue())
+        self.assertIn("MTU 9000", output.getvalue())
+        with mock.patch.object(mod, "linux_power_snapshot", return_value=snapshot), mock.patch.object(mod, "thunderbolt_net_links", return_value=[]):
+            output2 = io.StringIO()
+            with contextlib.redirect_stdout(output2):
+                mod.print_linux_ai_guidance()
+        self.assertNotIn("thunderbolt-net", output2.getvalue())
+
     def test_power_originals_merge_across_subset_applications(self):
         state = {"originals": {}}
         mod.remember_original_mapping(state, "gpu_power_limits", {"0": 350.0})
