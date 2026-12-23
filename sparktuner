@@ -135,7 +135,7 @@ MANAGED_UNITS = {
 
 SETUP = ["time", "cpu", "gpu", "memory", "memmap", "storage", "display", "headless", "services"]
 INTERACTIVE_SETUP = ["time", "cpu", "gpu", "memory", "memmap", "oom", "storage", "display", "headless", "services"]
-EXPERIMENTAL_TARGETS = ["thp", "driver", "cppc", "cppcepp", "power", "macpower", "amdpower", "amdpowercap", "amdmem", "linuxpower", "intelpowercap"]
+EXPERIMENTAL_TARGETS = ["thp", "driver", "cppc", "cppcepp", "power", "macpower", "amdpower", "amdpowercap", "linuxpower", "intelpowercap"]
 TUI_TARGET_ORDER = ["time", "cpu", "gpu", "memory", "memmap", "thp", "oom", "storage", "display", "headless", "services", "wifi", "persistence", "driver", "cppc", "cppcepp", "power", "macgpu", "macpower", "macheadless", "amdpower", "amdpowercap", "amdmem", "linuxpower", "intelpowercap"]
 CORE = ["time", "cpu", "gpu", "memory", "storage", "display"]
 SIMPLE_TWEAKS = {"time", "cpu", "gpu", "memory", "memmap", "thp", "oom", "storage", "display", "headless", "services", "firmware", "docker", "wifi", "persistence", "kdump", "protect", "driver", "cppc", "cppcepp", "power", "macgpu", "macpower", "macheadless", "amdpower", "amdpowercap", "amdmem", "linuxpower", "intelpowercap"}
@@ -4815,7 +4815,7 @@ def apply_amd_memory(dry_run, state, args):
         print("note: could not determine whether TTM is in initramfs; regenerating conservatively where supported")
         regenerate_initramfs_portable(state, AMD_TTM_CONF, dry_run)
     print(f"note: AMD TTM/GTT shared-memory ceiling set to about {gib:.2f} GiB ({pages} pages); reboot required")
-    print("note: benchmark your own model loading/inference workload, memory pressure, and thermals before keeping this experimental setting")
+    print("note: after reboot, validate model capacity, memory pressure, and thermals on your own workload before keeping this configuration")
     return True
 
 
@@ -9627,7 +9627,7 @@ def wizard_target_line(args):
     if "time" in baseline:
         print("  • time     stop EFI RTC writes; keep NTP time")
     if "storage" in baseline:
-        print("  • storage  8192 KiB read-ahead for faster model loads")
+        print("  • storage  256 KiB read-ahead: fast model loads without harming mmap streaming")
     if not baseline:
         print("  • none automatic on this platform")
     print()
@@ -9723,6 +9723,30 @@ def memmap_choice_spec():
         "question": f"Raise vm.max_map_count to {MEMMAP_CEILING}?",
         "value": f"{MEMMAP_CEILING}",
     }
+
+
+def amdmem_choice_spec(args):
+    return {
+        "key": "amdmem",
+        "title": "AMD Shared AI Memory",
+        "tier": "Recommended boot",
+        "tier_icon": "●",
+        "why": "AMD-documented capacity unlock; opt-in",
+        "benefit": "Can expose much more unified memory to large models on RDNA3.5/Ryzen APU systems",
+        "tradeoff": "Raises memory-pressure risk, writes modprobe configuration, regenerates initramfs, and requires reboot",
+        "question": f"Raise the AMD TTM/GTT shared-memory ceiling to {getattr(args, 'amd_memory_limit', '65%')} after reboot?",
+        "value": str(getattr(args, 'amd_memory_limit', '65%')),
+        "default": False,
+    }
+
+
+def linux_amdmem_specs(args):
+    if planned_hardware_kind(args) not in {"linux-generic", "nvidia-pcie"}:
+        return []
+    if not tweak_capabilities(args)["amdmem"]:
+        return []
+    return [amdmem_choice_spec(args)]
+
 
 def choice_specs(args):
     specs = [
@@ -9830,9 +9854,9 @@ def choice_specs(args):
         if not nvidia_persistence_available(args):
             pcie_specs = []
         pcie_specs.extend(spec for spec in specs if spec["key"] in {"headless", "services", "wifi"})
-        return [memmap_choice_spec()] + pcie_specs
+        return [memmap_choice_spec()] + pcie_specs + linux_amdmem_specs(args)
     if kind == "linux-generic":
-        return [memmap_choice_spec()] + [spec for spec in specs if spec["key"] in {"headless", "services", "wifi"}]
+        return [memmap_choice_spec()] + [spec for spec in specs if spec["key"] in {"headless", "services", "wifi"}] + linux_amdmem_specs(args)
     if kind == "apple-silicon":
         remote_info = getattr(args, "remote_probe_info", {}) if getattr(args, "host", None) else {}
         rows = []
@@ -9932,6 +9956,45 @@ def linux_power_mode_copy(mode):
     return benefit, tradeoff
 
 
+def tweak_capabilities(args):
+    kind = planned_hardware_kind(args)
+    remote_info = getattr(args, "remote_probe_info", {}) if getattr(args, "host", None) else {}
+    capability_key = (
+        getattr(args, "host", None) or "",
+        kind or "",
+        platform.system(),
+        tuple(sorted((str(key), str(value)) for key, value in remote_info.items())),
+    )
+    cached = getattr(args, "_experimental_capabilities", None)
+    if cached and cached[0] == capability_key:
+        return cached[1]
+    if remote_info:
+        capabilities = {
+            "linuxpower": bool(remote_info.get("powerprofiles")) and not remote_info.get("omarchy") and not remote_info.get("power_policy_conflicts"),
+            "intelpowercap": bool(remote_info.get("intel_powercap")),
+            "cppcepp": bool(remote_info.get("cppc_epp")),
+            "amd_power": bool(remote_info.get("amd_power") and remote_info.get("amd_integrated")),
+            "amd_powercap": bool(remote_info.get("amd_powercap")),
+            "amdmem": bool(remote_info.get("amd_gpu") and remote_info.get("amd_ttm") and remote_info.get("amd_integrated")),
+            "macgpu": bool(remote_info.get("mac_wired")),
+            "macpower": bool(remote_info.get("mac_pmset")),
+        }
+    else:
+        amd_rows = amd_gpu_inventory() if platform.system() == "Linux" else []
+        capabilities = {
+            "linuxpower": platform.system() == "Linux" and bool(linux_power_profile()) and not omarchy_detected() and not active_power_policy_conflicts(),
+            "intelpowercap": platform.system() == "Linux" and bool(intel_power_cap_rows(intel_gpu_inventory())),
+            "cppcepp": platform.system() == "Linux" and cppc_epp_available(),
+            "amd_power": platform.system() == "Linux" and bool(amd_power_states()) and any(row.get("integrated_hint") for row in amd_rows),
+            "amd_powercap": bool(amd_power_cap_rows(amd_rows)),
+            "amdmem": bool(amd_rows and AMD_TTM_PARAM_PATH.exists() and any(row.get("integrated_hint") for row in amd_rows)),
+            "macgpu": platform.system() == "Darwin" and mac_wired_limit_mb() is not None,
+            "macpower": platform.system() == "Darwin" and bool(shutil.which("pmset")),
+        }
+    args._experimental_capabilities = (capability_key, capabilities)
+    return capabilities
+
+
 def experimental_choice_specs(args):
     if cluster_batch_requested(args):
         # Cluster hosts can differ; explicit CLI targets still get per-host green-light validation.
@@ -10004,48 +10067,14 @@ def experimental_choice_specs(args):
             "risk": "Immediate plus boot-persistent power/performance change until reset; benchmark before keeping it",
         },
     ]
+    capabilities = tweak_capabilities(args)
     kind = planned_hardware_kind(args)
     remote_info = getattr(args, "remote_probe_info", {}) if getattr(args, "host", None) else {}
-    capability_key = (
-        getattr(args, "host", None) or "",
-        kind or "",
-        platform.system(),
-        tuple(sorted((str(key), str(value)) for key, value in remote_info.items())),
-    )
-    cached = getattr(args, "_experimental_capabilities", None)
-    if cached and cached[0] == capability_key:
-        capabilities = cached[1]
-    else:
-        if remote_info:
-            capabilities = {
-                "linuxpower": bool(remote_info.get("powerprofiles")) and not remote_info.get("omarchy") and not remote_info.get("power_policy_conflicts"),
-                "intelpowercap": bool(remote_info.get("intel_powercap")),
-                "cppcepp": bool(remote_info.get("cppc_epp")),
-                "amd_power": bool(remote_info.get("amd_power") and remote_info.get("amd_integrated")),
-                "amd_powercap": bool(remote_info.get("amd_powercap")),
-                "amdmem": bool(remote_info.get("amd_gpu") and remote_info.get("amd_ttm") and remote_info.get("amd_integrated")),
-                "macgpu": bool(remote_info.get("mac_wired")),
-                "macpower": bool(remote_info.get("mac_pmset")),
-            }
-        else:
-            amd_rows = amd_gpu_inventory() if platform.system() == "Linux" else []
-            capabilities = {
-                "linuxpower": platform.system() == "Linux" and bool(linux_power_profile()) and not omarchy_detected() and not active_power_policy_conflicts(),
-                "intelpowercap": platform.system() == "Linux" and bool(intel_power_cap_rows(intel_gpu_inventory())),
-                "cppcepp": platform.system() == "Linux" and cppc_epp_available(),
-                "amd_power": platform.system() == "Linux" and bool(amd_power_states()) and any(row.get("integrated_hint") for row in amd_rows),
-                "amd_powercap": bool(amd_power_cap_rows(amd_rows)),
-                "amdmem": bool(amd_rows and AMD_TTM_PARAM_PATH.exists() and any(row.get("integrated_hint") for row in amd_rows)),
-                "macgpu": platform.system() == "Darwin" and mac_wired_limit_mb() is not None,
-                "macpower": platform.system() == "Darwin" and bool(shutil.which("pmset")),
-            }
-        args._experimental_capabilities = (capability_key, capabilities)
     linuxpower_available = capabilities["linuxpower"]
     intelpowercap_available = capabilities["intelpowercap"]
     cppcepp_available = capabilities["cppcepp"]
     amd_power_available = capabilities["amd_power"]
     amd_powercap_available = capabilities["amd_powercap"]
-    amdmem_available = capabilities["amdmem"]
     macpower_available = capabilities["macpower"]
     if kind == "apple-silicon":
         apple_specs = []
@@ -10182,22 +10211,6 @@ def experimental_choice_specs(args):
                 "risk": "Immediate GPU power/performance change; benchmark prompt processing and generation separately",
             }
         )
-    if linux_kind and amdmem_available:
-        chosen.append(
-            {
-                "key": "amdmem",
-                "title": "AMD Shared AI Memory",
-                "benefit": "Can expose much more unified memory to large models on RDNA3.5/Ryzen APU systems",
-                "tradeoff": "Raises memory-pressure risk, writes modprobe configuration, regenerates initramfs, and requires reboot",
-                "question": f"Raise the AMD TTM/GTT shared-memory ceiling to {getattr(args, 'amd_memory_limit', '65%')} after reboot?",
-                "value": str(getattr(args, "amd_memory_limit", "65%")),
-                "default": False,
-                "experimental": True,
-                "evidence": "AMD RDNA3.5 documentation recommends increasing shared TTM/GTT rather than large firmware carve-outs; kernel default is about half of RAM",
-                "short_evidence": "AMD-documented",
-                "risk": "Persistent boot configuration; rollback restores the prior config but needs another reboot",
-            }
-        )
     return chosen
 
 
@@ -10228,7 +10241,7 @@ def wizard_customise_value(args, key):
         "wifi": (f"Wi-Fi power saving on/off [{getattr(args, 'wifi_power', 'off')}]", str(getattr(args, "wifi_power", "off"))),
         "power": (f"GPU power watts or percent [{getattr(args, 'power_limit', '90%')}]", str(getattr(args, "power_limit", "90%"))),
         "thp": (f"THP mode never/madvise/always [{getattr(args, 'thp_mode', 'never')}]", str(getattr(args, "thp_mode", "never"))),
-        "storage": (f"disk readahead KiB [{getattr(args, 'readahead', 8192)}]", str(getattr(args, "readahead", 8192))),
+        "storage": (f"disk readahead KiB [{getattr(args, 'readahead', 256)}]", str(getattr(args, "readahead", 256))),
         "macgpu": (f"Apple GPU memory MiB/percent/default [{getattr(args, 'mac_gpu_limit', '80%')}]", str(getattr(args, "mac_gpu_limit", "80%"))),
         "macpower": (f"Mac charger power automatic/low/high [{getattr(args, 'mac_power', 'high')}]", str(getattr(args, "mac_power", "high"))),
         "amdpower": (f"AMD GPU power auto/low/high [{getattr(args, 'amd_power', 'high')}]", str(getattr(args, "amd_power", "high"))),
@@ -10247,7 +10260,7 @@ def wizard_customise_value(args, key):
         raise SystemExit("aborted") from None
     if not entered or entered == current:
         return
-    old = (args.cpu, args.gpu, args.min_free_mb, args.watermark, getattr(args, "oom_policy", "backstop"), getattr(args, "oom_term_mib", None), getattr(args, "oom_kill_mib", None), args.display, args.services, getattr(args, "power_limit", "90%"), getattr(args, "thp_mode", "never"), getattr(args, "readahead", 8192), getattr(args, "mac_gpu_limit", "80%"), getattr(args, "mac_power", "high"), getattr(args, "amd_power", "high"), getattr(args, "amd_power_cap", "90%"), getattr(args, "amd_memory_limit", "65%"), getattr(args, "linux_power", "performance"), getattr(args, "intel_power_cap", "90%"), getattr(args, "cppc_epp", "1"))
+    old = (args.cpu, args.gpu, args.min_free_mb, args.watermark, getattr(args, "oom_policy", "backstop"), getattr(args, "oom_term_mib", None), getattr(args, "oom_kill_mib", None), args.display, args.services, getattr(args, "power_limit", "90%"), getattr(args, "thp_mode", "never"), getattr(args, "readahead", 256), getattr(args, "mac_gpu_limit", "80%"), getattr(args, "mac_power", "high"), getattr(args, "amd_power", "high"), getattr(args, "amd_power_cap", "90%"), getattr(args, "amd_memory_limit", "65%"), getattr(args, "linux_power", "performance"), getattr(args, "intel_power_cap", "90%"), getattr(args, "cppc_epp", "1"))
     try:
         if key in {"cpu", "gpu"}:
             value = entered.lower()
@@ -10719,7 +10732,7 @@ TUI_ADJUST_STEPS = {
     "memory": ("min_free_mb", [256, 512, 1024, 2048, 4096]),
     "oom": ("oom_policy", ["backstop", "ram-only"]),
     "thp": ("thp_mode", ["never", "madvise", "always"]),
-    "storage": ("readahead", [1024, 2048, 4096, 8192, 16384, 32768]),
+    "storage": ("readahead", [128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768]),
     "display": ("display", ["auto", "0.5", "1", "2", "4"]),
     "services": ("services", ["basic", "standard", "extended"]),
     "wifi": ("wifi_power", ["off", "on"]),
@@ -15683,7 +15696,7 @@ def add_tune_options(parser):
     parser.add_argument("--cpu", "--cpu-mhz", default="3000", help="P-core ceiling in MHz, or uncapped (default: 3000)")
     parser.add_argument("--governor", type=lowercase_choice, choices=["schedutil", "performance", "powersave", "conservative", "ondemand", "userspace"], default="schedutil", help="CPU governor (default: schedutil)")
     parser.add_argument("--disk", "--readahead-device", help="disk for readahead, such as nvme0n1")
-    parser.add_argument("--readahead", "--readahead-kb", type=int, default=8192, help="disk readahead in KiB, 128-32768 (default: 8192)")
+    parser.add_argument("--readahead", "--readahead-kb", type=int, default=256, help="disk readahead in KiB, 128-32768 (default: 256; large values hurt mmap-streamed inference, see docs/research.md)")
     parser.add_argument("--min-free-mb", type=int, default=512, help="kernel free-memory floor in MiB (default: 512)")
     parser.add_argument("--watermark", type=int, default=100, help="vm.watermark_scale_factor (default: 100)")
     parser.add_argument("--oom-policy", type=lowercase_choice, choices=["backstop", "ram-only"], default="backstop", help="OOM policy when applying oom (default: backstop)")
