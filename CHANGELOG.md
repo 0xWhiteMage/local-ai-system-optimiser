@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- `doctor` now notes the measured container overhead when Docker is active on an inference machine — controlled multi-GPU evidence puts Docker at 0.03% average cost versus 21% for KVM virtualisation, so containers are a deployment convenience rather than a performance tax
+- Evidence-hunt ledger extended to 381 graded sources
+
+### Added
+
 - RTX 50 guidance now carries the controlled evidence that inference power draw sits below the lowest settable power cap on the RTX 5090 — the cap is inert for such workloads, so efficiency must come from elsewhere
 - Evidence-hunt ledger extended to 377 graded sources
 

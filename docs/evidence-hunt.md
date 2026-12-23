@@ -669,3 +669,10 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 375. jesserweigel RTX 5090 power limit cannot reach inference (A-/B+ exemplary methodology — 80 measurements, bootstrap CIs, positive+negative controls): hungriest workload draws 362 W mean, 26 W below the LOWEST settable 400 W cap; no workload spent more than 3.7% of time at the floor — the cap is INERT for single-card inference; doctor now carries this for RTX 50
 376. GRUENCY two RTX 5090s energy measurement (B+ DC power, raw CSV): joules-per-token by model/parallelism/agents — two-instances beats split for MoE efficiency; optimal agent count model-specific; validates split-mode advisory
 377. ddifofeu Strix Halo guide update (B, self-correcting): 512 MiB BIOS + corrected large-GTT stack now the measured best (198.53/17.34 tok/s pp/tg on ~100 GiB model, faster than ROCm same commit) — continued independent corroboration of the amdmem promotion
+
+## Containers + memory-bandwidth wave (2026-12-24)
+
+378. ICCS 2026 Containers Are Almost Free (A-/B+ peer-reviewed, 8-GPU, EDP metric): Docker overhead on AI workloads 0.03% — negligible; KVM costs 21.22% performance/23.14% EDP; optimal power caps differ between hypervisors — doctor now notes this when docker is active; validates docker target as hardening-motivated never performance-motivated
+379. dev.to DDR5 speed vs inference (C+/B- controlled RAM sweep): 4800→6000 MT/s = +20-23% generation on CPU-offloaded inference; 4-DIMM configs often can't reach XMP — capacity vs speed trade; firmware/purchase-owned, advisory only
+380. llama.cpp discussion 19037 dual-Xeon scaling wall (B detailed measurements): double the memory channels yields 15% decode speedup; bandwidth efficiency falls 64%→35% of peak even with numactl — independent corroboration of entry 374 synchronisation-dominates-placement
+381. Zenodo Price of Fitting (B+ pre-committed protocol, 132 trials): pre-registration-style measurement methodology for consumer LLM hardware — methodological reference for the validation pathway
