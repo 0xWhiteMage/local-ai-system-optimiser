@@ -945,3 +945,15 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 484. RAPL capping control quality (B+ controlled): within 90% of optimal at high caps, under 65% at aggressive caps — power capping is efficient only in the generous regime
 
 485. KV-cache layout on production traces (B+ trace replay): RadixAttention hit rate 38.7% and +81% throughput over PagedAttention — serving throughput is largely software-policy
+
+## Swap-tail and kernel-version evidence (2026-12-24)
+
+486. swap-induced tail latency (B+ controlled vLLM): swap-in stops CPU-side serving threads — throughput barely changes but p95/p99 tails worsen substantially; mean-throughput benchmarks miss memory-pressure damage
+
+487. EEVDF transition hazards (B measured reconstruction): the CFS-to-EEVDF transition removed scheduler tuning files — boot-time tuning silently failed across kernel upgrades; validates detection-over-configuration
+
+488. Linux 6.18 LTS on Zen 5 (B multi-benchmark): worthwhile gains over 6.12 LTS across HPC workloads; kernel version is a real performance variable
+
+489. driver-version variance (B+ controlled plus upstream counterpoint): within 5% across 550/580/595 — but nvidia-580 caused a 23x GGUF regression upstream; usually noise, occasionally catastrophic, so measure after any driver update
+
+490. small-form-factor throttling (B+ microbenchmarked): power-limit throttling is continuous and workload-dependent, thermal throttling a sharp step at the ceiling — sustained inference often stays clear where training loads would not
