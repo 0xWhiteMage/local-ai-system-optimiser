@@ -12806,7 +12806,7 @@ def _apply_targets_unlocked(targets, args):
             benchmark_report = benchmark_report_for_apply(args)
             if getattr(args, "benchmark_command", None):
                 benchmark_report["inference_command_sha256"] = benchmark_command_digest(args.benchmark_command)
-            print("\nbenchmark baseline: sequential measurements are noisy and show thermal/power state, not independent causation")
+            print("\nbenchmark baseline: sequential measurements are noisy and show thermal/power state, not independent causation; a reboot alone has been measured shifting throughput by several percent")
             if not getattr(args, "benchmark_command", None):
                 print("note: no inference command supplied, so tokens/s is not measured; use --benchmark-command or TUI B for real decode evidence")
             current_measurement = execute_benchmark(args)
