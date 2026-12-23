@@ -863,3 +863,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 455. DGX-2 thermal evaluation (B+ 16-GPU): position-dependent throttling and up to 23% power variation across identical GPUs — cross-system variance exists within one chassis
 
 456. thermal-aware scheduling literature (B+ production-trace): inlet temperature 28-41C measurably changes inference throughput — ambient temperature is an uncontrolled variable in most community comparisons
+
+## Memory-clock leverage and platform-maturity evidence (2026-12-24)
+
+457. DDR5 speed vs inference measured (B- controlled): 4800 to 6000 MT/s gave +20-23% generation on CPU inference — memory clock is a first-order CPU-decode lever living in firmware/SKU territory outside OS scope; documents the leverage honestly while validating the overclocking prohibition boundary
+
+458. loFT EPYC thread scaling (C+ operational): bandwidth saturation onset at 14 of 16 threads, sweet spot 13 — beyond-bandwidth threads are pure contention; engine-owned, no universal number
+
+459. distro/platform comparisons (B- standardised harness): measurable llama.cpp differences across distros on identical hardware; Windows beating Linux on Snapdragon X2 due to disabled cpufreq boost — platform/kernel maturity is a real performance variable
