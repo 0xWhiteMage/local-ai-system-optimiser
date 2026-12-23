@@ -663,3 +663,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 372. covfefe.au Arc B580 SYCL vs Vulkan (B raw data published): SYCL generation 1.9-3.5x faster than Vulkan across models; backend engine-owned but the gap is large enough to verify before blaming hardware — now in doctor intel guidance
 373. VT thesis NUMA access patterns (B academic, 10-trial): different-node access 48% worse bandwidth in microbenchmarks yet end-to-end inference differences ~0.7% — microbenchmark penalties do not transfer proportionally; validates read-only NUMA stance
 374. arxiv 2610.28620 synchronization dominates NUMA placement (B+ academic): even perfect per-node weight placement leaves half the bandwidth unused — synchronization is the binding constraint; NUMA pinning automation would chase the wrong bottleneck
+
+## PCIe power-cap + Strix Halo wave (2026-12-24)
+
+375. jesserweigel RTX 5090 power limit cannot reach inference (A-/B+ exemplary methodology — 80 measurements, bootstrap CIs, positive+negative controls): hungriest workload draws 362 W mean, 26 W below the LOWEST settable 400 W cap; no workload spent more than 3.7% of time at the floor — the cap is INERT for single-card inference; doctor now carries this for RTX 50
+376. GRUENCY two RTX 5090s energy measurement (B+ DC power, raw CSV): joules-per-token by model/parallelism/agents — two-instances beats split for MoE efficiency; optimal agent count model-specific; validates split-mode advisory
+377. ddifofeu Strix Halo guide update (B, self-correcting): 512 MiB BIOS + corrected large-GTT stack now the measured best (198.53/17.34 tok/s pp/tg on ~100 GiB model, faster than ROCm same commit) — continued independent corroboration of the amdmem promotion
