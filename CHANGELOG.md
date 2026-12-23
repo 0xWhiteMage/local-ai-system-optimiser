@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- The GB10 2200 MHz clock-ceiling benefit now notes it mitigates documented hard power-offs under sustained load on affected units (reproducible logged evidence: uncapped units power off above ~90 W; capped units complete the same workload)
+- Evidence-hunt ledger extended to 367 graded sources, including measurement-integrity methodology (Secure Enclave-signed benchmarks) and academic mmap-loading evidence
+
+### Added
+
 - Documented the interleaved-measurement design proposal (`docs/interleaved-measurement.md`) — the open sequential-bias question for the benchmark loop, what hardware validation must demonstrate, and why it is not implemented untested
 
 ### Added
