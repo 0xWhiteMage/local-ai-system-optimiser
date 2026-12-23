@@ -879,3 +879,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 461. allocator evidence (B-/B): mimalloc +133% on 96-core Arm PyTorch, jemalloc +1.4-2.4% at high concurrency — the allocator can cost more than the math; engine-owned
 
 462. GB10 December landscape (B forum multi-report): R580/Secure Boot update-path questions, CVE-2026-65152 applicability unresolved, SEC2 GPU init failures ending in RMA, USB-PD firmware discrepancies — firmware updates carry real stability risk, consistent with the hands-off stance
+
+## Streaming-latency and cgroup anti-pattern evidence (2026-12-24)
+
+463. Nagle/token-streaming measurements (B+ A/B plus academic corroboration): TCP_NODELAY cut mean TTFT 66% and P99 ITL 79% in token-streamed serving; independently 17x lower token-gap tail — socket-option-owned, no OS automation exists; explains a class of slow-streaming reports
+
+464. ollama hardening-guide anti-pattern (C+ operational guides): popular production guides recommend MemoryMax on inference services — but measured GB10 evidence proves cgroup limits cannot contain CUDA memory; the guides yield false confidence and validate the MemoryMin design
