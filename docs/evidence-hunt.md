@@ -720,3 +720,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 398. ultrabench eleven ways the numbers lie (B+ systematic disclosure): measurement-distortion catalogue for LLM benchmarking — aligns with noise-aware verdicts and boot-to-boot drift evidence; reference for validation reports
 399. oak runner-discipline cache_state honesty (B documented discipline): cache state is a measurement not a wish — unknown is honest, never retro-claimed; cold means cold OS page cache not fresh clone
 400. XDNA2 NPU Linux measurements (B- multiple independent measurers): NPU wins energy not speed on vision; LLM decode early-stage (1B ~49 tok/s, 8B ~8 tok/s); data-movement-bound; concurrent NPU+GPU zero degradation measured — evidence logged, no integration per engine-scope discipline
+
+## PCIe-width + serving-energy wave (2026-12-24)
+
+401. transformertales PCIe lane measurements (C+ single-system): loading 22 GB model 2.95s x8 vs 2.53s x4 — no lane sensitivity since storage is the bottleneck; inference unaffected — confirms resident-decode-tolerates-narrow-link guidance
+402. zenodo expert-stream PCIe bound (B+ cost model matches measurement within 2%): host-offloaded MoE expert streaming is PCIe-bound exactly as predicted — quantifies offload cost at the wire level
+403. TokenPowerBench AAAI 2026 (A-/B+ peer-reviewed, six families): energy/token falls steeply batch 32→256 then flattens — batching is the dominant serving energy lever, engine-owned but reference-grade
+404. arxiv 2601.22076 Where Do the Joules Go (A-/B+ production-grade): energy/token differs 2.1x by task type at max batch; steady-state is the honest denominator — single-request energy numbers meaningless without batch context
+405. BEAM MLSys 2026 (A-/B+ peer-reviewed): SLO-aware DVFS used 49% of vanilla vLLM energy — intelligent frequency scaling beats static caps in datacenter serving; static caps are the home-user approximation of a richer design space

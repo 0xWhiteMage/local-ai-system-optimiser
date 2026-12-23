@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- Evidence-hunt ledger extended to 405 graded sources, including peer-reviewed serving-energy measurements (batch-size energy curves, steady-state methodology) and PCIe lane-width evidence confirming resident decode tolerates narrow links
+
+### Added
+
 - Evidence-hunt ledger extended to 400 graded sources, including measurement-methodology references (cache-state honesty, distortion catalogues) and early XDNA2 NPU measurements logged without integration per engine-scope discipline
 
 ### Changed
