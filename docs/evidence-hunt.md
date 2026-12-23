@@ -793,3 +793,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 430. layer-vs-tensor-parallel bench (B frozen methodology): layer split buys no decode speed; split modes respond oppositely to the link; engine-owned with no universal answer
 
 431. nvdriver vs stock measured (B two independent comparisons): the clean-room Rust kernel module outperformed stock in 73% of RTX 4080 compute tests — kernel-module implementation differences are measurable in inference; driver replacement stays prohibited/user-owned
+
+## December engine-frontier confirmations (2026-12-24)
+
+432. arxiv 2612.15161 expert tiering on GB10 (B+ measured byte-identical): 188 GB MoE on 128 GB Spark at 30 tok/s via single-copy tiering and unbuffered SSD reads into registered host slots — the capacity frontier is engine innovation on OS primitives the project keeps healthy
+
+433. arxiv 2612.13878 Myla lean-hardware MoE (B+ seven systems): CPU as first-class compute, decode keeps weights stationary — confirms the weight-stationarity invariant behind the offload-cliff entries
+
+434. arxiv 2612.12081 Spartan sparse kernels (B+ A100/H100): block-sparse MLP lifts decode 21-57% — decode is memory-traffic-bound even in kernel-design literature; scope confirmations all

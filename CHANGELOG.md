@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Evidence-hunt ledger extended to 434 graded sources, including the December wave of engine-frontier measurements confirming the project scope discipline
 - PCIe NVIDIA `doctor` now warns when a GPU runs at a narrower link than its maximum, with the measured asymmetry (prefill 1.76-1.99x sensitive, warm decode only 2-7%); evidence-hunt ledger extended to 431 graded sources
 - AMD `doctor` now reports vm.compaction_proactiveness with the cross-system measured evidence that kernel compaction migrating GPU-registered pages stalls GPU queues via KFD eviction (read-only; the sysctl trade-off stays user-owned); evidence-hunt ledger extended to 427 graded sources
 - Evidence-hunt ledger extended to 425 graded sources, including the peer-reviewed validation of coarse-interval power measurement and the KFD host-reclaim stall watch item
