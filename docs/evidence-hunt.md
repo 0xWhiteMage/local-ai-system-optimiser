@@ -825,3 +825,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 441. AMD ROCm Strix Halo vendor documentation (A): GART/GTT mapped-not-partitioned semantics confirmed; memory physically shared with no discrete-VRAM distinction; strengthens the amdmem promotion base
 
 442. Linux 6.18/7.2 memory landscape (A- kernel reporting): per-process THP opt-out, automatic mTHP, MGLRU reclaim improvements up to 30% — the kernel keeps absorbing what manual memory tuning used to provide; reinforces read-only diagnostics
+
+## Cgroup I/O control and capture-cost evidence (2026-12-24)
+
+443. IISWC cgroup I/O design space (A- peer-reviewed): io.max static with no prioritization — maximums do not guarantee minimums, utilization fell to 33%; io.latency enforces P90 targets by halving violator queue depth; guardrails are trade-offs
+
+444. arxiv 2508.20274 predictable serving (B+ 16-GPU cluster, CI-measured): bounded cgroup io.max windows plus MPS quotas and PCIe-aware placement cut p99 20.0 to 16.5ms — measurement-guided guardrails echo CoTail
+
+445. vllm-metal capture cost (B+ documented measurement): Metal frame capture runs inference 50-100x slower — thousands of dispatches per token magnify instrumentation catastrophically; quantifies the Metal debug-environment warning
