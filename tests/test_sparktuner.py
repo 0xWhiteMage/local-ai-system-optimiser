@@ -4621,17 +4621,21 @@ yes
             "amd_integrated": True,
         }
         keys = [spec["key"] for spec in mod.experimental_choice_specs(args)]
+        promoted = [spec["key"] for spec in mod.choice_specs(args)]
         self.assertIn("linuxpower", keys)
         self.assertIn("amdpower", keys)
         self.assertIn("amdpowercap", keys)
-        self.assertIn("amdmem", keys)
+        self.assertNotIn("amdmem", keys)
+        self.assertIn("amdmem", promoted)
         args.remote_probe_info["power_policy_conflicts"] = ["tuned.service"]
         args._experimental_capabilities = None
         keys = [spec["key"] for spec in mod.experimental_choice_specs(args)]
         self.assertNotIn("linuxpower", keys)
         args.remote_probe_info["amd_integrated"] = False
         keys = [spec["key"] for spec in mod.experimental_choice_specs(args)]
+        promoted = [spec["key"] for spec in mod.choice_specs(args)]
         self.assertNotIn("amdmem", keys)
+        self.assertNotIn("amdmem", promoted)
 
     def test_fallback_customisation_defers_remote_hardware_constraints_to_the_target(self):
         args = self.wizard_args(host="user@amd.example", amd_power_cap="90%", amd_memory_limit="65%", mac_gpu_limit="80%")
@@ -4669,8 +4673,13 @@ yes
             platform_mod.system.return_value = "Linux"
             param.exists.return_value = True
             keys = [spec["key"] for spec in mod.experimental_choice_specs(args)]
+            promoted = [spec["key"] for spec in mod.choice_specs(args)]
         self.assertIn("amdpowercap", keys)
-        self.assertIn("amdmem", keys)
+        self.assertNotIn("amdmem", keys)
+        self.assertIn("amdmem", promoted)
+        amdmem_spec = next(spec for spec in mod.choice_specs(args) if spec["key"] == "amdmem")
+        self.assertFalse(amdmem_spec.get("experimental", False))
+        self.assertFalse(amdmem_spec.get("default", True))
 
     def test_cluster_greenlight_reports_all_target_capability_failures(self):
         base = {"host": "spark-a", "source": "manual", "linux": True, "detected": True, "nvidia": True, "gb10": False, "python": False, "sudo_nopasswd": True, "uid": 1000, "nv_powercap": False, "nv_clock": False, "description": "RTX"}
