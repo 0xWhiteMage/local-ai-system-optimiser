@@ -14343,6 +14343,12 @@ def print_amd_ai_guidance():
             print("  perfopt: kernel is in the Linux 7.4+ range where AMD PerfOpt is expected to be enabled automatically for eligible iGPUs; verify distribution backports and boot messages")
         else:
             print("  perfopt: Linux 7.4 AMD PerfOpt measurements report up to roughly 18-23% AI/LLM improvement on affected iGPUs; prefer a supported kernel/backport rather than disabling the IOMMU")
+    compaction = sysfs_int(Path("/proc/sys/vm/compaction_proactiveness"))
+    if compaction is not None:
+        line = f"  vm.compaction_proactiveness: {compaction}"
+        if compaction > 0:
+            line += " — cross-system measured evidence (RX 9070 XT, RX 7900 XTX, and an 8x MI350X production cluster) shows kernel compaction migrating GPU-registered host pages stalls every GPU queue for 0.5-2.5s per event (30-79s freezes in one production case) because each migration fires the MMU notifier and KFD evicts the queues; one measured A/B saw request pauses drop from 22% to 4.5% with compaction_proactiveness=0. Setting it to 0 is a runtime-reversible sysctl but trades away proactive hugepage compaction, so it is reported rather than automated — measure `evicted_ms` in /sys/class/kfd/kfd/proc/<pid>/stats_* before changing anything"
+        print(line)
     print("  measurement: benchmark prompt processing and generation separately with your own inference workload; record watts, clocks, temperature, VRAM/GTT use, and output stability")
     print("  power cap: reproducible RX 7900 XTX measurements found about 2.2% less decode throughput for 9.9% less board power at 272 W versus the 303 W factory cap on one card/workload; treat this as a starting experiment, not a universal preset")
     print("  power cap behaviour: memory-bound decode may sit below the cap while prompt processing reaches it, so compare actual draw rather than assuming the cap is active")

@@ -355,6 +355,21 @@ class UtilityTests(unittest.TestCase):
         self.assertEqual(metrics["card0"]["vram_used_mib"], 2048.0)
         self.assertEqual(metrics["card0"]["gtt_used_mib"], 4096.0)
 
+    def test_amd_guidance_reports_compaction_proactiveness(self):
+        rows = [{"card": "card0", "integrated_hint": False}]
+        values = []
+
+        def fake_sysfs_int(path):
+            values.append(str(path))
+            return 20
+
+        with mock.patch.object(mod, "amd_gpu_inventory", return_value=rows), mock.patch.object(mod, "sysfs_int", side_effect=fake_sysfs_int):
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                mod.print_amd_ai_guidance()
+        self.assertIn("compaction_proactiveness: 20", output.getvalue())
+        self.assertIn("KFD evicts", output.getvalue())
+
     def test_amd_current_clock_mhz_reads_active_dpm_state(self):
         with tempfile.TemporaryDirectory() as td:
             device = Path(td)
