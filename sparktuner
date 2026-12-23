@@ -9376,7 +9376,7 @@ def review_messages(targets, args, cluster_mode=False):
     if "amdpower" in targets:
         amd_mode = parse_amd_power(getattr(args, "amd_power", "high"))
         if amd_mode == "high":
-            warning("amdpower high forces higher AMD GPU power/clocks and normally resets at reboot")
+            warning("amdpower high forces higher AMD GPU power/clocks on affected integrated systems but can PIN clocks low on RDNA4-class discrete cards (measured 20-25% slower); it normally resets at reboot")
         elif amd_mode == "low":
             warning("amdpower low forces lower AMD GPU clocks/power, can sharply reduce inference speed, and normally resets at reboot")
         else:
