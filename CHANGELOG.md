@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- **AMD shared-memory ceiling promoted**: `amdmem` moves from the experimental tier to recommended opt-in (never default-on). AMD's official ROCm Strix Halo system optimisation documentation prescribes exactly the mechanism the target implements — raising the TTM `pages_limit` through `/etc/modprobe.d/ttm.conf`, keeping firmware VRAM carve-outs small instead — and the multi-GPU harm case that previously justified the experimental tier (Omarchy #21730) is already actively refused by the mixed-topology validation. Activation cost (initramfs regeneration plus reboot in both directions) is unchanged and clearly presented, matching the recommended-boot `display` target's profile.
+
 ### Fixed
 
 - **Storage read-ahead default corrected on reproducible evidence**: the default drops from 8192 KiB to 256 KiB. Independent replicated measurements (llama.cpp discussion #30409, native Linux NVMe and SATA) show large read-ahead values severely degrade mmap-streamed decode when the model exceeds available memory — 11.8 tok/s at the 128 KiB kernel default falling to 2.84 at 1024 KiB and 0.10 at 8192 — while load-time prefetching was fixed properly upstream through per-tensor hinting rather than large windows. 256 KiB keeps sequential-load benefit at small measured streaming cost, and the managed udev rule now actively corrects pathological large distro defaults such as WSL2's 8192 KiB. Explicit `--readahead` choices are unaffected.
