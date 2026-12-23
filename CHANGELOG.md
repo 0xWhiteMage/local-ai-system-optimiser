@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - **GB10 NVMe interrupt-coalescing diagnostic**: `doctor` now reports the state of the vendor `nvidia-nvme-interrupt-coalescing.service` and, when active, cites the independent measurement finding coalescing made queue-depth-1 random reads 3.7x slower — mmap-streamed model loading is random-read heavy — so users can weigh masking it after their own before/after measurement. Read-only: the evidence is single-operator and the service is vendor-shipped.
 - **Evidence-hunt ledger sync**: `docs/evidence-hunt.md` now covers 351 graded sources reviewed across the hunt, and `docs/v0.4-local-ai-evidence.md` records three newly validated findings — the reboot confound in before/after measurement (a reboot alone measured +3.4% throughput), the total sleep loss cost of `amd_iommu=off` on Strix Halo (AMD's own amd-debug-tools investigation), and the Mac firmware GPU limiter clamping sustained inference throughput on thermally constrained machines.
+- **Ledger reader's digest**: `docs/evidence-hunt.md` opens with a key-findings section organised by topic — clocks/power/thermals, memory/storage/mmap, per-platform conclusions, and what the hunt rejected — with verified citations into the numbered entries, so the ledger serves as a reference rather than a raw log.
 
 ### Changed
 
@@ -17,6 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Fixed
 
+- **Test suite no longer depends on host hardware**: the platform-plan tests that assert exact recommendation key sets now pin Wi-Fi detection off, so the suite passes identically on machines with real Wi-Fi hardware (surfaced by an external contributor whose two local failures could not be reproduced in CI).
 - **Storage read-ahead default corrected on reproducible evidence**: the default drops from 8192 KiB to 256 KiB. Independent replicated measurements (llama.cpp discussion #30409, native Linux NVMe and SATA) show large read-ahead values severely degrade mmap-streamed decode when the model exceeds available memory — 11.8 tok/s at the 128 KiB kernel default falling to 2.84 at 1024 KiB and 0.10 at 8192 — while load-time prefetching was fixed properly upstream through per-tensor hinting rather than large windows. 256 KiB keeps sequential-load benefit at small measured streaming cost, and the managed udev rule now actively corrects pathological large distro defaults such as WSL2's 8192 KiB. Explicit `--readahead` choices are unaffected.
 
 ## [0.4.0] - 2026-12-19

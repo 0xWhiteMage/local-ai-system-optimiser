@@ -2689,7 +2689,7 @@ class UtilityTests(unittest.TestCase):
 
     def test_pcie_platform_plan_hides_gb10_only_stable_targets(self):
         args = self.wizard_args(remote_hardware_kind="nvidia-pcie")
-        with mock.patch.object(mod, "hardware_kind", return_value="nvidia-pcie"):
+        with mock.patch.object(mod, "hardware_kind", return_value="nvidia-pcie"), mock.patch.object(mod, "wifi_interfaces", return_value=[]):
             self.assertEqual(mod.default_setup_targets(args), mod.PCIE_SETUP)
             self.assertEqual([spec["key"] for spec in mod.choice_specs(args)], ["memmap", "persistence", "headless", "services"])
             experimental = {spec["key"] for spec in mod.experimental_choice_specs(args)}
@@ -3963,6 +3963,9 @@ autorestartatconnect
         self.assertEqual(argv[argv.index("--intel-device") + 1], "03:00.0")
 
     def test_generic_linux_defaults_and_gb10_targets_are_gated(self):
+        wifi_patch = mock.patch.object(mod, "wifi_interfaces", return_value=[])
+        wifi_patch.start()
+        self.addCleanup(wifi_patch.stop)
         args = self.wizard_args(remote_hardware_kind="linux-generic")
         self.assertEqual(mod.default_setup_targets(args), ["storage", "memmap"])
         for target in ("time", "cpu", "memory", "oom", "display", "driver", "cppc", "cppcepp", "firmware", "gpu", "power", "macgpu", "macpower", "macheadless"):
