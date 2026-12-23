@@ -929,3 +929,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 478. vLLM CPU-overhead decomposition (B+ vendor profiling plus peer-reviewed): pre-v1 serving spent 33% on HTTP, 29% on scheduling, 38% on actual GPU execution — CPU-side dominates small/fast-model serving; validates the protect target focus
 
 479. small-model saturation failure (B- controlled sweep): a 1B model cannot saturate an A40 at any concurrency while 7-8B models saturate rapidly — OS CPU tuning yields most on small-model multi-tenant serving
+
+## Thread-scaling and firmware-cost evidence (2026-12-24)
+
+480. hybrid-CPU thread scaling (A- randomized-order artifact): contradictory measurements resolve through methodology — ascending sweeps confound thread count with thermal drift (15-61% from order alone); past-peak failure is predictability collapse not speed, headroom is the mechanism; strong corroboration of the interleaved-measurement proposal
+
+481. DGX Spark firmware field report (B+ 8-unit controlled): post-update fp16 burn 11% lower at equal clocks and same power — firmware updates can silently cost double-digit compute; measure before/after any firmware update
