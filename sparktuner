@@ -13872,6 +13872,7 @@ def print_status():
         epp_rows = cppc_epp_rows()
         epp_values = sorted({str(row.get("value")) for row in epp_rows})
         print(f"cppc energy_perf: controls={len(epp_rows)}; current={','.join(epp_values) if epp_values else 'unavailable'}")
+        print("  note: measured GB10 evidence shows deep CPU idle states costing roughly 300us+ wakeup latency whatever the ACPI tables claim, and schedutil ramping slowly after idle gaps (a fixed chunk of work taking 18.2ms instead of 6.4ms in one controlled test); NVIDIA's own Spark power profile uses the performance governor on AC for this reason. The cpu target's --governor knob controls the policy and the clock ceiling caps thermals either way — the trade is responsiveness versus light-load power")
     if kind == "gb10":
         for key in ("vm.min_free_kbytes", "vm.watermark_scale_factor", "vm.watermark_boost_factor"):
             print(f"{key}: {probe(['sysctl', '-n', key]).stdout.strip() or 'unknown'}")
