@@ -1,5 +1,10 @@
 # Evidence hunt ledger
 
+> **Structure note (December 2026):** wave entries from number 506 onward live as
+> individual files in [evidence-waves/](evidence-waves/) — one file per wave — so
+> concurrent contributions never conflict. This file holds the digest and entries
+> through 505.
+
 A graded log of external evidence sources reviewed for this project, beyond the
 curated set in [v0.4-local-ai-evidence.md](v0.4-local-ai-evidence.md) and
 [research.md](research.md). Every entry was actually fetched and read; grades
