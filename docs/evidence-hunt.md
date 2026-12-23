@@ -626,3 +626,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 350. lwn.net 960484 zswap lru optimization (B kernel): 7% sys CPU improvement kernel-build test — zswap evolution reference
 351. linux-surface kernel e31c38e zswap second-chance (B): dynamic shrinker protection fix — swapins -64%, build time -10.3% — zswap tuning complexity evidence
 352. lore-kernel zswap compression batching (B): IAA crypto batching framework — hardware-offload direction reference
+
+## Post-500 additions (2026-12-23)
+
+353. evanwtf/local-llm dgx-spark-nvme-coalescing full doc (B- operator decision record): mechanism detail — script writes 0x107 to NVMe feature 0x08 on Samsung/Kioxia/Micron controllers; reset value 0, Linux nvme driver never sets it; ONLY engines reading SSD while generating are affected — scope precision
+354. christopherowen/spark-ds41f setup.md (C+): vendor script has disable mode; remediation = mask --now + script disable; revert = unmask + reboot — confirms vendor-provided reversible path
+355. getbent.io nvme-coalescing (B- independent platform measurement): coalescing is interrupt-timing only — no write amplification/endurance impact; feature not persistent unless save flag passed; power cycle restores default — mechanism safety evidence
