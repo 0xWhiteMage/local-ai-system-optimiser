@@ -735,3 +735,7 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 407. evanwtf OOM incident post-mortem (B+ real incident measured): earlyoom ANDed memory+swap thresholds never fired because swap stayed 91% free while unswappable device memory exhausted RAM — the exact hole in default threshold semantics; memory-only policy exists for this reason
 408. tenhkspark 4-node 1M-context ring (B three runs within 0.5%): 64 KiB kernel pages required for 1M context; clock floor raises resting temperature — floor-cost consistent with 0-floor design
 409. yoyo-sama + trevtravtrev independent cap corroboration (C+/B-): crashes are over-current protection from 14→85 W spikes not thermal (consistent with 365); 2200 cap cost 1% decode/3.9% prefill; CPU cap cuts zone temps 86→56°C flat tok/s and saves 10-15 W sharing one budget with the GPU
+
+## dmem upstream state (2026-12-24)
+
+410. dmem cgroup controller upstream (A- maintainer blog + LKML): introduced 6.14, xe first, amdgpu 6.15, nouveau 7.3 — but NOT NVIDIA proprietary, consistent with the GB10 invisibility evidence; dmem.high soft limit in progress — on open drivers cgroup device-memory limits increasingly work; the project's dmem detection is correctly positioned for the transition
