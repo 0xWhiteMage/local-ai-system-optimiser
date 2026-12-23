@@ -16,19 +16,19 @@
     "fetched_via": "local path (copied)",
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
-    "files": 29,
-    "seconds": 16.2,
-    "scanned_at": "2026-12-23T15:27:30Z",
+    "files": 30,
+    "seconds": 15.8,
+    "scanned_at": "2026-12-23T15:59:49Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 0.6,
+        "seconds": 0.8,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 2.9,
+        "seconds": 3.2,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,15 +40,15 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.6,
+        "seconds": 3.0,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 18,
-        "seconds": 6.8,
+        "seconds": 8.9,
         "ok": true,
-        "files": 29
+        "files": 30
       },
       "osv-scanner": {
         "findings": 0,
@@ -111,12 +111,12 @@
       }
     },
     "capabilities": {
-      "files": 29,
+      "files": 30,
       "network": [
         {
           "value": "github.com",
           "file": "CHANGELOG.md",
-          "line": 311,
+          "line": 315,
           "count": 125,
           "doc": true,
           "test": false,
@@ -166,7 +166,7 @@
         {
           "value": "x.com",
           "file": "CHANGELOG.md",
-          "line": 514,
+          "line": 518,
           "count": 9,
           "doc": true,
           "test": false,
@@ -783,11 +783,11 @@
       "storage": []
     },
     "coverage": {
-      "files_total": 29,
-      "files_scanned": 16,
-      "bytes_total": 3275407,
-      "bytes_scanned": 1171172,
-      "bytes_scanned_pct": 35.8,
+      "files_total": 30,
+      "files_scanned": 17,
+      "bytes_total": 3280859,
+      "bytes_scanned": 1176624,
+      "bytes_scanned_pct": 35.9,
       "skipped": {
         "archive": 0,
         "binary": 0,
@@ -850,7 +850,7 @@
     "checks": {
       "gha-curl-pipe-shell": {
         "evaluated": true,
-        "files": 29,
+        "files": 30,
         "hits": 0,
         "suppressed": 0,
         "negative": "no workflow pipes a downloaded script into a shell",
@@ -859,7 +859,7 @@
       },
       "gha-unpinned-action": {
         "evaluated": true,
-        "files": 29,
+        "files": 30,
         "hits": 0,
         "suppressed": 0,
         "negative": "no action is referenced by a moving tag/branch instead of a commit SHA",
@@ -868,7 +868,7 @@
       },
       "gha-pwn-request": {
         "evaluated": true,
-        "files": 29,
+        "files": 30,
         "hits": 0,
         "suppressed": 0,
         "negative": "no pull_request_target/workflow_run workflow checks out the PR head with secrets",
@@ -877,7 +877,7 @@
       },
       "npm lifecycle script 'postinstall' runs automatically on install": {
         "evaluated": true,
-        "files": 29,
+        "files": 30,
         "hits": 0,
         "suppressed": 0,
         "negative": "no npm lifecycle hook runs automatically on install",
@@ -886,7 +886,7 @@
       },
       "Download-and-execute": {
         "evaluated": true,
-        "files": 29,
+        "files": 30,
         "hits": 0,
         "suppressed": 0,
         "negative": "no installer/script is downloaded and executed",
@@ -895,7 +895,7 @@
       },
       "gguf-chat-template-command": {
         "evaluated": true,
-        "files": 29,
+        "files": 30,
         "hits": 0,
         "suppressed": 0,
         "negative": "no GGUF chat template makes the model print a shell command",
@@ -904,7 +904,7 @@
       },
       "Code reads secrets/credentials near a network call": {
         "evaluated": true,
-        "files": 29,
+        "files": 30,
         "hits": 0,
         "suppressed": 0,
         "negative": "no credential file is read next to a network sink",
@@ -913,7 +913,7 @@
       },
       "import-time-network": {
         "evaluated": true,
-        "files": 29,
+        "files": 30,
         "hits": 0,
         "suppressed": 0,
         "negative": "no network call runs at module scope",
@@ -922,7 +922,7 @@
       },
       "third-party-script": {
         "evaluated": true,
-        "files": 29,
+        "files": 30,
         "hits": 0,
         "suppressed": 0,
         "negative": "no script is loaded from a third-party host",
@@ -931,7 +931,7 @@
       },
       "cookie-flags": {
         "evaluated": true,
-        "files": 29,
+        "files": 30,
         "hits": 0,
         "suppressed": 0,
         "negative": "no cookie is written without Secure/SameSite where it matters",
@@ -940,7 +940,7 @@
       },
       "pii-in-url": {
         "evaluated": true,
-        "files": 29,
+        "files": 30,
         "hits": 0,
         "suppressed": 0,
         "negative": "no PII is placed in URL query parameters",
@@ -951,9 +951,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51368665999",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51375582114",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "7f02382e8c13062a70324a46d22b36cf5a321901"
+    "scanned_sha": "da688e8bb9d3f2b9e984a1d7d164c9d624659006"
   },
   "privacy_summary": {
     "pii": [
@@ -1461,8 +1461,8 @@
       "rule": "Coverage-low",
       "file": "(repo)",
       "line": 0,
-      "title": "Coverage-low: only 35.8% of source bytes were inspected",
-      "snippet": "16/29 files",
+      "title": "Coverage-low: only 35.9% of source bytes were inspected",
+      "snippet": "17/30 files",
       "meaning": "Large or unsupported files are skipped, so a GREEN verdict over them is not evidence of safety.",
       "evidence": "static",
       "remediation": "inspect the large or unsupported files manually; the verdict does not cover them",
