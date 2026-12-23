@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- Evidence-hunt ledger extended to 400 graded sources, including measurement-methodology references (cache-state honesty, distortion catalogues) and early XDNA2 NPU measurements logged without integration per engine-scope discipline
+
 ### Changed
 
 - The evidence-hunt reader's digest now covers the hunt's latest findings: the inert RTX 5090 power cap, the model parking tax, the hard power-off mitigation, the mmap cliff and offload cliff quantifications, the Apple residency-collapse failure mode, the Mesa/backend levers, and the container/virtualisation measurements

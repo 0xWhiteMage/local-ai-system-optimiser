@@ -714,3 +714,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 
 396. SC25/ACM TEE performance genome alignment (B+ peer-reviewed): memory bandwidth drops up to ~50% with SEV+SME; SME alone 10.4% workload overhead — transparent memory encryption is a direct tax on bandwidth-bound decode; detection not reliable cross-distro, evidence logged
 397. SOSP24 strict-mode IOMMU cost (A- peer-reviewed): strict mode forces IOTLB invalidation per unmap, ~400ns+ walk per hugepage — real cost but for network-churn patterns; GPU inference's large persistent mappings make it mostly orthogonal — context for why IOMMU weakening tempts operators yet helps inference little
+
+## Measurement-methodology + NPU wave (2026-12-24)
+
+398. ultrabench eleven ways the numbers lie (B+ systematic disclosure): measurement-distortion catalogue for LLM benchmarking — aligns with noise-aware verdicts and boot-to-boot drift evidence; reference for validation reports
+399. oak runner-discipline cache_state honesty (B documented discipline): cache state is a measurement not a wish — unknown is honest, never retro-claimed; cold means cold OS page cache not fresh clone
+400. XDNA2 NPU Linux measurements (B- multiple independent measurers): NPU wins energy not speed on vision; LLM decode early-stage (1B ~49 tok/s, 8B ~8 tok/s); data-movement-bound; concurrent NPU+GPU zero degradation measured — evidence logged, no integration per engine-scope discipline
