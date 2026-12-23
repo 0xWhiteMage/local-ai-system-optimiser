@@ -11014,7 +11014,7 @@ def dynamic_spec_copy(spec, args):
             copy["tradeoff"] = "Small peak-speed cost; below 2808 MHz, threads use E-cores"
     elif key == "gpu" and planned_hardware_kind(args) == "gb10":
         clock = int(args.gpu)
-        copy["benefit"] = "2200 MHz balanced; less heat" if clock == 2200 else ("1800 MHz efficient; slower prefill" if clock == 1800 else f"{clock} MHz; more compute")
+        copy["benefit"] = "2200 MHz balanced; less heat; mitigates documented hard power-offs" if clock == 2200 else ("1800 MHz efficient; slower prefill" if clock == 1800 else f"{clock} MHz; more compute")
         copy["tradeoff"] = "Prefill slows more; decode similar" if clock == 1800 else ("Small prefill cost; decode similar" if clock <= 2200 else "More heat and power")
     elif key == "gpu":
         copy["benefit"] = f"{args.gpu} MHz clock ceiling; only useful when measured efficiency or consistency outweighs the speed cost"
