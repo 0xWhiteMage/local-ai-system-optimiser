@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Evidence-hunt ledger extended to 479 graded sources, including the serving CPU-overhead decomposition measurements
 - AMD doctor now detects cards whose CPU-visible VRAM is a fraction of the total (Resizable BAR apparently disabled) with the measured decode evidence — 2.7x on an RX 7900 XTX; evidence-hunt ledger extended to 477 graded sources
 - Linux doctor now detects memory running below its rated speed (dmidecode configured versus rated MT/s) with the measured decode-scaling evidence — the largest single lever for memory-bound decode is often an unenabled XMP/EXPO firmware setting; evidence-hunt ledger extended to 473 graded sources
 - AMD guidance now carries the resident-model idle-power advisory (measured 80-87W HIP versus 5W Vulkan floor for a warm model — backend choice dominates idle power); evidence-hunt ledger extended to 475 graded sources
