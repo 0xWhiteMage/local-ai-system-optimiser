@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- `doctor` now warns when kernel samepage merging (KSM) is active on a Linux inference box — controlled measurements show CPU-based page merging inflating co-running tail latency 5-10.9x, with the reversible runtime-only disable command included
+
+### Added
+
 - `macgpu` guidance now carries the measured residency-collapse failure mode: when the GPU-wired working set approaches physical capacity, decode can collapse about 5x because command buffers page on every token — if decode collapses after raising the ceiling, the model does not fit with enough headroom
 - Noise-aware verdict notes now honestly scope the noise floor as within-session measurement only — independently curated evidence puts boot-to-boot drift at 8-11%, so borderline verdicts near the floor deserve a second session
 - Evidence-hunt ledger extended to 389 graded sources

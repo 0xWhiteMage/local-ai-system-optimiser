@@ -14226,6 +14226,14 @@ def linux_idle_power_lines():
     return lines
 
 
+def ksm_active():
+    run_path = Path("/sys/kernel/mm/ksm/run")
+    try:
+        return run_path.read_text().strip() == "1"
+    except OSError:
+        return None
+
+
 def print_linux_ai_guidance():
     snapshot = linux_power_snapshot()
     print("\nlinux power guidance:")
@@ -14271,6 +14279,9 @@ def print_linux_ai_guidance():
         print("  cgroup dmem: " + dmem_status_text(dmem))
         if not dmem.get("capacity"):
             print("  note: no device-memory regions are registered by current drivers, so ordinary cgroup/container memory limits may not contain device allocations on this stack")
+    ksm = ksm_active()
+    if ksm:
+        print("  warning: kernel samepage merging (KSM) is active — controlled measurements show CPU-based page merging inflating co-running workload tail latency 5-10.9x; on a dedicated inference box it buys memory deduplication you rarely need at a latency cost you feel. Disable with `echo 0 | sudo tee /sys/kernel/mm/ksm/run` (runtime-only, resets at boot) if inference latency matters more than dedup savings")
     print("  memory-policy advisory: compressed RAM swap/zswap can avoid slow disk I/O, while disabling it or changing swappiness/cache pressure is workload-specific and not automated")
     print_numa_topology_guidance()
     print("  measurement: compare pp/tg tokens/s, TTFT/TPOT, CPU/GPU frequency, temperature, power, swap, and memory bandwidth before changing kernels, THP, zram, affinity, or runtime flags")

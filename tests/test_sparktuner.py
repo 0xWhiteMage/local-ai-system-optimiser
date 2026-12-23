@@ -4963,6 +4963,19 @@ yes
         self.assertIn("low-power profile", text)
         self.assertIn("roughly double", text)
 
+    def test_linux_guidance_warns_when_ksm_active(self):
+        snapshot = {"distro": "ubuntu", "power_profile": None, "platform_profile": None, "cpu_governors": [], "energy_preferences": [], "amd_power": {}}
+        with mock.patch.object(mod, "linux_power_snapshot", return_value=snapshot), mock.patch.object(mod, "ksm_active", return_value=True):
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                mod.print_linux_ai_guidance()
+        self.assertIn("samepage merging", output.getvalue())
+        with mock.patch.object(mod, "linux_power_snapshot", return_value=snapshot), mock.patch.object(mod, "ksm_active", return_value=False):
+            output2 = io.StringIO()
+            with contextlib.redirect_stdout(output2):
+                mod.print_linux_ai_guidance()
+        self.assertNotIn("samepage merging", output2.getvalue())
+
     def test_power_originals_merge_across_subset_applications(self):
         state = {"originals": {}}
         mod.remember_original_mapping(state, "gpu_power_limits", {"0": 350.0})
