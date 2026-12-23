@@ -13297,6 +13297,12 @@ def fan_rpms():
     return rpms
 
 
+def nvme_coalescing_note(state):
+    if state.get("active") != "active":
+        return ""
+    return "; note: an independent measurement found coalescing made queue-depth-1 random reads 3.7x slower, and mmap-streamed model loading is random-read heavy — weigh masking it after your own before/after measurement"
+
+
 def hottest_thermal_c():
     temps = []
     for path in sorted(Path("/sys/class/thermal").glob("thermal_zone*/temp")):
@@ -13877,6 +13883,10 @@ def print_status():
         if hottest is not None:
             fan_bits.append(f"hottest={hottest:.0f}C")
         print("fan: " + "; ".join(fan_bits))
+        nvme_unit = "nvidia-nvme-interrupt-coalescing.service"
+        if unit_exists(nvme_unit):
+            state = unit_state(nvme_unit)
+            print(f"nvme-coalescing: {state['enabled']}/{state['active']}{nvme_coalescing_note(state)}")
     topology = network_topology()
     print("network topology: " + network_topology_text(topology))
     network_rows = mlx5_network_rows()
