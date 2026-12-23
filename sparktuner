@@ -3827,6 +3827,21 @@ def apply_macheadless(dry_run, state, _args):
     return changed
 
 
+def mac_filevault_status():
+    fdesetup = shutil.which("fdesetup")
+    if not fdesetup:
+        return None
+    result = probe([fdesetup, "status"], timeout=4)
+    if getattr(result, "returncode", 0):
+        return None
+    text = (getattr(result, "stdout", "") or "").strip().lower()
+    if "filevault is on" in text:
+        return True
+    if "filevault is off" in text:
+        return False
+    return None
+
+
 def mac_headless_status():
     pmset = shutil.which("pmset")
     if not pmset:
@@ -14361,6 +14376,14 @@ def print_apple_ai_guidance():
     if metal_debug:
         print("  warning: Metal debug/validation environment is set (" + ", ".join(metal_debug) + "); these silently tax inference performance and should not be exported for serving")
     print("  headless: macOS has no supported true headless mode and macheadless saves no memory because the graphical stack remains installed; explicit macheadless only configures vendor pmset sleep/network-wake/power-return behaviour, while FileVault/login and SSH access remain user-owned")
+    filevault = mac_filevault_status()
+    if filevault:
+        headless = mac_headless_status()
+        sleep_value = (headless or {}).get("sleep")
+        if sleep_value == 0:
+            print("  filevault: enabled — system sleep is disabled, which avoids the worst interaction, but FileVault still blocks unattended reboot recovery: after any power loss or restart the Mac stops at the preboot unlock screen with no network until someone enters the password locally")
+        else:
+            print("  warning: FileVault is enabled and system sleep is not disabled — on a headless or unattended Mac this is a dangerous combination: sleep or maintenance wakes stop at the preboot unlock screen with no network and no OS thermal management, and corroborated reports show such wake sequences leaving fans stuck at 0 RPM with severe thermal throttling (the SMC 'Silent Running' state, thermal pressure level 4). For always-on headless use, disable FileVault or disable system sleep; both are user-owned security decisions")
     print("  runtimes: Metal/MLX, llama.cpp, Ollama, LM Studio, and model-specific engines have different kernel/quantisation/speculative-decoding behaviour; engine choice is application-owned")
     print("  not automated: SIP weakening, kernel patches, undocumented persistence hacks, runtime model/quantisation selection, or forcing memory limits that leave unsafe headroom")
 

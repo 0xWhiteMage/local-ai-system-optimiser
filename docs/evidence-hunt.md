@@ -632,3 +632,13 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 353. evanwtf/local-llm dgx-spark-nvme-coalescing full doc (B- operator decision record): mechanism detail — script writes 0x107 to NVMe feature 0x08 on Samsung/Kioxia/Micron controllers; reset value 0, Linux nvme driver never sets it; ONLY engines reading SSD while generating are affected — scope precision
 354. christopherowen/spark-ds41f setup.md (C+): vendor script has disable mode; remediation = mask --now + script disable; revert = unmask + reboot — confirms vendor-provided reversible path
 355. getbent.io nvme-coalescing (B- independent platform measurement): coalescing is interrupt-timing only — no write amplification/endurance impact; feature not persistent unless save flag passed; power cycle restores default — mechanism safety evidence
+
+## FileVault/Silent Running verification (2026-12-23)
+
+356. apple-oss-distributions PowerManagement pmconfigd.m (A vendor source): Silent Running is REAL — _clamp_silent_running/_unclamp_silent_running/isInSilentRunningMode, kIOPMGetSilentRunningInfo SMC query; DarkWake thermal emergency re-sleep mechanism confirmed — grounds the X-claim verification
+357. deepwiki PowerManagement power-states analysis (B- source-derived): dark wake taxonomy (maintenance/sleep-services/server), silent running mode description — reference
+358. acidanthera VirtualSMC SMCKeys.txt (B- reverse-engineered SMC docs): MSQC key "full power nap / silent run state" — SMC-level confirmation of silent-running state
+359. derflounder power-nap-filevault-2 (B- long-standing documentation, 2014): FileVault key evicted at sleep → preboot lock blocks wake completion; preboot has NO thermal management; unattended machines shut down as safety — mechanism chain core
+360. bigiron.cc headless-mac-mini-filevault guide (B- systematic 2026): FileVault and unattended power-loss recovery are mutually exclusive by design; pmset server hardening set — validates macheadless design and FileVault warning
+361. threads.com jscalo mac-studio-fan-stuck (C+ independent reproduction, Apple employee): Mac Studio fan RPM stuck at 0 after long sleep → thermal throttle — corroborates the stuck-fan symptom chain independent of the X claim
+362. coreguard.app thermal-throttling decode + metaspartan/mactop 44cf0c3 (B- empirically verified): OSThermalPressureLevel taxonomy 0-4 Nominal/Moderate/Heavy/Trapping/Sleeping verified against powermetrics — thermal_pressure=4 = Sleeping, the most severe state — the X claim uses the scale correctly
