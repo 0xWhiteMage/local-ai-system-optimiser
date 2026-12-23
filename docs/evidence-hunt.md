@@ -935,3 +935,13 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 480. hybrid-CPU thread scaling (A- randomized-order artifact): contradictory measurements resolve through methodology — ascending sweeps confound thread count with thermal drift (15-61% from order alone); past-peak failure is predictability collapse not speed, headroom is the mechanism; strong corroboration of the interleaved-measurement proposal
 
 481. DGX Spark firmware field report (B+ 8-unit controlled): post-update fp16 burn 11% lower at equal clocks and same power — firmware updates can silently cost double-digit compute; measure before/after any firmware update
+
+## KV-cache and frequency-cap evidence (2026-12-24)
+
+482. KV-cache memory waste (A peer-reviewed): pre-paged systems wasted 60-80% of KV memory; PagedAttention kernels cost 20-26%; vLLM wastes 38.2% on sliding-window models vs Jenga 0.04% — engine-internal memory management dominates GPU memory efficiency, OS cannot touch it
+
+483. frequency-cap CPU-inference energy (B+ cross-platform): caps preserved 91-99.5% of token generation while cutting package power 27% and invocation energy 22% on Zen 5 — memory-bound decode is frequency-insensitive; strengthens the linuxpower evidence base
+
+484. RAPL capping control quality (B+ controlled): within 90% of optimal at high caps, under 65% at aggressive caps — power capping is efficient only in the generous regime
+
+485. KV-cache layout on production traces (B+ trace replay): RadixAttention hit rate 38.7% and +81% throughput over PagedAttention — serving throughput is largely software-policy
