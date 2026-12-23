@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- RTX 50 guidance now carries the controlled evidence that inference power draw sits below the lowest settable power cap on the RTX 5090 — the cap is inert for such workloads, so efficiency must come from elsewhere
+- Evidence-hunt ledger extended to 377 graded sources
+
+### Added
+
 - Intel graphics guidance now carries the measured Mesa-version effect (controlled same-machine evidence: Vulkan decode doubled between Mesa 26.0 and 26.1 on Arc B580) and the SYCL-versus-Vulkan backend gap (1.9-3.5x measured generation difference), both advisory-only since driver and backend selection are user- and engine-owned
 - Evidence-hunt ledger extended to 374 graded sources, including academic NUMA evidence that synchronisation rather than weight placement binds multi-socket inference
 
