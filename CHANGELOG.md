@@ -10,6 +10,8 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Evidence-hunt ledger extended to 413 graded sources, including academic validation of the protect target's premise (measured host-CPU co-location interference: 78.8% throughput loss unprotected, up to 4.4x recovery with measured OS-level protection)
+
 - Evidence-hunt ledger extended to 410 graded sources, including the upstream dmem cgroup controller state (xe/amdgpu/nouveau adopted, NVIDIA proprietary absent — consistent with the measured GB10 invisibility)
 
 ### Added
