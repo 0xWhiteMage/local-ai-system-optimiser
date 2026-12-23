@@ -807,3 +807,7 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 435. suspend/resume CUDA breakage (B multi-year multi-system): inference silently falls back to CPU after sleep — prompts 10x slower while the server still reports the GPU; recovery needs module reload or service restart; integrated as a PCIe guidance advisory (post-resume slowness is driver-state, not a tuning regression)
 
 436. application-directed THP evidence (B+ upstream A/B): MADV_HUGEPAGE on inference buffers cuts total time 27-37%, server cache hugepages cut minor faults per request ~220k to ~3-6k — the wins are engine-directed madvise, not system-wide always, and glibc 2.43+ hugepages large allocations by default; strengthens the existing thp experimental tiering
+
+## Hybrid-core affinity myth-check (2026-12-24)
+
+437. llama.cpp #13079 P/E core measurements (B+ controlled cpu-mask): mixed P/E teams are barrier-bound — 2 slow cores cost 35% prefill, 6 become a 10% gain, and the comparison inverts between models; no universal affinity rule exists; validates the refusal to automate affinity
