@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Evidence-hunt ledger extended to 459 graded sources, including the DDR5 memory-clock leverage measurements and platform-maturity evidence
 - Evidence-hunt ledger extended to 456 graded sources, including intra-prefill thermal throttling measurements and chassis-position variance evidence
 - Evidence-hunt ledger extended to 453 graded sources, including the NVMe I/O scheduler measurements and write-interference evidence
 - Evidence-hunt ledger extended to 451 graded sources, including the filesystem startup measurements and the EEVDF scheduler regression evidence
