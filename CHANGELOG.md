@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Evidence-hunt ledger extended to 495 graded sources, including the cross-platform MoE kernel-boundedness measurements
 - Evidence-hunt ledger extended to 493 graded sources, including the RDNA4 bandwidth-utilization roofline analysis (MoE decode is not bandwidth-bound)
 - Evidence-hunt ledger extended to 490 graded sources, including the swap-induced tail-latency serving measurements and the driver-version variance evidence
 - Evidence-hunt ledger extended to 485 graded sources, including the frequency-cap CPU-inference energy measurements strengthening the linuxpower evidence base

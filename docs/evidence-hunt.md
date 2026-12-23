@@ -965,3 +965,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 492. LMCache bimodal page-cache cost (B+ trace-measured): KV-cache offloading is free only while resident in page cache — the cost model is bimodal zero-or-storage-bound; more cache-state-honesty corroboration
 
 493. ollama cold-start measurements (B repeated pairs): 9.6GB model cold loads 9.7s versus 0.37s warm (26x); default five-minute eviction means idle interactions always pay cold costs — engine lifecycle policy, advisory
+
+## Cross-platform MoE and hardening-cost evidence (2026-12-24)
+
+494. cross-platform MoE kernel-boundedness (B+ convergent): mainstream stacks run MoE decode at 38-45% of memory bandwidth on Apple Silicon — matches the RDNA4 finding; MoE decode is kernel-quality-bound everywhere, engine kernels are the lever not OS tuning
+
+495. systemd hardening costs (B measured): each hardening feature adds a seccomp BPF program — 0.6-3.76% TPS depending on rule count, per-syscall so syscall-heavy workloads pay most; compute-bound decode barely notices
