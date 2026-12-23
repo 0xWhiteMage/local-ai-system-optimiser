@@ -10,6 +10,7 @@ _Includes all work merged since v0.4.0: evidence-hunt ledger (410 graded sources
 
 ### Added
 
+- Evidence-hunt ledger extended to 439 graded sources, including the 25,000-configuration storage datapath study and the core-isolation myth-check
 - Evidence-hunt ledger extended to 437 graded sources, including the hybrid P/E-core affinity myth-check
 - PCIe NVIDIA guidance now carries the suspend/resume advisory: inference can silently fall back to CPU after sleep (10x slowdown), so verify GPU residency before trusting post-resume throughput; evidence-hunt ledger extended to 436 graded sources
 - Evidence-hunt ledger extended to 434 graded sources, including the December wave of engine-frontier measurements confirming the project scope discipline
