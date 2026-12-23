@@ -14052,6 +14052,51 @@ def linux_power_snapshot():
     return snapshot
 
 
+def cpu_throttle_status(root=Path("/sys/fs/cgroup")):
+    root = Path(root)
+    cpu_max = (sysfs_text(root / "cpu.max") or "").split()
+    quota = period = None
+    stat_text = ""
+    if cpu_max:
+        if cpu_max[0] == "max":
+            return {"limited": False}
+        try:
+            quota = int(cpu_max[0])
+            period = int(cpu_max[1]) if len(cpu_max) > 1 else 100000
+        except ValueError:
+            return {"limited": False}
+        stat_text = sysfs_text(root / "cpu.stat") or ""
+    else:
+        quota_text = sysfs_text(root / "cpu/cpu.cfs_quota_us")
+        period_text = sysfs_text(root / "cpu/cpu.cfs_period_us")
+        if quota_text is None or quota_text.strip() in ("-1", ""):
+            return {"limited": False}
+        try:
+            quota = int(quota_text.strip())
+            period = int((period_text or "100000").strip())
+        except ValueError:
+            return {"limited": False}
+        stat_text = sysfs_text(root / "cpu/cpu.stat") or ""
+    values = {}
+    for line in stat_text.splitlines():
+        key, _, value = line.partition(" ")
+        try:
+            values[key] = int(value)
+        except ValueError:
+            continue
+    periods = values.get("nr_periods", 0)
+    throttled = values.get("nr_throttled", 0)
+    return {
+        "limited": True,
+        "quota": quota,
+        "period": period,
+        "nr_periods": periods,
+        "nr_throttled": throttled,
+        "throttled_usec": values.get("throttled_usec", values.get("throttled_time", 0)),
+        "ratio": (throttled / periods) if periods else 0.0,
+    }
+
+
 def dmem_status(root=Path("/sys/fs/cgroup")):
     root = Path(root)
     controllers = sysfs_text(root / "cgroup.controllers")
@@ -14332,6 +14377,15 @@ def print_linux_ai_guidance():
         print("  cgroup dmem: " + dmem_status_text(dmem))
         if not dmem.get("capacity"):
             print("  note: no device-memory regions are registered by current drivers, so ordinary cgroup/container memory limits may not contain device allocations on this stack")
+
+    throttle = cpu_throttle_status()
+    if throttle.get("limited"):
+        ratio = throttle.get("ratio", 0.0)
+        cores = throttle["quota"] / throttle["period"]
+        detail = f"  cgroup cpu limit: {cores:.2f} cores worth of quota"
+        if ratio > 0.01:
+            detail += f" — throttled in {ratio * 100:.1f}% of scheduling periods; measured evidence shows hard CPU limits degrading tail latency up to 5x even when utilization is unchanged, because throttling adds up to a full period of dead time per boundary. Latency-sensitive inference in containers does better with cpu weights/shares than hard quotas"
+        print(detail)
     ksm = ksm_active()
     if ksm:
         print("  warning: kernel samepage merging (KSM) is active — controlled measurements show CPU-based page merging inflating co-running workload tail latency 5-10.9x; on a dedicated inference box it buys memory deduplication you rarely need at a latency cost you feel. Disable with `echo 0 | sudo tee /sys/kernel/mm/ksm/run` (runtime-only, resets at boot) if inference latency matters more than dedup savings")

@@ -5060,6 +5060,25 @@ Memory Device
             speeds = mod.dimm_speeds()
         self.assertEqual(speeds, [{"rated": 6000, "configured": 4800}])
 
+    def test_cpu_throttle_status_parses_v2_limit(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "cpu.max").write_text("50000 100000")
+            (root / "cpu.stat").write_text("nr_periods 1000\nnr_throttled 120\nthrottled_usec 5500000\n")
+            status = mod.cpu_throttle_status(root)
+        self.assertTrue(status["limited"])
+        self.assertAlmostEqual(status["ratio"], 0.12)
+        self.assertEqual(status["quota"], 50000)
+
+    def test_cpu_throttle_status_unlimited(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "cpu.max").write_text("max 100000")
+            status = mod.cpu_throttle_status(root)
+        self.assertFalse(status["limited"])
+
     def test_power_originals_merge_across_subset_applications(self):
         state = {"originals": {}}
         mod.remember_original_mapping(state, "gpu_power_limits", {"0": 350.0})
