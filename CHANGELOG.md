@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- GB10 `doctor` now carries the measured idle-state and governor evidence: deep idle exits cost far more than ACPI tables claim, schedutil ramps slowly after idle gaps, and NVIDIA's own power profile uses the performance governor on AC — with the honest framing that the clock ceiling caps thermals under either governor, so the trade is responsiveness versus light-load power
+- Evidence-hunt ledger extended to 392 graded sources
+
+### Added
+
 - `doctor` now warns when kernel samepage merging (KSM) is active on a Linux inference box — controlled measurements show CPU-based page merging inflating co-running tail latency 5-10.9x, with the reversible runtime-only disable command included
 
 ### Added

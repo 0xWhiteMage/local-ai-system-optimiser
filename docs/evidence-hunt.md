@@ -690,3 +690,9 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 387. ollama PR 19527 measured wired-limit benefit (B official engine docs): 24 GB Mac 27B model — raising the ceiling restores 100% GPU residency at higher context — positive counterpart to entry 386
 388. masterfabric production bench (B-/C+ production): 11→23 tok/s from the ceiling raise on Mac mini M4; pitfall documented — lowering context/KV-quant BEFORE raising the ceiling caused Metal OOM, ordering matters
 389. gb10-wiki noise bands (A-/B+ graded curation): boot-to-boot noise ~8-11% dwarfs in-boot run-to-run <2%; decision rule — decode effects below ~8% need repeated boots per arm; noise_note now honestly scopes itself as within-session only
+
+## CPU frequency/idle wave (2026-12-24)
+
+390. omarchy PR 17264 GB10 idle/governor measurements (B+ measured tables, GB10-specific): real idle-state exits cost ~300us+ regardless of ACPI claims; schedutil ramped a fixed chunk 18.2ms vs 6.4ms on performance — NVIDIA's own Spark power profile uses performance on AC; corroborates the sparkgov watch item, resolving it toward "ramp latency real"; ceiling remains orthogonal — doctor note added
+391. ardecode TTFT governor doubling (B controlled A/B): TTFT 84→167ms performance→powersave, decode unmoved — phase-dependent CPU sensitivity
+392. eunomia eBPF CPU-noise measurement (B, 51k launches): preemption penalty real (15.3ms median) but hits only 0.1% of launches; 97.6% of tail outliers application-caused — scheduler preemption is rarely the bottleneck; the real frequency effect is ramping not preemption
