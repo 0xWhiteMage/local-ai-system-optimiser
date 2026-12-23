@@ -14282,7 +14282,7 @@ def print_amd_ai_guidance():
         print("  warning: amdgpu.gttsize is explicitly set but deprecated in current kernels; prefer ttm.pages_limit and remove legacy duplication after validating the boot configuration")
     cmdline = kernel_cmdline_text()
     if re.search(r"(?:^|\s)amd_iommu=off(?:\s|$)", cmdline):
-        print("  warning: amd_iommu=off can improve some Strix Halo prefill measurements but weakens DMA/device isolation and can affect VFIO, USB4, and XDNA/NPU use; prefer a kernel with AMD PerfOpt instead of treating this as a safe default")
+        print("  warning: amd_iommu=off can improve some Strix Halo prefill measurements but weakens DMA/device isolation, eliminates hardware sleep (s2idle) entirely on Strix Halo per AMD's own debug tooling, and can affect VFIO, USB4, and XDNA/NPU use; prefer a kernel with AMD PerfOpt instead of treating this as a safe default")
     if re.search(r"(?:^|\s)iommu=pt(?:\s|$)", cmdline):
         print("  iommu: iommu=pt is present; Strix Halo testing found little or no local-LLM gain versus the default, so do not expect it to substitute for PerfOpt")
     if re.search(r"(?:^|\s)amdgpu\.iommu_perfopt=0(?:\s|$)", cmdline):
