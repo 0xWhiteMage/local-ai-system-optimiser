@@ -739,3 +739,11 @@ Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimi
 ## dmem upstream state (2026-12-24)
 
 410. dmem cgroup controller upstream (A- maintainer blog + LKML): introduced 6.14, xe first, amdgpu 6.15, nouveau 7.3 — but NOT NVIDIA proprietary, consistent with the GB10 invisibility evidence; dmem.high soft limit in progress — on open drivers cgroup device-memory limits increasingly work; the project's dmem detection is correctly positioned for the transition
+
+## Co-location and scheduling evidence (2026-12-24)
+
+411. arxiv 2609.05425 CoTail (A-/B+ academic, held-out validation): unprotected nginx co-location on a serving host cut throughput 78.8%, raised TTFT 429.5% and TPOT 362.4% — the damage is CPU-side serving-stage tails before GPU submission, not slower GPU kernels; measured OS-level protections recovered up to 4.4x throughput — the strongest academic validation of the protect target's premise; blanket always-RT was inferior to measurement-guided selection, validating the project's refusal to automate RT universally
+
+412. arxiv 2606.16106 edge-inference governors (B+ academic): DVFS governor decisions that ignore memory-clock state produce deadline-miss clustering — frequency governance must account for memory clocks, consistent with the phase-aware power guidance
+
+413. SIGCOMM host network stack latency (A- peer-reviewed): Linux network tail latency is dominated by CPU resource management for networking, not packet processing — interrupt-tuning folklore addresses the wrong layer; context for why the project does not automate IRQ affinity
