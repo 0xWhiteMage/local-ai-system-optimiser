@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- The evidence-hunt reader's digest now covers the hunt's latest findings: the inert RTX 5090 power cap, the model parking tax, the hard power-off mitigation, the mmap cliff and offload cliff quantifications, the Apple residency-collapse failure mode, the Mesa/backend levers, and the container/virtualisation measurements
+
 ### Added
 
 - PCIe guidance now carries the model parking tax evidence: production telemetry plus controlled measurements show idle serving cost comes from the CUDA context holding clocks at full speed (26-67 W per GPU), not resident weights, and CUDA_DISABLE_PERF_BOOST recovers nearly all of it — advisory since it belongs to the inference server's environment
