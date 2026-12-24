@@ -2556,6 +2556,57 @@ class UtilityTests(unittest.TestCase):
                 mod.doctor(types.SimpleNamespace())
         self.assertIn("memory temperature is 96", output.getvalue())
 
+    def test_doctor_flags_gb10_stuck_clock_signature(self):
+        row = {"index": 0, "name": "GB10", "pcie_width": 16.0, "pcie_width_max": 16.0, "pcie_gen": 5.0, "pcie_gen_max": 5.0}
+        output = io.StringIO()
+        patches = [
+            mock.patch.object(mod, "print_status"),
+            mock.patch.object(mod, "nvidia_gpu_inventory", return_value=[row]),
+            mock.patch.object(mod, "hardware_kind", return_value="gb10"),
+            mock.patch.object(mod, "nvidia_cuda_version", return_value=None),
+            mock.patch.object(mod.shutil, "which", return_value="/usr/bin/nvidia-smi"),
+            mock.patch.object(mod, "nvidia_memory_metrics", return_value={}),
+            mock.patch.object(mod, "nvidia_throttle_states", return_value={}),
+            mock.patch.object(mod, "nvidia_power_fan_metrics", return_value={0: {"power_draw": 18.0, "gpu_utilization": 96.0, "fan_speed": 30.0, "graphics_clock_mhz": 600.0}}),
+            mock.patch.object(mod, "unit_state", return_value={"active": "inactive"}),
+            mock.patch.object(mod, "meminfo_value", return_value=64 * 1024 * 1024),
+            mock.patch.object(mod, "network_topology", return_value={"classification": "unknown", "rows": []}),
+        ]
+        with contextlib.ExitStack() as stack:
+            for patcher in patches:
+                stack.enter_context(patcher)
+            with contextlib.redirect_stdout(output):
+                mod.doctor(types.SimpleNamespace())
+        self.assertIn("stuck-clock signature", output.getvalue())
+        self.assertIn("remove ac power", output.getvalue().lower())
+
+    def test_doctor_does_not_flag_stuck_clock_when_idle_or_healthy(self):
+        row = {"index": 0, "name": "GB10", "pcie_width": 16.0, "pcie_width_max": 16.0, "pcie_gen": 5.0, "pcie_gen_max": 5.0}
+        for metrics in (
+            {0: {"power_draw": 12.0, "gpu_utilization": 2.0, "fan_speed": 0.0, "graphics_clock_mhz": 345.0}},
+            {0: {"power_draw": 65.0, "gpu_utilization": 98.0, "fan_speed": 40.0, "graphics_clock_mhz": 2200.0}},
+        ):
+            output = io.StringIO()
+            patches = [
+                mock.patch.object(mod, "print_status"),
+                mock.patch.object(mod, "nvidia_gpu_inventory", return_value=[row]),
+                mock.patch.object(mod, "hardware_kind", return_value="gb10"),
+                mock.patch.object(mod, "nvidia_cuda_version", return_value=None),
+                mock.patch.object(mod.shutil, "which", return_value="/usr/bin/nvidia-smi"),
+                mock.patch.object(mod, "nvidia_memory_metrics", return_value={}),
+                mock.patch.object(mod, "nvidia_throttle_states", return_value={}),
+                mock.patch.object(mod, "nvidia_power_fan_metrics", return_value=metrics),
+                mock.patch.object(mod, "unit_state", return_value={"active": "inactive"}),
+                mock.patch.object(mod, "meminfo_value", return_value=64 * 1024 * 1024),
+                mock.patch.object(mod, "network_topology", return_value={"classification": "unknown", "rows": []}),
+            ]
+            with contextlib.ExitStack() as stack:
+                for patcher in patches:
+                    stack.enter_context(patcher)
+                with contextlib.redirect_stdout(output):
+                    mod.doctor(types.SimpleNamespace())
+            self.assertNotIn("stuck-clock signature", output.getvalue())
+
     def test_throttle_active_values(self):
         self.assertTrue(mod.throttle_active("Active"))
         self.assertFalse(mod.throttle_active("Not Active"))
@@ -4403,13 +4454,20 @@ autorestartatconnect
 
     def test_nvidia_power_fan_metrics_parse_optional_fields(self):
         smi = "/usr/bin/nvidia-smi"
-        output = "0, 181.50, 72, 43\n1, 38.00, 0, 0\n"
-        with mock.patch.object(mod, "probe", return_value=types.SimpleNamespace(returncode=0, stdout=output)):
+
+        def fake_probe(cmd, **kwargs):
+            keys = cmd[1].split("=", 1)[1].split(",")
+            rows = ((0, 181.50, 72, 43, 2100), (1, 38.00, 0, 0, 2100))
+            output = "".join(", ".join(str(field) for field in row[: len(keys)]) + "\n" for row in rows)
+            return types.SimpleNamespace(returncode=0, stdout=output)
+
+        with mock.patch.object(mod, "probe", side_effect=fake_probe):
             rows = mod.nvidia_power_fan_metrics(smi)
         self.assertEqual(rows[0]["power_draw"], 181.5)
         self.assertEqual(rows[0]["gpu_utilization"], 72.0)
         self.assertEqual(rows[0]["fan_speed"], 43.0)
         self.assertEqual(rows[1]["fan_speed"], 0.0)
+        self.assertEqual(rows[0]["graphics_clock_mhz"], 2100.0)
 
     def test_linux_power_profile_rejects_unrecognised_output(self):
         with mock.patch.object(mod.shutil, "which", return_value="/usr/bin/powerprofilesctl"), mock.patch.object(mod, "probe", return_value=types.SimpleNamespace(returncode=0, stdout="unknown\n")):
