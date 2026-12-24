@@ -3,8 +3,8 @@
 ## Current milestone flow
 
 - `main` is the published stable line.
-- `main` contains the reviewed v0.3.0 GB10 release.
-- `v0.4` is the integration branch for the next generic cross-hardware/local-AI milestone.
+- `main` contains the reviewed v0.4.x cross-hardware releases.
+- `v0.5` is the integration branch for the current milestone (evidence-hunt ledger growth, noise-aware verdicts, deepened doctor diagnostics).
 - Focused changes should be developed on short-lived branches and opened as pull requests into the appropriate integration branch.
 - Split broad work by semantic layer: interface copy/layout, behaviour/safety, documentation/media, then release hygiene. Do not mix unrelated fixes merely because they touch the same file.
 - Do not push release tags or version bumps for every unmerged iteration. Changes should accumulate in the appropriate milestone changelog section before release.
