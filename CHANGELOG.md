@@ -32,6 +32,7 @@ _Includes all work merged since v0.4.0: the evidence-hunt ledger grew to 1068 gr
 - **Strix Halo IOMMU sleep-cost warning** — `amd_iommu=off` eliminates hardware sleep entirely on Strix Halo (AMD's own debug tooling).
 - **GB10 NVMe interrupt-coalescing diagnostic** — queue-depth-1 random reads measured 3.7x slower with the vendor service active; engines streaming weights from SSD are the affected case. Vendor-provided remediation documented; read-only.
 - **Interleaved-measurement design proposal** (`docs/interleaved-measurement.md`) — the open sequential-bias question for the benchmark loop, what hardware validation must demonstrate, and why it is not implemented untested.
+- **Evidence-backed doctor advisories from the deepened ledger** — CUDA graphs hurt about a quarter of measured workloads; KV-cache compression gains shrink in production; zram compresses inference data only 0.2-9.3%; engine choice spreads per-token energy 25x on identical hardware; PCIe offload transfer dwarfs compute 2400:1 per layer with pinned memory nearly 3x faster than pageable; naive NUMA interleave worse than default in a third of measured configurations; LRU prefix-cache eviction workload-dependent; memory latency nonlinear under load; hugepage promotion fragmentation vicious cycle; turbo-boost benchmarking errors reach 8%; unified-memory CPU/GPU contention up to 45x; Apple package power excludes DRAM (system wall power 15-25x higher). All advisory-only — engine and user-owned decisions, nothing automated.
 
 ### Changed
 
