@@ -17,18 +17,18 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 593,
-    "seconds": 17.8,
-    "scanned_at": "2026-12-24T05:12:49Z",
+    "seconds": 17.4,
+    "scanned_at": "2026-12-24T05:14:16Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 1.4,
+        "seconds": 1.3,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 3.3,
+        "seconds": 3.6,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,13 +40,13 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 3.2,
+        "seconds": 3.0,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 19,
-        "seconds": 10.1,
+        "seconds": 9.9,
         "ok": true,
         "files": 593
       },
@@ -785,7 +785,7 @@
     "coverage": {
       "files_total": 593,
       "files_scanned": 580,
-      "bytes_total": 3574210,
+      "bytes_total": 3575596,
       "bytes_scanned": 1452842,
       "bytes_scanned_pct": 40.6,
       "skipped": {
@@ -952,9 +952,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51515564286",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51515773198",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "f7aa311d08892b60885904077e8e28807fe135da"
+    "scanned_sha": "788af4cc8642161ee6a8d3b7ebf693caf32ff512"
   },
   "privacy_summary": {
     "pii": [
@@ -1436,7 +1436,7 @@
       "severity": "low",
       "rule": "pii-log",
       "file": "sparktuner",
-      "line": 14574,
+      "line": 14577,
       "title": "pii-log: log line with PII",
       "snippet": "print(\" platform: mobile/workstation cards may reject `nvidia-smi -pl` depending on driver/VBIOS/platform design; use the vendor platform profile instead of for",
       "meaning": "A log/print statement names personal data: it can end up in log files, log shippers and crash reports.",
