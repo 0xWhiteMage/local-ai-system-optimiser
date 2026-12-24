@@ -14609,7 +14609,8 @@ def print_pcie_ai_guidance(rows, cuda_version=None):
     if any("RTX 40" in family for family in families):
         print("  RTX 40/Ada: per-tensor FP8 depends on a sufficiently new CUDA/cuBLASLt/runtime stack")
     if any("RTX 50" in family for family in families):
-        print("  RTX 50 power cap: controlled 80-measurement evidence found the hungriest single-card inference workload drawing about 362 W mean — below the lowest settable cap of 400 W — so a power limit cannot trade throughput for watts on such inference workloads; efficiency has to come from elsewhere")
+        print("  RTX 50 power cap: controlled 80-measurement evidence found the hungriest single-card inference workload drawing about 362 W mean — below the lowest settable cap of 400 W. But caps bind on instantaneous power, not the mean: independent llama-bench measurements on the same card found the 400 W cap costing 13.8% prefill while decode lost only 1.4%. Expect power caps to clip bursty prefill while leaving steady decode nearly untouched")
+
         note = "  RTX 50/Blackwell: FP8 block scaling needs CUDA 12.9+; NVFP4 support is partial on consumer 12.x GPUs"
         version = cuda_version_tuple(cuda_version)
         if version and version < (12, 9):
