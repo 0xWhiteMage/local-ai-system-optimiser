@@ -1377,6 +1377,7 @@ def nvidia_power_fan_metrics(smi):
     if not smi:
         return {}
     for keys in (
+        ["index", "power.draw", "utilization.gpu", "fan.speed", "clocks.current.graphics"],
         ["index", "power.draw", "utilization.gpu", "fan.speed"],
         ["index", "power.draw", "utilization.gpu"],
         ["index", "power.draw"],
@@ -1395,6 +1396,7 @@ def nvidia_power_fan_metrics(smi):
                 "power_draw": numeric_field(parts[1]),
                 "gpu_utilization": numeric_field(parts[2]) if len(parts) > 2 else None,
                 "fan_speed": numeric_field(parts[3]) if len(parts) > 3 else None,
+                "graphics_clock_mhz": numeric_field(parts[4]) if len(parts) > 4 and len(keys) > 4 else None,
             }
         return metrics
     return {}
@@ -14783,6 +14785,9 @@ def doctor(args):
             findings.append(f"GPU {index} is drawing {power_fan['power_draw']:g} W against a {row['power_limit']:g} W configured cap under apparent load; the cap may not be binding for memory-bound decode, so benchmark rather than assuming it changed anything.")
         if power_fan.get("fan_speed") == 0 and power_fan.get("power_draw") is not None and power_fan["power_draw"] > 100:
             findings.append(f"GPU {index} reports 0% fan speed while drawing {power_fan['power_draw']:g} W; verify fan reporting/control and cooling before sustained inference.")
+        clock_now = power_fan.get("graphics_clock_mhz")
+        if kind == "gb10" and clock_now is not None and clock_now <= 900 and (power_fan.get("gpu_utilization") or 0) >= 50 and power_fan.get("power_draw") is not None and power_fan["power_draw"] <= 30:
+            findings.append(f"GPU {index} is at {clock_now:g} MHz with {power_fan['gpu_utilization']:g}% utilisation and only {power_fan['power_draw']:g} W — this matches the root-caused GB10 stuck-clock signature (embedded controller stops publishing after an EFI RTC/thermal mailbox collision; no throttle reason is reported). If sustained load confirms it, a reboot will not clear it: shut down, remove AC power from the wall AND the brick for at least five minutes, then reconnect. Disabling rtcsync (the `time` target) prevents recurrence.")
         memory_temp = memory_metrics.get(index, {}).get("memory_temp")
         if memory_temp is not None and memory_temp >= 95:
             findings.append(f"GPU {index} memory temperature is {memory_temp:g} C; sustained high memory temperature can throttle or age GDDR memory, so inspect cooling, airflow, power, and vendor limits before long inference runs.")
