@@ -135,10 +135,10 @@ MANAGED_UNITS = {
 
 SETUP = ["time", "cpu", "gpu", "memory", "memmap", "storage", "display", "headless", "services"]
 INTERACTIVE_SETUP = ["time", "cpu", "gpu", "memory", "memmap", "oom", "storage", "display", "headless", "services"]
-EXPERIMENTAL_TARGETS = ["thp", "driver", "cppc", "cppcepp", "power", "macpower", "amdpower", "amdpowercap", "linuxpower", "intelpowercap"]
-TUI_TARGET_ORDER = ["time", "cpu", "gpu", "memory", "memmap", "thp", "oom", "storage", "display", "headless", "services", "wifi", "persistence", "driver", "cppc", "cppcepp", "power", "macgpu", "macpower", "macheadless", "amdpower", "amdpowercap", "amdmem", "linuxpower", "intelpowercap"]
+EXPERIMENTAL_TARGETS = ["thp", "driver", "cppc", "cppcepp", "power", "macpower", "amdpower", "amdpowercap", "linuxpower", "intelpowercap", "cpugov"]
+TUI_TARGET_ORDER = ["time", "cpu", "gpu", "memory", "memmap", "thp", "oom", "storage", "display", "headless", "services", "wifi", "persistence", "driver", "cppc", "cppcepp", "power", "macgpu", "macpower", "macheadless", "amdpower", "amdpowercap", "amdmem", "linuxpower", "intelpowercap", "cpugov"]
 CORE = ["time", "cpu", "gpu", "memory", "storage", "display"]
-SIMPLE_TWEAKS = {"time", "cpu", "gpu", "memory", "memmap", "thp", "oom", "storage", "display", "headless", "services", "firmware", "docker", "wifi", "persistence", "kdump", "protect", "driver", "cppc", "cppcepp", "power", "macgpu", "macpower", "macheadless", "amdpower", "amdpowercap", "amdmem", "linuxpower", "intelpowercap"}
+SIMPLE_TWEAKS = {"time", "cpu", "gpu", "memory", "memmap", "thp", "oom", "storage", "display", "headless", "services", "firmware", "docker", "wifi", "persistence", "kdump", "protect", "driver", "cppc", "cppcepp", "power", "macgpu", "macpower", "macheadless", "amdpower", "amdpowercap", "amdmem", "linuxpower", "intelpowercap", "cpugov"}
 ALIASES = {
     "time-sync": "time",
     "gpu-clock-cap": "gpu",
@@ -1534,7 +1534,7 @@ def hardware_kind(refresh=False):
 GB10_ONLY_TARGETS = {"time", "cpu", "memory", "oom", "display", "driver", "cppc", "cppcepp", "firmware"}
 APPLE_ONLY_TARGETS = {"macgpu", "macpower", "macheadless"}
 LINUX_ONLY_TARGETS = {
-    "time", "cpu", "gpu", "memory", "memmap", "thp", "oom", "storage", "display", "headless", "services", "firmware", "docker", "wifi", "persistence", "kdump", "protect", "driver", "cppc", "cppcepp", "power", "amdpower", "amdpowercap", "amdmem", "linuxpower", "intelpowercap",
+    "time", "cpu", "gpu", "memory", "memmap", "thp", "oom", "storage", "display", "headless", "services", "firmware", "docker", "wifi", "persistence", "kdump", "protect", "driver", "cppc", "cppcepp", "power", "amdpower", "amdpowercap", "amdmem", "linuxpower", "intelpowercap", "cpugov",
 }
 PCIE_SETUP = ["storage", "memmap", "persistence", "headless", "services"]
 LINUX_GENERIC_SETUP = ["storage", "memmap"]
@@ -2008,7 +2008,7 @@ SSH_PROBE_SCRIPT = (
     "for d in /sys/bus/pci/devices/*; do if [ -r \"$d/vendor\" ] && [ \"$(cat \"$d/vendor\" 2>/dev/null)\" = 0x8086 ]; then for f in \"$d\"/hwmon/hwmon*/power1_max; do if [ -r \"$f\" ] && [ -r \"${f%power1_max}power1_rated_max\" ]; then echo intel-powercap:yes; fi; done; fi; done; "
     "cppcauto=$(cat /sys/module/cppc_cpufreq/parameters/auto_sel_mode 2>/dev/null); case \"$cppcauto\" in Y|y|1|2|3|true|enabled|performance|balance_performance|balance-performance|default_epp) eppok=no; eppbad=no; for f in /sys/devices/system/cpu/cpu[0-9]*/acpi_cppc/energy_perf; do if [ -e \"$f\" ]; then eppok=yes; if [ ! -r \"$f\" ]; then eppbad=yes; fi; fi; done; if [ \"$eppok\" = yes ] && [ \"$eppbad\" = no ]; then echo cppc-epp:yes; fi;; esac; "
     'for d in /sys/class/drm/card[0-9]*/device; do if [ -r "$d/vendor" ] && [ "$(cat "$d/vendor" 2>/dev/null)" = 0x1002 ]; then for f in "$d"/hwmon/hwmon*/power1_cap; do if [ -r "$f" ] && [ -r "${f}_default" ] && [ -r "${f}_min" ] && [ -r "${f}_max" ]; then cap=$(cat "$f" 2>/dev/null); def=$(cat "${f}_default" 2>/dev/null); min=$(cat "${f}_min" 2>/dev/null); max=$(cat "${f}_max" 2>/dev/null); case "$cap" in ""|*[!0-9]*) continue;; esac; case "$def" in ""|*[!0-9]*) continue;; esac; case "$min" in ""|*[!0-9]*) continue;; esac; case "$max" in ""|*[!0-9]*) continue;; esac; if [ "$def" -gt 0 ] && [ "$max" -gt 0 ]; then echo "amd-cap:$f"; fi; fi; done; fi; done; if [ -e /sys/module/ttm/parameters/pages_limit ]; then echo ttm-pages:yes; fi; '
-    "if command -v omarchy >/dev/null 2>&1 || [ -x \"$HOME/.local/share/omarchy/bin/omarchy\" ] || [ -x \"$HOME/.local/share/omarchy/omarchy\" ]; then echo omarchy:yes; fi; if command -v powerprofilesctl >/dev/null 2>&1; then pp=$(powerprofilesctl get 2>/dev/null); case \"$pp\" in performance|balanced|power-saver) echo powerprofiles:yes;; esac; fi; if command -v nmcli >/dev/null 2>&1; then nmcli -t -f TYPE device 2>/dev/null | while read -r type; do if [ \"$type\" = wifi ]; then echo wifi:yes; break; fi; done; fi; if command -v systemctl >/dev/null 2>&1; then for unit in tuned.service auto-cpufreq.service tlp.service; do if systemctl is-active --quiet \"$unit\" 2>/dev/null; then echo \"power-policy-conflict:$unit\"; fi; done; nvunit=$(systemctl list-unit-files nvidia-persistenced.service --no-legend 2>/dev/null); case \"$nvunit\" in *nvidia-persistenced.service*) echo nvidia-persistence:yes;; esac; fi; "
+    "if command -v omarchy >/dev/null 2>&1 || [ -x \"$HOME/.local/share/omarchy/bin/omarchy\" ] || [ -x \"$HOME/.local/share/omarchy/omarchy\" ]; then echo omarchy:yes; fi; if command -v powerprofilesctl >/dev/null 2>&1; then pp=$(powerprofilesctl get 2>/dev/null); case \"$pp\" in performance|balanced|power-saver) echo powerprofiles:yes;; esac; fi; if command -v nmcli >/dev/null 2>&1; then nmcli -t -f TYPE device 2>/dev/null | while read -r type; do if [ \"$type\" = wifi ]; then echo wifi:yes; break; fi; done; fi; if command -v systemctl >/dev/null 2>&1; then for unit in tuned.service auto-cpufreq.service tlp.service; do if systemctl is-active --quiet \"$unit\" 2>/dev/null; then echo \"power-policy-conflict:$unit\"; fi; done; for f in /sys/devices/system/cpu/cpu[0-9]*/cpufreq/scaling_governor; do if [ -e \"$f\" ]; then echo cpugov:yes; break; fi; done; nvunit=$(systemctl list-unit-files nvidia-persistenced.service --no-legend 2>/dev/null); case \"$nvunit\" in *nvidia-persistenced.service*) echo nvidia-persistence:yes;; esac; fi; "
     "if [ \"$(uname -s)\" = Darwin ]; then if sysctl -n iogpu.wired_limit_mb >/dev/null 2>&1; then echo iogpu-wired:yes; fi; if command -v pmset >/dev/null 2>&1; then echo pmset:yes; pmset -g cap 2>/dev/null | while read -r cap rest; do case \"$cap $rest\" in \"Capabilities for AC Power:\") echo mac-cap-source:ac;; \"Capabilities for Battery Power:\") echo mac-cap-source:battery;; \"Capabilities for \"*) echo mac-cap-source:other;; esac; case \"$cap\" in sleep|lowpowermode|highpowermode) echo \"mac-cap-$cap:yes\";; esac; done; fi; fi; "
     "printf \"\\n--SUDO--\\n\"; if sudo -n true 2>/dev/null; then echo yes; else echo no; fi; "
     "printf \"\\n--PYTHON--\\n\"; if python3 -c \"import sys; raise SystemExit(sys.version_info < (3, 9))\" >/dev/null 2>&1; then echo yes; else echo no; fi; printf \"\\n--UID--\\n\"; id -u 2>/dev/null || echo unknown'"
@@ -2119,6 +2119,7 @@ def ssh_probe_host(host, connect_timeout=4, password=None, strict_known=False, j
     nv_persistence = "nvidia-persistence:yes" in raw_lower
     intel_powercap = "intel-powercap:yes" in raw_lower
     cppc_epp = "cppc-epp:yes" in raw_lower
+    cpugov = "cpugov:yes" in raw_lower
     wifi = "wifi:yes" in raw_lower
     powercap_rows = [line.strip().split(":", 1)[1] for line in hardware_lines if line.strip().lower().startswith("nv-powercap-row:")]
     clock_rows = [line.strip().split(":", 1)[1] for line in hardware_lines if line.strip().lower().startswith("nv-clock-row:")]
@@ -2159,6 +2160,7 @@ def ssh_probe_host(host, connect_timeout=4, password=None, strict_known=False, j
         "power_policy_conflicts": power_policy_conflicts,
         "intel_powercap": intel_powercap,
         "cppc_epp": cppc_epp,
+        "cpugov": cpugov,
         "wifi": wifi,
         "memtotal_kib": memtotal_kib,
         "error": "",
@@ -3067,6 +3069,11 @@ def cluster_greenlight(infos, args, require_sudo_nopasswd=False, targets=None):
             reasons.append("Intel xe power1_max/power1_rated_max interface not detected")
         if "cppcepp" in (targets or []) and not info.get("cppc_epp"):
             reasons.append("active CPPC autonomous energy_perf interface not detected")
+        if "cpugov" in (targets or []) and not info.get("cpugov"):
+            reasons.append("cpufreq scaling_governor interface not detected")
+        if "cpugov" in (targets or []) and info.get("power_policy_conflicts"):
+            conflict_text = ", ".join(info.get("power_policy_conflicts", []))
+            reasons.append(f"active power policy service(s) own frequency tuning: {conflict_text}")
         if "wifi" in (targets or []) and not info.get("wifi"):
             reasons.append("NetworkManager Wi-Fi interface not detected")
         if "macgpu" in (targets or []) and not info.get("mac_wired"):
@@ -3176,6 +3183,7 @@ def local_cluster_info(args):
         "power_policy_conflicts": active_power_policy_conflicts(),
         "intel_powercap": bool(intel_power_cap_rows(intel_gpu_inventory())),
         "cppc_epp": cppc_epp_available() if platform.system() == "Linux" else False,
+        "cpugov": cpu_governor_available(),
         "wifi": bool(wifi_interfaces()),
         "memtotal_kib": total_memory_kib(),
         "boot_id": local_boot_id(),
@@ -7501,6 +7509,53 @@ def apply_cppc_epp(dry_run, state, args):
     return True
 
 
+def cpu_governor_paths():
+    return sorted(Path("/sys/devices/system/cpu").glob("cpu[0-9]*/cpufreq/scaling_governor"))
+
+
+def cpu_governor_rows():
+    rows = []
+    for path in cpu_governor_paths():
+        try:
+            rows.append({"path": path, "value": path.read_text().strip()})
+        except OSError:
+            rows.append({"path": path, "value": None})
+    return rows
+
+
+def cpu_governor_available():
+    return platform.system() == "Linux" and bool(cpu_governor_paths())
+
+
+def apply_cpu_governor(dry_run, state, args):
+    rows = cpu_governor_rows()
+    if not rows:
+        if dry_run:
+            print("+ write /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor to performance")
+            print("note: CPU governor change is runtime-only and resets at reboot")
+            return True
+        raise SystemExit("error: no cpufreq scaling_governor sysfs controls were detected")
+    unreadable = [str(row["path"]) for row in rows if not row.get("value")]
+    if unreadable and not dry_run:
+        raise SystemExit("error: could not read every scaling_governor value needed for rollback: " + ", ".join(unreadable))
+    if rows and all(row.get("value") == "performance" for row in rows):
+        print("skip cpugov: CPU scaling governor is already performance on every core")
+        return False
+    originals = {str(row["path"]): row["value"] for row in rows if row.get("value")}
+    remember_original_mapping(state, "cpu_governor_values", originals)
+    for row in rows:
+        write_change(row["path"], "performance\n", dry_run)
+        if not dry_run:
+            try:
+                actual = row["path"].read_text().strip()
+            except OSError:
+                actual = None
+            if actual != "performance":
+                print(f"warning: {row['path']} reported {actual!r} after writing performance; the kernel or a power-policy service may override governor choice")
+    print("note: CPU governor change is immediate but runtime-only; a reboot or power-policy service can restore the previous governor. Measured evidence: schedutil under-clocks bursty inference decode across platforms — if you benchmark this on your hardware, please report the result as a hardware-validation issue so the evidence ladder can promote or retire this target")
+    return True
+
+
 def regenerate_initramfs(state, path, dry_run):
     command = initramfs_regen_command()
     if not command and not dry_run:
@@ -9461,6 +9516,8 @@ def review_messages(targets, args, cluster_mode=False):
         warning("intelpowercap can sharply reduce prompt/generation speed if set too low; it normally resets at reboot/driver reload")
     if "cppcepp" in targets:
         warning("cppcepp can reduce CPU frequency/inference responsiveness at higher values; it normally resets at reboot")
+    if "cpugov" in targets:
+        warning("cpugov keeps CPU cores at maximum frequency, increasing idle power consumption and heat; it normally resets at reboot")
     if "gpu" in targets and planned_hardware_kind(args) == "nvidia-pcie":
         if str(getattr(args, "gpu", "")).strip().lower() == "uncapped":
             warning("Removing PCIe GPU clock ceilings restores burst boost but can increase heat, power use, and fan noise")
@@ -10048,6 +10105,7 @@ def tweak_capabilities(args):
         amd_rows = amd_gpu_inventory() if platform.system() == "Linux" else []
         capabilities = {
             "linuxpower": platform.system() == "Linux" and bool(linux_power_profile()) and not omarchy_detected() and not active_power_policy_conflicts(),
+            "cpugov": cpu_governor_available() and not active_power_policy_conflicts(),
             "intelpowercap": platform.system() == "Linux" and bool(intel_power_cap_rows(intel_gpu_inventory())),
             "cppcepp": platform.system() == "Linux" and cppc_epp_available(),
             "amd_power": platform.system() == "Linux" and bool(amd_power_states()) and any(row.get("integrated_hint") for row in amd_rows),
@@ -10206,6 +10264,22 @@ def experimental_choice_specs(args):
                 "evidence": "NVIDIA kernel patches expose energy_perf as a performance/energy-saving preference; independent idle-power measurements are still limited",
                 "short_evidence": "Vendor mechanism, limited measurement",
                 "risk": "Immediate CPU frequency-policy change; rollback restores recorded per-CPU values but reboot also resets them",
+            }
+        )
+    if linux_kind and capabilities.get("cpugov"):
+        chosen.append(
+            {
+                "key": "cpugov",
+                "title": "CPU Performance Governor",
+                "benefit": "Holds CPU cores at maximum frequency, removing ramp latency that under-clocks bursty inference decode",
+                "tradeoff": "Higher idle power consumption and heat; runtime-only and resets at reboot",
+                "question": "Set the CPU scaling governor to performance until reboot?",
+                "value": "performance",
+                "default": False,
+                "experimental": True,
+                "evidence": "Cross-platform measurements show schedutil holding clocks low during bursty decode (GB10, Linux-MLX, Android); the ramp-lag mechanism is documented. Exact gain is hardware/workload-specific — reports welcome via hardware-validation issues",
+                "short_evidence": "Cross-platform, measured",
+                "risk": "Immediate frequency-policy change; rollback restores recorded per-CPU governor values",
             }
         )
     if linux_kind and linuxpower_available:
@@ -10780,6 +10854,7 @@ def short_value(spec, args, width=None):
         "amdpowercap": str(getattr(args, "amd_power_cap", "90%")),
         "amdmem": str(getattr(args, "amd_memory_limit", "65%")),
         "linuxpower": str(getattr(args, "linux_power", "performance")),
+        "cpugov": "performance",
         "intelpowercap": str(getattr(args, "intel_power_cap", "90%")),
         "persistence": "Daemon on",
     }
@@ -11301,6 +11376,7 @@ TARGET_EFFECT_TAGS = {
     "amdpowercap": "Runtime only; resets at reboot",
     "amdmem": "Persists; initramfs regenerated, reboot to apply or undo",
     "linuxpower": "Applies immediately; persists across reboots",
+    "cpugov": "Runtime only; resets at reboot",
     "intelpowercap": "Runtime only; resets at reboot",
 }
 
@@ -12739,6 +12815,14 @@ def validate_experiment_values(targets, args, state=None):
             raise SystemExit("error: no ACPI CPPC energy_perf sysfs controls were detected")
         if strict_check and not cppc_auto_selection_enabled():
             raise SystemExit("error: CPPC autonomous selection is not active; apply cppc, reboot, then apply cppcepp")
+    if "cpugov" in targets:
+        strict_check = not args.dry_run or getattr(args, "strict_validation", False)
+        if strict_check and platform.system() != "Linux":
+            raise SystemExit("error: cpugov is a Linux cpufreq target and is unavailable on this platform")
+        if strict_check and not cpu_governor_paths():
+            raise SystemExit("error: no cpufreq scaling_governor sysfs controls were detected")
+        if strict_check and active_power_policy_conflicts():
+            raise SystemExit("error: active power policy service(s) already own CPU frequency tuning: " + ", ".join(active_power_policy_conflicts()) + "; they will fight manual governor changes. Disable them intentionally or skip cpugov")
     if "intelpowercap" in targets:
         inventory = intel_gpu_inventory()
         rows = intel_power_cap_rows(inventory)
@@ -12943,6 +13027,8 @@ def _apply_targets_unlocked(targets, args):
                     result = apply_cppc(args.dry_run, state)
                 elif target == "cppcepp":
                     result = apply_cppc_epp(args.dry_run, state, args)
+                elif target == "cpugov":
+                    result = apply_cpu_governor(args.dry_run, state, args)
                 elif target == "firmware":
                     result = firmware_update(args.dry_run, assume_yes=getattr(args, "yes", False))
                 if result is False:
@@ -15042,6 +15128,8 @@ def clear_completed_undo_originals(state, target):
         exact.add("intel_power_caps")
     elif target == "cppcepp":
         exact.add("cppc_epp_values")
+    elif target == "cpugov":
+        exact.add("cpu_governor_values")
     elif target == "thp":
         exact.update({"thp_enabled", "thp_defrag"})
         exact.update(file_keys(THP_CONF))
@@ -15498,6 +15586,27 @@ def _undo_unlocked(args):
                             cppc_epp_failures.append(f"{path}: {exc}")
                 if cppc_epp_failures:
                     raise RuntimeError("CPPC energy-preference undo incomplete: " + "; ".join(cppc_epp_failures))
+            elif target == "cpugov":
+                values = originals.get("cpu_governor_values", {})
+                if not isinstance(values, dict):
+                    raise RuntimeError("invalid recorded CPU governor values")
+                governor_failures = []
+                for name, value in values.items():
+                    path = Path(str(name))
+                    if not re.fullmatch(r"/sys/devices/system/cpu/cpu\d+/cpufreq/scaling_governor", str(path)) or not isinstance(value, str) or not re.fullmatch(r"[a-z_]+", value):
+                        governor_failures.append(f"{path}: invalid recorded governor")
+                        continue
+                    print(f"+ restore {path} to {value}")
+                    if not args.dry_run:
+                        try:
+                            path.write_text(value + "\n")
+                            actual = path.read_text().strip()
+                            if actual != value:
+                                governor_failures.append(f"{path}: kernel reported {actual!r} after restoring {value}")
+                        except OSError as exc:
+                            governor_failures.append(f"{path}: {exc}")
+                if governor_failures:
+                    raise RuntimeError("CPU governor undo incomplete: " + "; ".join(governor_failures))
             elif target == "intelpowercap":
                 caps = originals.get("intel_power_caps", {})
                 if not isinstance(caps, dict):

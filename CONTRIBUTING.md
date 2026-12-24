@@ -32,6 +32,15 @@ Most targets ship without validation on physical GB10, RTX, AMD, Intel, or Apple
 
 Single-system measurements can justify moving a target *into* experimental or improving its documentation, but promotion out of experimental needs either vendor documentation or reproduction on independent systems — ideally two reporters with different hardware in the same PR thread.
 
+### The experimental pipeline runs in both directions
+
+Experimental is a pipeline, not a warehouse. Entry criteria: a single-system reproducible positive measurement (or vendor-documented mechanism with validation-limited measurement), full reversibility, bounded downside, and no conflict with the prohibited list. Exit goes two ways:
+
+- **Promotion** — vendor documentation or reproduction on independent systems, per the ladder above.
+- **Retirement** — controlled evidence that the optimisation does nothing or harms the target workload removes the target from experimental, with the evidence cited in the changelog. Known-bad ideas must not linger for users to rediscover the hard way; contradicting measurements are as valuable as confirming ones.
+
+Experimental targets should cite their evidence and invite reports in their user-facing copy — users cannot test what they cannot discover.
+
 ### How to submit
 
 - Open a **hardware validation report** issue first with the evidence above; maintainers will say which tier the evidence supports before you write code.
