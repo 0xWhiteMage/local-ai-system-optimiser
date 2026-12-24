@@ -1,0 +1,5 @@
+# Wave: entry 1153 (2026-12-24)
+
+## 1153. gb10 four-node cluster network characterization: tensor parallelism accelerates decode up to 2.5x over rdma — reverse of the datacenter tradeoff — SC workshop paper — https://csdl-downloads.ieeecomputer.org/proceedings/sc-w/2026/1221/00/122100a167.pdf
+- Grade: A (peer-reviewed, two-stage envelope-plus-application method, 110 measurement cells, 20 configurations)
+- Bucket: gb10-clustering. The definitive GB10 cluster study: decode is memory-bandwidth bound (0.69-0.86 of roofline); because TP divides the per-node weight read, it accelerates decoding up to 2.5x over RDMA — the reverse of the usual tradeoff. Per-node decode traffic stays under 4% of the 200 Gb/s link even at batch 32 — bandwidth is not the bottleneck — but RDMA-vs-TCP changes end-to-end token latency 2.0-7.1x. Expert parallelism changed inter-node traffic less than 0.5% because vLLM's default backend retains all-reduce. Confirms and quantifies the project's multi-node latency-not-bandwidth finding on the exact target hardware.
