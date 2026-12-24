@@ -14414,6 +14414,62 @@ def thunderbolt_net_links():
     return links
 
 
+def memory_cgroup_cap():
+    if platform.system() != "Linux":
+        return None
+    try:
+        lines = Path("/proc/self/cgroup").read_text().splitlines()
+    except OSError:
+        return None
+    rel = None
+    for line in lines:
+        parts = line.split(":", 2)
+        if len(parts) == 3 and (parts[1] == "" or "memory" in parts[1].split(",")):
+            rel = parts[2]
+            if parts[1] == "":
+                break
+    if rel is None:
+        return None
+    v2_root = Path("/sys/fs/cgroup")
+    use_v2 = (v2_root / "cgroup.controllers").exists()
+    root = v2_root if use_v2 else Path("/sys/fs/cgroup/memory")
+    knob = "memory.max" if use_v2 else "memory.limit_in_bytes"
+    cap = None
+    cap_path = None
+    parts = [p for p in rel.split("/") if p]
+    candidates = [Path("/")]
+    for part in parts:
+        candidates.append(candidates[-1] / part)
+    for candidate in candidates:
+        base = root / str(candidate).lstrip("/")
+        text = sysfs_text(base / knob)
+        if not text:
+            continue
+        text = text.strip()
+        if text in ("max", ""):
+            continue
+        try:
+            value = int(text)
+        except ValueError:
+            continue
+        if value >= 1 << 60:
+            continue
+        if cap is None or value < cap:
+            cap = value
+            cap_path = str(candidate)
+    if cap is None:
+        return None
+    total = None
+    try:
+        total = os.sysconf("SC_PAGE_SIZE") * os.sysconf("SC_PHYS_PAGES")
+    except (ValueError, OSError, AttributeError):
+        pass
+    if total and cap >= total:
+        return None
+    return {"bytes": cap, "path": cap_path or rel, "total": total}
+
+
+
 def hybrid_intel_detected():
     if platform.system() != "Linux":
         return False
@@ -14503,6 +14559,16 @@ def print_linux_ai_guidance():
         if ratio > 0.01:
             detail += f" — throttled in {ratio * 100:.1f}% of scheduling periods; measured evidence shows hard CPU limits degrading tail latency up to 5x even when utilization is unchanged, because throttling adds up to a full period of dead time per boundary. Latency-sensitive inference in containers does better with cpu weights/shares than hard quotas"
         print(detail)
+    mem_cap = memory_cgroup_cap()
+    if mem_cap:
+        gib = mem_cap["bytes"] / (1024 ** 3)
+        total_note = f" of {mem_cap['total'] / (1024 ** 3):.0f} GiB installed" if mem_cap.get("total") else ""
+        print(f"  cgroup memory cap: this process is inside a memory-limited cgroup ({mem_cap['path']}, capped at {gib:.1f} GiB{total_note}) — measured operator evidence shows inherited cgroup memory caps silently corrupting inference and benchmarks (24 tok/s became 5.76 tok/s on one measured system) because the limit follows the session that launched the server. Run inference and benchmarks through their own scope (for example `systemd-run --user --scope -p MemoryMax=infinity`) or verify the cap is deliberate")
+    mem_cap = memory_cgroup_cap()
+    if mem_cap:
+        gib = mem_cap["bytes"] / (1024 ** 3)
+        total_note = f" of {mem_cap['total'] / (1024 ** 3):.0f} GiB installed" if mem_cap.get("total") else ""
+        print(f"  cgroup memory cap: this process is inside a memory-limited cgroup ({mem_cap['path']}, capped at {gib:.1f} GiB{total_note}) — measured operator evidence shows inherited cgroup memory caps silently corrupting inference and benchmarks (24 tok/s became 5.76 tok/s on one measured system) because the limit follows the session that launched the server. Run inference and benchmarks through their own scope (for example `systemd-run --user --scope -p MemoryMax=infinity`) or verify the cap is deliberate")
     ksm = ksm_active()
     if ksm:
         print("  warning: kernel samepage merging (KSM) is active — controlled measurements show CPU-based page merging inflating co-running workload tail latency 5-10.9x; on a dedicated inference box it buys memory deduplication you rarely need at a latency cost you feel. Disable with `echo 0 | sudo tee /sys/kernel/mm/ksm/run` (runtime-only, resets at boot) if inference latency matters more than dedup savings")
