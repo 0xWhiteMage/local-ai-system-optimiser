@@ -9688,7 +9688,7 @@ def wizard_target_line(args):
     print("Low-impact baseline:")
     baseline = baseline_choice_keys(args)
     if "time" in baseline:
-        print("  • time     stop EFI RTC writes; keep NTP time")
+        print("  • time     stop EFI RTC writes; keep NTP time — also disarms the root-caused stuck-clock failure mode")
     if "storage" in baseline:
         print("  • storage  256 KiB read-ahead: fast model loads without harming mmap streaming")
     if not baseline:
@@ -13860,6 +13860,8 @@ def print_status():
     if sta_unsync is not None:
         rtc_note = "RTC writes disarmed" if sta_unsync else "RTC writes may be armed after NTP sync"
     print(f"time: kernel status {raw}; {rtc_note}; chrony={probe(['systemctl', 'is-active', chrony_unit_name()]).stdout.strip() or 'unknown'}")
+    if kind == "gb10" and sta_unsync is False:
+        print("  warning: EFI RTC writes are armed on this GB10 — a root-caused failure mode reported since February: the kernel writes the hardware clock after the first NTP sync of every boot and every 11 minutes thereafter, and when that write overlaps fan/thermal traffic in the embedded-controller mailbox the EC can stop publishing — the GPU then sticks at 500-850 MHz and about 20 W under full load with NO throttle reason reported, survives reboots, and clears only with AC removal (a cold drain). The `time` target already disables rtcsync, which keeps STA_UNSYNC set and is exactly the workaround owners converged on; applying it disarms this failure mode")
     smi = shutil.which("nvidia-smi")
     if smi:
         out = gpu_status(smi)
