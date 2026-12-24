@@ -14390,6 +14390,7 @@ def print_linux_ai_guidance():
     if ksm:
         print("  warning: kernel samepage merging (KSM) is active — controlled measurements show CPU-based page merging inflating co-running workload tail latency 5-10.9x; on a dedicated inference box it buys memory deduplication you rarely need at a latency cost you feel. Disable with `echo 0 | sudo tee /sys/kernel/mm/ksm/run` (runtime-only, resets at boot) if inference latency matters more than dedup savings")
     print("  hugepage advisory: independent measured evidence (upstream llama.cpp A/B plus a serving-vendor report) found the glibc allocator asking for huge pages cutting page faults per request from ~124k to under 2k and raising throughput up to 21% — GLIBC_TUNABLES=glibc.malloc.hugetlb=1 in the inference server's environment is zero-cost and reversible, glibc 2.43+ already does this by default, and it belongs to the server environment rather than system-wide policy, so it is advisory rather than automated")
+    print("  hugepage fragmentation: peer-reviewed measurements found aggressive hugepage promotion creating a vicious cycle — promotion consumes memory contiguity, then compaction thrashes trying to form more, and hugepage allocation success falls toward zero under fragmentation even right after a compaction pass. System-wide THP always is therefore correctly experimental here; the wins live in engine-directed madvise, and fragmentation is a continuous degradation process rather than a one-time state")
     print("  memory-policy advisory: compressed RAM swap/zswap can avoid slow disk I/O, while disabling it or changing swappiness/cache pressure is workload-specific and not automated")
     print("  zram compressibility: measured KV-cache and model-weight data compresses very poorly (0.2-9.3% in one controlled study) — compressed RAM swap does little for inference working sets specifically, though it still helps ordinary compressible memory")
     tb_links = thunderbolt_net_links()
@@ -14402,6 +14403,7 @@ def print_linux_ai_guidance():
     print_numa_topology_guidance()
     print("  measurement: compare pp/tg tokens/s, TTFT/TPOT, CPU/GPU frequency, temperature, power, swap, and memory bandwidth before changing kernels, THP, zram, affinity, or runtime flags")
     print("  memory latency: peer-reviewed load-latency curves show memory latency rising nonlinearly with bandwidth pressure (3x average at 50% utilisation, tails worse) — idle-system latency numbers are meaningless under load, and decode slowness under memory pressure is queueing physics, not a tuning regression")
+    print("  benchmark honesty: controlled demonstrations found simple methodology mistakes producing 8%+ measurement error on turbo-boosted systems (first versus last runs of identical work differ ~6%), no two identical chips perform within 16% of each other under turbo, and even greedy decoding is nondeterministic across GPU types and batch sizes — treat small single-run deltas as noise, and compare only like-for-like configurations")
 
 
 def print_amd_ai_guidance():
@@ -14460,6 +14462,7 @@ def print_amd_ai_guidance():
     if active_lactd_owner_warning():
         print("  ownership: lactd.service is active; LACT can reapply or reset AMD power/clock settings, so coordinate changes instead of fighting the daemon")
     print("  performance level: one reproducible Strix Point llama.cpp Vulkan result roughly doubled generation throughput with power_dpm_force_performance_level=high because auto kept fabric clocks low; hardware/workload-specific, not universal")
+    print("  unified-memory contention: cross-platform measurements found CPU memory latency deteriorating up to 45x under concurrent iGPU memory pressure on unified-memory SoCs — bandwidth is shared, not additive, so CPU-side workloads (tokenisation, serving logic, other applications) compete directly with inference for memory; on Strix Halo class hardware, keeping the host workload light while decoding is not superstition")
     print("  application-owned choices: ROCm/HIP versus Vulkan/RADV, ROCR_VISIBLE_DEVICES, hipBLASLt, flash attention, mmap behaviour, KV-cache type, batching, MoE offload, and speculative decoding often dominate OS tuning and must be set per workload")
     print("  measured runtime caveat: one RX 7900 XT study found MTP speculative decoding was the largest lever, while HIP graphs and the COMPUTE power profile did not help; do not copy runtime flags blindly")
     print("  not automated: undervolting, pp_od_clk_voltage clock/clock-voltage control, ppfeaturemask/overdrive unlocking, fan-speed control, kernel boot flags, BIOS carve-out changes, global ROCm/HIP environment variables, driver upgrades, or universal clock/power presets")
