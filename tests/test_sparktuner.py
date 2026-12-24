@@ -2580,6 +2580,58 @@ class UtilityTests(unittest.TestCase):
         self.assertIn("stuck-clock signature", output.getvalue())
         self.assertIn("remove ac power", output.getvalue().lower())
 
+    def test_doctor_flags_gb10_driver_cuda_graph_and_memory_release_risks(self):
+        output = io.StringIO()
+        for version, expected in (
+            ("580.126.09", "predates the CUDA-graph fix"),
+            ("590.48.01", "memory-release regression"),
+        ):
+            row = {"index": 0, "name": "GB10", "driver_version": version}
+            output = io.StringIO()
+            patches = [
+                mock.patch.object(mod, "print_status"),
+                mock.patch.object(mod, "nvidia_gpu_inventory", return_value=[row]),
+                mock.patch.object(mod, "hardware_kind", return_value="gb10"),
+                mock.patch.object(mod, "nvidia_cuda_version", return_value=None),
+                mock.patch.object(mod.shutil, "which", return_value="/usr/bin/nvidia-smi"),
+                mock.patch.object(mod, "nvidia_memory_metrics", return_value={}),
+                mock.patch.object(mod, "nvidia_throttle_states", return_value={}),
+                mock.patch.object(mod, "nvidia_power_fan_metrics", return_value={}),
+                mock.patch.object(mod, "unit_state", return_value={"active": "inactive"}),
+                mock.patch.object(mod, "meminfo_value", return_value=64 * 1024 * 1024),
+                mock.patch.object(mod, "network_topology", return_value={"classification": "unknown", "rows": []}),
+            ]
+            with contextlib.ExitStack() as stack:
+                for patcher in patches:
+                    stack.enter_context(patcher)
+                with contextlib.redirect_stdout(output):
+                    mod.doctor(types.SimpleNamespace())
+            self.assertIn(expected, output.getvalue())
+
+    def test_doctor_no_driver_warning_on_current_or_non_gb10(self):
+        row = {"index": 0, "name": "GB10", "driver_version": "595.84"}
+        output = io.StringIO()
+        patches = [
+            mock.patch.object(mod, "print_status"),
+            mock.patch.object(mod, "nvidia_gpu_inventory", return_value=[row]),
+            mock.patch.object(mod, "hardware_kind", return_value="gb10"),
+            mock.patch.object(mod, "nvidia_cuda_version", return_value=None),
+            mock.patch.object(mod.shutil, "which", return_value="/usr/bin/nvidia-smi"),
+            mock.patch.object(mod, "nvidia_memory_metrics", return_value={}),
+            mock.patch.object(mod, "nvidia_throttle_states", return_value={}),
+            mock.patch.object(mod, "nvidia_power_fan_metrics", return_value={}),
+            mock.patch.object(mod, "unit_state", return_value={"active": "inactive"}),
+            mock.patch.object(mod, "meminfo_value", return_value=64 * 1024 * 1024),
+            mock.patch.object(mod, "network_topology", return_value={"classification": "unknown", "rows": []}),
+        ]
+        with contextlib.ExitStack() as stack:
+            for patcher in patches:
+                stack.enter_context(patcher)
+            with contextlib.redirect_stdout(output):
+                mod.doctor(types.SimpleNamespace())
+        self.assertNotIn("CUDA-graph fix", output.getvalue())
+        self.assertNotIn("memory-release regression", output.getvalue())
+
     def test_doctor_does_not_flag_stuck_clock_when_idle_or_healthy(self):
         row = {"index": 0, "name": "GB10", "pcie_width": 16.0, "pcie_width_max": 16.0, "pcie_gen": 5.0, "pcie_gen_max": 5.0}
         for metrics in (

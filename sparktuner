@@ -14955,6 +14955,16 @@ def doctor(args):
     mismatch = nvidia_driver_version_mismatch(inventory, kernel_module_version)
     if mismatch:
         findings.append(mismatch)
+    if kind == "gb10":
+        for version in sorted({str(row.get("driver_version", "")).strip() for row in inventory if row.get("driver_version")}):
+            try:
+                driver_major = int(version.split(".")[0])
+            except (ValueError, IndexError):
+                continue
+            if driver_major < 590:
+                findings.append(f"NVIDIA driver {version} predates the CUDA-graph fix on GB10: driver 580 capture crashes with an illegal instruction, and the enforce-eager workaround costs roughly 2.8x single-stream serving throughput (25 versus 70 tok/s measured on this hardware). Upgrading the driver is a first-order inference variable here — far larger than any OS tuning lever.")
+            elif driver_major == 590:
+                findings.append(f"NVIDIA driver {version} is in the 590 series, which carries a reported GB10 memory-release regression: unified memory can stay consumed after CUDA processes exit, invisible to every meminfo accounting category (not AnonPages, Cached, Slab, or PageTables) yet visible in MemAvailable, and reclaimable only via drop_caches or an nvidia module reload. Watch MemAvailable across inference restarts before trusting memory headroom.")
     memory_metrics = nvidia_memory_metrics(smi)
     throttle_states = nvidia_throttle_states(smi)
     power_fan_metrics = nvidia_power_fan_metrics(smi)
