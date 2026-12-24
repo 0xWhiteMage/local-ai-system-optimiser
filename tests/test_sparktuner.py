@@ -5135,6 +5135,25 @@ yes
         with mock.patch.object(mod.platform, "system", return_value="Darwin"), mock.patch.object(mod.Path, "read_text", return_value=cpuinfo_intel):
             self.assertFalse(mod.hybrid_intel_detected())
 
+    def test_linux_guidance_notes_memory_cgroup_cap(self):
+        snapshot = {"distro": "ubuntu", "power_profile": None, "platform_profile": None, "cpu_governors": [], "energy_preferences": [], "amd_power": {}}
+        cap = {"bytes": 24 * 1024**3, "path": "/system.slice/x.service", "total": 128 * 1024**3}
+        with mock.patch.object(mod, "linux_power_snapshot", return_value=snapshot), mock.patch.object(mod, "memory_cgroup_cap", return_value=cap):
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                mod.print_linux_ai_guidance()
+        self.assertIn("cgroup memory cap", output.getvalue())
+        self.assertIn("MemoryMax", output.getvalue())
+        with mock.patch.object(mod, "linux_power_snapshot", return_value=snapshot), mock.patch.object(mod, "memory_cgroup_cap", return_value=None):
+            output2 = io.StringIO()
+            with contextlib.redirect_stdout(output2):
+                mod.print_linux_ai_guidance()
+        self.assertNotIn("cgroup memory cap", output2.getvalue())
+
+    def test_memory_cgroup_cap_ignores_unlimited(self):
+        with mock.patch.object(mod.platform, "system", return_value="Darwin"):
+            self.assertIsNone(mod.memory_cgroup_cap())
+
     def test_linux_guidance_notes_thunderbolt_net_links(self):
         snapshot = {"distro": "ubuntu", "power_profile": None, "platform_profile": None, "cpu_governors": [], "energy_preferences": [], "amd_power": {}}
         links = [{"name": "thunderbolt0", "mtu": 1500}]
