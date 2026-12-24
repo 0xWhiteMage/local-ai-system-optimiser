@@ -4909,6 +4909,44 @@ yes
         with mock.patch.object(mod, "sudo_password_value", return_value=None), contextlib.redirect_stdout(io.StringIO()), self.assertRaisesRegex(SystemExit, "outside the 1800-3003 MHz range"):
             mod.cluster_greenlight([gb10], args, require_sudo_nopasswd=True, targets=["gpu"])
 
+    def test_apply_cpu_governor_writes_performance_and_records_originals(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            paths = []
+            for cpu in (0, 1):
+                d = Path(tmp) / f"cpu{cpu}" / "cpufreq"
+                d.mkdir(parents=True)
+                p = d / "scaling_governor"
+                p.write_text("schedutil\n")
+                paths.append(p)
+            state = {"originals": {}}
+            args = types.SimpleNamespace(dry_run=False)
+            with mock.patch.object(mod, "cpu_governor_paths", return_value=paths), mock.patch.object(mod, "write_change", side_effect=lambda p, content, dry: p.write_text(content)):
+                result = mod.apply_cpu_governor(False, state, args)
+            self.assertTrue(result)
+            for p in paths:
+                self.assertEqual(p.read_text().strip(), "performance")
+            recorded = state["originals"]["cpu_governor_values"]
+            self.assertTrue(all(str(v) == "schedutil" for v in recorded.values()))
+            self.assertEqual(len(recorded), 2)
+
+    def test_apply_cpu_governor_skips_when_already_performance(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp) / "cpu0" / "cpufreq"
+            d.mkdir(parents=True)
+            p = d / "scaling_governor"
+            p.write_text("performance\n")
+            state = {"originals": {}}
+            args = types.SimpleNamespace(dry_run=False)
+            with mock.patch.object(mod, "cpu_governor_paths", return_value=[p]):
+                result = mod.apply_cpu_governor(False, state, args)
+            self.assertFalse(result)
+
+    def test_cpugov_in_experimental_and_simple_tweaks(self):
+        self.assertIn("cpugov", mod.EXPERIMENTAL_TARGETS)
+        self.assertIn("cpugov", mod.SIMPLE_TWEAKS)
+
     def test_cluster_greenlight_checks_cppc_epp_capability_before_mutation(self):
         gb10 = {"host": "spark", "linux": True, "detected": True, "gb10": True, "nvidia": True, "python": True, "sudo_nopasswd": True, "description": "DGX Spark", "source": "manual"}
         args = types.SimpleNamespace(dry_run=False, allow_non_gb10=True, ssh_via=None, hosts="spark")
