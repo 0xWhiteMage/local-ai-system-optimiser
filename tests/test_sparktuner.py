@@ -5113,6 +5113,28 @@ yes
                 mod.print_linux_ai_guidance()
         self.assertNotIn("samepage merging", output2.getvalue())
 
+    def test_linux_guidance_advises_libgomp_spin_on_hybrid_intel(self):
+        snapshot = {"distro": "ubuntu", "power_profile": None, "platform_profile": None, "cpu_governors": [], "energy_preferences": [], "amd_power": {}}
+        with mock.patch.object(mod, "linux_power_snapshot", return_value=snapshot), mock.patch.object(mod, "hybrid_intel_detected", return_value=True):
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                mod.print_linux_ai_guidance()
+        self.assertIn("GOMP_SPINCOUNT", output.getvalue())
+        self.assertIn("hybrid", output.getvalue())
+        with mock.patch.object(mod, "linux_power_snapshot", return_value=snapshot), mock.patch.object(mod, "hybrid_intel_detected", return_value=False):
+            output2 = io.StringIO()
+            with contextlib.redirect_stdout(output2):
+                mod.print_linux_ai_guidance()
+        self.assertNotIn("GOMP_SPINCOUNT", output2.getvalue())
+
+    def test_hybrid_intel_detected_requires_intel(self):
+        cpuinfo_amd = "vendor_id\t: AuthenticAMD\nmodel name\t: AMD Ryzen 9 7950X\n"
+        with mock.patch.object(mod.platform, "system", return_value="Linux"), mock.patch.object(mod.Path, "read_text", return_value=cpuinfo_amd):
+            self.assertFalse(mod.hybrid_intel_detected())
+        cpuinfo_intel = "vendor_id\t: GenuineIntel\nmodel name\t: 13th Gen Intel(R) Core(TM) i9-13900K\n"
+        with mock.patch.object(mod.platform, "system", return_value="Darwin"), mock.patch.object(mod.Path, "read_text", return_value=cpuinfo_intel):
+            self.assertFalse(mod.hybrid_intel_detected())
+
     def test_linux_guidance_notes_thunderbolt_net_links(self):
         snapshot = {"distro": "ubuntu", "power_profile": None, "platform_profile": None, "cpu_governors": [], "energy_preferences": [], "amd_power": {}}
         links = [{"name": "thunderbolt0", "mtu": 1500}]
