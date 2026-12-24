@@ -7,7 +7,7 @@
     "high": 0,
     "medium": 5,
     "low": 33,
-    "info": 7
+    "info": 8
   },
   "meta": {
     "target": ".",
@@ -16,9 +16,9 @@
     "fetched_via": "local path (copied)",
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
-    "files": 723,
-    "seconds": 15.6,
-    "scanned_at": "2026-12-24T07:27:38Z",
+    "files": 722,
+    "seconds": 20.6,
+    "scanned_at": "2026-12-24T07:27:40Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
@@ -28,7 +28,7 @@
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 2.4,
+        "seconds": 2.8,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,15 +40,15 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.0,
+        "seconds": 2.4,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
-        "findings": 19,
-        "seconds": 5.9,
+        "findings": 20,
+        "seconds": 8.0,
         "ok": true,
-        "files": 723
+        "files": 722
       },
       "osv-scanner": {
         "findings": 0,
@@ -107,11 +107,11 @@
         "high": 0,
         "medium": 5,
         "low": 33,
-        "info": 7
+        "info": 8
       }
     },
     "capabilities": {
-      "files": 723,
+      "files": 722,
       "network": [
         {
           "value": "github.com",
@@ -783,10 +783,10 @@
       "storage": []
     },
     "coverage": {
-      "files_total": 723,
-      "files_scanned": 710,
-      "bytes_total": 3679679,
-      "bytes_scanned": 1546743,
+      "files_total": 722,
+      "files_scanned": 709,
+      "bytes_total": 3678971,
+      "bytes_scanned": 1546035,
       "bytes_scanned_pct": 42.0,
       "skipped": {
         "archive": 0,
@@ -819,7 +819,7 @@
     },
     "evidence": {
       "counts": {
-        "static": 45,
+        "static": 46,
         "manifest": 0,
         "dependency": 0,
         "api": 0,
@@ -833,6 +833,7 @@
       "pii": [
         "log line with PII",
         "logged object likely containing PII",
+        "docs:+1.2****0.8",
         "docs:+7.8****0.2"
       ],
       "network": [
@@ -847,11 +848,11 @@
         "privacy policy present"
       ]
     },
-    "privacy_profile": "Privacy profile: 0 tracker vendor(s), 3 third-party host(s), 3 PII item(s)",
+    "privacy_profile": "Privacy profile: 0 tracker vendor(s), 3 third-party host(s), 4 PII item(s)",
     "checks": {
       "gha-curl-pipe-shell": {
         "evaluated": true,
-        "files": 723,
+        "files": 722,
         "hits": 0,
         "suppressed": 0,
         "negative": "no workflow pipes a downloaded script into a shell",
@@ -860,7 +861,7 @@
       },
       "gha-unpinned-action": {
         "evaluated": true,
-        "files": 723,
+        "files": 722,
         "hits": 0,
         "suppressed": 0,
         "negative": "no action is referenced by a moving tag/branch instead of a commit SHA",
@@ -869,7 +870,7 @@
       },
       "gha-pwn-request": {
         "evaluated": true,
-        "files": 723,
+        "files": 722,
         "hits": 0,
         "suppressed": 0,
         "negative": "no pull_request_target/workflow_run workflow checks out the PR head with secrets",
@@ -878,7 +879,7 @@
       },
       "npm lifecycle script 'postinstall' runs automatically on install": {
         "evaluated": true,
-        "files": 723,
+        "files": 722,
         "hits": 0,
         "suppressed": 0,
         "negative": "no npm lifecycle hook runs automatically on install",
@@ -887,7 +888,7 @@
       },
       "Download-and-execute": {
         "evaluated": true,
-        "files": 723,
+        "files": 722,
         "hits": 0,
         "suppressed": 0,
         "negative": "no installer/script is downloaded and executed",
@@ -896,7 +897,7 @@
       },
       "gguf-chat-template-command": {
         "evaluated": true,
-        "files": 723,
+        "files": 722,
         "hits": 0,
         "suppressed": 0,
         "negative": "no GGUF chat template makes the model print a shell command",
@@ -905,7 +906,7 @@
       },
       "Code reads secrets/credentials near a network call": {
         "evaluated": true,
-        "files": 723,
+        "files": 722,
         "hits": 0,
         "suppressed": 0,
         "negative": "no credential file is read next to a network sink",
@@ -914,7 +915,7 @@
       },
       "import-time-network": {
         "evaluated": true,
-        "files": 723,
+        "files": 722,
         "hits": 0,
         "suppressed": 0,
         "negative": "no network call runs at module scope",
@@ -923,7 +924,7 @@
       },
       "third-party-script": {
         "evaluated": true,
-        "files": 723,
+        "files": 722,
         "hits": 0,
         "suppressed": 0,
         "negative": "no script is loaded from a third-party host",
@@ -932,7 +933,7 @@
       },
       "cookie-flags": {
         "evaluated": true,
-        "files": 723,
+        "files": 722,
         "hits": 0,
         "suppressed": 0,
         "negative": "no cookie is written without Secure/SameSite where it matters",
@@ -941,7 +942,7 @@
       },
       "pii-in-url": {
         "evaluated": true,
-        "files": 723,
+        "files": 722,
         "hits": 0,
         "suppressed": 0,
         "negative": "no PII is placed in URL query parameters",
@@ -952,14 +953,15 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51535936071",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51535924141",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "870e68ff74fd981f3ae321e20a2926e0ed967fc3"
+    "scanned_sha": "e28a204859777ac5c8dfaa8cebfb2f495eb67bce"
   },
   "privacy_summary": {
     "pii": [
       "log line with PII",
       "logged object likely containing PII",
+      "docs:+1.2****0.8",
       "docs:+7.8****0.2"
     ],
     "network": [
@@ -1464,7 +1466,7 @@
       "file": "(repo)",
       "line": 0,
       "title": "Coverage-low: only 42.0% of source bytes were inspected",
-      "snippet": "710/723 files",
+      "snippet": "709/722 files",
       "meaning": "Large or unsupported files are skipped, so a GREEN verdict over them is not evidence of safety.",
       "evidence": "static",
       "remediation": "inspect the large or unsupported files manually; the verdict does not cover them",
@@ -1481,6 +1483,19 @@
       "meaning": "Not visible when the markdown is rendered, but read by agents.",
       "evidence": "static",
       "remediation": "move the instruction to visible text, or keep it if it is intentionally written for agents",
+      "owner": "unowned"
+    },
+    {
+      "tool": "privacy",
+      "severity": "info",
+      "rule": "pii-phone",
+      "file": "docs/evidence-waves/1199-arc-eviction.md",
+      "line": 3,
+      "title": "pii-phone: docs:+1.2****0.8",
+      "snippet": "## 1199. arc adaptive kv eviction: hit rate +1.2****0.8 percent and ttft -2-12.6 percent, gains diminish as cache grows \u2014 recency-frequency adaptive study \u2014 https",
+      "meaning": "Docs publish a phone number (contact info by design).",
+      "evidence": "static",
+      "remediation": "move the value to config/env, or mark it as an example so the rule can ignore it",
       "owner": "unowned"
     },
     {
@@ -1768,7 +1783,7 @@
       }
     }
   ],
-  "raw_findings_count": 56,
+  "raw_findings_count": 57,
   "notes": [
     "guarddog: no python/npm package manifest at repo root (skipped)",
     "suppressed 10 finding(s) via .repobeagleignore: data-retention, gha-write-permissions, pii-email, referrer-policy, upload-limit",
