@@ -1,0 +1,5 @@
+# Wave: entry 1388 (2026-12-24)
+
+## 1388. rocm versus vulkan on rdna inverts across setups: one measurement shows hip 2-3.5x faster while upstream shows vulkan 30 percent faster — memory-clock behavior mediates — contradictory measurements — https://github.com/victoralcazardev/rx7900xtx-local-llm/blob/main/docs/measurements/engines.md
+- Grade: B+ (paired measurements with mechanism isolation, contradicting upstream issue)
+- Bucket: amd-backends. The ROCm/Vulkan bake-off has no stable winner: one careful measurement shows HIP 2-3.5x faster than Vulkan for generation — partly because Vulkan under `auto` memory clock drops to 456-772 MHz mid-generation while ROCm holds 1249 MHz — while upstream measurements show Vulkan 30% faster on the same card. Backend performance depends on clock behavior, kernel coverage for specific quantization mixes, and driver version: contradictory measurements are both real, and the memory-clock sag is a separable driver behavior from the kernel-quality difference.
