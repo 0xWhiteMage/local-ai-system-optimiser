@@ -1,0 +1,5 @@
+# Wave: entry 1899 (2026-12-25)
+
+## 1899. readahead 128kb to 1mb measured on gb10: 29gb model load 14 to 5 seconds, 2.8x, replicated independently at 6.25x for buffered gguf reads — mmap benefits too — target-hardware operator measurement — https://cyberq.tw/2026/08/19/where-should-the-model-weights-be-placed/
+- Grade: A (target hardware, interleaved, independently replicated)
+- Bucket: io-storage. The project's storage target (readahead via udev) is now validated by two independent target-hardware measurements: the default 128kb reads at 2206mb/s while 1mb hits 6178mb/s on the same drive — the default measures the kernel, not the hardware. mmap page-touch loading benefits too (1506 to 5235mb/s at 8mb). Important boundary confirmed by the replication: tokens/s unchanged — this is a cold-start optimization only, which is exactly how the target presents it. Cross-system replication of an existing default: evidence bar for promotion was already met at ship time and is now triple-confirmed.
