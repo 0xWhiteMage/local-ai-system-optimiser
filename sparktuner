@@ -14587,6 +14587,9 @@ def print_linux_ai_guidance():
             small = link["mtu"] is not None and link["mtu"] < 9000
             print(f"  thunderbolt-net: {link['name']} ({mtu_note})" + (" — measured 2-node RPC inference evidence found MTU 9000 measurably better than 1500 for thunderbolt-net clustering" if small else ""))
         print("  thunderbolt-net note: community-measured RPC clustering evidence (single-operator grade) found USB4 interrupt throttling and device pm_qos latency dominating small-message round trips — a 128us throttle cut round trips from 224us to 80us when removed, and pm_qos_resume_latency_us=100 cut ping RTT from ~600-700us to ~134us at a cost of about 1.4-1.6W idle per box. These are host network-configuration choices with latency/idle-power trade-offs, so they are reported rather than automated")
+    lockdown = sysfs_text(Path("/sys/kernel/security/lockdown"))
+    if lockdown and "[confidentiality]" in lockdown:
+        print("  measurement warning: kernel lockdown is in confidentiality mode, which silently disables the interfaces performance tooling relies on (bpf_probe_read, kernel perf events, most of debugfs) — profiling and eBPF measurements on this machine will produce absent or degraded data without any visible error. Fedora reversed this default after the production-observability breakage became clear; check `cat /sys/kernel/security/lockdown` before trusting measurement gaps")
     print_numa_topology_guidance()
     print("  measurement: compare pp/tg tokens/s, TTFT/TPOT, CPU/GPU frequency, temperature, power, swap, and memory bandwidth before changing kernels, THP, zram, affinity, or runtime flags")
     print("  memory latency: peer-reviewed load-latency curves show memory latency rising nonlinearly with bandwidth pressure (3x average at 50% utilisation, tails worse) — idle-system latency numbers are meaningless under load, and decode slowness under memory pressure is queueing physics, not a tuning regression")
