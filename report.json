@@ -1,13 +1,13 @@
 {
   "version": "1.205.0",
   "verdict": "YELLOW",
-  "why": "No critical issues; 0 high, 5 medium, 33 low findings worth a look (scan incomplete: --max-seconds deadline reached)",
+  "why": "No critical issues; 0 high, 5 medium, 33 low findings worth a look",
   "counts": {
     "critical": 0,
     "high": 0,
     "medium": 5,
     "low": 33,
-    "info": 9
+    "info": 8
   },
   "meta": {
     "target": ".",
@@ -16,19 +16,19 @@
     "fetched_via": "local path (copied)",
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
-    "files": 1435,
-    "seconds": 31.3,
-    "scanned_at": "2026-12-25T08:17:19Z",
+    "files": 1439,
+    "seconds": 19.4,
+    "scanned_at": "2026-12-25T08:17:43Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 2.4,
+        "seconds": 0.7,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 5.8,
+        "seconds": 2.9,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,15 +40,15 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 4.9,
+        "seconds": 2.5,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
-        "findings": 21,
-        "seconds": 20.0,
-        "ok": false,
-        "files": 1435
+        "findings": 20,
+        "seconds": 9.7,
+        "ok": true,
+        "files": 1439
       },
       "osv-scanner": {
         "findings": 0,
@@ -99,7 +99,7 @@
     "privacy_mode": "full",
     "ruleset": "92559dde022f",
     "ruleset_version": "1.0.0",
-    "complete": false,
+    "complete": true,
     "cache": "miss",
     "owners": {
       "unowned": {
@@ -107,11 +107,11 @@
         "high": 0,
         "medium": 5,
         "low": 33,
-        "info": 9
+        "info": 8
       }
     },
     "capabilities": {
-      "files": 1435,
+      "files": 1439,
       "network": [
         {
           "value": "github.com",
@@ -783,11 +783,11 @@
       "storage": []
     },
     "coverage": {
-      "files_total": 1435,
-      "files_scanned": 1422,
-      "bytes_total": 4231502,
-      "bytes_scanned": 2091012,
-      "bytes_scanned_pct": 49.4,
+      "files_total": 1439,
+      "files_scanned": 1426,
+      "bytes_total": 4234729,
+      "bytes_scanned": 2094239,
+      "bytes_scanned_pct": 49.5,
       "skipped": {
         "archive": 0,
         "binary": 0,
@@ -819,7 +819,7 @@
     },
     "evidence": {
       "counts": {
-        "static": 47,
+        "static": 46,
         "manifest": 0,
         "dependency": 0,
         "api": 0,
@@ -851,8 +851,8 @@
     "privacy_profile": "Privacy profile: 0 tracker vendor(s), 3 third-party host(s), 4 PII item(s)",
     "checks": {
       "gha-curl-pipe-shell": {
-        "evaluated": false,
-        "files": 1435,
+        "evaluated": true,
+        "files": 1439,
         "hits": 0,
         "suppressed": 0,
         "negative": "no workflow pipes a downloaded script into a shell",
@@ -860,8 +860,8 @@
         "documented": false
       },
       "gha-unpinned-action": {
-        "evaluated": false,
-        "files": 1435,
+        "evaluated": true,
+        "files": 1439,
         "hits": 0,
         "suppressed": 0,
         "negative": "no action is referenced by a moving tag/branch instead of a commit SHA",
@@ -869,8 +869,8 @@
         "documented": false
       },
       "gha-pwn-request": {
-        "evaluated": false,
-        "files": 1435,
+        "evaluated": true,
+        "files": 1439,
         "hits": 0,
         "suppressed": 0,
         "negative": "no pull_request_target/workflow_run workflow checks out the PR head with secrets",
@@ -878,8 +878,8 @@
         "documented": false
       },
       "npm lifecycle script 'postinstall' runs automatically on install": {
-        "evaluated": false,
-        "files": 1435,
+        "evaluated": true,
+        "files": 1439,
         "hits": 0,
         "suppressed": 0,
         "negative": "no npm lifecycle hook runs automatically on install",
@@ -887,8 +887,8 @@
         "documented": false
       },
       "Download-and-execute": {
-        "evaluated": false,
-        "files": 1435,
+        "evaluated": true,
+        "files": 1439,
         "hits": 0,
         "suppressed": 0,
         "negative": "no installer/script is downloaded and executed",
@@ -896,8 +896,8 @@
         "documented": false
       },
       "gguf-chat-template-command": {
-        "evaluated": false,
-        "files": 1435,
+        "evaluated": true,
+        "files": 1439,
         "hits": 0,
         "suppressed": 0,
         "negative": "no GGUF chat template makes the model print a shell command",
@@ -905,8 +905,8 @@
         "documented": false
       },
       "Code reads secrets/credentials near a network call": {
-        "evaluated": false,
-        "files": 1435,
+        "evaluated": true,
+        "files": 1439,
         "hits": 0,
         "suppressed": 0,
         "negative": "no credential file is read next to a network sink",
@@ -914,8 +914,8 @@
         "documented": false
       },
       "import-time-network": {
-        "evaluated": false,
-        "files": 1435,
+        "evaluated": true,
+        "files": 1439,
         "hits": 0,
         "suppressed": 0,
         "negative": "no network call runs at module scope",
@@ -923,8 +923,8 @@
         "documented": true
       },
       "third-party-script": {
-        "evaluated": false,
-        "files": 1435,
+        "evaluated": true,
+        "files": 1439,
         "hits": 0,
         "suppressed": 0,
         "negative": "no script is loaded from a third-party host",
@@ -932,8 +932,8 @@
         "documented": true
       },
       "cookie-flags": {
-        "evaluated": false,
-        "files": 1435,
+        "evaluated": true,
+        "files": 1439,
         "hits": 0,
         "suppressed": 0,
         "negative": "no cookie is written without Secure/SameSite where it matters",
@@ -941,8 +941,8 @@
         "documented": true
       },
       "pii-in-url": {
-        "evaluated": false,
-        "files": 1435,
+        "evaluated": true,
+        "files": 1439,
         "hits": 0,
         "suppressed": 0,
         "negative": "no PII is placed in URL query parameters",
@@ -953,9 +953,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51753744574",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/51753858610",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "5a2d3f17fa4baa1adb6626d097d1d4434f13a6d5"
+    "scanned_sha": "a71722155028081667bd34ca3fb3e015ed0e0dae"
   },
   "privacy_summary": {
     "pii": [
@@ -1465,8 +1465,8 @@
       "rule": "Coverage-low",
       "file": "(repo)",
       "line": 0,
-      "title": "Coverage-low: only 49.4% of source bytes were inspected",
-      "snippet": "1422/1435 files",
+      "title": "Coverage-low: only 49.5% of source bytes were inspected",
+      "snippet": "1426/1439 files",
       "meaning": "Large or unsupported files are skipped, so a GREEN verdict over them is not evidence of safety.",
       "evidence": "static",
       "remediation": "inspect the large or unsupported files manually; the verdict does not cover them",
@@ -1483,18 +1483,6 @@
       "meaning": "Not visible when the markdown is rendered, but read by agents.",
       "evidence": "static",
       "remediation": "move the instruction to visible text, or keep it if it is intentionally written for agents",
-      "owner": "unowned"
-    },
-    {
-      "tool": "agent-checks",
-      "severity": "info",
-      "rule": "Slow-file",
-      "file": "sparktuner",
-      "line": 0,
-      "title": "Slow-file: skipped after the per-file alarm",
-      "snippet": "10s budget",
-      "meaning": "The regex checks on this file exceeded the per-file budget; the rest of the scan continued. Exclude generated files or split the file if findings are expected there.",
-      "evidence": "static",
       "owner": "unowned"
     },
     {
@@ -1795,15 +1783,11 @@
       }
     }
   ],
-  "raw_findings_count": 58,
+  "raw_findings_count": 57,
   "notes": [
     "guarddog: no python/npm package manifest at repo root (skipped)",
-    "agent-checks: stopped at the --max-seconds deadline",
-    "agent-checks: per-file alarm skipped 1 slow file(s): sparktuner",
-    "scan incomplete: --max-seconds deadline reached; findings cover only the phases that finished",
     "suppressed 10 finding(s) via .repobeagleignore: data-retention, gha-write-permissions, pii-email, referrer-policy, upload-limit",
     "AI review skipped (set BEAGLE_LLM_URL to enable; REPO_GUARD_LLM_URL also accepted)",
-    "scan incomplete: --max-seconds deadline reached; this verdict cannot be GREEN",
     "owners: no CODEOWNERS found; every finding is unowned"
   ],
   "recommended_actions": [
