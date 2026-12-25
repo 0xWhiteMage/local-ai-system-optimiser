@@ -14635,7 +14635,7 @@ def print_amd_ai_guidance():
         if kernel_at_least(kernel_version_info(), 7, 4):
             print("  perfopt: kernel is in the Linux 7.4+ range where AMD PerfOpt is expected to be enabled automatically for eligible iGPUs; verify distribution backports and boot messages")
         else:
-            print("  perfopt: Linux 7.4 AMD PerfOpt measurements report up to roughly 18-23% AI/LLM improvement on affected iGPUs; prefer a supported kernel/backport rather than disabling the IOMMU")
+            print("  perfopt: Linux 7.4 AMD PerfOpt measurements report up to roughly 18-23% AI/LLM improvement on affected iGPUs in vendor-adjacent testing, but independent interleaved-boot measurement on Strix Halo found only +2.9-3.8% prefill — the gain appears hardware-tier-dependent; prefer a supported kernel/backport rather than disabling the IOMMU, and measure on your own hardware before attributing gains")
     compaction = sysfs_int(Path("/proc/sys/vm/compaction_proactiveness"))
     if compaction is not None:
         line = f"  vm.compaction_proactiveness: {compaction}"
