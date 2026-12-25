@@ -1,0 +1,5 @@
+# Wave: entry 1960 (2026-12-25)
+
+## 1960. gtt access costs 7-11 percent generation versus carve-out, replicated across operators: gart address remapping is the measured mechanism — but prefill through gtt is actually faster — strix halo controlled measurements — https://mvysny.github.io/amd-igpu-gtt-llm/
+- Grade: A (controlled measurement, independently replicated by second operator)
+- Bucket: amd-platform. The amdmem tradeoff quantified honestly: dynamic gtt costs real decode throughput (7-9% one operator, ~11% another, consistent direction and magnitude) because every access traverses the gart remapping path — while prefill is unaffected or faster. The carve-out-versus-gtt decision is a genuine tradeoff: capacity flexibility versus single-digit decode percentage. For memory-constrained operators the capacity dominates (a model that fits beats a model that spills); for models that fit either way, the carve-out wins decode. The amdmem target's presentation should carry this cost honestly — it is the measured price of the flexibility.
