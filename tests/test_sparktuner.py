@@ -2118,6 +2118,22 @@ class UtilityTests(unittest.TestCase):
                 fixture.main()
             self.assertEqual(compact.read_text(), "1")
 
+    def test_cuda_memfree_gap_text(self):
+        calls = {"MemAvailable": 40 * 1024 * 1024, "MemFree": 10 * 1024 * 1024}
+
+        def fake_meminfo(name, default=0):
+            return calls.get(name, default)
+
+        with mock.patch.object(mod, "meminfo_value", side_effect=fake_meminfo):
+            text = mod.cuda_memfree_gap_text("gb10")
+        self.assertIn("warning", text)
+        self.assertIn("MemFree", text)
+        self.assertIn("drop_caches", text)
+        with mock.patch.object(mod, "meminfo_value", side_effect=fake_meminfo):
+            self.assertEqual(mod.cuda_memfree_gap_text("pcie-nvidia"), "")
+            calls["MemFree"] = 39 * 1024 * 1024
+            self.assertEqual(mod.cuda_memfree_gap_text("gb10"), "")
+
     def test_memory_watchdog_reclaim_falls_back_when_swappiness_is_unsupported(self):
         with tempfile.TemporaryDirectory() as temp:
             watchdog_file = Path(temp) / "watchdog_fixture"

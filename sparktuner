@@ -13357,6 +13357,21 @@ def rtc_status():
         return None, "unknown"
 
 
+def cuda_memfree_gap_text(kind):
+    if kind != "gb10":
+        return ""
+    mem_available = meminfo_value("MemAvailable", None)
+    mem_free = meminfo_value("MemFree", None)
+    if not mem_available or mem_free is None:
+        return ""
+    gap = mem_available - mem_free
+    if gap < 4 * 1024 * 1024:
+        return ""
+    return (
+        f"  warning: MemAvailable exceeds MemFree by {gap // 1024 // 1024} GiB, and measured operator reproductions show CUDA allocations on GB10 gate on MemFree, not MemAvailable: page cache counts as available to Linux but is unusable by cudaMalloc until the kernel reclaims it, and reclaim is too slow for a model load — services OOM at startup while `free` reports ample memory. If a CUDA workload fails to allocate despite apparent headroom, the operator-documented remedy is dropping page cache immediately before the load (sync; echo 3 > /proc/sys/vm/drop_caches as root), sized with margin above the workload's requirement"
+    )
+
+
 def meminfo_value(name, default=0):
     try:
         for line in Path("/proc/meminfo").read_text().splitlines():
@@ -14085,6 +14100,9 @@ def print_status():
     if mem_available:
         conservative = mem_available - meminfo_value("KReclaimable") + meminfo_value("SReclaimable")
         print(f"memory: MemAvailable={mem_available // 1024} MiB; conservative estimate={max(conservative, 0) // 1024} MiB")
+    gap_text = cuda_memfree_gap_text(kind)
+    if gap_text:
+        print(gap_text)
     print(f"applied targets: {applied_targets_status_text()}")
     print_next_step_hint()
     print("\nchecks: chronyc tracking | grep 'Leap status'; nvidia-smi")
