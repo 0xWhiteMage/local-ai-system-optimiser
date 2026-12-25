@@ -9855,7 +9855,7 @@ def amdmem_choice_spec(args):
         "tier_icon": "●",
         "why": "AMD-documented capacity unlock; opt-in",
         "benefit": "Can expose much more unified memory to large models on RDNA3.5/Ryzen APU systems",
-        "tradeoff": "Raises memory-pressure risk, writes modprobe configuration, regenerates initramfs, and requires reboot",
+        "tradeoff": "Raises memory-pressure risk, writes modprobe configuration, regenerates initramfs, and requires reboot; independently replicated measurements put GTT-path decode roughly 7-11% below a large fixed carve-out at equal fit (prefill unaffected) — the price of dynamic capacity",
         "question": f"Raise the AMD TTM/GTT shared-memory ceiling to {getattr(args, 'amd_memory_limit', '65%')} after reboot?",
         "value": str(getattr(args, 'amd_memory_limit', '65%')),
         "default": False,
