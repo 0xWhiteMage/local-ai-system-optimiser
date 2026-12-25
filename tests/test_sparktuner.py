@@ -5206,6 +5206,28 @@ yes
         with mock.patch.object(mod.platform, "system", return_value="Darwin"):
             self.assertIsNone(mod.memory_cgroup_cap())
 
+    def test_linux_guidance_warns_on_lockdown_confidentiality(self):
+        snapshot = {"distro": "ubuntu", "power_profile": None, "platform_profile": None, "cpu_governors": [], "energy_preferences": [], "amd_power": {}}
+        real_sysfs_text = mod.sysfs_text
+        def fake_sysfs_text(path, *a, **kw):
+            if "lockdown" in str(path):
+                return "none [confidentiality] integrity"
+            return real_sysfs_text(path, *a, **kw)
+        with mock.patch.object(mod, "linux_power_snapshot", return_value=snapshot), mock.patch.object(mod, "sysfs_text", side_effect=fake_sysfs_text):
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                mod.print_linux_ai_guidance()
+        self.assertIn("confidentiality mode", output.getvalue())
+        def fake_integrity(path, *a, **kw):
+            if "lockdown" in str(path):
+                return "none confidentiality [integrity]"
+            return real_sysfs_text(path, *a, **kw)
+        with mock.patch.object(mod, "linux_power_snapshot", return_value=snapshot), mock.patch.object(mod, "sysfs_text", side_effect=fake_integrity):
+            output2 = io.StringIO()
+            with contextlib.redirect_stdout(output2):
+                mod.print_linux_ai_guidance()
+        self.assertNotIn("confidentiality mode", output2.getvalue())
+
     def test_linux_guidance_notes_thunderbolt_net_links(self):
         snapshot = {"distro": "ubuntu", "power_profile": None, "platform_profile": None, "cpu_governors": [], "energy_preferences": [], "amd_power": {}}
         links = [{"name": "thunderbolt0", "mtu": 1500}]
