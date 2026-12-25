@@ -1,0 +1,5 @@
+# Wave: entry 1918 (2026-12-25)
+
+## 1918. cpu governor powersave doubles ttft while decode stays flat: 84 to 167ms on a xeon host at 5x lower clock — all cpu-side serving work (tokenization, http, api server) is in the serial path — controlled a/b measurement — https://ardecode.github.io/llm/inference/benchmarking/2026/10/05/aiperf-cpu-governor-ttft/
+- Grade: A (controlled single-variable measurement with full instrumentation)
+- Bucket: cpu-frequency. The strongest direct evidence yet for the cpugov experimental target: the governor decision is invisible in decode metrics but doubles time-to-first-token because the entire pre-gpu serial path is cpu-bound. Methodological warning embedded: client-measured ttft includes the cpu path, so a slow cpu masquerades as slow gpu prefill — benchmarks attributing ttft to the gpu are confounded by governor state. powersave at 800mhz vs performance at 3.7-4ghz is the 5x clock ratio producing the 2x ttft. Cross-system replication of the schedutil-under-clocking evidence in a serving context.
