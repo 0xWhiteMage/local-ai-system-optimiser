@@ -1,0 +1,5 @@
+# Wave: entry 1900 (2026-12-25)
+
+## 1900. watermark tuning for gb10 validated by independent operator: vm.watermark_scale_factor 10 to 100 and min_free_kbytes to 512mb prevents direct-reclaim stalls during large gpu allocations — the driver's free-memory sensitivity documented — https://github.com/Chiron-Courseworks/DGX-Spark-Swap-Tuning
+- Grade: A- (target hardware, operator measured, matches project design)
+- Bucket: memory-management. Independent convergence on the project's memory target design: stock watermarks (45mb floor, 0.1% scale) mean kswapd wakes too late, so multi-gb gpu allocations stall in direct reclaim — visible as memory pressure full events. Raising the floor and scale lets the background reclaimer prepare. Also documents the driver's MemFree-not-MemAvailable sensitivity — gpu allocations fail or stall when free memory is low even while available looks healthy. A second independent implementation of what the memory target already ships: cross-system validation of an existing default.
