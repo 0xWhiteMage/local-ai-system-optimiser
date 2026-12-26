@@ -3,7 +3,7 @@
 > **Structure note (December 2026):** wave entries from number 506 onward live as
 > individual files in [evidence-waves/](evidence-waves/) — one file per wave — so
 > concurrent contributions never conflict. This file holds the full digest: curated
-> entries through 503, then the wave-504-to-1068 digest organised by topic below.
+> entries through 503, then the topic digest and the second-campaign digest covering entries through 2679.
 > The wave files remain the canonical per-entry records.
 
 A graded log of external evidence sources reviewed for this project, beyond the
@@ -83,6 +83,93 @@ Engine-owned levers (flash attention, speculative decoding, SYCL/XMX kernels, NC
 
 ---
 
+## The second-campaign digest (entries 1069-2679)
+
+The 1000-PR wave campaign closed with the ledger at 2679 graded sources; the closing
+synthesis (2679) records the dominant finding replicated at every layer: no universal
+configuration exists, and every optimum is an operating-point function of hardware,
+workload, version, and system state. The entries below are the campaign's strongest
+additions to the topic digest above. Full per-entry records live in
+[evidence-waves/](evidence-waves/).
+
+### Promotion and tier verdicts from the campaign synthesis
+
+- **amdmem** sits in the strongest possible evidence position: AMD's official ROCm Strix Halo optimisation guide matches the target verbatim (2624), AMD publishes its own apu-memory-tuner guide recommending exactly what it implements (2537), and independent operators converged on the same parameters (1899-1900, 1907). It stays recommended opt-in rather than default-on because it requires reboot and raises memory-pressure risk — the vendor documentation validates the current tier rather than pushing higher.
+- **cpugov** evidence strengthened substantially: schedutil measured 60% lower throughput than ondemand at *identical power* in peer-reviewed network workloads (2572), EPP power-saving measurably violates tail-latency QoS on Triton inference servers, microsecond-scale sleeps reset CPU frequency for 8ms of busy time, and upstream is patching per-core EPP boost *because no existing configuration serves bursty workloads* (2412-2414). Correctly experimental: research governors win both axes, so no shipping governor is the answer.
+- **thp** evidence darkened and brightened simultaneously: kernel documentation itself admits hugepage allocation grows expensive as systems age and recommends madvise over always for memory-constrained systems (1869), NUMA-locality-beats-hugeness was confirmed by kernel devs on every platform tested, and production JVM pauses hit 55 seconds from split-collapse churn — while upstream llama.cpp now ships opt-in hugepages with 27-37% runtime reduction and modern glibc hugepages large mallocs by default (2553-2554). MongoDB *reversed* its own THP guidance at v8.0 because its new allocator behaves oppositely (1914, 2345): even within one application, the answer is allocator-version-dependent. Correctly experimental.
+- **Nothing promoted to default-on** across the entire campaign: every strong finding was engine-owned, hardware/workload-dependent, or confirmed an existing tier.
+
+### Decode physics and the bandwidth myth
+
+- **Batch-1 decode is latency-shaped, not bandwidth-shaped**: +26% measured HBM bandwidth on V100 gave zero decode gain (2033); a 44-GPU study found decode memory-bound in type but latency-floor dominated in practice (2035); CPU inference throughput collapses before DRAM ever saturates (2024). This is why OS-level bandwidth tuning mostly cannot move single-user decode.
+- **The mmap memory cliff quantified**: losing just 6-9% of required memory removes 70-90% of decode speed because the LRU evicts exactly the page needed next in sequential scans (2659). Memory is not fungible below the working set.
+- **Tensor cores sit 88% idle during decode across all attention architectures** — power-cap inertness is structural, replicated (1524).
+- **GQA factor pins long-context arithmetic intensity**: batch cancels exactly, so concurrency stops helping at long context; decode is memory-bandwidth-bound even at batch 32 (2335-2337).
+
+### GB10 and cluster evidence
+
+- **The 2200 MHz clock knee replicated four independent times** on target hardware: decode cost inside noise, power −36%, throttling eliminated; but prefill pays +3.9-13% because it is compute-bound, so the trade is a workload-mix function (1759, 1943). Correctly user-selectable.
+- **Hidden performance states**: the GPU silently alternates between fast and slow states differing 3x in memory bandwidth with nvidia-smi reporting identical clocks — states flip every 7-32 seconds and only power draw betrays them (2143). Irreproducible GB10 benchmark variance across operators is partly this.
+- **Eight identical units split into two memory-bandwidth tiers** with bit-identical software: cross-unit hardware lottery is real, single-unit measurements generalise poorly (1942).
+- **Thermals are cooling-limited, never power-limited**: peak draw 49-65W against a ~140W budget; one backwards case fan cost 18°C and sustained clocks; a firmware update *reduced* fan aggressiveness as a reproducible regression; fan control is firmware-owned (2300-2303).
+- **TP decode degrades 13x crossing node boundaries while TTFT keeps improving** — prefill and decode scale oppositely (1332). TP communication is 30-40% of decode latency even on NVLink (2610).
+- **NCCL picks the wrong protocol at exactly decode message sizes** on GB10 clusters — a software artifact masquerading as a hardware ceiling (1932).
+- **DirectIO loads GPT-OSS-120B on a Spark in 10.5s vs 110s mmap** (1710); MAP_POPULATE reads 2.4x the bytes on oversized models (1709).
+
+### Memory management internals
+
+- **zone_reclaim_mode collapse**: 5.56 → 0.08 GB/s, 70x — Meta formally deprecating the knob (1575).
+- **Proactive compaction**: hugepage allocation p95 latency 33.8ms → 429µs, two orders of magnitude (1561).
+- **Compaction tail catastrophe**: median 22x, p99.999 10000x allocation latency inflation measured (1470 area); fragmentation measured across Meta's fleet: 23% of servers cannot allocate even one 2MB contiguous block, and it happens in the first hour, not gradually (1653).
+- **Direct reclaim at just 2% of reclaims dominates allocation latency** — the allocating thread flushes up to 1024 dirty pages itself; validates watermark headroom (2578). Facebook measured the direct-reclaim thundering herd that motivated `watermark_scale_factor` — vendor-grade evidence for the watermark design (1929).
+- **KSM degrades co-running workloads 3.3x** with the cache-pollution mechanism identified (1467) — corroborates the doctor detection.
+- **Zero-copy KV offload measured 20x slower than buffered swap** on PCIe — implementation decides everything (1531).
+- **PyTorch `expandable_segments` halves the fragmentation gap** in Meta production A/B: −7.25GB reserved at zero throughput cost (2564). The default allocator wastes up to half; 58-89% effective utilisation measured (1690).
+- **glibc arena count collapses to 8 when threads are pinned early** — 10x deserialisation slowdown (2115).
+- **PSI exposes thrashing directly**: /proc/pressure/memory `full` stalls mean all tasks stalled simultaneously; Facebook's oomd uses it in production (2590-2591) — now doctor-visible detection.
+- **Compaction counters vendor-documented** via /proc/vmstat compact_stall/success/fail with aging-cost acknowledgement in kernel docs (2585-2586) — now doctor-visible detection.
+
+### Apple Silicon
+
+- **The memory limits are structurally unsafe by default**: a stock MLX server kernel-panicked an entire Mac Studio at 83.5% wired memory while `memoryPressure` reported false — the OS safety signal does not cover GPU memory — and MLX's default limit exceeds Metal's own recommendation on every Mac (1884-1885). Two further IOGPU.kext panic classes documented (1992-1993); `mlx_lm.server` wires ~75% of RAM at startup invisible to every OS reclamation path. Hard validation of the macgpu headroom design.
+- **Removing application-level caching sped MoE streaming 38%** because the Metal LRU forced memory-compressor thrashing (1472).
+- **Metal driver wiring mechanism quantified** — validates the macgpu design from inside the driver (1718).
+
+### AMD
+
+- **AMD vendor-documented GTT semantics**: mapped not partitioned, dynamic, reclaimable — the exact semantics amdmem implements (2403).
+- **The GFXCLK-stuck family extends to discrete RDNA4** where `high` is insufficient — only `profile_peak` holds clocks, at the cost of utilisation telemetry (2159). Concurrent GPU+NPU load with dynamic fabric clocking causes machine-check errors and host hangs (2160) — the AMD power defaults are stability-critical wrong for inference, but the correct fix varies by card: correctly experimental.
+- **Backend choice is workload-dependent even on one machine**: Vulkan wins decode +13.3% while ROCm wins prefill +27.7% on identical Strix Halo builds (2243).
+- **Strix Halo bandwidth measures 76-82% of spec** (1290 area); the vendor optimisation guide matches amdmem verbatim (2624).
+
+### Serving and scheduling (engine-owned, advisory)
+
+- **Prefix caching is a 6.5x TTFT reduction** at 8K-token shared prefixes — the single largest latency variable for agentic workloads (2581). The cache-thrashing cliff: above the all-miss capacity threshold, hits cease entirely and median latency multiplies 20-35x (2119).
+- **Chunked prefill multiplies serving load 4-6x** under strict SLO — the scheduler is the largest controllable serving variable (2546).
+- **Speculative decoding is a batch-1 technique**: speedup decays 1.73x→1.21x as batch grows and degrades latency at high request rates (2123-2124), while MTP gives +81% on bandwidth-bound single-stream (2112) — both true, concurrency is the variable.
+- **Ollama does not batch**: aggregate throughput at 32-concurrent is 39-74 tok/s vs vLLM 300-936 on identical hardware, replicated across three GPUs (2110, 2328). Engine selection is a 4-5x decision.
+- **Prefill-decode disaggregation loses to colocated equal-resource baselines** at every batch size — the celebrated OSDI result does not survive equal-GPU comparison (2040 area).
+- **Output lengths are memoryless at population level but rank-learnable** — reconciled: scheduling gains come from distributional ordering, and intrinsic variance floors (P99/P50 ratios averaging 10.77) cap prediction (2235-2236).
+- **Python GC is the largest CPU cost in saturated serving workers** (36-50% wall time) — vLLM/Dynamo adopting freeze+thresholds for +35% ceiling (1945).
+- **KV cache quantisation is surprisingly harmful for latency** — decompression math costs more than the bytes saved buy; the benefit is purely capacity-mediated (2227), and errors accumulate across layers and timesteps so static benchmarks underestimate degradation (2341). FP8 KV collapse vendor-documented: 91%→13% accuracy at long context (1990s).
+
+### Virtualisation and platforms
+
+- **VM passthrough tax quantified**: Proxmox VM −26.5%, KVM −17%, OpenStack −23% decode vs bare metal; LXC containers only −4.6% (2528). Deployment platform is a first-order performance decision.
+- **The Windows penalty decomposed**: half the deficit in the Windows runtime path, half in WDDM — Linux userland on the same driver recovers half (2102).
+- **perf both perturbs and mismeasures**: inflates runtime 40% while underreporting cycles 76%; PAPI/PMU accurate (2534).
+- **CUDA unified memory spans a 300x bandwidth range** under one interface depending on placement state — validated on the DGX Spark itself (1737).
+- **Linux kernel 5.10→7.4 longitudinal**: +24% throughput at 83% of the power (1915). The kernel scheduler misplaced wakeups systematically for a decade (2550s).
+
+### Measurement methodology
+
+- **Uncontrolled benchmarking carries 15.2% run-to-run variance vs 2.2% controlled** (2677); interleaved repeated measurement is mandatory.
+- **GPU-Util flat during a 30% fleet regression** — utilisation telemetry cannot detect memory-bound slowdowns (1470 area).
+- **Power capping is illusory in decode**: H200 draws under half its rating at batch-1 — the cap never binds while dashboards say it works (1780 area); but caps *do* bind at serving concurrency, 780→2191 tok/s across 200-700W on H100 (1996). Both true: the variable is utilisation.
+
+---
+
+## linux-memory-io domain
 
 Grades: A = vendor/kernel documentation, B = upstream commit or maintainer statement, C = reproducible independent measurement, D = single-system anecdote.
 Buckets: (a) promotion evidence for existing experimental target, (b) NEW optimisation candidate, (c) contradiction of current practice.
