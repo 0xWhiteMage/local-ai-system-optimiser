@@ -2134,6 +2134,32 @@ class UtilityTests(unittest.TestCase):
             calls["MemFree"] = 39 * 1024 * 1024
             self.assertEqual(mod.cuda_memfree_gap_text("gb10"), "")
 
+    def test_psi_memory_pressure_text(self):
+        calm = "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n"
+        self.assertEqual(mod.psi_memory_pressure_text(calm), "")
+        thrashing = "some avg10=25.00 avg60=10.00 avg300=5.00 total=100\nfull avg10=2.50 avg60=1.00 avg300=0.60 total=50\n"
+        text = mod.psi_memory_pressure_text(thrashing)
+        self.assertIn("warning", text)
+        self.assertIn("thrashing", text)
+        sustained = "some avg10=1.00 avg60=1.00 avg300=2.00 total=100\nfull avg10=0.10 avg60=0.20 avg300=0.70 total=50\n"
+        self.assertIn("warning", mod.psi_memory_pressure_text(sustained))
+        some_pressure = "some avg10=15.00 avg60=5.00 avg300=1.00 total=100\nfull avg10=0.20 avg60=0.10 avg300=0.05 total=50\n"
+        note = mod.psi_memory_pressure_text(some_pressure)
+        self.assertIn("note", note)
+        self.assertNotIn("warning", note)
+        self.assertEqual(mod.psi_memory_pressure_text("garbage\n"), "")
+
+    def test_compaction_stall_text(self):
+        healthy = "compact_stall 10\ncompact_success 90\ncompact_fail 10\n"
+        self.assertEqual(mod.compaction_stall_text(healthy), "")
+        fragmented = "compact_stall 500\ncompact_success 100\ncompact_fail 400\n"
+        text = mod.compaction_stall_text(fragmented)
+        self.assertIn("note", text)
+        self.assertIn("400 failures", text)
+        no_stalls = "compact_stall 0\ncompact_success 0\ncompact_fail 400\n"
+        self.assertEqual(mod.compaction_stall_text(no_stalls), "")
+        self.assertEqual(mod.compaction_stall_text(""), "")
+
     def test_memory_watchdog_reclaim_falls_back_when_swappiness_is_unsupported(self):
         with tempfile.TemporaryDirectory() as temp:
             watchdog_file = Path(temp) / "watchdog_fixture"

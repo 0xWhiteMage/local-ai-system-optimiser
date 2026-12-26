@@ -13372,6 +13372,74 @@ def cuda_memfree_gap_text(kind):
     )
 
 
+def psi_memory_pressure_text(pressure_content=None):
+    if pressure_content is None:
+        try:
+            pressure_content = Path("/proc/pressure/memory").read_text()
+        except OSError:
+            return ""
+    lines = pressure_content.splitlines()
+    avgs = {}
+    for line in lines:
+        parts = line.split()
+        if len(parts) < 2 or parts[0] not in {"some", "full"}:
+            continue
+        values = {}
+        for part in parts[1:]:
+            if "=" not in part:
+                continue
+            key, _, raw = part.partition("=")
+            try:
+                values[key] = float(raw)
+            except ValueError:
+                pass
+        avgs[parts[0]] = values
+    full = avgs.get("full", {})
+    some = avgs.get("some", {})
+    if not full and not some:
+        return ""
+    full10 = full.get("avg10", 0.0)
+    full300 = full.get("avg300", 0.0)
+    some10 = some.get("avg10", 0.0)
+    if full10 >= 1.0 or full300 >= 0.5:
+        window = "last 10s" if full10 >= 1.0 else "last 5min"
+        value = full10 if full10 >= 1.0 else full300
+        return (
+            f"  warning: /proc/pressure/memory reports full stalls at {value:.1f}% over the {window} — all non-idle tasks stalled on memory simultaneously, which the kernel documentation defines as thrashing: workloads are losing time to reclaim rather than computing. Free-memory percentages alone do not surface this state (measured evidence: even 2% direct-reclaim share dominates allocation latency because the allocating thread flushes dirty pages itself). Reduce concurrent memory demand or add headroom"
+        )
+    if some10 >= 10.0:
+        return (
+            f"  note: /proc/pressure/memory reports some stalls at {some10:.1f}% over the last 10s — tasks are waiting on memory reclaim. Not yet critical, but memory pressure degrades latency nonlinearly and invisibly to average statistics; watch for growth"
+        )
+    return ""
+
+
+def compaction_stall_text(vmstat_content=None):
+    fields = {}
+    if vmstat_content is None:
+        try:
+            vmstat_content = Path("/proc/vmstat").read_text()
+        except OSError:
+            return ""
+    for line in vmstat_content.splitlines():
+        parts = line.split()
+        if len(parts) != 2 or parts[0] not in {"compact_stall", "compact_success", "compact_fail", "thp_fault_alloc", "thp_fault_fallback"}:
+            continue
+        try:
+            fields[parts[0]] = int(parts[1])
+        except ValueError:
+            pass
+    stalls = fields.get("compact_stall", 0)
+    success = fields.get("compact_success", 0)
+    fail = fields.get("compact_fail", 0)
+    outcomes = success + fail
+    if stalls > 0 and outcomes > 0 and fail * 2 > outcomes:
+        return (
+            f"  note: memory compaction is failing more often than it succeeds ({fail} failures vs {success} successes since boot, {stalls} stalls) — fragmentation is defeating the kernel's ability to form contiguous pages, so hugepage allocation is unreliable on this host and allocation latency spikes are expected as the system ages. The kernel documentation notes hugepage allocation grows expensive with system age; a reboot resets fragmentation"
+        )
+    return ""
+
+
 def meminfo_value(name, default=0):
     try:
         for line in Path("/proc/meminfo").read_text().splitlines():
@@ -14103,6 +14171,12 @@ def print_status():
     gap_text = cuda_memfree_gap_text(kind)
     if gap_text:
         print(gap_text)
+    psi_text = psi_memory_pressure_text()
+    if psi_text:
+        print(psi_text)
+    compaction_text = compaction_stall_text()
+    if compaction_text:
+        print(compaction_text)
     print(f"applied targets: {applied_targets_status_text()}")
     print_next_step_hint()
     print("\nchecks: chronyc tracking | grep 'Leap status'; nvidia-smi")
