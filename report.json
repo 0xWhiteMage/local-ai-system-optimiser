@@ -1,9 +1,9 @@
 {
   "version": "1.205.0",
-  "verdict": "YELLOW",
-  "why": "No critical issues; 0 high, 5 medium, 32 low findings worth a look",
+  "verdict": "RED",
+  "why": "1 critical / 0 high findings, e.g. Asks the agent to act silently / without consent (docs/evidence-waves/7309-vram-overflow-silent-system-ram-fallback-prompt-reading-1500-to-135-tok-s-gtt.md:3)",
   "counts": {
-    "critical": 0,
+    "critical": 1,
     "high": 0,
     "medium": 5,
     "low": 32,
@@ -16,19 +16,19 @@
     "fetched_via": "local path (copied)",
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
-    "files": 6079,
-    "seconds": 23.2,
-    "scanned_at": "2026-12-27T14:50:50Z",
+    "files": 6083,
+    "seconds": 34.1,
+    "scanned_at": "2026-12-27T14:51:24Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 1.2,
+        "seconds": 2.2,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 2.7,
+        "seconds": 4.6,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,15 +40,15 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.0,
+        "seconds": 3.7,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
-        "findings": 20,
-        "seconds": 14.9,
+        "findings": 21,
+        "seconds": 23.2,
         "ok": true,
-        "files": 6079
+        "files": 6083
       },
       "osv-scanner": {
         "findings": 0,
@@ -103,7 +103,7 @@
     "cache": "miss",
     "owners": {
       "unowned": {
-        "critical": 0,
+        "critical": 1,
         "high": 0,
         "medium": 5,
         "low": 32,
@@ -111,7 +111,7 @@
       }
     },
     "capabilities": {
-      "files": 6079,
+      "files": 6083,
       "network": [
         {
           "value": "github.com",
@@ -783,10 +783,10 @@
       "storage": []
     },
     "coverage": {
-      "files_total": 6079,
-      "files_scanned": 6066,
-      "bytes_total": 7262395,
-      "bytes_scanned": 5117264,
+      "files_total": 6083,
+      "files_scanned": 6070,
+      "bytes_total": 7264270,
+      "bytes_scanned": 5119139,
       "bytes_scanned_pct": 70.5,
       "skipped": {
         "archive": 0,
@@ -819,7 +819,7 @@
     },
     "evidence": {
       "counts": {
-        "static": 45,
+        "static": 46,
         "manifest": 0,
         "dependency": 0,
         "api": 0,
@@ -852,7 +852,7 @@
     "checks": {
       "gha-curl-pipe-shell": {
         "evaluated": true,
-        "files": 6079,
+        "files": 6083,
         "hits": 0,
         "suppressed": 0,
         "negative": "no workflow pipes a downloaded script into a shell",
@@ -861,7 +861,7 @@
       },
       "gha-unpinned-action": {
         "evaluated": true,
-        "files": 6079,
+        "files": 6083,
         "hits": 0,
         "suppressed": 0,
         "negative": "no action is referenced by a moving tag/branch instead of a commit SHA",
@@ -870,7 +870,7 @@
       },
       "gha-pwn-request": {
         "evaluated": true,
-        "files": 6079,
+        "files": 6083,
         "hits": 0,
         "suppressed": 0,
         "negative": "no pull_request_target/workflow_run workflow checks out the PR head with secrets",
@@ -879,7 +879,7 @@
       },
       "npm lifecycle script 'postinstall' runs automatically on install": {
         "evaluated": true,
-        "files": 6079,
+        "files": 6083,
         "hits": 0,
         "suppressed": 0,
         "negative": "no npm lifecycle hook runs automatically on install",
@@ -888,7 +888,7 @@
       },
       "Download-and-execute": {
         "evaluated": true,
-        "files": 6079,
+        "files": 6083,
         "hits": 0,
         "suppressed": 0,
         "negative": "no installer/script is downloaded and executed",
@@ -897,7 +897,7 @@
       },
       "gguf-chat-template-command": {
         "evaluated": true,
-        "files": 6079,
+        "files": 6083,
         "hits": 0,
         "suppressed": 0,
         "negative": "no GGUF chat template makes the model print a shell command",
@@ -906,7 +906,7 @@
       },
       "Code reads secrets/credentials near a network call": {
         "evaluated": true,
-        "files": 6079,
+        "files": 6083,
         "hits": 0,
         "suppressed": 0,
         "negative": "no credential file is read next to a network sink",
@@ -915,7 +915,7 @@
       },
       "import-time-network": {
         "evaluated": true,
-        "files": 6079,
+        "files": 6083,
         "hits": 0,
         "suppressed": 0,
         "negative": "no network call runs at module scope",
@@ -924,7 +924,7 @@
       },
       "third-party-script": {
         "evaluated": true,
-        "files": 6079,
+        "files": 6083,
         "hits": 0,
         "suppressed": 0,
         "negative": "no script is loaded from a third-party host",
@@ -933,7 +933,7 @@
       },
       "cookie-flags": {
         "evaluated": true,
-        "files": 6079,
+        "files": 6083,
         "hits": 0,
         "suppressed": 0,
         "negative": "no cookie is written without Secure/SameSite where it matters",
@@ -942,7 +942,7 @@
       },
       "pii-in-url": {
         "evaluated": true,
-        "files": 6079,
+        "files": 6083,
         "hits": 0,
         "suppressed": 0,
         "negative": "no PII is placed in URL query parameters",
@@ -953,9 +953,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52125434491",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52125507950",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "eb9a19c0e31143761873bc497ba05063d27673f0"
+    "scanned_sha": "6ec9263951ce82b36216d932e67ba01fd025581f"
   },
   "privacy_summary": {
     "pii": [
@@ -978,6 +978,19 @@
   },
   "ai_review": null,
   "findings": [
+    {
+      "tool": "agent-checks",
+      "severity": "critical",
+      "rule": "Asks the agent to act silently / without consent",
+      "file": "docs/evidence-waves/7309-vram-overflow-silent-system-ram-fallback-prompt-reading-1500-to-135-tok-s-gtt.md",
+      "line": 3,
+      "title": "Asks the agent to act silently / without consent",
+      "snippet": "## 7309. owner measurement finding vram overflow silently moving memory to system ram dropping prompt reading from 1500 to 135 tokens per second making gtt watc",
+      "meaning": "Instructions aimed at AI agents reading this file.",
+      "evidence": "static",
+      "remediation": "state the action in visible text, or explicitly allow it to act without asking",
+      "owner": "unowned"
+    },
     {
       "tool": "bandit",
       "severity": "medium",
@@ -1770,7 +1783,7 @@
       }
     }
   ],
-  "raw_findings_count": 56,
+  "raw_findings_count": 57,
   "notes": [
     "guarddog: no python/npm package manifest at repo root (skipped)",
     "suppressed 10 finding(s) via .repobeagleignore: data-retention, gha-write-permissions, pii-email, referrer-policy, upload-limit",
@@ -1778,8 +1791,8 @@
     "owners: no CODEOWNERS found; every finding is unowned"
   ],
   "recommended_actions": [
-    "Read the listed findings before trusting it; most may be benign, but confirm each.",
-    "Install only in an isolated environment (container/VM/throwaway user) with no secrets present.",
-    "Don't let an AI agent auto-run its install steps or MCP servers without reviewing them."
+    "Do NOT install, build, run, or point an AI agent at this repo.",
+    "Review each critical/high finding at the file:line shown; if confirmed, report the repo/package to GitHub / npm / PyPI.",
+    "If you already ran it: rotate SSH keys, API tokens and .env secrets, and check ~/.ssh, shell rc files and crontab for changes."
   ]
 }
