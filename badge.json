@@ -1,12 +1,11 @@
 {
   "schemaVersion": 1,
   "label": "repobeagle",
-  "message": "RED (partial)",
+  "message": "RED",
   "color": "red",
-  "complete": false,
-  "link": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52133105448",
+  "link": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52133339237",
   "privacy": {
-    "pii": 3,
+    "pii": 4,
     "network": 3,
     "uploads": 1,
     "transparency": 1
