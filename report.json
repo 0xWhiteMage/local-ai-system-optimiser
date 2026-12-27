@@ -17,18 +17,18 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 7781,
-    "seconds": 38.9,
-    "scanned_at": "2026-12-27T23:58:09Z",
+    "seconds": 33.0,
+    "scanned_at": "2026-12-27T23:58:38Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 2.2,
+        "seconds": 1.5,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 4.8,
+        "seconds": 4.4,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,19 +40,19 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 3.9,
+        "seconds": 3.5,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 22,
-        "seconds": 27.4,
+        "seconds": 22.8,
         "ok": true,
         "files": 7781
       },
       "osv-scanner": {
         "findings": 0,
-        "seconds": 0.2,
+        "seconds": 0.1,
         "ok": true,
         "version": "2.7.0"
       }
@@ -785,8 +785,8 @@
     "coverage": {
       "files_total": 7781,
       "files_scanned": 7768,
-      "bytes_total": 8095408,
-      "bytes_scanned": 5950277,
+      "bytes_total": 8095362,
+      "bytes_scanned": 5950231,
       "bytes_scanned_pct": 73.5,
       "skipped": {
         "archive": 0,
@@ -953,9 +953,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52191342974",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52191394551",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "dfa6f178dd014fbb61ac2c10160b70db8e5d1cdc"
+    "scanned_sha": "3524e792f321d5f6c3328196dfbe59129e974ccf"
   },
   "privacy_summary": {
     "pii": [
