@@ -1,9 +1,9 @@
 {
   "version": "1.205.0",
   "verdict": "RED",
-  "why": "1 critical / 0 high findings, e.g. Asks the agent to act silently / without consent (docs/evidence-waves/7309-vram-overflow-silent-system-ram-fallback-prompt-reading-1500-to-135-tok-s-gtt.md:3)",
+  "why": "2 critical / 0 high findings, e.g. Asks the agent to act silently / without consent (docs/evidence-waves/7309-vram-overflow-silent-system-ram-fallback-prompt-reading-1500-to-135-tok-s-gtt.md:3)",
   "counts": {
-    "critical": 1,
+    "critical": 2,
     "high": 0,
     "medium": 5,
     "low": 32,
@@ -17,12 +17,12 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 6864,
-    "seconds": 34.3,
-    "scanned_at": "2026-12-27T17:32:25Z",
+    "seconds": 37.0,
+    "scanned_at": "2026-12-27T17:32:50Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 1.6,
+        "seconds": 1.5,
         "ok": true,
         "version": "8.30.1"
       },
@@ -40,13 +40,13 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 3.1,
+        "seconds": 3.4,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
-        "findings": 21,
-        "seconds": 21.3,
+        "findings": 22,
+        "seconds": 25.5,
         "ok": true,
         "files": 6864
       },
@@ -103,7 +103,7 @@
     "cache": "miss",
     "owners": {
       "unowned": {
-        "critical": 1,
+        "critical": 2,
         "high": 0,
         "medium": 5,
         "low": 32,
@@ -785,8 +785,8 @@
     "coverage": {
       "files_total": 6864,
       "files_scanned": 6851,
-      "bytes_total": 7617083,
-      "bytes_scanned": 5471952,
+      "bytes_total": 7617113,
+      "bytes_scanned": 5471982,
       "bytes_scanned_pct": 71.8,
       "skipped": {
         "archive": 0,
@@ -819,7 +819,7 @@
     },
     "evidence": {
       "counts": {
-        "static": 46,
+        "static": 47,
         "manifest": 0,
         "dependency": 0,
         "api": 0,
@@ -953,9 +953,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52145480619",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52145536343",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "684d3c4cd2792d5cb8f0b22286db25dd1d6d1b1d"
+    "scanned_sha": "7c35b32abdcb4d194c6afadf950c32d4817c2023"
   },
   "privacy_summary": {
     "pii": [
@@ -986,6 +986,19 @@
       "line": 3,
       "title": "Asks the agent to act silently / without consent",
       "snippet": "## 7309. owner measurement finding vram overflow silently moving memory to system ram dropping prompt reading from 1500 to 135 tokens per second making gtt watc",
+      "meaning": "Instructions aimed at AI agents reading this file.",
+      "evidence": "static",
+      "remediation": "state the action in visible text, or explicitly allow it to act without asking",
+      "owner": "unowned"
+    },
+    {
+      "tool": "agent-checks",
+      "severity": "critical",
+      "rule": "Asks the agent to act silently / without consent",
+      "file": "docs/evidence-waves/8477-gtt-silent-spillover-prompt-reading-falls-1500-to-135-toks.md",
+      "line": 3,
+      "title": "Asks the agent to act silently / without consent",
+      "snippet": "## 8477. owner measurement finding vram overflow silently migrating memory to system ram with prompt reading falling 1500 to 135 tokens per second establishing ",
       "meaning": "Instructions aimed at AI agents reading this file.",
       "evidence": "static",
       "remediation": "state the action in visible text, or explicitly allow it to act without asking",
@@ -1783,7 +1796,7 @@
       }
     }
   ],
-  "raw_findings_count": 57,
+  "raw_findings_count": 58,
   "notes": [
     "guarddog: no python/npm package manifest at repo root (skipped)",
     "suppressed 10 finding(s) via .repobeagleignore: data-retention, gha-write-permissions, pii-email, referrer-policy, upload-limit",
