@@ -1,13 +1,13 @@
 {
   "version": "1.205.0",
   "verdict": "RED",
-  "why": "1 critical / 0 high findings, e.g. Asks the agent to act silently / without consent (docs/evidence-waves/7309-vram-overflow-silent-system-ram-fallback-prompt-reading-1500-to-135-tok-s-gtt.md:3)",
+  "why": "1 critical / 0 high findings, e.g. Asks the agent to act silently / without consent (docs/evidence-waves/7309-vram-overflow-silent-system-ram-fallback-prompt-reading-1500-to-135-tok-s-gtt.md:3) (scan incomplete: --max-seconds deadline reached)",
   "counts": {
     "critical": 1,
     "high": 0,
     "medium": 5,
-    "low": 32,
-    "info": 8
+    "low": 31,
+    "info": 9
   },
   "meta": {
     "target": ".",
@@ -16,19 +16,19 @@
     "fetched_via": "local path (copied)",
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
-    "files": 6260,
-    "seconds": 33.5,
-    "scanned_at": "2026-12-27T15:56:45Z",
+    "files": 6245,
+    "seconds": 55.3,
+    "scanned_at": "2026-12-27T15:57:01Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 1.5,
+        "seconds": 3.5,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 3.9,
+        "seconds": 7.4,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,19 +40,19 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 3.3,
+        "seconds": 5.9,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 21,
-        "seconds": 23.5,
-        "ok": true,
-        "files": 6260
+        "seconds": 39.6,
+        "ok": false,
+        "files": 6245
       },
       "osv-scanner": {
         "findings": 0,
-        "seconds": 0.1,
+        "seconds": 0.2,
         "ok": true,
         "version": "2.7.0"
       }
@@ -99,19 +99,19 @@
     "privacy_mode": "full",
     "ruleset": "92559dde022f",
     "ruleset_version": "1.0.0",
-    "complete": true,
+    "complete": false,
     "cache": "miss",
     "owners": {
       "unowned": {
         "critical": 1,
         "high": 0,
         "medium": 5,
-        "low": 32,
-        "info": 8
+        "low": 31,
+        "info": 9
       }
     },
     "capabilities": {
-      "files": 6260,
+      "files": 6245,
       "network": [
         {
           "value": "github.com",
@@ -783,10 +783,10 @@
       "storage": []
     },
     "coverage": {
-      "files_total": 6260,
-      "files_scanned": 6247,
-      "bytes_total": 7342980,
-      "bytes_scanned": 5197849,
+      "files_total": 6245,
+      "files_scanned": 6232,
+      "bytes_total": 7336576,
+      "bytes_scanned": 5191445,
       "bytes_scanned_pct": 70.8,
       "skipped": {
         "archive": 0,
@@ -831,7 +831,6 @@
     },
     "privacy_summary": {
       "pii": [
-        "log line with PII",
         "logged object likely containing PII",
         "docs:+1.2****0.8",
         "docs:+7.8****0.2"
@@ -848,11 +847,11 @@
         "privacy policy present"
       ]
     },
-    "privacy_profile": "Privacy profile: 0 tracker vendor(s), 3 third-party host(s), 4 PII item(s)",
+    "privacy_profile": "Privacy profile: 0 tracker vendor(s), 3 third-party host(s), 3 PII item(s)",
     "checks": {
       "gha-curl-pipe-shell": {
-        "evaluated": true,
-        "files": 6260,
+        "evaluated": false,
+        "files": 6245,
         "hits": 0,
         "suppressed": 0,
         "negative": "no workflow pipes a downloaded script into a shell",
@@ -860,8 +859,8 @@
         "documented": false
       },
       "gha-unpinned-action": {
-        "evaluated": true,
-        "files": 6260,
+        "evaluated": false,
+        "files": 6245,
         "hits": 0,
         "suppressed": 0,
         "negative": "no action is referenced by a moving tag/branch instead of a commit SHA",
@@ -869,8 +868,8 @@
         "documented": false
       },
       "gha-pwn-request": {
-        "evaluated": true,
-        "files": 6260,
+        "evaluated": false,
+        "files": 6245,
         "hits": 0,
         "suppressed": 0,
         "negative": "no pull_request_target/workflow_run workflow checks out the PR head with secrets",
@@ -878,8 +877,8 @@
         "documented": false
       },
       "npm lifecycle script 'postinstall' runs automatically on install": {
-        "evaluated": true,
-        "files": 6260,
+        "evaluated": false,
+        "files": 6245,
         "hits": 0,
         "suppressed": 0,
         "negative": "no npm lifecycle hook runs automatically on install",
@@ -887,8 +886,8 @@
         "documented": false
       },
       "Download-and-execute": {
-        "evaluated": true,
-        "files": 6260,
+        "evaluated": false,
+        "files": 6245,
         "hits": 0,
         "suppressed": 0,
         "negative": "no installer/script is downloaded and executed",
@@ -896,8 +895,8 @@
         "documented": false
       },
       "gguf-chat-template-command": {
-        "evaluated": true,
-        "files": 6260,
+        "evaluated": false,
+        "files": 6245,
         "hits": 0,
         "suppressed": 0,
         "negative": "no GGUF chat template makes the model print a shell command",
@@ -905,8 +904,8 @@
         "documented": false
       },
       "Code reads secrets/credentials near a network call": {
-        "evaluated": true,
-        "files": 6260,
+        "evaluated": false,
+        "files": 6245,
         "hits": 0,
         "suppressed": 0,
         "negative": "no credential file is read next to a network sink",
@@ -914,8 +913,8 @@
         "documented": false
       },
       "import-time-network": {
-        "evaluated": true,
-        "files": 6260,
+        "evaluated": false,
+        "files": 6245,
         "hits": 0,
         "suppressed": 0,
         "negative": "no network call runs at module scope",
@@ -923,8 +922,8 @@
         "documented": true
       },
       "third-party-script": {
-        "evaluated": true,
-        "files": 6260,
+        "evaluated": false,
+        "files": 6245,
         "hits": 0,
         "suppressed": 0,
         "negative": "no script is loaded from a third-party host",
@@ -932,8 +931,8 @@
         "documented": true
       },
       "cookie-flags": {
-        "evaluated": true,
-        "files": 6260,
+        "evaluated": false,
+        "files": 6245,
         "hits": 0,
         "suppressed": 0,
         "negative": "no cookie is written without Secure/SameSite where it matters",
@@ -941,8 +940,8 @@
         "documented": true
       },
       "pii-in-url": {
-        "evaluated": true,
-        "files": 6260,
+        "evaluated": false,
+        "files": 6245,
         "hits": 0,
         "suppressed": 0,
         "negative": "no PII is placed in URL query parameters",
@@ -953,13 +952,12 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52133297247",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52133105448",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "47bb95f0738092ffca0489d737e67222cc440a67"
+    "scanned_sha": "12536b76aec34ee322b30e955e4b5031d4824b55"
   },
   "privacy_summary": {
     "pii": [
-      "log line with PII",
       "logged object likely containing PII",
       "docs:+1.2****0.8",
       "docs:+7.8****0.2"
@@ -1451,23 +1449,10 @@
       "severity": "low",
       "rule": "pii-log",
       "file": "sparktuner",
-      "line": 14862,
-      "title": "pii-log: log line with PII",
-      "snippet": "print(\" platform: mobile/workstation cards may reject `nvidia-smi -pl` depending on driver/VBIOS/platform design; use the vendor platform profile instead of for",
-      "meaning": "A log/print statement names personal data: it can end up in log files, log shippers and crash reports.",
-      "evidence": "static",
-      "remediation": "log an id instead of the object; truncate/hash the address before logging",
-      "owner": "unowned"
-    },
-    {
-      "tool": "privacy",
-      "severity": "low",
-      "rule": "pii-log",
-      "file": "sparktuner",
       "line": 7329,
       "title": "pii-log: logged object likely containing PII",
       "snippet": "print(\"skip headless: systemd already boots to multi-user.target\")",
-      "meaning": "The logged argument name suggests personal data (user/account/profile/\u2026); verify the destination and retention. Seen 8 times.",
+      "meaning": "The logged argument name suggests personal data (user/account/profile/\u2026); verify the destination and retention. Seen 2 times.",
       "evidence": "static",
       "remediation": "log an id instead of the object; truncate/hash the address before logging",
       "owner": "unowned"
@@ -1483,6 +1468,18 @@
       "meaning": "Not visible when the markdown is rendered, but read by agents.",
       "evidence": "static",
       "remediation": "move the instruction to visible text, or keep it if it is intentionally written for agents",
+      "owner": "unowned"
+    },
+    {
+      "tool": "agent-checks",
+      "severity": "info",
+      "rule": "Slow-file",
+      "file": "sparktuner",
+      "line": 0,
+      "title": "Slow-file: skipped after the per-file alarm",
+      "snippet": "10s budget",
+      "meaning": "The regex checks on this file exceeded the per-file budget; the rest of the scan continued. Exclude generated files or split the file if findings are expected there.",
+      "evidence": "static",
       "owner": "unowned"
     },
     {
@@ -1786,8 +1783,12 @@
   "raw_findings_count": 57,
   "notes": [
     "guarddog: no python/npm package manifest at repo root (skipped)",
+    "agent-checks: stopped at the --max-seconds deadline",
+    "agent-checks: per-file alarm skipped 1 slow file(s): sparktuner",
+    "scan incomplete: --max-seconds deadline reached; findings cover only the phases that finished",
     "suppressed 10 finding(s) via .repobeagleignore: data-retention, gha-write-permissions, pii-email, referrer-policy, upload-limit",
     "AI review skipped (set BEAGLE_LLM_URL to enable; REPO_GUARD_LLM_URL also accepted)",
+    "scan incomplete: --max-seconds deadline reached; this verdict cannot be GREEN",
     "owners: no CODEOWNERS found; every finding is unowned"
   ],
   "recommended_actions": [
