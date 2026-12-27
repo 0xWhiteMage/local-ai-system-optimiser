@@ -17,8 +17,8 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 5757,
-    "seconds": 27.8,
-    "scanned_at": "2026-12-27T11:56:02Z",
+    "seconds": 23.5,
+    "scanned_at": "2026-12-27T11:56:14Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
@@ -28,7 +28,7 @@
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 3.0,
+        "seconds": 2.8,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,13 +40,13 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.5,
+        "seconds": 2.2,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 20,
-        "seconds": 16.3,
+        "seconds": 14.6,
         "ok": true,
         "files": 5757
       },
@@ -785,8 +785,8 @@
     "coverage": {
       "files_total": 5757,
       "files_scanned": 5744,
-      "bytes_total": 7091047,
-      "bytes_scanned": 4945916,
+      "bytes_total": 7091024,
+      "bytes_scanned": 4945893,
       "bytes_scanned_pct": 69.7,
       "skipped": {
         "archive": 0,
@@ -953,9 +953,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52104681440",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52104692182",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "edec4ba358b3693e03a424c0b1d77c3aac958580"
+    "scanned_sha": "333276a8d6001c1c48d7984159cb3aebaeb54d61"
   },
   "privacy_summary": {
     "pii": [
