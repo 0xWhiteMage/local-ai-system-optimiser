@@ -1,0 +1,6 @@
+# Wave: entry 10256 (2026-12-26)
+
+## 10256. MedTraj measurement methodology for medical reasoning evaluation: evaluation remains predominantly answer-centric, assessing only final outputs while overlooking intermediate reasoning quality. Treating reasoning trajectories as primary objects, controlled error injection introduces targeted faults into otherwise correct trajectories — establishing CAUSAL links between specific reasoning failures and measurable quality degradation, rather than correlations. Step-level filtering by marginal contribution identifies which individual steps drive or undermine decisions. Same answer, different reasoning quality: answer-centric scoring is blind to how the conclusion was reached, so lucky-guess and sound-reasoning convergence score identically — echoing the lazy-agent evidence (10074). Controlled fault injection is the general audit instrument: it converts reasoning evaluation from observational to experimental, and it is cheap because the injection targets are enumerable. Evaluation infrastructure should causally verify that measured failures actually produce outcome failures. https://arxiv.org/abs/2609.05090
+
+- Grade: A
+- Bucket: measurement-validity
