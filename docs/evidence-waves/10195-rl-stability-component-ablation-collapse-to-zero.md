@@ -1,0 +1,6 @@
+# Wave: entry 10195 (2026-12-26)
+
+## 10195. Component-ablation study of RL stabilization for LLMs without importance ratios or router replay: trainer/generator mismatch and staleness cause performance loss and often complete collapse. With score-centering plus token-level KL penalty to an EMA reference, training converges to a fixed known target distribution — 93.2 percent held-out Pass-at-1 over 200 steps. Removing either component breaks stability catastrophically: score-centering alone drops to 63.5 percent, REINFORCE with KL but no score-centering collapses to 1.4 percent by step 96, plain REINFORCE collapses to 0.0 percent, and CISPO with router replay degrades to 47.1 percent. Stability is conjunctive, not additive: each component alone is insufficient and one is harmful alone — the interaction is the mechanism. RL-training collapse is the normal outcome of naive configuration, not the exception; published recipes embed stabilization structure that ablations reveal only when removed. Convergence to a KNOWN target distribution is the key theoretical property — most RL-for-LLM training converges to something uncharacterized. https://arxiv.org/abs/2612.40955
+
+- Grade: A
+- Bucket: correctness-validation
