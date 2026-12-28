@@ -1,0 +1,6 @@
+# Wave: entry 10308 (2026-12-26)
+
+## 10308. Data-preprocessing measurement with semantic duplicate detection: exact matching recovers only 4.3 PERCENT of true near-duplicates versus 83.3 percent for embedding-based detection with approximate nearest-neighbor search; multi-column matching improves recall to 86 percent. Preprocessing accounts for 60-80 percent of total data-science effort, yet the default dedup operation misses most of what it exists to catch. Near-duplicates dominate exact duplicates in real data: anything that survives exact matching looks unique while being semantically redundant — so datasets silently carry multiplication of the same information, biasing both training and evaluation. Train-test leakage is the sharp version: semantic near-duplicates across the split inflate measured generalization without violating any exact-match hygiene check. Matches the contamination-audit and encoder-fine-tuning leakage evidence: leakage detection must operate in semantic space because the leakage itself does. Dataset hygiene audits that only run exact matching are theater — recall measurement against embedding-based detection is the minimum bar. https://arxiv.org/abs/2612.39776
+
+- Grade: A
+- Bucket: measurement-validity
