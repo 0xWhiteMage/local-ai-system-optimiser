@@ -1,0 +1,6 @@
+# Wave: entry 10038 (2026-12-26)
+
+## 10038. Analysis of first pull requests from 266,584 newcomers across 718 GitHub repositories with 1,018,907 coded responses comparing pre-GenAI and GenAI periods: the share receiving ANY response stayed stable at 88.0 versus 87.4 percent — but the share receiving a HUMAN response fell from 74.8 to 64.3 percent while GenAI responses rose from 0.9 to 19.9 percent. GenAI reviewers provided technical support to a larger share of answered newcomers than humans did (69.8 vs 58.5 percent) yet almost never social support (5.6 percent). Human responses associate with more subsequent contributions at incidence rate ratio 1.90; when no human responded, GenAI responses show NO such association, and GenAI technical support — unlike human technical support — is not associated with continuation. The responsiveness illusion: stable aggregate response rates mask the displacement of exactly the response type that retains contributors. Platform health metrics measuring responsiveness without responder type will certify community decline as community health. Substitution audits must measure outcome association, not output presence. https://arxiv.org/abs/2612.28893
+
+- Grade: A
+- Bucket: measurement-validity
