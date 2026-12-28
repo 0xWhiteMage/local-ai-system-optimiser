@@ -1,0 +1,6 @@
+# Wave: entry 10040 (2026-12-26)
+
+## 10040. Task-compilation evaluation in visual control across manipulation tasks, Craftax, object pushing, and Minecraft: a coding agent can BUILD the controller rather than BE the controller — compiling task specifications into frozen specialists concentrates coding-agent computation in development. The compiled specialist achieves similar mean reward to the frontier model playing directly with about 70x shorter episode runtime, uses screenshots and keyboard-mouse actions to craft a stone pickaxe within five minutes in unseen worlds, and updating only the visual encoder restores success under visual perturbations. Online agency and compiled skill are different cost structures: repeated inference during each episode pays the reasoning cost forever, while compilation amortizes it once — yet most agent evaluation treats online inference as the only deployment mode. The state-interface separation enables localized recompilation when the world shifts, so compile-once is not freeze-forever. Agent economics should account for compilation amortization: the same capability can cost 70x less in execution when the reasoning happens at development time. https://arxiv.org/abs/2612.40577
+
+- Grade: A-
+- Bucket: quantization-compression
