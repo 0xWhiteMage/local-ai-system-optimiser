@@ -1,0 +1,6 @@
+# Wave: entry 10324 (2026-12-26)
+
+## 10324. Open-vocabulary event-localization analysis of the frozen-encoder method landscape: fine-tuning methods improve more on SEEN categories than unseen ones — buying in-distribution performance at the cost of the generalization the task exists for — while training-free methods with fixed decision rules apply the same rule and hyperparameters to ALL videos regardless of content. Making the decision rule adaptive — discovering evidence cues from data and learning per-video how much to rely on each — closes the gap without fitting to seen categories. The fixed-rule assumption is uniformity-in-the-wrong-place: thresholds that are optimal on average are wrong for most individual videos because the evidence composition varies. Rule adaptation is the cheap middle path: no task-specific training, but per-instance conditioning on measurable evidence structure. Matches the adaptive-compute and risk-adaptive-defense evidence: static decision policies are the default because they're simple, and they're wrong because inputs are heterogeneous. Per-input policy conditioning is a general lever between frozen-uniform and trained-overfit. https://arxiv.org/abs/2610.07868
+
+- Grade: A
+- Bucket: correctness-validation
