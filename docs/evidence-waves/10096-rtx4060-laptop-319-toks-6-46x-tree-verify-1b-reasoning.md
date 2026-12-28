@@ -1,0 +1,6 @@
+# Wave: entry 10096 (2026-12-26)
+
+## 10096. Consumer-GPU inference measurement with 1B-parameter students on an RTX 4060 Laptop GPU: combining draft predictions and retrieved continuations in a tree verified in parallel by the main model, plus a custom two-stage CUDA argmax kernel, reaches peak BF16 throughput of 319.79 tokens per second — 6.46x the peak of plain Transformers with SDPA attention. Separately, rotating reasoning roles among small models with completion-and-evidence-weighted voting achieves 36.90 percent on MMLU-ProX-Lite-zh versus 24.32 single-pass — ensemble orchestration recovers much of what scale would provide, and fusing LoRA updates from two distillation students raises accuracy 24.32 to 30.44. Small-model capability is substantially an orchestration artifact: 1B-class models on laptop GPUs can deliver reasoning quality and throughput simultaneously when verification parallelism replaces sequential generation. Laptop-class hardware is not a toy tier — the gap between default-runtime and engineered-runtime throughput on identical hardware is 6.5x, dwarfing most hardware-upgrade decisions. Runtime engineering is the largest free lever in consumer inference. https://arxiv.org/abs/2612.33985
+
+- Grade: A-
+- Bucket: memory-hierarchy
