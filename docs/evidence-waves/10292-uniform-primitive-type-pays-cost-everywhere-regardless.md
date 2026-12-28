@@ -1,0 +1,6 @@
+# Wave: entry 10292 (2026-12-26)
+
+## 10292. Adaptive primitive-assignment evidence for 3D Gaussian splatting: existing methods commit to a single primitive type uniformly across the scene — paying its representational cost EVERYWHERE regardless of whether local content warrants it. Adaptive reassignment across heterogeneous primitive types during training, guided by scene-specific signals (specular, depth, visibility, edges), matches or exceeds uniform-quality baselines with adaptive budget allocation. The representation-choice-is-local finding is the fourth instance of the heterogeneity-routing cluster in one scanning stretch: attention heads (10269), crop regions (10267), video regions-and-steps (10280), and now geometric primitives. Uniform representational commitments are the default because they simplify implementation, not because content is uniform — every time someone measures, local adaptivity wins. The measurement itself is cheap: local signals available during training already predict which primitive fits. For local-AI inference the lesson transfers directly: any uniform numerical format, uniform precision, or uniform compute allocation is presumptively wasteful until measured otherwise. https://arxiv.org/abs/2612.40857
+
+- Grade: A
+- Bucket: quantization-compression
