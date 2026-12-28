@@ -1,0 +1,6 @@
+# Wave: entry 10242 (2026-12-26)
+
+## 10242. Controlled credit-assignment analysis for agentic knowledge-graph question answering: trajectory-level rewards obscure individual operation contributions — successful trajectories may contain ineffective operations while failed trajectories may contain useful ones. Branch Outcome Credit reuses ordinary rollouts to compare terminal rewards after different operations under matched navigation contexts; Frontier Transition Credit measures operation-induced changes in answer-conditioned frontier potential. Outcome correlation is not operation causation: the same confound documented in shared-rollout advantage estimation (10064) appears in agentic KG navigation — and the fix is again counterfactual comparison within matched context rather than learned proxy critics. Credit misassignment at trajectory level means training amplifies whatever happened to be present in successful rollouts, including noise operations — explaining why agents acquire ritual behaviors (10068). Operation-level measurement is what converts agent training from outcome superstition into causal learning. https://arxiv.org/abs/2610.21345
+
+- Grade: A
+- Bucket: correctness-validation
