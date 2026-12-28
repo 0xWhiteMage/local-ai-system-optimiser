@@ -1,0 +1,6 @@
+# Wave: entry 10146 (2026-12-26)
+
+## 10146. Analysis of 2,470 published rheumatology peer-review reports across two journals: none of 1,029 pre-ChatGPT reports classified as AI-generated, versus 34.7 percent in 2024-2026 — rising from 3.1 percent in 2023 to 60.5 percent in 2026. In half of positive reports the ENTIRE text was AI-generated. The peer-review system is being silently transformed: within three years of the capability existing, the majority of reports in a medical field's public record are machine-written, with no policy, disclosure, or measurement infrastructure catching up. Review quality evidence now requires provenance stratification — the reviewer-effect literature increasingly measures model behavior. Whether this is degradation or augmentation is unresolved — but it is invisible either way, and invisible substitution in a trust-critical institution is itself the finding. Same-reviewer comparisons show the shift is within-person, not compositional: the same humans now delegate. Directly relevant to the peer-review-scaling evidence: the review system's capacity constraint was solved by delegation nobody measures. https://arxiv.org/abs/2612.37923
+
+- Grade: A
+- Bucket: measurement-validity
