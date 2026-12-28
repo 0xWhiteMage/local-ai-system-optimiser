@@ -1,0 +1,6 @@
+# Wave: entry 11743 (2026-12-26)
+
+## 11743. Memory-power evidence: DRAM significant contributor to system power — DRAM ACCESS ENERGY PER BIT UP TO THREE ORDERS OF MAGNITUDE HIGHER than on-chip — multiple power-down modes with different power-savings/performance tradeoffs — entry/exit delays cost performance. Memory access is energy-expensive: memory crown — echoing the memory-energy evidence converging with 11650/11735: DRAM access costs up to 1000× the energy of on-chip access; memory hierarchy position determines energy cost — data placement determines energy. Power management has performance cost: mechanism — echoing the power-cost evidence converging with 11644/11432: memory power-down saves energy but entry/exit delays cost performance; power management is tradeoff-structured — low-power states have latency costs. Memory power is manageable: doctrine — echoing the manageability evidence converging with 11630/11614: DRAM power-down modes provide power management mechanism; memory power is controllable infrastructure — memory subsystem power is tunable. Directly relevant: consumer memory power understanding — consumer memory subsystem power is significant; memory-heavy workloads pay memory energy costs — memory access minimization is energy optimization. https://arxiv.org/abs/1803.07613
+
+- Grade: A
+- Bucket: power-governance
