@@ -1,0 +1,6 @@
+# Wave: entry 10138 (2026-12-26)
+
+## 10138. Analysis of estimator selection for portfolio decisions under heavy-tailed returns: predictive models inside decision systems are usually selected by statistical accuracy criteria, not the quality of decisions they produce — and the criteria disagree structurally. The decision does not respond to estimation errors in a codimension subspace: whole error directions are decision-irrelevant, and the cost of extreme observations depends on angle structure, vanishing entirely in some configurations. Under tail indices between two and four, the typical decision loss has a limit law with NO MEAN — expected-loss comparison, the standard selection criterion, is mathematically meaningless while typical-loss comparison is well-defined, and the two decay at different rates. Estimator evaluation must match the decision geometry: accuracy metrics weight error directions the decision never feels, and heavy tails break mean-based comparison itself. The general lesson extends to all predictor-in-the-loop systems: select models by downstream decision quality, because the map from prediction error to decision cost is anisotropic and sometimes nonlinear enough to void averages. https://arxiv.org/abs/2606.27462
+
+- Grade: A
+- Bucket: measurement-validity
