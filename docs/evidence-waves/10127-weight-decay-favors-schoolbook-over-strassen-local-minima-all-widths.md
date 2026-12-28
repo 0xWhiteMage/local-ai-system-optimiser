@@ -1,0 +1,6 @@
+# Wave: entry 10127 (2026-12-26)
+
+## 10127. Analysis of algorithm selection by gradient training in bilinear networks, where each zero-error network is an explicit algorithm such as 8-product schoolbook or 7-product Strassen multiplication: saving multiplications often requires larger cancelling weights, so standard L2 decay FAVORS THE SLOW ALGORITHM — and schoolbook rules remain local minima at every width for all matrix sizes, trapping nearby gradient flow and empirically locking in Adam even when fast schemes cost less. The optimization cost function and the deployment cost function are opposed: training penalizes exactly the weight magnitudes that fast algorithms require, so efficient algorithms are uphill in the training landscape. Conversely small-initialization dynamics grow units sequentially and can discover fast schemes — the discovery path is initialization-dependent, not loss-determined. Deployed efficiency properties of learned systems are accidents of optimization geometry: what training finds is determined by what decay penalizes, and the deployed cost of the solution never enters the objective. Efficiency-aware training requires the deployment cost in the loss, not just decay shaping. https://arxiv.org/abs/2612.39951
+
+- Grade: A
+- Bucket: power-governance
