@@ -1,0 +1,6 @@
+# Wave: entry 10397 (2026-12-26)
+
+## 10397. Information-theoretic identifiability counterexample: two centered purely-atomic distributions of variance one can have the SAME minimum mean-square error function across all signal-to-noise ratios while being neither equal nor reflections of each other — disproving a 2011 conjecture. Error curves are not fingerprints: the MMSE function — the complete curve of estimation quality across every noise level — fails to determine the underlying law. Performance measurement cannot identify mechanism: even the richest performance curve — error at every operating point, not just one — is consistent with structurally different generating processes. Matches the RSI-non-identifiability and score-error-convergence evidence: aggregate performance measurements underdetermine the systems producing them — the mapping from mechanism to measurement is many-to-one in ways benchmark methodology rarely acknowledges. Implications for model comparison: identical benchmark curves across operating conditions don't imply identical underlying computation — mechanistic claims need mechanistic evidence, not performance evidence. Fundamental limits on what evaluation alone can certify: some questions require looking inside. https://arxiv.org/abs/2612.27963
+
+- Grade: A
+- Bucket: measurement-validity
