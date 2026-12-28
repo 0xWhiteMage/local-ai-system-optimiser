@@ -1,0 +1,6 @@
+# Wave: entry 10059 (2026-12-26)
+
+## 10059. Training-free streaming-inference evaluation across three VLM backbones: the trigger-then-decode loop decodes every update from scratch at full serial cost, but keeping output as a revisable live draft — verifying against each new observation in one parallel pass and regenerating only when evidence refutes it — achieves 2.7-4.4x speedup over a state-of-the-art streaming baseline at MATCHED event coverage while simultaneously improving accuracy, completeness, fluency, conciseness, and consistency. On interactive agents, per-task inference time falls 48-56 percent and real-time game interaction frame rate rises 1.86x with higher task success. Streaming cost is architectural not intrinsic: most decoding recomputes what has not changed, and verify-before-regenerate converts generation cost into much cheaper verification cost. The accuracy improvement alongside the speedup violates the assumed speed-quality tradeoff because redundant decoding was never adding quality — premature and redundant outputs actively accumulate error. Reusable-prefix inference is the correct default for streaming; decode-from-scratch is the degenerate special case. https://arxiv.org/abs/2612.40183
+
+- Grade: A
+- Bucket: memory-hierarchy
