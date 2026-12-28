@@ -1,0 +1,6 @@
+# Wave: entry 10340 (2026-12-26)
+
+## 10340. Mobility-AI training-paradigm analysis: the prevailing approach trains each model on large datasets collected for its particular embodiment and operating tasks — yet diverse forms of mobility draw on largely SHARED knowledge of space, dynamics, interaction, and trajectory generation. Individual models struggle to reuse what others learned across embodiments, reflected in limited adaptability and persistent long-tail failures. Embodiment-siloed training pays for the shared knowledge repeatedly: each deployment re-learns physics, spatial reasoning, and interaction dynamics that are embodiment-invariant — and the re-learning is imperfect exactly in the tail where data is thin. Long-tail persistence is the signature: strong statistical performance on the head coexists with foundational-knowledge gaps that shared training would cover because the tail of one embodiment is the head of another. Matches the cross-domain-reversal and capability-migration evidence: knowledge is portable in principle and siloed in practice because training pipelines inherit organizational boundaries rather than task structure. Foundation-model arguments apply to physical skills, not just language: shared structure should be learned once. https://arxiv.org/abs/2612.40144
+
+- Grade: A
+- Bucket: correctness-validation
