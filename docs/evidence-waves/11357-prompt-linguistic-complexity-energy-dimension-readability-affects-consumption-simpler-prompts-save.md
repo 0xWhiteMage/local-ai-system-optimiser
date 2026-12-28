@@ -1,0 +1,6 @@
+# Wave: entry 11357 (2026-12-26)
+
+## 11357. Prompt-energy evidence: linguistic complexity framed as design dimension influencing energy consumption — empirical study varying prompt readability — readability affects environmental sustainability AND performance exposing tradeoffs — SIMPLER PROMPTS reduce energy costs without significant F1 loss. Prompt design is energy design: replication — echoing the prompt-energy evidence converging with 11257's output-length mediation: the linguistic properties of prompts affect inference energy; user-facing prompt design has energy consequences — consumer energy optimization extends to usage patterns. Complexity-energy tradeoff: mechanism — echoing the complexity-cost evidence: linguistic complexity costs energy; simpler prompts are cheaper with minimal quality impact — free energy savings exist in prompt design. Sustainability as design dimension: doctrine — echoing the sustainability-design evidence converging with quality-per-joule framing: energy is a first-class design dimension for prompt engineering; green prompting guidelines are emerging methodology. Directly relevant: consumer energy — usage patterns affect inference energy; consumer users can reduce energy through prompt design — democratized energy optimization. https://arxiv.org/abs/2509.22320
+
+- Grade: B+
+- Bucket: power-governance
