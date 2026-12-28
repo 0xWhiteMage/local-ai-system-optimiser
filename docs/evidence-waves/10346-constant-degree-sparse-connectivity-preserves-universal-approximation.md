@@ -1,0 +1,6 @@
+# Wave: entry 10346 (2026-12-26)
+
+## 10346. Sparse-architecture theory evidence: expander-graph connectivity — every input reaches every output in logarithmic depth even at CONSTANT degree — preserves the sharp width threshold for universal approximation of continuous functions regardless of input placement, with a fixed mask repeated across layers. Dense connectivity is not what approximation requires: the requirement is reachability, and expander structure achieves it with edges per node independent of network size — the dense layer's quadratic connectivity buys nothing the sparse expander doesn't provide for expressivity. Hardware implication: unstructured sparsity is hostile to dense substrates, but structured constant-degree connectivity is a regular wiring pattern — potentially implementable in memory-layout-friendly form. Matches the sparsity-substrate and area-power evidence: expressivity and efficiency are joint functions of connectivity structure and execution substrate, and the theory shows the connectivity budget has enormous slack before expressivity binds. Random-weight expander networks are also a substrate for frozen-connectivity architectures — train only the readout, or train nothing and search over random wirings. https://arxiv.org/abs/2612.41170
+
+- Grade: B+
+- Bucket: quantization-compression
