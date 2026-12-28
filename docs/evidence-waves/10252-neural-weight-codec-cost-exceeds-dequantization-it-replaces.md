@@ -1,0 +1,6 @@
+# Wave: entry 10252 (2026-12-26)
+
+## 10252. Compression-economics analysis of neural autoencoders for LLM weight compression: continuous dimensionality-reducing bottlenecks hit an information-theoretic 3.01 dB SNR ceiling on locally high-entropy weight matrices, and standard dense decoders require tens to hundreds of MACs per reconstructed weight — EXCEEDING the dequantization cost of microscaling formats like MXFP4/MXFP6 they aim to replace. The decode machinery can cost more than the compression saves: compression is only a win when decode cost is below the format-decoding baseline, and learned decoders usually fail this test. Cross-layer fusion and intra-layer folding with integer latents and one FP16 scale per 64-element slice (4.25 bits-per-weight at 4 bits) are calibration-free alternatives evaluated against that reality. Compression evaluation must count reconstruction arithmetic, not just storage ratio — the bits-per-weight number is a fiction when the decoder burns more compute than dequantization would have. Matches the sparsity-cuts-latency-not-watts evidence (10025): substrate charging models decide whether any compression is real. https://arxiv.org/abs/2612.23087
+
+- Grade: A
+- Bucket: quantization-compression
