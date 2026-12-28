@@ -1,0 +1,6 @@
+# Wave: entry 10318 (2026-12-26)
+
+## 10318. Systematic degradation experiment across five benchmarks, nine degradation types, three severity levels and seven multimodal LLMs: chain-of-thought benefits are mixed on clean inputs — but CoT better preserves accuracy than direct responses under image degradation, with gains that GROW WITH SEVERITY. Paired-image analysis shows CoT increasingly preserves sensitivity to answer-changing visual differences under stronger degradation. Deliberation is a noise-robustness mechanism: step-wise reasoning re-references the visual evidence repeatedly, so degradation-induced errors in single-pass perception get corrected against intermediate reasoning — the value of deliberation is conditional on input quality, not task difficulty alone. The mixed literature on CoT for multimodal reasoning resolves into a moderating variable: evaluations on clean benchmarks measure CoT where it has least to offer, hiding its actual function. Matches the thinking-hurts-perception evidence (10196) — both are true in their regimes: deliberation helps where input quality is poor and hurts where fast veridical perception suffices. Adaptive compute routing should condition on input quality estimates, not just task type. https://arxiv.org/abs/2612.40152
+
+- Grade: A
+- Bucket: correctness-validation
