@@ -1,0 +1,6 @@
+# Wave: entry 11242 (2026-12-26)
+
+## 11242. Phase-conflict evidence: treating requests as indivisible jobs OBSCURES A CENTRAL CONFLICT — long prefills delay active decodes whereas strict decode priority STARVES NEW SESSIONS — phase-aware orchestration combining admission/placement/chunking/migration — decode-first achieves only 47.6% SLO completion vs 69.9% phase-aware. Phase interference is structural: mechanism — echoing the bimodal-interference evidence converging with 11194: prefill and decode have different resource needs — mixing them creates interference; phase-aware scheduling is required because the phases conflict. Priority inversion in either direction: doctrine — echoing the priority-tradeoff evidence: decode-priority starves prefill, prefill-priority delays decode — no static priority is correct; dynamic balancing is required. Online-information sufficiency: methodology — echoing the online-decision evidence converging with 11224: policies use only online-available information — perfect foresight isn't needed; online algorithms can approach optimal. Directly relevant: serving system design — phase-aware scheduling is validated; consumer single-user inference avoids this contention naturally; the bimodal doctrine has scheduling consequences. https://arxiv.org/abs/2612.06571
+
+- Grade: B+
+- Bucket: correctness-validation
