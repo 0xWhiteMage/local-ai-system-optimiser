@@ -1,0 +1,6 @@
+# Wave: entry 10307 (2026-12-26)
+
+## 10307. Closed-form comparison of robot safety compliance placement with a linear one-degree-of-freedom model: series elastic actuators place a spring in the transmission, soft coverings wrap it around the robot — and prior comparisons are numerical or consider only the impact. The structural insight: a wrapped spring does not change how the robot moves in free space, but in contact it acts in series with the human tissue. The wrapped robot tracks EXACTLY like the rigid robot, whereas a spring in the transmission bounds controller gains — safety bought at zero performance cost in one placement, permanent performance tax in the other. Mechanism placement determines whether protection is a tradeoff or a freebie: the same component in different positions in the causal chain has completely different cost structure. Safety-performance tradeoffs are often placement artifacts, not physics — before accepting a tradeoff, enumerate where the protective element could sit. Matches the capacity-placement evidence (10207): in control systems and in learned systems alike, WHERE you add capacity or compliance matters as much as whether. https://arxiv.org/abs/2509.17210
+
+- Grade: A
+- Bucket: correctness-validation
