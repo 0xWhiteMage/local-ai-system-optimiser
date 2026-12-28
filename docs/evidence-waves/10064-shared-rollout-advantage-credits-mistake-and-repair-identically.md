@@ -1,0 +1,6 @@
+# Wave: entry 10064 (2026-12-26)
+
+## 10064. Analysis of credit assignment in agent reinforcement learning: an agent can make a mistake and repair it within the same rollout, yet shared rollout-level advantage gives both actions IDENTICAL credit — rewarding the error because the recovery succeeded. Skill compression compounds the failure by obscuring the circumstances distinguishing the two decisions. Turn-level credit labeling without sign reversal, plus retrieval of successful and failed attempts in similar states before acting, addresses the granularity mismatch while keeping evaluation free of retrieval and judge overhead. RL reward aggregation granularity determines what is actually reinforced: outcome-level advantages teach agents that error-then-repair sequences are desirable behavior, potentially training error generation as a prelude to rewarding repair. The repair-success confound means higher-performing agents may be learning worse decision policies underneath better outcome statistics — outcome measurement cannot see the mechanism. Credit assignment must match the granularity of the decisions being trained. https://arxiv.org/abs/2612.38171
+
+- Grade: A-
+- Bucket: correctness-validation
