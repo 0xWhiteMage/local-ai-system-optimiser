@@ -1,0 +1,6 @@
+# Wave: entry 10161 (2026-12-26)
+
+## 10161. Post-training quantization framework with convergence proof for large language models 1B-14B: jointly optimizing codebooks and assignments, decoupling continuous layer-wise reconstruction loss from discrete quantization — the subproblems admit EXACT solutions for affine quantizers and nonuniform scalar codebooks, with an asymptotic R-linear convergence rate established theoretically. DuetQ consistently outperforms competing PTQ baselines in perplexity and zero-shot accuracy and extends to diffusion transformers under 4-bit weight quantization with superior fidelity to full-precision generation. Optimization quality in PTQ is provably tractable: the joint codebook-assignment problem that heuristics approximate has exact subproblem structure when reformulated. The quantization-compression evidence chain gains a convergence-guaranteed method — earlier entries established that low-bit preservation depends on what the objective measures; this establishes that the objective can be optimized exactly rather than approximately. Exact optimization eliminates the solver-quality confound in PTQ comparisons. https://arxiv.org/abs/2612.41241
+
+- Grade: A
+- Bucket: quantization-compression
