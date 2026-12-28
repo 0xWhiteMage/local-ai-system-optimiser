@@ -1,0 +1,6 @@
+# Wave: entry 10116 (2026-12-26)
+
+## 10116. Red-team evaluation on AgentDojo and MCPTox prompt-injection benchmarks: constraining attacks to a series of decisions with fixed adversarial tool sets raises GPT-4o attack success against frontier reasoning models from under 30 percent to OVER 95 percent — and the trained harness transfers to other attacker models and new target agents with similar success. Attack capability is harness-quality-bound, not model-capability-bound: the same attacker model triples its success rate purely through adversarial scaffolding, meaning published robustness evaluations using unassisted attackers dramatically understate threat. Defenses validated against weak attack harnesses measure harness weakness, not system robustness — the robustness literature's threat model is attacker-scaffolding-dependent and advances in attack tooling invalidate prior certifications without any model change. Transfer of the harness across attackers and targets implies the vulnerability structure is in the target interaction design, not the attacker. Defense evaluation must track the attack-harness state of the art as a moving target. https://arxiv.org/abs/2612.40277
+
+- Grade: A
+- Bucket: security-privacy
