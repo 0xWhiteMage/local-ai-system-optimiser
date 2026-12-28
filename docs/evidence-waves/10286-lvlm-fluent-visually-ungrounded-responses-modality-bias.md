@@ -1,0 +1,6 @@
+# Wave: entry 10286 (2026-12-26)
+
+## 10286. Medical vision-language analysis of modality bias with clinical risk: large vision-language models frequently generate fluent but VISUALLY UNGROUNDED responses — the language prior dominates and the image is decoration — while segmentation models cannot interact with free-form textual instructions. Mutual supervision and compensation between independent foundations: during training each downstream model supervises its upstream counterpart toward its weaker modality; during inference SAM-derived visual evidence constrains generation. Fluency is not evidence of grounding: the failure mode is invisible in text-only evaluation because ungrounded text is perfectly well-formed — matches the visually-plausible-but-stale sensor evidence (10218). The dangerous outputs are exactly the fluent ones: confidence and correctness decouple when the language prior can complete any description. Multi-model cross-checking works because the failure modes are independent — the visual verifier cannot be fooled by fluent text. Any deployment where grounding matters needs independent verification channels, not better single models. https://arxiv.org/abs/2612.40858
+
+- Grade: A
+- Bucket: correctness-validation
