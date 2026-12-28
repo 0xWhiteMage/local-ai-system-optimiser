@@ -1,0 +1,6 @@
+# Wave: entry 10417 (2026-12-26)
+
+## 10417. Streaming-vs-offline evaluation-mismatch evidence for gaze estimation: prior methods use offline clip-based formulation estimating from pre-segmented clips — misaligned with streaming deployment where each frame requires prediction using only past and current observations. Short-clip evaluation emphasizes local frame accuracy but OBSCURES how temporal state behaves over longer causal rollouts. Clip format smuggles in the future: pre-segmented clips provide boundary context and often implicit access to sequence-level statistics that streaming causality forbids — the offline task is easier than the deployment task in ways accuracy numbers don't reveal. State dynamics are invisible in short windows: temporal state can drift, saturate, or corrupt slowly — behaviors requiring long rollouts to observe — and clip evaluation structurally can't see them because clips end before the dynamics develop. Matches the within-domain-vs-zero-shot and horizon-matching evidence: evaluation windows define what behaviors are measurable — deployment-critical failure modes living outside the window pass evaluation. Streaming systems need streaming evaluation — causal rollouts, no future context, long horizons. The format is the measurement. https://arxiv.org/abs/2602.05132
+
+- Grade: A
+- Bucket: measurement-validity
