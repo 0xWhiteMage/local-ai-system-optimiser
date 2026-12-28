@@ -1,0 +1,6 @@
+# Wave: entry 10135 (2026-12-26)
+
+## 10135. Streaming video super-resolution analysis: causal KV memory enables constant-memory low-latency inference but suffers critically from cache contamination — corrupted frames pollute historical context causing irreversible error accumulation and hallucination drift. Decoupling the dual roles of each frame — raw degraded input anchoring current-frame fidelity, model-restored pseudo-clean representation updating the temporal cache — protects future memory; one decoupling round gives the best trade-off while further iteration LOWERS fidelity. Streaming memory is a contamination channel: every frame is both input and future context, so degradation entering the cache compounds causally with no recovery mechanism — the constant-memory advantage and the irreversibility vulnerability are the same design decision. The decouple-at-write pattern generalizes: what serves the present best and what serves the future best differ, and systems writing raw experience directly into memory inherit every transient corruption permanently. Write-time purification beats read-time filtering because contamination propagates before it can be filtered. https://arxiv.org/abs/2612.40488
+
+- Grade: A-
+- Bucket: memory-hierarchy
