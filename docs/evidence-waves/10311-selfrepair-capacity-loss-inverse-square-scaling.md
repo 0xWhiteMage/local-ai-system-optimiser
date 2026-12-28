@@ -1,0 +1,6 @@
+# Wave: entry 10311 (2026-12-26)
+
+## 10311. Reserve-capacity scaling analysis for self-repairing systems: a system can replace a vital component and keep working yet exhaust the resources needed to replace it again — readiness for the NEXT change is a constraint on surviving the current one. For finite Markov systems with bounded transfers and funded reserves: when reserve tests hold and at least one inherited reserve balances on average but admits arbitrarily large drawdowns, the leading loss in log-probability per operation is INVERSELY PROPORTIONAL TO THE SQUARE of capacity. Resilience economics has a scaling law: marginal reserve capacity buys quadratically declining protection — and reserves that balance on average but admit unbounded drawdowns are the dangerous case, because average-case accounting hides the tail. One-shot survival is not the metric: systems are survived in sequence, and the binding constraint is repeated recoverability. Matches the unlearning-as-perpetual-process and memory-revocation evidence: maintenance capacity, not repair capability, is what determines long-run survival. Capacity planning for resilience should price the drawdown tail, not the average reserve. https://arxiv.org/abs/2612.40819
+
+- Grade: B+
+- Bucket: correctness-validation
