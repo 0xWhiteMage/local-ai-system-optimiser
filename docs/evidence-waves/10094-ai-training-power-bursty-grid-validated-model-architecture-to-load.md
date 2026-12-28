@@ -1,0 +1,6 @@
+# Wave: entry 10094 (2026-12-26)
+
+## 10094. Grid-stability analysis with a mechanistic model validated against real-world AI training data: bursty power consumption during training poses emerging challenges to grid stability, and the load trajectory is jointly determined by model architecture, training hyperparameters, hardware, and parallelization strategy through computation, communication, and resource contention — complementing electrical-component-focused datacenter models. Power draw is not a hardware constant but a workload-execution function: the same hardware presents different load trajectories to the grid depending on parallelism and hyperparameter choices, so capacity planning and demand-response both need workload-aware models. The burst structure originates in the compute-communication phasing of distributed training — synchronization barriers align power transients across thousands of devices into grid-visible events. Power-governance evidence at the fleet scale mirrors the single-device evidence: utilization phasing, not nameplate capacity, determines the power problem. Inference bursts plausibly share the structure as agentic workloads synchronize. https://arxiv.org/abs/2612.40329
+
+- Grade: A-
+- Bucket: power-governance
