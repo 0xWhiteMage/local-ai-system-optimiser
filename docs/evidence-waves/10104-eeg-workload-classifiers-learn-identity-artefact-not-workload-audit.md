@@ -1,0 +1,6 @@
+# Wave: entry 10104 (2026-12-26)
+
+## 10104. Pre-specified audit of a popular EEG workload-classification dataset where published accuracies range from chance to over 0.99: shifting from random window splits to leave-one-subject-out drops rest-versus-task accuracy 6-17 points to 0.75-0.78, and a single 2-second window identifies its SUBJECT out of 48 at up to 0.96 accuracy — identity, not workload, is the dominant learnable signal. Three-level workload classification at 0.71-0.80 on random splits performs WORSE under subject-held-out evaluation than a baseline that only knows rest versus task. Artefact-prone features retain 79-94 percent of remaining above-chance accuracy versus 64-65 percent for the cortical features the literature claims carry the signal. Normalizing per-subject using test-data statistics exploits the dataset being perfectly balanced — accuracy drops 5-6 points under imbalance while proper calibration is unaffected. Reported spread from chance to 0.99 on the same dataset is a measurement-protocol artifact: split design, identity leakage, artefact channels, and normalization leakage each contribute. Dataset auditing of this kind is the controlling evidence for what published benchmark numbers mean. https://arxiv.org/abs/2612.40910
+
+- Grade: A
+- Bucket: measurement-validity
