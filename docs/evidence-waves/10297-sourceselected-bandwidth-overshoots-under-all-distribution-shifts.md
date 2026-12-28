@@ -1,0 +1,6 @@
+# Wave: entry 10297 (2026-12-26)
+
+## 10297. Controlled transfer experiment for quantum kernel hyperparameters across three medical-imaging distribution shifts and four same-source controls: preprocessing fitted exclusively on source data, hyperparameters selected through source validation — across ALL THREE shifts, both kernel families exhibited bandwidth overshoot, the source-selected bandwidth exceeding the best-performing target bandwidth within the grid, with measurable area-under-curve loss. Hyperparameters tuned on source do not transfer under shift: the tuning procedure has no way to know it is overfitting the source geometry because validation on the same distribution cannot expose it. The direction of failure is systematic (overshoot), not random — source tuning is biased, not merely noisy. Matches the quantum-classical baseline evidence (10152) and gradual-domain-adaptation path dependence: deployment-relevant parameters must be validated against deployment-representative distributions, and where that is impossible the honest report is sensitivity analysis across plausible shifts. Any tuned-system evaluation should state which distribution the tuning saw. https://arxiv.org/abs/2612.41253
+
+- Grade: A
+- Bucket: measurement-validity
