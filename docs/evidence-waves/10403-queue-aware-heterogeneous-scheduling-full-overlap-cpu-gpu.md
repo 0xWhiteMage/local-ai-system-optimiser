@@ -1,0 +1,6 @@
+# Wave: entry 10403 (2026-12-26)
+
+## 10403. Heterogeneous-compute pipeline analysis for CT reconstruction: queue-theoretic formulation of the filtered back-projection workflow derives online scheduling that dynamically offloads filtering from GPU to CPU, enabling full overlap of CPU/GPU computation and data movement. Heterogeneity as throughput resource: the CPU idles while GPU compute dominates naive pipelines — queue-aware scheduling treats the secondary processor as spare capacity to be filled rather than a fallback. Data movement is the hidden third resource: computation overlap without transfer overlap leaves the bottleneck unmoved — the design must schedule computation AND movement jointly because they share the same time. Matches the stream-monitoring and pipeline-overlap evidence: heterogeneous systems waste their heterogeneity unless scheduling is structure-aware — utilization of the fast resource is not utilization of the system. For consumer hardware this is the free-throughput pattern: integrated CPUs idle during GPU inference, and workload decomposition that keeps both busy multiplies effective capacity without new hardware. https://arxiv.org/abs/2612.40873
+
+- Grade: B+
+- Bucket: memory-hierarchy
