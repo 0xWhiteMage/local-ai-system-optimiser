@@ -1,0 +1,6 @@
+# Wave: entry 10142 (2026-12-26)
+
+## 10142. Dynamic data-allocation measurement in multimodal instruction tuning: static offline scoring and inference-time dependence metrics cannot quantify how a training example's gradient update benefits the CURRENT evolving model — the training-time value of samples is not a static intrinsic property but depends on model state and optimizer dynamics. Region-based online reweighting aligned with optimizer updates, using only HALF the full-data compute budget, surpasses full-dataset training across multiple model families. Data valuation is a trajectory-dependent quantity: the same example is valuable early and redundant late, so static selection commits to a fixed mixture the optimization outgrows. Training efficiency gains of 2x from scheduling alone — no architecture, no data addition — indicate how much static-pipeline waste is standard practice. Compute-optimal training is partly a control problem: the sampling distribution is a control input, and treating it as fixed forfeits half the budget. Consumer-training relevance: limited-compute fine-tuning benefits most from dynamic allocation. https://arxiv.org/abs/2612.34209
+
+- Grade: A
+- Bucket: memory-hierarchy
