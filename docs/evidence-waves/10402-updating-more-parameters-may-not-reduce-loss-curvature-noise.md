@@ -1,0 +1,6 @@
+# Wave: entry 10402 (2026-12-26)
+
+## 10402. Privacy-preserving edge-cloud analysis with generalizable content: second-order analysis shows updating MORE parameters may not reduce loss further when curvature and privacy noise outweigh gains in gradient alignment — dynamic subspace selection guided by this analysis controls what gets updated. Update-size diminishing returns measured: the marginal value of additional updated parameters is not monotone in count — noise injection scales with update dimension, so beyond the crossover the privacy cost exceeds the optimization benefit. Even without privacy constraints the structure generalizes: any noisy-update regime — quantized gradients, communication compression, federated averaging — has a curvature-dependent optimal update size below the full parameter count. More training is not more learning: parameter-count scaling of updates is a cost center whose benefit inverts past the noise crossover. Matches the bit-aware-scaling and capacity-placement evidence: allocation quantities have optima, not monotone improvement — measurement of the curvature-noise tradeoff identifies where. Update budgeting should be deliberate, not default-maximal. https://arxiv.org/abs/2612.41260
+
+- Grade: A
+- Bucket: quantization-compression
