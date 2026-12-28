@@ -1,0 +1,6 @@
+# Wave: entry 10915 (2026-12-26)
+
+## 10915. Tiered-memory evidence: n-tier architectures (DRAM-RMem-Disk) generalize two-tier buffer management — remote memory slower than local DRAM but faster than disk — but PAGE MIGRATION ITSELF BECOMES A BOTTLENECK: the data movement needed to exploit the hierarchy consumes the bandwidth the hierarchy provides. Migration cost is the tiering tax: movement overhead — fundamental tension, echoing the migration-cost evidence: tiered memory only pays when access patterns are stable enough that migration cost amortizes — churn destroys the benefit. The hierarchy is now n-deep not 2-deep: complexity growth — systems evolution, echoing the hierarchy-deepening evidence: DRAM/RMem/disk replaces DRAM/disk — more tiers mean more placement decisions and more migration edges. Virtual-memory assistance leverages OS machinery: mechanism reuse — engineering, echoing the vm-mechanism evidence: page-fault-driven placement uses existing OS infrastructure — but inherits its overheads. Directly relevant: memory-hierarchy doctrine — tiering is capacity expansion with migration cost; the consumer-relevant lesson: memory expansion via slower tiers (swap, compression) pays only for stable cold data — validating swap/zswap caution posture. https://arxiv.org/abs/2603.03271
+
+- Grade: B+
+- Bucket: memory-hierarchy
