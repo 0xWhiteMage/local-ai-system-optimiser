@@ -1,0 +1,6 @@
+# Wave: entry 11271 (2026-12-26)
+
+## 11271. MoE-precision dynamics evidence: existing mixed-precision quantization is inherently STATIC fixing bit-width per expert across decoding steps — suboptimal because EXPERT IMPORTANCE VARIES DYNAMICALLY during decoding — also fails to adapt to dynamic latency constraints from fluctuating system utilization — Matryoshka MoE enables flexible multi-precision operation within memory budget. Static precision allocation mismatches dynamic importance: mechanism — echoing the dynamic-precision evidence converging with 10997's dynamic precision requirements: importance is not a fixed per-layer property; it varies across decoding steps — static allocation is systematically wrong. System utilization fluctuates: replication — echoing the utilization-variability evidence: latency constraints themselves are dynamic on shared systems; fixed optimization points miss the moving target. Nested precision enables runtime selection: mechanism — Matryoshka structure allows choosing precision at runtime without requantization; adaptivity infrastructure exists. Directly relevant: consumer adaptive inference — dynamic precision selection matches the measured-adaptive doctrine; static configurations are validated as suboptimal once more. https://arxiv.org/abs/2611.01704
+
+- Grade: B+
+- Bucket: quantization-compression
