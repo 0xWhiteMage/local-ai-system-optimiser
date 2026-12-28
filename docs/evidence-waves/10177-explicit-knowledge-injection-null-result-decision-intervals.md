@@ -1,0 +1,6 @@
+# Wave: entry 10177 (2026-12-26)
+
+## 10177. Controlled knowledge-injection study on Whisper speech recognition with pre-registered effect-size threshold: the Korean lenis-aspirated-fortis confusion series accounts for at most 1.01 percent of character errors, so correcting ALL of them would lower character error rate by at most 0.13 percentage points — the intervention ceiling is tiny because the target errors are rare. Supplying the phonetic category as auxiliary task or F0 as input across three training runs per condition did NOT detectably lower targeted errors: decision intervals excluded relative reductions above 4.6 percent against a pre-set 20 percent smallest effect of interest. Interesting negative methodology: the null is informative because the interval excludes the effect size that would matter, not because the measurement is too noisy to tell. The model already weights cues as listeners do — the knowledge was already there. Knowledge-injection value propositions must first measure what fraction of errors the knowledge could even address; rare-error interventions cannot pay back their complexity cost. https://arxiv.org/abs/2612.41034
+
+- Grade: A
+- Bucket: measurement-validity
