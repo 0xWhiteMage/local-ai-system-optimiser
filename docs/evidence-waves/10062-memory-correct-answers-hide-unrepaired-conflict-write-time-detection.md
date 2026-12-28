@@ -1,0 +1,6 @@
+# Wave: entry 10062 (2026-12-26)
+
+## 10062. Long-term agent-memory evaluation with planted cross-topic conflicts scored separately for detection, resolution, serving, and answering: a new fact on one topic can silently invalidate an older judgment on another, and correct answers CAN hide unrepaired memory when scoring is not decomposed. Write-time conflict detection independent of any query detects 30 of 30 planted conflicts, durably repairs 27, and serves corrected values without outdated ones in 26 — answering 93.3 percent of contested questions while recalling 98.9 percent of ordinary facts, where four compared memory systems either leave both contradictory values active or sacrifice ordinary recall. Memory-system evaluation measuring only answer accuracy cannot distinguish resolved memory from lucky retrieval: the conflict state persists underneath correct answers and surfaces on the next query. Cross-topic invalidation is the hard problem of shared memory, not recall — recall benchmarks measure the easy axis. Detection must happen at write time because query-time repair has already served the contradiction. https://arxiv.org/abs/2612.36217
+
+- Grade: A-
+- Bucket: correctness-validation
