@@ -1,0 +1,6 @@
+# Wave: entry 10139 (2026-12-26)
+
+## 10139. Real-world evaluation across eight manipulation settings on two robot platforms with two policy architectures: behavior-cloning finetuning — the standard recipe — progressively OVERWRITES the pretrained representations supporting visual and semantic generalization, while the common remedy of co-training on web data introduces task interference because auxiliary objectives are not tied to the actions being learned. Layer-wise representation anchoring to a frozen copy — constraining drift while allowing action adaptation — consistently improves novel-target, layout, and coordinated-bimanual performance. Finetuning is erosion with a task-specific benefit: the standard pipeline trades away exactly the generalization the pretrained backbone was chosen for, invisibly because task performance on training distribution still improves. Adaptation-without-anchoring means the finetuned model is a different model than intended — deployment on novel configurations reveals what was lost. The freezing-beats-finetuning evidence extends: even when finetuning is necessary, unconstrained drift is not — the anchoring cost is small and the protection is the generalization itself. https://arxiv.org/abs/2607.13429
+
+- Grade: A
+- Bucket: correctness-validation
