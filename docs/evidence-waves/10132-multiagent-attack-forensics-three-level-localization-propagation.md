@@ -1,0 +1,6 @@
+# Wave: entry 10132 (2026-12-26)
+
+## 10132. Forensic evaluation on 21,200 annotated interaction logs across three scenarios, four communication structures, and twelve attacks: in multi-agent systems an attacker compromising one externally writable module of one agent can propagate malicious payloads across communication hops before a downstream agent invokes an attacker-chosen tool — the attack surface scales with connectivity, not agent count. Since defenses can often be circumvented by adaptive attacks, forensic capability — tracing an incorrect tool invocation back through source agent, compromised module, and exact contaminated units — becomes a complementary requirement. Coarse-to-fine cascade attribution through log-likelihood queries accurately localizes attacks, outperforms ten baselines on nearly every configuration, and remains robust under adaptive attacks. Prevention-only security design is incomplete by construction: the adaptive-attacker evidence means some attacks will succeed, and post-incident attribution is what makes iteration possible. Multi-agent deployments need forensic logging granularity as a first-class requirement — agent/module/unit annotation is what makes attribution possible at all. https://arxiv.org/abs/2612.09438
+
+- Grade: A
+- Bucket: security-privacy
