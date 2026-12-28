@@ -1,0 +1,6 @@
+# Wave: entry 10121 (2026-12-26)
+
+## 10121. Evaluation of agent-driven optimization for semantic query plans — trees of LLM-powered and relational operators: existing optimizers often fail to find the best-performing plans and carry large optimization overheads because predefined algorithms apply one optimization at a time. Iterative exploration-writing-learning finds plans with 4.85x lower cost than state-of-the-art at similar quality, and beats the entire baseline frontier on 28 percent of queries with average 1.12x quality improvement. LLM-operator cost structure makes plan choice a first-order economic variable: the same semantic query at 5x cost difference means query-planning quality determines whether LLM-powered data processing is economically viable at all. Cost-quality frontiers in LLM systems are wide and mostly unexplored by fixed algorithms — the default plan is nowhere near the frontier, consistent with static-configuration forfeits documented throughout the serving literature. Optimization overhead must be amortized: efficient search that finds near-frontier plans cheaply changes the economics of the optimization itself. https://arxiv.org/abs/2612.26961
+
+- Grade: A-
+- Bucket: memory-hierarchy
