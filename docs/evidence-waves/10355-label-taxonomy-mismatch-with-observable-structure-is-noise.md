@@ -1,0 +1,6 @@
+# Wave: entry 10355 (2026-12-26)
+
+## 10355. Weak-supervision label-design evidence from cellular composition estimation: spatial transcriptomics provides supervision without annotation labor — but the discrepancy between molecular identity and visual appearance introduces substantial label noise, addressed by aggregating morphologically indistinguishable types into VISUALLY COHERENT categories before training. Supervision must be expressed in the units the observable can distinguish: molecular identity is real but invisible — asking a visual model to predict visually-identical categories separately is asking it to hallucinate a difference, and the training signal becomes noise rather than information. Label-space design is measurement design: the correct taxonomy is determined jointly by biological reality AND observation channel — categories finer than the channel's resolution should be merged, not wished into distinguishability. Matches the probing-decodability-vs-use and score-semantics evidence: supervision interfaces determine what can be learned, and mismatched granularity converts ground truth into noise. Cheap weak supervision beats expensive exact supervision when the exactness is in units the predictor can't observe. https://arxiv.org/abs/2612.40632
+
+- Grade: A
+- Bucket: measurement-validity
