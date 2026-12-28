@@ -1,0 +1,6 @@
+# Wave: entry 10392 (2026-12-26)
+
+## 10392. Neural-simulation design evidence for rigid bodies: existing approaches predict motion of dense surface points autoregressively — but rigidity means surface points move together, so per-point prediction wastes capacity on correlated outputs AND violates the constraint. Predicting SE(3) object motion directly enforces rigidity architecturally; predicting all future frames simultaneously avoids error-prone motion histories. Two independent design corrections compose: constraint-as-architecture — the rigidity is exact physics, learning it per-point is the input-vs-structure mistake again (matches 10368); and parallel prediction — autoregressive rollout compounds error through its own history, while simultaneous prediction keeps every frame anchored to input rather than to prior predictions. The autoregression cost is invisible in short-horizon evaluation: each step is locally accurate, composition drifts — matching the one-step-objective evidence (10369). For consumer inference the architecture win is efficiency too: object-level prediction is orders of magnitude less compute than dense point prediction — correct constraints are cheaper, not just more accurate. Physical constraints reduce both error and cost when placed in architecture. https://arxiv.org/abs/2612.41311
+
+- Grade: A
+- Bucket: correctness-validation
