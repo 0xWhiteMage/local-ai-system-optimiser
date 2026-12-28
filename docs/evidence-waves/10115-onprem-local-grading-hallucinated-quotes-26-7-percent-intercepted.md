@@ -1,0 +1,6 @@
+# Wave: entry 10115 (2026-12-26)
+
+## 10115. Production deployment measurement of an on-premises local-model grading system — 808 handwritten submissions, 8,391 verified annotations across six batches: fully local vision-language transcription plus local LLM grading cut turnaround to same-day at near-zero marginal cost, while the quality-assurance pipeline intercepted HALLUCINATED QUOTES IN 26.7 PERCENT of graded records (216/808) and resolved 262 of 808 pages through identity checks. Without verification tiers, more than a quarter of outputs would have carried fabricated evidence to students. Local deployment is viable and economic at institutional scale — but the hallucination-interception rate demonstrates that the QA pipeline is not optional scaffolding, it is the difference between deployment and harm: a quarter-error-rate system with interception beats a cloud system without it on cost, privacy, and turnaround simultaneously. The on-premises model here is directly relevant to institutional adoption of local inference: privacy and cost advantages are real, and verification structure is the controlling design element. https://arxiv.org/abs/2612.40355
+
+- Grade: A
+- Bucket: correctness-validation
