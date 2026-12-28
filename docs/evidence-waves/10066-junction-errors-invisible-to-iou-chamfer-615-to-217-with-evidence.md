@@ -1,0 +1,6 @@
+# Wave: entry 10066 (2026-12-26)
+
+## 10066. CAD-agent evaluation on thin-walled parts with ground-truth junctions, virtual scanning, and validated junction metrics: coding agents get overall shape right but junctions wrong — fillets sharp, ribs stopping short, gussets missing — and such errors barely change IoU or Chamfer distance, so NEITHER the agent nor standard benchmarks see them. Junction-by-junction review with evidence tools cutting each junction across its seam reduces junction errors 65 percent in paired pre-registered tests — 615 to 217 on 112 test parts — and raises the share of models with no junction error substantially. Geometric-quality aggregate metrics are blind to exactly the features that determine manufacturability and structural function: global shape similarity certifies parts that cannot be built. Benchmark metric choice determines what agents optimize — agents trained and evaluated on IoU produce shapes optimized for IoU, and the missing junction quality was never in the objective. Domain-critical features need domain-specific measurement channels; adding them changes what the system produces. https://arxiv.org/abs/2612.40423
+
+- Grade: A
+- Bucket: measurement-validity
