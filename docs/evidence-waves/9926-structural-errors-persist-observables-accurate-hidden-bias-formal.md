@@ -1,0 +1,6 @@
+# Wave: entry 9926 (2026-12-26)
+
+## 9926. Formal analysis of autoregressive neural samplers learning equilibrium states: exact representation exists only when the memory reach covers the longest bond span in generation order — a geometric threshold identical at every temperature, independent of correlation length. Below threshold, every longer bond loses direct coupling while trained models develop compensating many-body terms that can sustain correlations across the missing bonds — so STRUCTURAL ERRORS PERSIST even when effective sample size is high and standard observables are accurately reproduced. Fit quality on observables is not evidence of structural correctness: compensating parameters mimic the right answers for the wrong reasons, and the compensation is analytically predictable rather than random failure. Validation against observables alone certifies a wrong mechanism — the error is in the learned structure, invisible to every statistic the structure can reproduce. Generation order in autoregressive systems is a representational commitment with correctness consequences, not an implementation detail. https://arxiv.org/abs/2612.40083
+
+- Grade: A
+- Bucket: measurement-validity
