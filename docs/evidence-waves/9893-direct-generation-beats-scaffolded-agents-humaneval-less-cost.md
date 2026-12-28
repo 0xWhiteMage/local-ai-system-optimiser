@@ -1,0 +1,6 @@
+# Wave: entry 9893 (2026-12-26)
+
+## 9893. USC AIHub production-platform characterization on four H100s across 1,500 MMLU requests and controlled workload families: direct GPT-OSS-20B generation passes 92.1% of HumanEval tasks, OUTPERFORMING the evaluated Codex agentic configurations while requiring substantially less runtime and fewer reported tokens; concurrent throughput scales 16.8-fold across concurrency 1-64 with increased first-token latency. Agentic scaffolding can subtract value: on standard coding tasks the scaffolding overhead — runtime, tokens, orchestration — buys negative performance, echoing controlled comparisons showing specialist scaffolds confer little once the model is held constant. The throughput-latency tradeoff at high concurrency is steep and structural: batching multiplies output throughput while adding first-token latency, so single-user-perceived performance and system throughput move opposite directions with the concurrency dial. Shared-infrastructure capacity planning must choose its operating point explicitly — the maximum-throughput configuration is not the maximum-experience configuration. https://arxiv.org/abs/2612.06141
+
+- Grade: A-
+- Bucket: measurement-validity
