@@ -1,0 +1,6 @@
+# Wave: entry 10178 (2026-12-26)
+
+## 10178. Two-stage concise-reasoning training with cross-benchmark stopping-point selection: reinforcement learning accuracy gains come with longer responses and higher inference cost, but naive length penalties discourage the very steps that detect and correct mistakes. Key mechanism: reward brevity ONLY when all sampled answers are correct — the setting where binary rewards give every response zero advantage, so length pressure cannot trade against correctness signal. Result is honest and modest: 5.7-7.9 percent fewer tokens at 0.12-0.22 percentage points accuracy loss, and continued correctness-only training under the same rule saves less while losing more. Token-efficiency gains in reasoning are small and expensive at the margin — the overthinking-tax evidence suggested large savings, but controlled measurement with proper stopping selection shows single-digit percentages. The zero-advantage-zone mechanism is general: gradient dead zones are free training capacity for secondary objectives. Magnitude honesty: most efficiency claims should be expected in single digits once confounds are controlled. https://arxiv.org/abs/2505.21178
+
+- Grade: A
+- Bucket: measurement-validity
