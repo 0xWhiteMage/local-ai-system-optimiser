@@ -1,0 +1,6 @@
+# Wave: entry 10182 (2026-12-26)
+
+## 10182. Paired-controls comparison of four watermarks and six fingerprints across 651 game-asset families, 5,859 versions, three resolutions and nine exports: at 128-pixel WebP-75, PDQ and self-supervised copy detection recover 230/240 and 205/240 withheld FAMILIES but ZERO of 240 exact versions under joint 1-percent selective-error calibration — family-level and version-level identification are entirely different capabilities, and methods strong at one can be worthless at the other. Watermark Anything raises recovery from 61/240 to 179/240 after crop and 88/240 to 195/240 after atlas resizing; across 108 watermark-resolution-export cells, decoding at a fixed visual cutoff adds correct answers without losing any — monotone decoding improvements exist when the cutoff is held fixed. In the primary contrast the hybrid recovers 153/240 versus 158/240 for its plain fingerprint, a paired 95-percent interval of minus 7.9 to plus 3.3 points excluding the pre-set five-point practical threshold. Methodology exemplar: paired controls separating embedding from decoding, selective-error calibration, pre-registered practical thresholds — the difference between measuring identification and measuring marketing. https://arxiv.org/abs/2612.40312
+
+- Grade: A
+- Bucket: measurement-validity
