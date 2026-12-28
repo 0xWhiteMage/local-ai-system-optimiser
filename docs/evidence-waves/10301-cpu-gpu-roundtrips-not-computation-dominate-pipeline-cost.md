@@ -1,0 +1,6 @@
+# Wave: entry 10301 (2026-12-26)
+
+## 10301. GPU-native volumetric-video systems evidence: existing TSDF reconstruction systems accelerate fusion and mesh extraction, but extending them to per-frame textured meshing adds CPU mesh processing, CPU-side texturing, or extra CPU-GPU transfers between stages. Keeping reconstruction and texturing resident on the GPU — fusion, meshing, noise removal, texture mapping, inpainting and seam correction with no intermediate mesh or image data returning to host — enables real-time multi-sensor reconstruction. The bottleneck is the BUS, not the arithmetic: pipeline stages that are individually fast become system-slow when each transition ships data across the host boundary. Stage-locality beats stage-efficiency: a slower algorithm resident on-device beats a faster one that forces synchronization and transfer. Directly relevant to local inference systems: CPU-GPU transfer costs dominate naive pipelines exactly as memory-hierarchy costs dominate naive kernels — the measurement doctrine is to profile the transfers before optimizing the compute. Matches the waiting-dominates-streaming evidence (10117): system throughput is set by the boundaries, not the cores. https://arxiv.org/abs/2611.03033
+
+- Grade: A
+- Bucket: memory-hierarchy
