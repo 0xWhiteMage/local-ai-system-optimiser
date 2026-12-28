@@ -1,0 +1,6 @@
+# Wave: entry 10293 (2026-12-26)
+
+## 10293. Causal structure-learning experiment with noisy XOR relationships: variables can predict an outcome JOINTLY while each is individually independent of it — a learner screening variables one at a time discards both parent links. With 100,000 observations per dataset, reconsidering early deletions brought both links to the pruning step in all 20 samples — then ordinary pruning broke the pair in EVERY sample. Protecting jointly informative links preserved the pair but over-connected. Interaction-only causation is invisible to marginal screening: feature-selection pipelines built on one-at-a-time statistics structurally miss synergistic variable sets regardless of sample size. The failure is algorithmic, not statistical: with 100k observations the information is present — the procedure cannot represent it. Matches the compositional-perturbation evidence (10272): in testing and in learning alike, single-axis methods are blind to interaction structure, and the blindness does not shrink with data. Any feature-importance audit should include interaction-surviving controls before concluding a variable is irrelevant. https://arxiv.org/abs/2610.31724
+
+- Grade: A
+- Bucket: measurement-validity
