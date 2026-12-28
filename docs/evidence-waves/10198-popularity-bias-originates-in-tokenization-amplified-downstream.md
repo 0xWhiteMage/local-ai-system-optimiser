@@ -1,0 +1,6 @@
+# Wave: entry 10198 (2026-12-26)
+
+## 10198. Systematic empirical analysis of generative recommendation: token-wise autoregressive generation suffers severe popularity bias concentrating exposure on popular items — and the root cause is upstream TOKEN-LEVEL popularity bias. Standard frequency-agnostic quantization maps popular items onto a narrow subset of semantic tokens, and the dominance of those tokens is further amplified during downstream generation. Bias enters at representation construction, then compounds: the tokenizer allocates representation capacity by frequency, so popular items get distinguishable codes while rare items share collisions — then generation amplifies whatever the tokenizer decided. The fix operates strictly during tokenization: popularity-aware regularization promoting token entropy, integrating into existing pipelines without backbone changes. Matches the spectral-collapse evidence on scaling amplifying popularity bias: the amplification chain begins before training. Debiasing interventions applied downstream fight an upstream-caused problem — representation-layer diagnosis precedes output-layer correction. https://arxiv.org/abs/2612.08742
+
+- Grade: A
+- Bucket: measurement-validity
