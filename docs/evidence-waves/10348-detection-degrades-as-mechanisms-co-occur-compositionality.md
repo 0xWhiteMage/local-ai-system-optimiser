@@ -1,0 +1,6 @@
+# Wave: entry 10348 (2026-12-26)
+
+## 10348. Time-series detection analysis across 36,000 simulated series in 72 classes: detection accuracy for trends, structural breaks, volatility changes, and anomalies varies with the NUMBER OF CO-OCCURRING MECHANISMS — single-mechanism validation systematically overstates detection power because real series present mechanisms in composition. Topological persistent-homology features add detection capability beyond statistical features even controlling for feature count and local variability. Composition censors measurement again: validating detectors one mechanism at a time — the design of most anomaly benchmarks — measures performance in a world where interference doesn't exist. Matches the compositional-perturbation-invisibility and single-axis-testing evidence: degradation modes interact, accuracy is a declining function of composition depth, and benchmark suites built from isolated mechanisms can't reveal it. Controlled factorial simulation — varying composition depth as an explicit experimental factor — is the methodology: the interaction itself becomes measurable rather than confounded. Detector evaluation should report accuracy conditioned on co-occurrence count, not just overall accuracy. https://arxiv.org/abs/2612.39945
+
+- Grade: B+
+- Bucket: measurement-validity
