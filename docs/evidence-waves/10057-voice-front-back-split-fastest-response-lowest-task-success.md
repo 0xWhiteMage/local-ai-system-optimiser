@@ -1,0 +1,6 @@
+# Wave: entry 10057 (2026-12-26)
+
+## 10057. Open-source measurement of the fast-front slow-background voice-agent architecture on Full-Duplex-Bench v3: a 2B front model classifying every caller turn into explicit grammar-constrained acts starts speaking sooner than every published system — 2.48 seconds mean versus 3.88-8.78 — with the second-best response quality at 0.73, but the LOWEST strict task success at 0.39. Responsiveness and completion separate architecturally: the split that fixes conversational silence does not transfer to task execution because the front model acknowledgements are not progress. Turn-based pipelines go silent while working; streaming speech models grab the floor at pauses — the interaction-design literature optimizes latency metrics that are orthogonal to task completion, and a system can win every latency benchmark while failing the actual work. Voice-agent evaluation must report floor-timing and task success as separate axes because the architecture choices improving one actively compete for the compute serving the other. Self-hosted open implementations enable this measurement at all — closed hosted systems publish latency without task-success decomposition. https://arxiv.org/abs/2612.40634
+
+- Grade: B+
+- Bucket: measurement-validity
