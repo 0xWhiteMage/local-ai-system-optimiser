@@ -1,0 +1,6 @@
+# Wave: entry 10331 (2026-12-26)
+
+## 10331. Evolutionary variational optimization analysis: crossover operators are a core component of evolutionary strategies, yet standard pairwise crossover could not profit much in evolutionary variational optimization of discrete-latent generative models — while a novel crossover using information of the WHOLE POPULATION significantly boosts performance. Pairwise mixing preserves gene frequencies but loses distributional information: two parents carry no signal about what the population as a whole has already explored or converged toward, so their offspring can't avoid redundant search. The population is the unit of information: aggregate statistics — what regions are covered, what directions are productive — exist only at the population level, and operators accessing only pairs are blind to them by construction. Matches the aggregate-vs-individual measurement evidence: individual-level operations can't detect or exploit population-level structure, and improvements come from raising the information horizon of the operator rather than tuning within the same horizon. Algorithm components should be designed around the information scale where the decisions actually live. https://arxiv.org/abs/2612.40012
+
+- Grade: B+
+- Bucket: measurement-validity
