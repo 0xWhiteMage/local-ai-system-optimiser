@@ -1,0 +1,6 @@
+# Wave: entry 10273 (2026-12-26)
+
+## 10273. Inference-time jailbreak-defense analysis for vision-language models: existing defenses estimate risk in raw hidden space and apply FIXED interventions — two structural limitations. Representation spaces retain residual benign task semantics that interfere with risk estimation, and fixed interventions fail to adapt to input-specific risk while preserving benign utility. Quotient-spectral estimation factors out dominant benign variation before measuring risk; risk-adaptive soft prompts then map the profile to input-specific interventions. Defense adaptivity is not optional refinement: the same intervention strength is simultaneously too weak for crafted attacks and too strong for benign inputs — any fixed-intervention defense trades false positives against false negatives on a single point of a curve it cannot move. Risk estimation must subtract the benign subspace first because benign content dominates the representation — matches the attention-cutting and refusal-mechanism evidence that safety behaviors live in specific directions buried under task content. Defense measurement must be conditioned on input risk or it measures the benign-attack mix, not the defense. https://arxiv.org/abs/2612.40649
+
+- Grade: A
+- Bucket: security-privacy
