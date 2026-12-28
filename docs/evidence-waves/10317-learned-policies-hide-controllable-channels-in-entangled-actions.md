@@ -1,0 +1,6 @@
+# Wave: entry 10317 (2026-12-26)
+
+## 10317. Contact-rich manipulation evidence: demonstrations of a single task often contain several distinct force strategies — but a diffusion policy trained on them gives NO DIRECT CONTROL over the force it applies. Factored contact targets keep the force channel labeled in newtons separate from motion, so a setpoint can be written at deployment without changing the motion — converting a hidden entangled variable into an exposed control. Learned policies entangle the control dimensions users need: imitation learns correlations between motion and force as they co-occur in demonstrations, so the deployed system inherits whatever mixture the demonstrator happened to use — with no interface to choose otherwise. Control-labeled representations beat end-to-end imitation wherever deployment needs explicit control: the factored representation costs nothing at training time and exposes the control surface at deployment. Matches the adaptive-compute and intervention-targeting evidence: policy learning should preserve the causal structure of controllable variables rather than compressing it away. Physical-deployment systems need physical-unit interfaces — newtons, not embedding dimensions. https://arxiv.org/abs/2612.40440
+
+- Grade: A
+- Bucket: correctness-validation
