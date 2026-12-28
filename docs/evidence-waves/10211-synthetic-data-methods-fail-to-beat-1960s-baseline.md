@@ -1,0 +1,6 @@
+# Wave: entry 10211 (2026-12-26)
+
+## 10211. Benchmark of generative relational models for synthetic data across datasets measuring BOTH quality and runtime — asking how much better the synthetic data is when more compute is spent: to win, a technique must beat GaussianCopula, a baseline with roots in the 1960s, on quality while running faster or producing higher quality than competitors. The surprise result: a method based on GaussianCopula itself remains competitive on quality AND runtime across many datasets — decades of generative modeling progress have not decisively beaten a sixty-year-old baseline in this domain. Compute-quality tradeoff measurement is the evaluative frame most benchmarks omit: quality-only leaderboards certify techniques whose marginal gains cost orders of magnitude of compute. Simple-baseline discipline: a technique that cannot beat the trivial baseline at its cost point has negative marginal value regardless of its leaderboard position. Matches the static-table-MoE and frozen-backbone evidence — the field systematically overestimates technique value by ignoring cost-matched comparison. https://arxiv.org/abs/2612.13814
+
+- Grade: A
+- Bucket: measurement-validity
