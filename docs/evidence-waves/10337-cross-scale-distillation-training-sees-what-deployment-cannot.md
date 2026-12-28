@@ -1,0 +1,6 @@
+# Wave: entry 10337 (2026-12-26)
+
+## 10337. Cross-scale distillation benchmark design for species mapping: millimeter-resolution close-ups provide fine-grained detail but CANNOT BE COLLECTED AT SCALE — while coarse crown-view images are the deployable input. Foundation models excel on close-ups, so cross-scale distillation leverages their capacities during training to classify species from crown-view alone at deployment. Training-deployment information asymmetry is a design resource: data too expensive for deployment can still be cheap enough for training, and distillation transfers what the expensive modality teaches into the cheap modality's weights. The asymmetry structure generalizes: privileged information at training time — high-resolution, multi-modal, simulator ground truth, expert labels — is not cheating if deployment uses only what deployment can afford. Matches the unlabeled-human-video and sim-to-real evidence: training pipelines should exploit every available supervision signal regardless of deployment availability, provided evaluation measures only deployment-realistic inputs. The constraint is on measurement honesty, not training data. https://arxiv.org/abs/2612.40073
+
+- Grade: B+
+- Bucket: correctness-validation
