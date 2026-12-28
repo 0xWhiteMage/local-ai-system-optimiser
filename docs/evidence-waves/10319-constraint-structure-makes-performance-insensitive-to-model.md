@@ -1,0 +1,6 @@
+# Wave: entry 10319 (2026-12-26)
+
+## 10319. Engineering-simulation agentic-framework measurement: bounding agent behavior through four principles — narrowly scoped agents for specific tasks, strictly constrained actions, robust review and correction, fully transparent reproducible workflows — achieves near-100 percent success rates in reproducibility and reliability tests, with performance INSENSITIVE TO THE LLM PROVIDER AND VERSION, comparable reliability even from locally hosted models. Constraint structure substitutes for model capability: when the action space is narrow and the verification external, the model only needs to be good enough to fill a small gap — and nearly any model is. The inverse also holds: unconstrained agentic designs inherit full sensitivity to model version drift, making deployment a continuous re-validation problem. Matches the compiled-specialist and deterministic-gates evidence: reliability engineering for agents is mostly action-space engineering, not model selection. For local deployment this is the enabling finding: small local models can carry production workflows when the workflow is properly structured — the capability requirement is set by the degrees of freedom left open, and constraints are cheaper than capability. https://arxiv.org/abs/2612.39850
+
+- Grade: A
+- Bucket: correctness-validation
