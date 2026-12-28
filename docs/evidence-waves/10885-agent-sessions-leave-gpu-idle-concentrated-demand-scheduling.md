@@ -1,0 +1,6 @@
+# Wave: entry 10885 (2026-12-26)
+
+## 10885. Utilization evidence: on-device agent sessions alternate between model requests, development commands, and GPU execution — GPU CAPACITY IDLE FOR MUCH OF A ROLLOUT — command-level scheduling across interconnected Macs with migration achieves 1.68-2.05× command throughput under concentrated demand. Agentic GPU utilization is bursty and low: idle capacity — harvesting opportunity, echoing the idle-capacity evidence: interactive/agentic workloads leave accelerators idle most of the time — utilization, not capability, is the constraint. Scheduling across machines recovers idle capacity: migration — pooling, echoing the pooling evidence: demand concentration with supply distribution enables migration — local idle plus remote need is waste. Apple Silicon as inference infrastructure: platform validation — consumer relevance, echoing the Apple evidence chain: Mac mini clusters as inference/agent infrastructure — the consumer-hardware-serious-use pattern continues. Directly relevant: Apple Silicon users — single-user interactive inference leaves the GPU idle most of the time; power governance on mostly-idle hardware loses little; the macpower/macgpu evidence base extends. https://arxiv.org/abs/2611.17294
+
+- Grade: B+
+- Bucket: power-governance
