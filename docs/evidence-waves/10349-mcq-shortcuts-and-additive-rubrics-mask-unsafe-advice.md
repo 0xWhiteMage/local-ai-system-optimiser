@@ -1,0 +1,6 @@
+# Wave: entry 10349 (2026-12-26)
+
+## 10349. Exercise-prescription evaluation design evidence: static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice — so the benchmark derives 1,111 shortcut-free variants from 953 expert-curated questions on identical concepts, testing open terminology recall, dose calculation, close-option discrimination, MISSING-PREMISE DETECTION, and multi-step reasoning across 100 consultations in four clinical risk tiers. Two independent measurement-corruption channels in one design: recognition-format questions measure discrimination among presented options rather than generation of correct answers — the shortcut is structural; and additive scoring lets excellence on easy dimensions compensate catastrophic failure on safety-critical ones — the masking is structural. Matches the rubric-passes-experts-reject evidence (10049): additive decomposition cannot represent catastrophic single defects, and both fixes converge — gate critical dimensions, remove format shortcuts. Missing-premise detection as an explicit test dimension is rare and valuable: the safe response to an underspecified prescription request is clarification, not confident completion — capability benchmarks almost never measure knowing what's missing. https://arxiv.org/abs/2612.28470
+
+- Grade: A
+- Bucket: measurement-validity
