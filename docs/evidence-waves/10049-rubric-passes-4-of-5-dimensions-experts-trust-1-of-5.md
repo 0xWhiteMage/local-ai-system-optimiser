@@ -1,0 +1,6 @@
+# Wave: entry 10049 (2026-12-26)
+
+## 10049. Expert audit of rubric-guided LLM grading for spreadsheet agents by five finance professionals across 75 dimension-level judgments: experts endorsed 24 of 25 verdicts when a criterion was explicit and its evidence visible — but experts also judge HOLISTICALLY, and an illegible table passing four of five rubric dimensions drew a median trust rating of 1 of 5. Rubric decomposition and human quality perception diverge exactly where it matters: additive criterion scoring cannot represent interaction effects, so a catastrophic single defect averaged against passing criteria produces a passing grade for an unusable artifact. When rubrics both score agents and define hill-climbing objectives, the misalignment amplifies — optimization targets the decomposed proxy, not quality. Rubrics revised under procedural meta-principles reproduced expert verdicts 6 of 7 versus 4 of 7 for the initial rubric. Judge-validity auditing requires experts judging the same artifacts, not rubric self-consistency: grader-alignment measurement is prerequisite to any optimization against the grader. https://arxiv.org/abs/2612.40017
+
+- Grade: A
+- Bucket: measurement-validity
