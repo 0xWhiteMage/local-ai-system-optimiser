@@ -1,0 +1,6 @@
+# Wave: entry 10078 (2026-12-26)
+
+## 10078. Market-deployment measurement using millions of real eBay Best Offer bargaining sessions: frontier LLMs bargain about as well as human sellers and the strongest better than human buyers, yet a small 4B-parameter model trained by reinforcement learning against a behavioral clone of the market OUTPERFORMS EVERY FRONTIER LLM AND THE HUMAN TRADERS on both sides of the market. Its edge is market knowledge, not tougher bargaining — as a seller it closes more deals than humans and frontier models alike. General intelligence is not the binding constraint in a specific strategic environment: domain-distribution training beats orders-of-magnitude capability differences when the environment has learnable structure. The capability-versus-fit question is empirical, not axiomatic — for a defined deployment niche, small specialized models can dominate generalists economically as well as technically. Local-deployment implication: fine-tuned small models on owned hardware can be the RIGHT choice rather than a compromise, when the task distribution is stable enough to train against. https://arxiv.org/abs/2612.31168
+
+- Grade: A
+- Bucket: correctness-validation
