@@ -1,0 +1,6 @@
+# Wave: entry 10063 (2026-12-26)
+
+## 10063. On-device speculative decoding measurement with a 27B model across NVIDIA B200, Apple M5 Max, and NVIDIA DGX Spark: factorized drafters predicting future-token marginals in parallel set efficiency records but their independence assumption degrades acceptance sharply at later draft positions, capping scalability — restoring conditional dependencies through tree construction while avoiding full-vocabulary projection yields average lossless speedups of 3.11x on Apple M5 Max and 6.29x on NVIDIA DGX Spark over autoregressive decoding, with rollback-free verification kernels in CUDA and Metal. The speculation speedup is larger on memory-bandwidth-constrained consumer hardware than datacenter hardware (B200: 4.09x) because decode is bandwidth-bound and verification parallelizes free bandwidth — the consumer advantage of speculation is structural. Acceptance-rate degradation at draft depth is a conditional-independence artifact, not an intrinsic speculation limit: the fix is modeling dependency cheaply, not drafting less. Direct evidence for speculative decoding as a high-value experimental target on unified-memory consumer hardware. https://arxiv.org/abs/2607.06763
+
+- Grade: A
+- Bucket: memory-hierarchy
