@@ -1,0 +1,6 @@
+# Wave: entry 10042 (2026-12-26)
+
+## 10042. Evaluation of computer-use agents operating laboratory instruments entirely externally through IP-KVM across 459 documented basic tasks in three real instrument applications: with nothing installed on the offline instrument PC — only HDMI observation plus USB keyboard-mouse events — a bare frontier model without skills or instrument-specific tooling already succeeds on more than 90 percent of basic tasks in every application, while a smaller open model reaches 64.6-84.9 percent. Legacy instrumentation designed only for human GUI operation is already computer-controllable without modification: the GUI-first legacy barrier is substantially solved by vision-capable agents for documented operations, and the remaining challenges are high-level tasks, run cost, safety, and real-time operation rather than basic manipulation. Interface retrofits can ride on the external observation-action loop rather than requiring vendor cooperation — but success on documented single operations does not extend to undocumented multi-step procedures, and the cost-per-run economics of agent-driven operation versus human operation remain unmeasured. https://arxiv.org/abs/2612.40874
+
+- Grade: B+
+- Bucket: correctness-validation
