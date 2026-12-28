@@ -1,0 +1,6 @@
+# Wave: entry 10076 (2026-12-26)
+
+## 10076. Training-time defense measurement across three model families against subliminal trait transfer through semantically unrelated data: suppressing traits in student outputs need NOT remove the learning associated with their transfer — output-level mitigation leaves the mechanism intact. Pruning low-rank adapter entries driving activation drift from the base model on neutral inputs reduces average animal-trait rate from 78.9 to 3.9 percent against a 3.3 percent base rate — removing nearly five times as much teacher-specific learning as output-level liminal training — and extends to mathematical-reasoning distillation without compromising skill acquisition. Tracing transfer through training shows earlier layers drive the drift through which traits manifest in later layers: the vulnerability is representational, not behavioral. Output evaluation certifies students as clean while the inherited trait persists in the computation — consistent with dormant-transfer evidence that sample-based audit cannot see composition-activated traits. Distillation supply-chain defense must act on representational drift, not surface behavior. https://arxiv.org/abs/2612.40394
+
+- Grade: A
+- Bucket: security-privacy
