@@ -1,0 +1,6 @@
+# Wave: entry 10335 (2026-12-26)
+
+## 10335. Clinical agentic-system deployment evidence: temporal summarization over hundreds of free-text session notes demonstrated using ONLY open-weight models on local hardware — hallucination prevented by confining generative capacity to a bounded loop: the local model proposes claims WITH VERBATIM EVIDENCE, deterministic validators adjudicate, and the loop repairs unsupported claims or executes fail-safe abstention. Direct replication of the constraint-structure-enables-local-deployment finding (10319): reliability comes from the verification harness, not model scale. The design elements compose: evidence-carrying claims make verification cheap and mechanical; deterministic validation removes judgment from the trust path; bounded iteration prevents infinite repair loops; abstention converts unverifiable output into explicit unknowns rather than confident errors. Clinical summarization is among the highest-stakes generation tasks — that it's achievable on local open weights with structural verification demonstrates the capability-transfer thesis generalizes. Privacy-critical domains (medical records can't leave the machine) and cost-critical deployments both benefit. https://arxiv.org/abs/2612.41118
+
+- Grade: A
+- Bucket: security-privacy
