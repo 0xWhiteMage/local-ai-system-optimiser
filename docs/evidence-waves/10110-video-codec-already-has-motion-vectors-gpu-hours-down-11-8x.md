@@ -1,0 +1,6 @@
+# Wave: entry 10110 (2026-12-26)
+
+## 10110. Measurement across 370,000 egocentric manipulation clips from five datasets: visual SLAM accounts for 74-85 percent of end-to-end video-labeling time and scales linearly with corpus size — yet egocentric video is narrow (the head moves slowly and unevenly) and the video codec has ALREADY captured the motion as motion vectors. CPU tracking on codec motion vectors with SLAM only on sparse accuracy-critical anchors reduces GPU hours by 7.9-11.8x at the same accuracy, making end-to-end labeling 2.6-4.1x faster, and downstream robot models trained on the labels are equally accurate. The expensive general algorithm was recomputing information the file format already contained: workload-specific structure is a compute multiplier invisible to general-purpose pipeline design. Million-hour-scale data economics are dominated by pipeline mismatch, not model quality — the same GPU budget labels an order of magnitude more data when the pipeline reads what the codec provides. Domain-structure exploitation is the largest data-engineering lever, consistent with the measure-don't-model evidence throughout the ledger. https://arxiv.org/abs/2612.40092
+
+- Grade: A
+- Bucket: memory-hierarchy
