@@ -1,0 +1,6 @@
+# Wave: entry 10006 (2026-12-26)
+
+## 10006. Gradient-based analysis of on-policy distillation across mathematical reasoning, code generation, and function calling with distinct teacher-student pairs: dense per-token supervision yields a surprisingly concentrated learning signal — the top 5 percent of tokens by gradient norm account for over 90 percent of the net projection, consistently across tasks and training stages. A lightweight norm-proxy scorer needing no per-token backpropagation, selecting just 1 percent of tokens per batch, RIVALS full on-policy distillation final performance on all three tasks. Effective selection strategies independently converge on high-norm tokens and better preserve the full gradient direction, indicating a shared mechanism rather than a scoring trick. Distillation compute is 99 percent waste when tokens are weighted uniformly: the information density of teacher feedback is massively skewed, and uniform-density training confuses supervision coverage with supervision mass. Sparse-supervision results that seem surprising are the predictable consequence of heavy-tailed gradient concentration — measured here directly rather than inferred from outcomes. https://arxiv.org/abs/2612.40441
+
+- Grade: A
+- Bucket: quantization-compression
