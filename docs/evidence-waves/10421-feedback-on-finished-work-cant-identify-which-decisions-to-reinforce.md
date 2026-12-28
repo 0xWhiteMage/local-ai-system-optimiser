@@ -1,0 +1,6 @@
+# Wave: entry 10421 (2026-12-26)
+
+## 10421. Long-horizon credit-assignment evidence for video editing: feedback on the finished video rarely identifies which earlier decisions to reinforce — several edits can satisfy the same request, and subjective quality scores resist cross-project comparison. Ranking alternative edits while holding request, footage, and constraints fixed transforms same-task rankings into bounded credit over editing segments. The credit horizon problem compounds with length: a finished piece is the product of dozens of sequential decisions — outcome feedback measures their joint effect, and decomposition into per-decision credit is underdetermined without additional structure. Controlled comparison supplies the missing structure: rankings within identical context isolate decision quality from project difficulty — the comparison design is the measurement design. Third independent confirmation this stretch: outcome-level feedback can't support local correction (10416 music, 10401 reasoning tokens, now editing) — credit granularity is a general bottleneck in sequential production. Relative judgment outperforms absolute scoring for subjective domains: humans compare more reliably than they rate — measurement design should use the reliable channel. https://arxiv.org/abs/2608.02694
+
+- Grade: A
+- Bucket: correctness-validation
