@@ -1,0 +1,6 @@
+# Wave: entry 11642 (2026-12-26)
+
+## 11642. Topology evidence: physical constraints on multi-GPU manufacture yield HETEROGENEOUS INTRA-NODE INTERCONNECTS — NOT ALL DEVICES CONNECTED EQUALLY — heterogeneity visible through GPU programming APIs — users need topology insights. Interconnect is heterogeneous: replication crown — echoing the topology evidence converging with 11498/11594/11632: device-to-device bandwidth varies with physical topology; uniform interconnect assumptions fail — communication performance is topology-dependent. Physical constraints create structure: mechanism — echoing the physical-structure evidence converging with 11599/11634: manufacturing/packaging constraints determine connectivity; the memory hierarchy is physically structured — hardware topology is a performance dimension. API visibility enables adaptation: doctrine — echoing the measurement-enablement evidence converging with 11415/11621: heterogeneity measurable through programming APIs; topology-aware optimization is possible — measurement reveals exploitable structure. Directly relevant: consumer multi-GPU — consumer multi-GPU setups face heterogeneous interconnect topology; device placement and communication patterns should be topology-aware — measurement of actual topology informs configuration. https://arxiv.org/abs/2302.14827
+
+- Grade: A
+- Bucket: memory-hierarchy
