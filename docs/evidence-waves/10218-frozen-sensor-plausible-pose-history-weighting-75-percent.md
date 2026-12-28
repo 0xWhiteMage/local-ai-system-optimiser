@@ -1,0 +1,6 @@
+# Wave: entry 10218 (2026-12-26)
+
+## 10218. Fault-tolerant robot state estimation tested on simulated UR5 trajectories and physical Berkeley AUTOLAB recordings: a frozen camera can keep showing a PLAUSIBLE robot pose long after the arm has moved — sensor failure is dangerous precisely because the output remains believable. History-guided cross-sensor attention compares joint angles inferred from one sensor against others at current and earlier timesteps, adjusting how much weight each reading receives; across 24 single-sensor fault-injection tests per dataset, mean absolute error per end-effector coordinate drops 75.8 percent in simulation and 70.7 percent on the physical robot versus the baseline — and errors decrease even during fault-free operation. Stale-but-plausible is the dangerous failure mode: consistency checking across sensors and time detects what single-reading validation cannot, because the frozen value is internally consistent. Sensor trust should be continuously earned through cross-validation, never assumed — and history is the cheapest validation channel. Matches the metastable-cache evidence: plausible-looking staleness is the dominant silent failure. https://arxiv.org/abs/2612.40398
+
+- Grade: A
+- Bucket: correctness-validation
