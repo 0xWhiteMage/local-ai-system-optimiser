@@ -1,0 +1,6 @@
+# Wave: entry 10109 (2026-12-26)
+
+## 10109. Evaluation of procedural-skill compression for LLM agents: reusable natural-language skills invoked repeatedly place their full text in every context, significantly increasing prefill cost and latency — and compressors designed for factual documents are insufficient because procedural knowledge requires preserving logical dependencies among workflows and tool protocols. Adaptive multi-resolution soft-token compression reduces skills to 15-55 percent of original token length at fixed budgets, with the adaptive variant selecting the minimal budget preserving task fidelity. Repeated-invocation cost structure inverts the optimization target: a skill read a thousand times costs a thousand times its length, so compression quality on hot skills dominates the prefill economics of agent deployments — one-time authoring cost is irrelevant next to per-invocation re-reading. Procedural structure, not token count, determines compressibility: skills with shallow dependency structure compress further with less damage. Agent-context economics favor compile-time compression of static procedural content over the runtime attention cost the field mostly measures. https://arxiv.org/abs/2606.12203
+
+- Grade: A-
+- Bucket: memory-hierarchy
