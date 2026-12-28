@@ -1,0 +1,6 @@
+# Wave: entry 10070 (2026-12-26)
+
+## 10070. Real-time vision-language agent evaluation across 34 GameWorld games: multi-second deliberation acts too late in real-time environments, while frame-rate scripted rules cannot accommodate diverse visual situations — NEITHER pure deliberation nor pure reaction works. Visually-conditioned reflexes — concise guides plus lightweight detectors monitoring every frame even while the planner deliberates, triggering a minimal-thinking pass only when needed — improve real-time completion and cut episode duration, raising mean progress on hostile games 5.5-7.5 percent across two model families, with detectors refined across episodes WITHOUT weight updates. The architecture separates preparation from reaction: deliberation prepares reflexes in advance rather than responding in the moment, converting continuous control into focused visual decisions. Real-time capability is a system-design property, not a model property — the same models fail as monolithic reasoners and succeed as reflex-augmented planners. Latency-constrained deployment favors hybrid fast/slow architectures over scaling deliberation speed. https://arxiv.org/abs/2611.18723
+
+- Grade: A-
+- Bucket: correctness-validation
