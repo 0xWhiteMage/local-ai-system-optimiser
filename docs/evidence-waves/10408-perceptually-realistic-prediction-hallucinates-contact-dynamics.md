@@ -1,0 +1,6 @@
+# Wave: entry 10408 (2026-12-26)
+
+## 10408. World-model fidelity analysis for embodied intelligence: perceptually realistic predictions do NOT guarantee physical fidelity — current models frequently hallucinate contact dynamics, object state transitions, and task execution boundaries; existing methods provide limited supervision of how real dynamics evolve. Third independent confirmation this campaign of the visual-causal split: pixel-realistic generation can be physically impossible — the failure modes cluster exactly where physics constrains behavior: contacts, state transitions, boundaries. Post-training alignment of prediction with physically feasible dynamics is possible: physical consistency is a trainable constraint separable from perceptual quality. Visual evaluation is a decoy metric for physical uses: the better a model looks, the more its physics failures are trusted — realism without correctness is more dangerous than obvious failure. Matches the seed-variance-outcome evidence (10339) and counterfactual-validity evidence (10394): the causal core fails perceptual inspection passes. World models for robotics need physical-consistency validation independent of visual quality — contact events, transition legality, execution boundaries each measurable separately. https://arxiv.org/abs/2612.40834
+
+- Grade: A
+- Bucket: correctness-validation
