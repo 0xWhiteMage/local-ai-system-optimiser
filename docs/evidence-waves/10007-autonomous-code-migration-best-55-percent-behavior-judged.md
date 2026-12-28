@@ -1,0 +1,6 @@
+# Wave: entry 10007 (2026-12-26)
+
+## 10007. Behavior-judged code-migration benchmark across 23 frontier and open-weight models in long-horizon agentic sandboxes — 30 CLI applications migrated into four target languages plus 10 COBOL-to-Java legacy migrations, scored by hidden behavior-test pass fraction with anti-cheat zeroing for wrapping, copying, hard-coding, or wrong-language submissions: autonomous migration is far from solved — the strongest model reaches 55.1 percent overall accuracy, the modern and legacy splits reward distinct skills, and accuracy and cost diverge by orders of magnitude across models. Judging migration by code similarity measurably diverges from judging by behavior: submissions that look right can wrap rather than reimplement, and only interface-driven hidden tests separate reproduction from evasion. Benchmark design lesson generalizing beyond migration: anti-cheat verification is not paranoia but measurement validity — without it the benchmark scores the ability to appear migrated. Legacy modernization readiness claims based on looser evaluation overstate capability by a wide margin. https://arxiv.org/abs/2612.40054
+
+- Grade: A-
+- Bucket: correctness-validation
