@@ -1,0 +1,6 @@
+# Wave: entry 10169 (2026-12-26)
+
+## 10169. Empirical instability analysis of off-policy reinforcement learning for multi-turn LLM agents: PPO and GRPO exhibit unstable optimization dynamics and performance collapse in off-policy pipelines from TWO structural sources — a granularity mismatch between token-level policy optimization and turn-structured interactions, and high-variance unreliable gradients from off-policy importance sampling plus inaccurate advantage estimation. Stabilization requires aligning policy optimization with the interaction structure and adaptively suppressing unreliable updates — without careful early stopping or heuristic tuning. Training instability is a structure-mismatch artifact, not a hyperparameter problem: token-level correction of turn-level decisions applies credit at the wrong granularity, and importance-sampling variance compounds over long horizons. Off-policy training is where production agent data lives — reuse of logged interactions is the economically attractive regime — so this granularity evidence bears directly on training-cost feasibility for agent systems. Stability by construction beats stability by tuning. https://arxiv.org/abs/2511.20718
+
+- Grade: A
+- Bucket: correctness-validation
