@@ -1,0 +1,6 @@
+# Wave: entry 10313 (2026-12-26)
+
+## 10313. Reference-guided subject-switching analysis for streaming video generation: changing the subject makes cached history partially incompatible with the new reference, while the same history remains essential for scene continuity — retaining keeps the previous subject, discarding loses the scene. The key finding: the outcome depends NOT ON HOW MUCH history is removed but ON WHICH PART — the generator's reference attention carries cues to subject locations, enabling selective surgical removal. Memory editing is selective surgery, not budget allocation: the same deletion volume can preserve everything important or destroy it, depending on what is targeted. Matches the memory-authorization and revocation evidence: memory-management operations must be content-addressed, not volume-addressed — the scalar how-much framing is the wrong control interface. Cache management in streaming generation needs semantic deletion capability: attention maps provide the addressing, making selective erasure cheap. Any stateful generation system should measure per-region necessity before eviction, exactly like cache-line replacement but in semantic units. https://arxiv.org/abs/2612.25882
+
+- Grade: A
+- Bucket: memory-hierarchy
