@@ -1,0 +1,6 @@
+# Wave: entry 10189 (2026-12-26)
+
+## 10189. Authorization framework for AI agents operating without current authority connectivity: an agent may plan offline but must not invoke tools on stale policy state. The solution is time-bounded authority-enforced predicate commitments — policy LEASES, not cached verdicts — since cached verdicts answer questions that were asked while leases delimit what may be asked. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; in scripted-tool-proposal simulation, 720 proposals across three episodes certified 92 ALLOW and 183 DENY decisions with ZERO false authorizations under enforced commitment. Exactness and complexity bounds established for tree-shaped task interactions. Offline-capable agents are the deployment norm — network partitions, latency, privacy — so authorization architecture determines whether disconnection means unsafe continuation or safe abstention. Authorization is a forward-planning resource, like power or memory: budget it before disconnecting, because afterwards the question cannot be asked. Matches the execution-path assurance evidence: authority must travel with capability. https://arxiv.org/abs/2612.41317
+
+- Grade: A
+- Bucket: security-privacy
