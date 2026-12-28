@@ -1,0 +1,6 @@
+# Wave: entry 10144 (2026-12-26)
+
+## 10144. Controlled probe evaluation of token-pruning transfer across classification, segmentation, and detection — freezing checkpoints and applying parameter-free reduction criteria layer by layer: pruning policies are usually designed for a single pipeline, but the tasks rank pruning criteria DIFFERENTLY, classification is especially sensitive to attention-based pruning in earliest layers, and dense tasks prefer opposite recovery endpoints. Task-adaptive pruning with per-task registers reaches 47.0 mIoU at 1.30x encoder throughput on ADE20K at 50 percent keep rate. Pruning is task-structure-dependent, not input-statistics-dependent alone: the same tokens carry different value for dense spatial prediction versus global classification, so a pruning policy validated on one task exports miscalibrated destruction to another. Compression evaluation must name its downstream task as load-bearing — pruning ratios quoted on classification tell nearly nothing about segmentation tolerances. Cross-task compression transfer is a measurement problem before an engineering one: the probes cost nothing (frozen, parameter-free) yet reveal non-transferability the literature mostly ignores. https://arxiv.org/abs/2608.10989
+
+- Grade: A
+- Bucket: quantization-compression
