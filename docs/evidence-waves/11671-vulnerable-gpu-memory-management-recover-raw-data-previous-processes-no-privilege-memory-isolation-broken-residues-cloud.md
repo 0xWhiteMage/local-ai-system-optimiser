@@ -1,0 +1,6 @@
+# Wave: entry 11671 (2026-12-26)
+
+## 11671. Security evidence: GPU memory management security threats overlooked — back door breaking memory isolation — ADVERSARIES WITHOUT ANY PRIVILEGE can recover raw memory data left by previous processes — works on multi-user systems AND CLOUD PLATFORMS — recovered data from Chrome/Adobe/GIMP/Matlab residues. GPU memory isn't zeroed: security crown — echoing the memory-residue evidence converging with 11412/11522: GPU memory management doesn't reliably clear residues; process isolation fails at the memory level — shared GPU use leaks data across processes. No privilege needed: mechanism — echoing the privilege evidence converging with 11600/11523: attacks work at user privilege; no special access required — consumer-accessible GPU use carries residue exposure. Cloud affected: doctrine — echoing the cloud-shared evidence converging with 11520/11636: multi-tenant cloud GPUs expose data across tenants; shared infrastructure carries isolation risks — local inference eliminates cross-process memory exposure. Directly relevant: consumer GPU privacy — consumer users sharing GPUs across processes face memory-residue leakage; inference data can persist in memory after process exit — memory hygiene matters for sensitive inference. https://arxiv.org/abs/1605.06610
+
+- Grade: A
+- Bucket: security-privacy
