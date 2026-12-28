@@ -1,0 +1,6 @@
+# Wave: entry 10362 (2026-12-26)
+
+## 10362. Embodied-agent memory-representation analysis: reusing execution experience should let agents improve across episodes — but existing methods mostly summarize past trajectories as TEXT while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. Text summaries are lossy in exactly the dimensions manipulation needs: contact physics, spatial relationships, force profiles resist verbalization — the compression format determines what experience remains usable for. Memory format is capability design: an agent whose experience lives only in language inherits the bandwidth and precision limits of language, however rich the underlying episodes were. Co-evolution of memory representation and control primitives — rather than fixed primitives with textual overlay — lets experience be stored in the units decisions consume. Matches the score-semantics and representation-determines-supervisability evidence: interface formats bound downstream computation. Context inflation compounds it: raw multi-turn visual logs obscure whether failures stem from upstream planning or local perception — attribution requires structure text logs don't preserve. https://arxiv.org/abs/2612.40783
+
+- Grade: A
+- Bucket: memory-hierarchy
