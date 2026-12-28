@@ -1,0 +1,6 @@
+# Wave: entry 10056 (2026-12-26)
+
+## 10056. Conformal temporal grounding analysis of multimodal video models: verbalized timestamp responses are EQUALLY FLUENT whether accurate or erroneous — the generative interface provides no calibrated indication of reliability, so point-estimate outputs systematically hide uncertainty from downstream consumers. Yet generative grounders already carry the needed signal: sampling the same query multiple times yields a distribution over timestamps whose per-boundary spread estimates the required interval expansion, enabling training-free distribution-free finite-sample risk control without an auxiliary regressor. Uncertainty measurement does not require new model machinery — it requires reading what repeated generation already reveals. The fluency-invariance property generalizes beyond timestamps: any verbalized numeric or factual output carries no surface marker of its reliability, so single-sample evaluation and single-sample deployment both hide the variance that determines trustworthiness. Calibrated deployment can often be recovered post-hoc from sampling statistics the model produces anyway. https://arxiv.org/abs/2612.41065
+
+- Grade: A-
+- Bucket: measurement-validity
