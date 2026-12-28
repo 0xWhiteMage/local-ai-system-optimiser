@@ -1,0 +1,6 @@
+# Wave: entry 10345 (2026-12-26)
+
+## 10345. Mobile-agent training-data analysis: previous studies learn from human demonstrations but primarily focus on explicit intention flows — step sequences — overlooking implicit intention flows such as personal preferences, limiting personalization. Intention-alignment evaluation across 40 users demonstrates the gap. Demonstration data captures what was done, not why this way for this user: the step sequence is the observable projection of preferences that stay latent in any single demonstration — and training on sequences alone produces agents that execute procedures correctly while violating the unstated constraints that made the human choose them. Personalization failure is a data-type failure: implicit preferences can't be cloned from trajectories that never externalize them; they require either explicit elicitation or inference across many demonstrations of the same user. Matches the deliberation-prepares-reflexes and assistance-is-authorship evidence: mimicking observable behavior inherits the surface and misses the generating values. Agent alignment measures must test preference fidelity, not just task completion — a successfully completed task executed the wrong way is a failure the success metric can't see. https://arxiv.org/abs/2508.08645
+
+- Grade: A
+- Bucket: correctness-validation
