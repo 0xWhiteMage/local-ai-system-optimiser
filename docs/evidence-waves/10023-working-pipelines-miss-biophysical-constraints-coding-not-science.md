@@ -1,0 +1,6 @@
+# Wave: entry 10023 (2026-12-26)
+
+## 10023. DogmaBench evaluation of 15 frontier agent configurations across 46 long-horizon biomolecular tasks built from published wet-lab experiments, verified offline in isolated containers: the top system solves 67.4 percent, but several strong coding models solve under 30 percent — and comparing binary task resolution with scientific completion shows coding skill alone does not guarantee scientific validity. Agents routinely build WORKING software pipelines that miss key biophysical constraints: the software runs, the outputs are wrong in ways only domain knowledge reveals. Context-window compaction, agent working styles, and physical blind spots shape scientific-agent performance independently of coding capability. Science-agent evaluation must verify constraint satisfaction, not pipeline completion: a runnable pipeline is evidence of software capability only, and wet-lab-grounded validation catches physical-constraint violations invisible to execution-based testing. The coding-science capability gap means strong coding benchmarks are not evidence of research competence. https://arxiv.org/abs/2612.40388
+
+- Grade: A-
+- Bucket: correctness-validation
