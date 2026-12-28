@@ -1,0 +1,6 @@
+# Wave: entry 10391 (2026-12-26)
+
+## 10391. Safety-constrained exploration analysis: identifying reward-maximizing policy under safety and resource constraints not known a priori — statistical instability characterizes EXACT identification of the safely optimal policy, with information-theoretic lower bounds for safe approximate identification. Exactness is the enemy of safety: precise identification requires resolving whether near-boundary policies are safe — and near-boundary resolution requires sampling close to the boundary, exactly where violations live. The instability is fundamental, not algorithmic: correlated noisy reward and cost signals mean the safety constraint and optimality objective are jointly uncertain — disentangling them costs samples in proportion to how tight the margin is. Approximate identification with confidence is the achievable target: relax exactness and the sample complexity becomes manageable — safety margins buy statistical efficiency. Matches the decision-loss-heavy-tail evidence: exactness requirements can make problems unmeasurable — the relaxation is not a compromise but the well-posed version of the question. Safety-critical exploration should specify margins explicitly rather than pretending exact constraint satisfaction is measurable. https://arxiv.org/abs/2612.41198
+
+- Grade: B+
+- Bucket: security-privacy
