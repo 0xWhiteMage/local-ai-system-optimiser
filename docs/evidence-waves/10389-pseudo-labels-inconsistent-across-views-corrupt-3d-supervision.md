@@ -1,0 +1,6 @@
+# Wave: entry 10389 (2026-12-26)
+
+## 10389. Cross-view supervision consistency analysis for 3D segmentation: consistent instance annotations across views are costly, so methods rely on 2D pseudo-labels from zero-shot tracking — but these pseudo-labels are not guaranteed consistent across views: the same object receives different identities in different views. Lifting inconsistent 2D supervision into 3D representation corrupts the fused geometry with contradictory labels. Pseudo-label inheritance is unvalidated transfer: the 2D tracker optimizes per-view tracking quality, not cross-view identity stability — the property the 3D pipeline actually needs was never the tracker's objective. Consistency is a joint property: per-frame quality metrics can't measure it — an identity assignment can be locally correct in every frame while globally contradictory across them. Matches the cross-session-retrieval and compositional evidence: correctness at one granularity doesn't transfer to another without explicit enforcement. Pseudo-label pipelines should validate exactly the property the downstream consumer depends on — here cross-view identity persistence — not just the upstream task's native metric. Supervision generation is measurement design: what you don't check, you don't get. https://arxiv.org/abs/2612.41358
+
+- Grade: A
+- Bucket: correctness-validation
