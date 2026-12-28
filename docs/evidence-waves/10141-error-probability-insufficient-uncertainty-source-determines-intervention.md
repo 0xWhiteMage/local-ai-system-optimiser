@@ -1,0 +1,6 @@
+# Wave: entry 10141 (2026-12-26)
+
+## 10141. Intervention-utility measurement across six benchmarks: uncertainty estimates can flag unreliable answers, but error probability alone poorly predicts when revision will help — among drafts with high predicted error risk, revision corrects 5.2 percent of errors involving ambiguity or missing context versus 22.2 percent of other errors, because ambiguous questions cannot be fixed by rethinking. The SOURCE of uncertainty, not its magnitude, determines the correct intervention: revise for inference difficulty, escalate for missing information, abstain for irreducible ambiguity. Uncertainty quantification is a means not an end — confidence-aware escalation using input and answer risks escalates only 10.4 percent of questions while earning net-positive utility on all six benchmarks. Routing decisions need uncertainty decomposition: aggregate confidence scores collapse exactly the distinctions the intervention choice depends on. The escalation economics are favorable precisely because most questions need no intervention — blanket verification of everything wastes nearly all of its cost. https://arxiv.org/abs/2612.12373
+
+- Grade: A
+- Bucket: correctness-validation
