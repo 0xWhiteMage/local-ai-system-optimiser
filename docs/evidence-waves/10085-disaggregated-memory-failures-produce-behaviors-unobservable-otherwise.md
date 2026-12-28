@@ -1,0 +1,6 @@
+# Wave: entry 10085 (2026-12-26)
+
+## 10085. Formal-semantics analysis of disaggregated shared memory: cache-coherent load/store access across machines combines the weak consistency model of shared-memory concurrency with the partial failure model of distributed computing — and the failures induce unique program behaviors UNOBSERVABLE in either model alone. Despite growing industrial deployment, the failure semantics remained unexplored, meaning programs are being written against a memory model whose failure behaviors have no specification. Correctness reasoning validated on crash-stop or single-machine assumptions does not transfer: a node can be simultaneously alive for some memory regions and dead for others, while coherence traffic continues. Memory-tier disaggregation — the direction of travel for expanding effective capacity beyond local DRAM, including CXL-style expansion relevant to memory-bound inference — carries correctness obligations beyond bandwidth accounting. Testing against healthy-system behavior cannot reveal failure-semantics bugs because the behaviors literally do not exist until failure occurs. https://arxiv.org/abs/2612.40331
+
+- Grade: A
+- Bucket: correctness-validation
