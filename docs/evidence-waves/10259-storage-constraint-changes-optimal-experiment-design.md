@@ -1,0 +1,6 @@
+# Wave: entry 10259 (2026-12-26)
+
+## 10259. Information-theoretic analysis of policy evaluation under storage constraints: when outcomes arrive after the data used to choose actions have expired, a policy minimizing variance with COMPLETE records can force a larger alphabet than a policy designed for the available storage — the unconstrained optimum is infeasible in the constrained world. A one-bit lower bound holds for arbitrary measurable contexts and all estimators including biased nonlinear rules. In a two-step experiment with 100,000 observations, the full-record optimum requires three labels at a scaled MSE ceiling of four while equal allocation needs only two; at tighter tolerance a family with b rare branches requires exactly 2b+3 labels, but moving at most 1/512 of occupancy mass reduces the minimum to five. Experimental design is inseparable from measurement-storage budget: the statistically optimal design and the feasibly storable design can be different experiments, and choosing without the constraint optimizes a fiction. Matches the evidence-budgeting and memory-authorization evidence — the value of information is always conditional on the cost of carrying it. https://arxiv.org/abs/2612.27533
+
+- Grade: A
+- Bucket: measurement-validity
