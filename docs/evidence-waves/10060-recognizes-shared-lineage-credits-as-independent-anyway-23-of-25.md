@@ -1,0 +1,6 @@
+# Wave: entry 10060 (2026-12-26)
+
+## 10060. Source-audited medical-evidence evaluation across eight models covering 21 clinical-trial publication families: GPT-5.5 correctly identifies independent trials in 25 of 25 matched recognition repetitions — yet credits same-trial publications as independent evidence in 23 of 25 aggregation calls. Recognition does not transfer to use: the model demonstrably knows the publications share one underlying study and double-counts them anyway when combining evidence. In a separate counting task, 30 of 280 correct decisions concealed incorrect report grouping — right answers through wrong evidence accounting, comprising 30 of 48 total errors. Evidence aggregation is not evidence knowledge: medical AI verification pipelines measuring relation recognition certify a capability that does not govern behavior, and correct final answers mask independence violations that inflate confidence exactly where evidence is weakest. Source-mapping interventions can reduce false credit to zero, but grouping interventions create new errors — the fix is mechanism-specific, not generic-context improvement. https://arxiv.org/abs/2610.23721
+
+- Grade: A
+- Bucket: correctness-validation
