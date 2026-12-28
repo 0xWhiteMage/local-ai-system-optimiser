@@ -1,0 +1,6 @@
+# Wave: entry 10314 (2026-12-26)
+
+## 10314. Sleep-EEG cognitive-impairment detection evidence: existing classifiers treat heterogeneous descriptors as a SINGLE FEATURE VECTOR without preserving their predefined feature-family structure — organizing 1,379 EEG-derived and demographic features into ten predefined panels and learning compact per-panel representations improves both performance and interpretability. Flattening is information destruction: the family membership of each feature is itself structure the model would otherwise have to relearn from data — or fail to. Feature organization is free prior knowledge: domain experts already grouped the features, and discarding the grouping buys nothing while costing sample efficiency. Matches the input-filtering and trie-structure evidence: structural inductive bias consistently beats flat architectures when the structure is real. The panel structure also converts feature importance from an undifferentiated 1,379-way attribution problem into an interpretable ten-panel decomposition — measurement interpretability follows input structure. Before concatenating features, check whether their provenance groups carry meaning worth preserving architecturally. https://arxiv.org/abs/2606.25434
+
+- Grade: B+
+- Bucket: correctness-validation
