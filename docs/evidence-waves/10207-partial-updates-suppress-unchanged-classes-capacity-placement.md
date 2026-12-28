@@ -1,0 +1,6 @@
+# Wave: entry 10207 (2026-12-26)
+
+## 10207. Streaming open-vocabulary detection measurement on OpenRSD streams: updating a SUBSET of query templates suppresses unchanged classes through two coupled mechanisms — unit-sphere normalization rescales updated templates' background projections, causing signed background-score drift whose false positives crowd out unchanged classes across capacity filters. Closed-form projection locking raises unchanged-class recall +4.5pp on DOTA and +1.6pp on DIOR-R with zero reverse losses. Capacity-placement analysis: reserving 10 percent of final slots recovers 92 and 66 percent of lost targets but leaves 54-87 extra false positives per unit; raising PER-LEVEL capacity recovers 77 of 82 misses versus ZERO of 82 for the internal post-NMS limit — where capacity is added determines whether it helps at all, and the intuitive place (the final cap) is worthless. Streaming-update interference: partial updates are not isolated — normalization couples everything, so touching part of the system degrades untouched parts measurably. Capacity is not fungible across pipeline positions: measure per-position marginal value before allocating. https://arxiv.org/abs/2612.40868
+
+- Grade: A
+- Bucket: memory-hierarchy
