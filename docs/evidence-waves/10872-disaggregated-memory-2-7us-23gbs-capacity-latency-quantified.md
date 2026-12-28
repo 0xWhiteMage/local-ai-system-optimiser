@@ -1,0 +1,6 @@
+# Wave: entry 10872 (2026-12-26)
+
+## 10872. Memory-disaggregation evidence: purpose-built memory pooling over CXL/Ethernet — hundreds of TB capacity for unmodified applications — application latency 2.7µs and up to 23GB/s throughput, outperforming RDMA solutions — memory pooling as logical aggregate with hardware-offloaded management. Remote memory cost quantified: microseconds vs nanoseconds — order-of-magnitude, echoing the disaggregation-cost evidence: pooled memory is 10-100× slower than local — capacity expansion via networking is a latency tradeoff. Capacity without application modification: transparent expansion — deployability, echoing the transparency evidence: memory expansion transparent to applications enables adoption — but transparency hides the latency. 23GB/s is far below local bandwidth: throughput gap — hierarchy reality, echoing the bandwidth-hierarchy evidence: network-attached memory is slow memory — appropriate for cold data only. Directly relevant: consumer memory hierarchy — the latency/bandwidth structure of remote memory validates the local-first doctrine: local unified memory beats networked memory for inference working sets; disaggregation is for capacity overflow, not hot state. https://arxiv.org/abs/2610.22716
+
+- Grade: B+
+- Bucket: memory-hierarchy
