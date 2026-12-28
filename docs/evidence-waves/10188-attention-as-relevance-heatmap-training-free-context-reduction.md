@@ -1,0 +1,6 @@
+# Wave: entry 10188 (2026-12-26)
+
+## 10188. Training-free context-reduction for many-questions-over-long-documents workloads: fixed position heuristics and standard RAG fail from document-structure variability and weak query-chunk similarity, often requiring domain-specific retriever tuning. Selective Attention-Guided Extraction uses only the PREFILLING stage of a lightweight local LLM — its attention becomes a query-specific relevance heatmap at configurable granularities, differential attention isolates question-relevant evidence, and top-scoring units under a user token budget go to the downstream answerer. Surpasses traditional reduction techniques across multiple long-document QA benchmarks without fine-tuning. The retrieval signal was already inside the model: attention computed during a single prefill is a free relevance measurement that pipeline architectures discard. Prefill attention as measurement infrastructure — the cost is one forward pass of a small model, reusable across many queries. Consumer-hardware relevance: a lightweight local model can serve as the indexing brain for retrieval pipelines, keeping the heavy model only for final generation. https://arxiv.org/abs/2604.15583
+
+- Grade: A
+- Bucket: memory-hierarchy
