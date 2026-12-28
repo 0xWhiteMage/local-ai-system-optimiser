@@ -1,0 +1,6 @@
+# Wave: entry 10150 (2026-12-26)
+
+## 10150. Framework evaluation of continual learning from deployment user logs: logs provide authentic feedback and procedural knowledge but are unstructured and noisy — vanilla models cannot distinguish useful feedback from noise, and the gap between log collection and optimization creates off-policy problems. Distilling logs into semi-structured rules and preference pairs before learning, clustering by query-and-feedback to manage heterogeneity, and quantifying cognitive gap between collection and optimization policies addresses the pipeline. Deployment learning is not free data: the naive learn-from-everything pipeline inherits noise proportional to traffic, and the off-policy gap means the logged behavior distribution is not the target distribution. Data refinement is the majority of the work — the pipeline structure (distill, cluster, gap-correct) matters more than the learning algorithm. Production evidence loops need the same admission-control discipline as memory systems: not everything users do is training signal, and volume without filtering degrades rather than improves. https://arxiv.org/abs/2602.06470
+
+- Grade: A-
+- Bucket: correctness-validation
