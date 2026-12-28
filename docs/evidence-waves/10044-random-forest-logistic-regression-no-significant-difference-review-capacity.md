@@ -1,0 +1,6 @@
+# Wave: entry 10044 (2026-12-26)
+
+## 10044. Capacity-matched comparison of Random Forest versus Logistic Regression for credit-risk review prioritization on South German Credit plus three additional public datasets: models are commonly compared on discrimination metrics even when operational use prioritizes a fixed number of applications for review. At 20 percent review capacity RF identifies 28 bad cases versus LR 27 — precision 70.0 versus 67.5 percent — but the paired class-stratified bootstrap interval for the difference is minus 4 to plus 5 cases: NO statistically significant difference, with small capacity-dependent differences across all five tested capacities. The complexity advantage reported in the literature evaporates under the operational measurement: discrimination metrics aggregate over the full ranking while deployment uses only the top slice, and within that slice the models are statistically indistinguishable. ML-versus-classical comparisons without paired capacity-matched testing measure benchmark preferences rather than deployment value — the question operations asks is who is in the review set, not the shape of the whole curve. https://arxiv.org/abs/2612.40481
+
+- Grade: A-
+- Bucket: measurement-validity
