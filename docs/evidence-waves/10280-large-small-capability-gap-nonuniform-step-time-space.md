@@ -1,0 +1,6 @@
+# Wave: entry 10280 (2026-12-26)
+
+## 10280. Capacity-orchestration measurement for video diffusion transformers: large-small model collaboration assigns denoising stages to different-capacity models but treats the entire video uniformly at each step — yet the capability difference between large and small models is highly NON-UNIFORM along the denoising trajectory, across temporal segments, and across spatial regions. Hierarchical allocation — small model provides global predictions, large model selectively refines difficult regions — is training-free. Compute allocation is a three-dimensional routing problem: uniform assignment along any axis wastes large-model compute where the small model is already adequate and starves it where the gap is wide. The capability gap is measurable before allocating: difficulty is regional and predictable, so routing beats scaling. Completes the heterogeneity triad with attention entropy (10269) and crop redundancy (10267): in every modality examined, compressibility and capability requirements are spatially non-uniform in measurable ways, and routing on the measurement beats uniform policies. The default uniform-compute assumption is the most expensive untested assumption in inference systems. https://arxiv.org/abs/2612.41193
+
+- Grade: A
+- Bucket: quantization-compression
