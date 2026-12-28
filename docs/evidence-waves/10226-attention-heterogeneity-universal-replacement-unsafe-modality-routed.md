@@ -1,0 +1,6 @@
+# Wave: entry 10226 (2026-12-26)
+
+## 10226. Analysis of attention structure across modalities, heads and depth in vision-language models: visual rows are often diffuse and compressible while text rows motivate exact token-level retrieval — and heterogeneous cross-modal mass makes universal attention replacement UNSAFE. Efficient attention must combine global context compression with exact token-level retrieval: the modality-routed hybrid sends visual queries through a constant-state linear stream while applying causal softmax over the full text prefix. Inter-layer hybrids waste full-attention layers, uniform intra-layer hybrids ignore modality structure, sparse video methods preserve the full KV cache — each uniform approach pays a cost the heterogeneity analysis predicts. Compression safety is conditional on WHAT is being compressed: the same approximation is lossless for diffuse-visual and lossy for exact-text rows. Long-context efficiency design should route by measured row-type rather than applying uniform sparsity — the heterogeneity is measurable before choosing. Matches the sparse-attention selection-cost evidence: selection and compression must respect structure or they pay hidden exact-retrieval costs. https://arxiv.org/abs/2612.41283
+
+- Grade: A
+- Bucket: quantization-compression
