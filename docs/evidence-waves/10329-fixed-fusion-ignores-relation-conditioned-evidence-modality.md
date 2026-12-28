@@ -1,0 +1,6 @@
+# Wave: entry 10329 (2026-12-26)
+
+## 10329. Multimodal retrieval analysis of prevailing dense retrievers: fixed additive fusion applied to isolated triplets ignores two graph-specific signals — the candidate's relation, which dictates which evidence modality matters, and local topology, which disambiguates generic candidates. A training-free, parameter-free framework injecting these signals purely through score composition over frozen encoders — relation-conditioned cross-modal alignment as a query-relation affinity gate plus neighborhood-consistency reranking — demonstrates the information was available without any new learning. Fixed fusion weights are uniformity-in-the-wrong-place again: which modality carries the evidence depends on what kind of fact is being retrieved, and a relation-unaware fusion rule weights them identically regardless. The frozen-encoder sufficiency matters: zero-training interventions can unlock latent structure in pretrained representations when the missing ingredient is conditioning rather than capability. Matches the heterogeneity-routing cluster: uniform combination rules lose everywhere they're measured against input-conditioned routing — attention heads, crops, fusion weights, thresholds. https://arxiv.org/abs/2612.39857
+
+- Grade: A
+- Bucket: correctness-validation
