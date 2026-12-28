@@ -1,0 +1,6 @@
+# Wave: entry 10266 (2026-12-26)
+
+## 10266. Compositionality evidence for learned physical simulation: numerical methods for deformable-object collision are accurate but scale poorly with object count, while learning-based simulators typically require training on large multi-object scenes — limiting generalization to unseen object counts. Learning collision dynamics from TWO-object interactions and composing the same learned interaction law across multi-object interactions — modeling conservative energy exchange and dissipation per contacting pair summed over the contact graph — generalizes across object counts without multi-object training. Pair-locality is the compositional structure: interactions that are physically pairwise-decomposable can be learned pairwise and summed, converting an exponential generalization problem into a linear composition one. Matches the mixture-prevents-rank-collapse evidence: system-level dynamics can decompose into learnable local structure exactly when the physics is local — the compositional hypothesis should be tested against the physics, not assumed. Generalization to unseen scales comes free when the decomposition is correct, and is impossible no matter the data when it is wrong. https://arxiv.org/abs/2612.40383
+
+- Grade: A
+- Bucket: correctness-validation
