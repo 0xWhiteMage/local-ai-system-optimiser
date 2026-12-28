@@ -1,0 +1,6 @@
+# Wave: entry 10030 (2026-12-26)
+
+## 10030. SpeechReader evaluation across speech understanding, editing, and voice cloning: a plain-text physical representation of spectrograms — phones annotated with duration, pitch, loudness, spectral shape in physical units — lets FROZEN text LLMs that have never heard audio read, edit, and generate speech strongly even zero-shot, with no paired-data adaptation and no degradation of the underlying text capabilities. Speech adaptation typically costs substantial paired data and training compute AND degrades the base model — the representation-first alternative avoids both. Modality capability is partly a representation problem rather than a training problem: when the modality is expressible in the native token space of the model, the capability transfers without any multimodal training at all. The multimodal-training requirement assumed by the speech-LLM literature is partly an artifact of choosing learned embeddings over physical-unit descriptions. Architecture decisions about representation format determine what capabilities need training versus what transfers free. https://arxiv.org/abs/2612.39974
+
+- Grade: A-
+- Bucket: quantization-compression
