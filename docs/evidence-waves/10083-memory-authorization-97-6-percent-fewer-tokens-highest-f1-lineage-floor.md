@@ -1,0 +1,6 @@
+# Wave: entry 10083 (2026-12-26)
+
+## 10083. Formal analysis plus evaluation of persistent memory authorization in long-term agents: any binary keep-or-archive rule reading a scalar usefulness score incurs unavoidable worst-case regret when it conflates states whose optimal decisions differ — usefulness ranking and continuation authorization are different questions, and scalar memory scores structurally cannot answer both. Scope-and-lineage-qualified lifecycle control authorizes 97.6 percent fewer decision-memory tokens than full-store authorization while achieving the HIGHEST frozen F1 among evaluated methods under a common contract; lineage information reduces the information floor from 1.72 to 0.063 where applicable. Memory-token cost is mostly over-authorization: nearly all of what persistent memory stores is carried forward without ever influencing decisions, yet indiscriminate retention is the default because deletion risk is visible and retention cost is not. The consumer-inference implication is direct — decision-relevant memory is a tiny, identifiable subset of stored memory, and lifecycle-aware authorization is a bandwidth and context-window optimisation as much as a correctness one. https://arxiv.org/abs/2612.40302
+
+- Grade: A
+- Bucket: memory-hierarchy
