@@ -1,0 +1,6 @@
+# Wave: entry 10326 (2026-12-26)
+
+## 10326. Zero-shot coordination analysis of population-based training: partner pools built via self-play enhance robustness — but existing PBT frameworks often fail in real-world interactions where human partners exhibit NON-STATIONARY strategies and dynamic style switching. Population diversity covers the type space but treats each partner as a static draw from it: the failure is temporal, not coverage — the pool contains the right partner types but the agent has no mechanism for tracking which one it is currently playing with. Latent style inference capturing temporal evolution of partner behavior, with dynamic activation of specialized policy heads, addresses the gap. Static-partner assumptions are the hidden constraint in cooperation training: deployment partners drift, learn, and adapt — training against frozen types teaches the agent to commit to its best guess rather than track. Matches the within-session-drift and regime-conditional memory evidence: non-stationarity is the deployment default, and methods validated against stationary distributions certify behavior in a world that doesn't exist. Adaptation speed, not just coverage, is the coordination metric that matters. https://arxiv.org/abs/2612.40925
+
+- Grade: A
+- Bucket: correctness-validation
