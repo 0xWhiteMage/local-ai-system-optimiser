@@ -1,0 +1,6 @@
+# Wave: entry 10045 (2026-12-26)
+
+## 10045. Sparse-attention measurement on 24 held-out LongBench v2 contexts with GLM-5.3: a few index heads can identify which keys deserve full scoring even when those same heads cannot reliably select the final attention set — the competence difference between ranking and selection is exploitable. Progressive compensation restoring nonlinear responses on successively smaller pools, prioritizing heads whose residuals varied most across keys, lowers mean relative attention output error from 0.162 to 0.035 percent at the SAME estimated scoring budget as direct reranking — a 4.6x error reduction without additional compute. Sparse attention is information-layered: cheap linear scans carry enough signal for routing while expensive nonlinear evaluation is only needed on shrinking candidate pools. Attention-pruning evaluation should separate routing error from selection error — the same heads can be simultaneously inadequate for one task and sufficient for the other, so pruning benchmarks measuring only final accuracy miss where the error enters. Long-context inference cost depends on exploiting this hierarchy rather than treating attention as uniformly expensive. https://arxiv.org/abs/2612.41318
+
+- Grade: A-
+- Bucket: memory-hierarchy
