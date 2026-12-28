@@ -1,0 +1,6 @@
+# Wave: entry 10249 (2026-12-26)
+
+## 10249. Computability proof for continuous-time replicator dynamics: drawing initial mixed strategies uniformly, convergence probability to a strict pure Nash equilibrium is computable when either player has at most two strategies — but with three strategies on the smaller side, a fixed game has a NONCOMPUTABLE basin probability. For every rational tolerance strictly between 0 and 1, no algorithm returns an interval of that width containing the basin probability for every rational 3-by-m game — including fixed games whose ONLY equilibrium is strict and pure. Even with complete information, deterministic dynamics, and a unique pure equilibrium, the long-run behavior of simple learning systems can be formally unpredictable: the obstruction is computational, not epistemic. Fundamental limit on multi-agent AI forecasting: as learning systems interact, predicting aggregate outcomes is not merely hard but provably impossible in general — complementing the RSI non-identifiability evidence (10035) with a worst-case computability floor. Prediction markets, simulations, and evaluations all measure samples, not the quantity itself. https://arxiv.org/abs/2612.02944
+
+- Grade: A
+- Bucket: measurement-validity
