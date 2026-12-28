@@ -1,0 +1,6 @@
+# Wave: entry 10351 (2026-12-26)
+
+## 10351. Causal-inference measurement-boundary analysis: unstructured text is increasingly available in randomized trials but rarely used in standard analyses — largely because it cannot be directly incorporated into conventional regression models. A conformal causal inference framework incorporating text through embeddings improves individual treatment-effect prediction intervals with missing outcomes. Format-driven evidence exclusion: data selection follows the estimator's input requirements rather than the data's information content — text covariates carry motivation, engagement, and context signals predictive of outcomes and missingness, but the regression-shaped hole in the pipeline discards them. Embedding bridges are now cheap: the historical excuse for exclusion — no way to encode text numerically — has been obsolete for years, yet analysis practice inherits the exclusion. Matches the measurement-channel and information-horizon evidence: pipelines decide what counts as data long before inference begins, and those decisions are usually invisible in methods sections. Re-examining what standard analyses discard is a cheap source of statistical power: the text was already collected, the cost was already paid, only ingestion was missing. https://arxiv.org/abs/2612.41200
+
+- Grade: B+
+- Bucket: measurement-validity
