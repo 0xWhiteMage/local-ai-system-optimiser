@@ -1,0 +1,6 @@
+# Wave: entry 10158 (2026-12-26)
+
+## 10158. Systematisation of knowledge across organisational, security and governance literature comparing Shadow IT with Shadow AI: drivers and controls largely carry over — service discovery, identity management, data protection, supplier review — but service- or artefact-level visibility provides only PARTIAL assurance for AI because security and governance properties depend on the capabilities, permissions, connections, context, outputs and actions realised in a USE, not in the artefact. The same sanctioned model with different permissions is a different risk; the same unsanctioned model in a read-only context may be benign. The proposed unit of analysis is the AI-use instance with execution-path assurance tracing how a use acquires capability, accesses resources, exercises privilege and influences downstream state. Inventory-based governance — knowing WHICH models are in use — is necessary but structurally insufficient; governance must trace what each use DOES. This is the enterprise-scale version of the agent-security evidence: behavioural assurance requires execution measurement, not artefact measurement. https://arxiv.org/abs/2612.16546
+
+- Grade: A
+- Bucket: security-privacy
