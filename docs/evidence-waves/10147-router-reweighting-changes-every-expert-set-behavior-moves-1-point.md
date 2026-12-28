@@ -1,0 +1,6 @@
+# Wave: entry 10147 (2026-12-26)
+
+## 10147. Diagnostic protocol evaluation across five mixture-of-experts architectures: demographic prompts route differently from neutral prompts, suggesting the router as a stereotype-control lever — yet reweighting that changes nearly EVERY top-k expert set moves benchmark preference by at most 1.3 points, with paired confidence intervals excluding decreases larger than 3.4 across three selection draws. No benchmark change survives multiple-comparison correction, layer-level routing divergence is uncorrelated with probe effects across 147 layers, and RANDOM expert profiles or perplexity-matched noise move preference by comparable amounts. Mechanistic leverage is not behavioral leverage: an intervention can rewrite the internal routing structure completely while the behavior it targets barely moves — mechanistic interpretability results do not imply control authority. The null here is the evidence: demographic routing sensitivity exists but is not causal for demographic behavior, so interpretability-guided intervention design requires behavioral validation of the causal link, not just correlational detection. Negative results of this quality are exactly what keep interventions experimental. https://arxiv.org/abs/2603.27141
+
+- Grade: A
+- Bucket: measurement-validity
