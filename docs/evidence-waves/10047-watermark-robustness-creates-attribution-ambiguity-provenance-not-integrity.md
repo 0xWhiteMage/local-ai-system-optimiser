@@ -1,0 +1,6 @@
+# Wave: entry 10047 (2026-12-26)
+
+## 10047. Analysis of diffusion watermarking security properties: robustness itself creates attribution ambiguity — a maliciously edited image remains linked to its original source because the watermark survives editing, causing provenance evidence to be mistaken for evidence of content integrity. Provenance and integrity are different security properties with inverse tension in watermark design: the more robustly a watermark survives transformation, the less it can say about whether transformation occurred. The demonstrated fix reuses the decoded payload to reconstruct an authenticated latent reference, deriving training-free tampering evidence from sign mismatches and suppressing corrupted pairs in a second decoding pass — localization emerges from the same watermark rather than requiring a separate one. Content-credential infrastructure built on robust watermarks certifies origin, not content — downstream verification systems reading provenance as authenticity inherit the ambiguity. Security properties must be decomposed before deployment, because robustness marketed as a feature is simultaneously the vulnerability. https://arxiv.org/abs/2612.37383
+
+- Grade: A-
+- Bucket: security-privacy
