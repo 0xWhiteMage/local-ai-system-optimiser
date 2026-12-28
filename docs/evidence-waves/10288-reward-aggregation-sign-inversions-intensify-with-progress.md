@@ -1,0 +1,6 @@
+# Wave: entry 10288 (2026-12-26)
+
+## 10288. Controlled analysis of combining discrete verifiable rewards with continuous preference rewards in post-training: symmetric reward aggregation allows preference signals to interfere with verifier learning — beyond variance imbalance under direct summation, even independently normalized rewards suffer rollout-level SIGN INVERSIONS, an effect that INTENSIFIES as rising pass rates shrink positive verifier advantages during training. Success breeds the inversion: the better the model gets at the verifiable task, the smaller the verifier advantage spread, and the more the preference signal dominates the combined update — the training mixture drifts as capability grows. Static reward-weighting is unstable exactly because the component statistics are nonstationary: what is balanced at initialization becomes dominated by one objective later. Matches the FOCAL gradient-interference evidence (10274): combining objectives requires structural protection against interference, and the interference pattern itself evolves over training. Multi-objective training needs group-invariant aggregation or temporal separation — not better weight tuning. https://arxiv.org/abs/2612.40728
+
+- Grade: A
+- Bucket: correctness-validation
