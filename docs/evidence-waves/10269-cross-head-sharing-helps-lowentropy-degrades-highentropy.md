@@ -1,0 +1,6 @@
+# Wave: entry 10269 (2026-12-26)
+
+## 10269. Controlled sparse-attention experiment for video diffusion transformers: all-head global selection uses one shared pool for all queries and heads in a layer — intuitively allowing highest-scoring units to be retained — yet experiments show it yields a WORSE fidelity-density tradeoff than per-query selection. Head-entropy analysis resolves the puzzle: cross-head sharing improves sparse attention for LOW-entropy heads but DEGRADES it for high-entropy heads. Sharing is a bet on redundancy: low-entropy heads attend to overlapping structure so pooling their selections is nearly free, while high-entropy heads carry genuinely distinct information that sharing destroys. The intuitive optimization fails exactly where the structure is richest — uniform sharing assumptions are wrong in both directions depending on measured entropy. Matches the modality-routed attention evidence (10226): attention components are heterogeneous in measurable ways, and compression strategies must route on the measurement. Entropy measurement precedes pooling decisions — the cost of measuring is trivial against the cost of destroying high-entropy heads. https://arxiv.org/abs/2610.14672
+
+- Grade: A
+- Bucket: quantization-compression
