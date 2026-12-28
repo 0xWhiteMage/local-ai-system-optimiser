@@ -1,0 +1,6 @@
+# Wave: entry 10184 (2026-12-26)
+
+## 10184. Full-duplex streaming adaptation of turn-based omnimodal backbones across ten benchmarks and 80 scripted human evaluations: human interaction is streaming and always-on, but single-sequence streaming protocols interleave observations with reply tokens in ways that DISRUPT generation and shift the base output distribution — the architecture of the streaming protocol itself degrades the model. The dual-branch fix separates streaming decisions from continuous generation under shared parameters: a decision branch monitors audio, video and committed text each tick to stay silent, speak, break or delegate, while the output branch decodes uninterrupted replies. Results: 83.46 versus 79.78 percent on Daily-Omni against Qwen3.8-Omni-Flash-Realtime, tool-selection F1 96.73 versus 91.80 for Qwen and 88.10 for Gemini Live. Confirms the monitor-without-decoding evidence architecturally: mixing decision tokens into the generation stream is a measurable distribution-shifting artifact, not a neutral implementation choice. Streaming protocol design is a quality lever, not just a latency lever. https://arxiv.org/abs/2612.40543
+
+- Grade: A
+- Bucket: correctness-validation
