@@ -1,0 +1,6 @@
+# Wave: entry 10033 (2026-12-26)
+
+## 10033. Credit-assignment measurement across six multi-agent workflows of 2-10 decision points: when everything a downstream agent reads is written into the trace, the trace IS the state and the counterfactual defining credit can actually be EXECUTED — substituting one message at a decision point and continuing to terminal reward gives unbiased credit with Monte Carlo noise as the only error, following a variance law with no term for the number of agents. With 4 continuations, counterfactual continuation ranks alternatives at 0.69 rank correlation against a 16-continuation reference — near the 0.73 at which two references agree — while a critic trained on the same rollouts reaches only 0.29. Most credit assignment is prediction standing in for a counterfactual rarely run, and the substitution costs most of the signal: learned critics reach less than half the fidelity of just executing the counterfactual, even on identical data. As training signal, counterfactual credit beats the stronger baseline while spending 37 percent fewer tokens. Executable counterfactuals beat learned approximations wherever the system state is inspectable — measure first, learn second. https://arxiv.org/abs/2603.06859
+
+- Grade: A
+- Bucket: correctness-validation
