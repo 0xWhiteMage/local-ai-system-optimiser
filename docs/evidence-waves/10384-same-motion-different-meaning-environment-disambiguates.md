@@ -1,0 +1,6 @@
+# Wave: entry 10384 (2026-12-26)
+
+## 10384. Motion-understanding context-dependence evidence: recognizing what a user is doing requires understanding motion in relation to environment — raising an arm vs opening a cabinet can be kinematically similar but semantically opposite, distinguishable only by environmental context. Motion-alone classification is information-theoretically insufficient: the action label is a function of motion AND spatial context — no improvement in motion encoding recovers information that isn't in the motion stream. Egocentric-video-free inference matters practically: reasoning over motion plus pre-scanned static environment removes the privacy and compute cost of continuous video — the environment scan is one-time, motion capture is lightweight. Meaning lives in relationships: the heterogeneity-routing pattern extends to semantics — interpretation requires joining streams whose product carries what neither contains. Matches the attention-routing and relational-conditioning evidence: isolated measurements systematically underdetermine relational truths. Activity recognition evaluation without environmental context measures a task different from the one deployment poses. https://arxiv.org/abs/2612.41351
+
+- Grade: B+
+- Bucket: correctness-validation
