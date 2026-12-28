@@ -1,0 +1,6 @@
+# Wave: entry 10388 (2026-12-26)
+
+## 10388. 3D reconstruction scalability analysis: Gaussian primitives are inherently low-pass — capturing high-frequency details like sharp edges typically requires excessive primitive densification, forcing multi-GPU training or scene partitioning. Frequency-guided adaptation — estimating Gaussian-level high-frequency evidence and adapting primitives selectively — improves scalability within one pipeline. Primitive frequency response determines representation economics: when the primitive can't express high frequencies, the only recourse is quantity — memory cost scales with detail content squared, since more primitives at finer spacing both needed. Selective densification is the routing pattern: uniform densification pays everywhere for detail that exists somewhere — measured frequency evidence routes capacity to the regions that need it. Matches the resolution-peaks and granularity-tradeoff evidence: representation primitives have frequency envelopes, and cost-efficiency comes from matching primitive allocation to measured local frequency content. For memory-constrained reconstruction, primitive-choice and allocation are the design levers — hardware scaling is the expensive substitute for representation fit. https://arxiv.org/abs/2612.39900
+
+- Grade: B+
+- Bucket: memory-hierarchy
