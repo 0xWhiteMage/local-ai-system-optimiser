@@ -1,0 +1,6 @@
+# Wave: entry 10201 (2026-12-26)
+
+## 10201. Theoretical analysis of token dynamics at infinite depth: pure softmax attention drives almost every initial configuration toward a common direction — rank collapse is the generic outcome — but mixing softmax attention with recurrent memory produces locally attracting families of rank-two equilibria, letting tokens retain distinct directions. Critically, for constant-matrix memory, scalar forgetting and gated delta rules, NEITHER softmax attention nor recurrent memory ALONE admits a stable noncollinear equilibrium — the diversity-preserving property is emergent from the mixture, not present in either component. Explicit sufficient conditions on memory anisotropy and state-dependent gating derived; a pretrained Mamba-2 hybrid exhibits less pronounced rank collapse than a comparably sized Transformer at finite depth, consistent with theory. Depth scaling evidence: the representational diversity that deep computation requires is an architectural-mixture property — pure-attention scaling destroys what depth is supposed to buy. Hybrid architectures are not a compromise but a qualitatively different dynamical regime. https://arxiv.org/abs/2612.21111
+
+- Grade: A
+- Bucket: correctness-validation
