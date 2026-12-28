@@ -1,0 +1,6 @@
+# Wave: entry 11691 (2026-12-26)
+
+## 11691. Energy-measurement-infrastructure evidence: ICT energy consumption increased — major part due to USER WORKLOADS — users need awareness of energy footprint — CEEMS real-time reporting for HPC/cloud — energy estimation rules must be defined per-platform. Energy monitoring is infrastructure work: measurement crown — echoing the measurement-infrastructure evidence converging with 11649/11413: production energy monitoring requires dedicated stacks; energy visibility is engineered not inherent — consumer energy awareness needs tooling. Estimation is rule-dependent: mechanism — echoing the estimation-dependency evidence converging with 11478/11666: energy attribution requires platform-specific estimation rules; measurement is modeling-dependent — energy numbers rest on methodology. User awareness is the goal: doctrine — echoing the awareness evidence converging with 11597/11604: energy accountability requires user-visible measurement; invisible energy costs can't be optimized — measurement serves user understanding. Directly relevant: consumer energy visibility — consumer users lack real-time energy attribution for their inference workloads; measurement tools must be installed — consumer energy optimization is infrastructure-limited. https://arxiv.org/abs/2412.07290
+
+- Grade: A
+- Bucket: power-governance
