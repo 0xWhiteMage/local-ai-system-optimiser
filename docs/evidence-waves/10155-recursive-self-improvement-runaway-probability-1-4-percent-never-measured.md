@@ -1,0 +1,6 @@
+# Wave: entry 10155 (2026-12-26)
+
+## 10155. System-dynamics analysis of recursive self-improvement physical limits: growth stays finite if successive compute increases bring smaller research gains; runaway can occur only if gains stay constant even as discoveries become harder. With diminishing gains, rapid-growth probability is estimated at 0.014 over 25 years, concentrated in scenarios where hardware investment rises with capability. Critically: growth in compute agrees with recorded training runs, but the effect of capability on research output and investment has NEVER BEEN MEASURED — the load-bearing parameter of every RSI forecast is an empirical void, and existing data cannot decide between finite and runaway regimes. The measurement agenda is identified precisely: capability-to-research-output elasticity is what would most reduce uncertainty. Both accelerationist and skeptical RSI literatures are currently unfalsifiable on the key parameter — matching the non-identifiability evidence that aggregate statistics cannot separate pairing structures. Physical-limits modeling without the elasticity measurement is speculation with equations. https://arxiv.org/abs/2612.40616
+
+- Grade: A
+- Bucket: measurement-validity
