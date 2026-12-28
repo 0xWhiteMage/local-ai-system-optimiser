@@ -1,0 +1,6 @@
+# Wave: entry 10224 (2026-12-26)
+
+## 10224. Leakage analysis of multimodal tabular learning: fine-tuning encoders on the target improves performance but introduces a distribution shift — the encoder overfits the training labels, so the downstream head is fit on embeddings MORE predictive than the ones it sees at test time. Out-of-fold cross-fitting, the standard remedy, does not carry over to embeddings because separately tuned encoders embed rows into DIFFERENT representation spaces — the leakage fix itself breaks the representation geometry. The proposed fix assigns each ensemble member embeddings from a frozen encoder layer or separate LoRA adapters fine-tuned jointly. End-to-end fine-tuning pipelines have a structural train-test mismatch invisible to validation conducted on the same embeddings: validation is optimistically biased because the validation rows influenced the encoder that embedded them. Embedding-level leakage is subtler than label leakage — the labels never touch the head directly, but they shape the space the head learns in. Fine-tuning gains reported without embedding-space leakage controls are partly measurement artifacts. https://arxiv.org/abs/2612.40043
+
+- Grade: A
+- Bucket: measurement-validity
