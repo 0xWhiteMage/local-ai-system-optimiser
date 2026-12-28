@@ -1,0 +1,6 @@
+# Wave: entry 10209 (2026-12-26)
+
+## 10209. Learning-theoretic analysis of training with erased coordinates — each sample reveals its label but only a random subset of input features: distribution-free sample complexity for halfspaces is EXPONENTIAL in min(d, 1/sqrt(margin)) even for computationally unrestricted learners, with matching algorithmic upper and statistical lower bounds. But access to independent fully-observed UNLABELED samples from the same distribution removes the exponential cost entirely — O(1/margin^2) erased labeled samples plus the same number of clean unlabeled samples suffice. Missing-feature data is catastrophically expensive in isolation but cheap when unlabeled structure is available: the exponential cost is a cost of missing the input distribution, not of missing the labels. Deployment-data economics: sensor dropout, partial logging, redacted fields — pipelines with feature-erased training data should invest in unlabeled full-feature collection rather than more erased labeled data; the marginal value ordering inverts. Unlabeled data is not the cheap substitute for labeled data — for missing features it is the only scalable path at all. https://arxiv.org/abs/2612.39885
+
+- Grade: A
+- Bucket: correctness-validation
