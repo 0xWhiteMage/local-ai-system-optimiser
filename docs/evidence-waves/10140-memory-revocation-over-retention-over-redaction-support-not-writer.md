@@ -1,0 +1,6 @@
+# Wave: entry 10140 (2026-12-26)
+
+## 10140. Measurement of revocation errors across three open-source agent memory systems in 40 realistic two-source consolidation cases: consolidation makes revocation structurally hard — delete-only interfaces leave revoked content in place (over-retention) or remove content other sources still support (over-redaction). One system leaks revoked claims through shared summaries, another loses claims other sources still state, a third exhibits neither error at reachable retrieval levels. The root cause: failing systems record which source WROTE each item, not which sources SUPPORT each claim — support provenance is lost in consolidation, and revocation of one source then cannot compute what remains supported. Supplying support sets at write time removes the loss, but records fusing claims needing different decisions keep the revoked claim regardless. Memory consolidation destroys exactly the provenance revocation requires: the fusion that makes memory useful makes it un-revocable. Privacy deletion requirements and memory consolidation are in structural tension — write-time support tracking is the minimum viable reconciliation. https://arxiv.org/abs/2612.28144
+
+- Grade: A
+- Bucket: security-privacy
