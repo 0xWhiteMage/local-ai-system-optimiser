@@ -1,0 +1,6 @@
+# Wave: entry 11745 (2026-12-26)
+
+## 11745. PTQ-accessibility evidence: LLM resource demands pose severe challenges regarding HARDWARE ACCESSIBILITY and energy consumption — PTQ techniques optimize inference efficiency BY THE END-USER — schemes/granularities/tradeoffs surveyed. End-user quantization is the deployment path: accessibility crown — echoing the end-user evidence converging with 11721/11396: post-training quantization is applied by end-users not just vendors; consumer deployment relies on user-side compression — consumer inference is quantization-dependent. Accessibility motivates compression: replication — echoing the accessibility evidence converging with 11719/11398: hardware accessibility drives quantization adoption; compression democratizes access — compression serves deployment equity. Tradeoffs need user awareness: doctrine — echoing the tradeoff evidence converging with 11741/11736: quantization involves scheme/granularity tradeoffs; end-users need tradeoff understanding — compression decisions need informed users. Directly relevant: consumer compression guidance — consumer users choosing quantization levels face scheme/granularity tradeoffs; the optimiser's compression guidance addresses real user decisions — compression literacy is a consumer need. https://arxiv.org/abs/2505.08620
+
+- Grade: A
+- Bucket: quantization-compression
