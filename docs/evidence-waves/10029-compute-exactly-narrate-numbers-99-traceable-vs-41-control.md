@@ -1,0 +1,6 @@
+# Wave: entry 10029 (2026-12-26)
+
+## 10029. Production deployment measurement over 1.59 million business conversations: the extract-structure-offline architecture — schema-constrained analyses stored as typed columns, a data engine computing every statistic exactly, the LLM only narrating numbers it is given — yields 99.2 percent of 3,595 numeric claims traceable to engine-computed statistics, against 40.7 percent when the same claims are checked against mismatched provenance. Numeric reliability in enterprise AI is an architectural property, not a model property: arithmetic belongs in the engine, language belongs in the narrator, and conflating them is what makes numeric claims unverifiable. The authors also model evaluation honesty — explicitly stating that offline-extraction accuracy and end-to-end usefulness are NOT evaluated and what those evaluations require, a negative-capability disclosure almost never present in deployment papers. Traceability percentages measure pipeline discipline; correctness of the underlying extraction remains a separate measurement obligation that traceable-but-wrong pipelines still fail. https://arxiv.org/abs/2612.40372
+
+- Grade: A-
+- Bucket: correctness-validation
