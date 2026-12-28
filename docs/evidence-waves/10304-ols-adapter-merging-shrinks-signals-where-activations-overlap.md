@@ -1,0 +1,6 @@
+# Wave: entry 10304 (2026-12-26)
+
+## 10304. Mechanistic analysis of adapter merging for deployment cost reduction: state-of-the-art methods fit merged-model outputs to individual adapters using ordinary least squares — and this reconstruction objective SYSTEMATICALLY SHRINKS task-specific signals whenever activation distributions of different tasks overlap, producing a merged adapter too weak for downstream use. Derived decomposition quantifies the shrinkage; rescaling the merged update substantially improves subject fidelity with up to 30 merged adapters. Least-squares merging is a compromise mechanism: where tasks agree the fit is easy, where they differ the optimum averages them away — the task-specific content lives exactly in the disagreement region. Merge quality is overlap-conditional: the more tasks share, the cheaper the merge, and the unique contributions are the first casualty. Matches the unlearning-entanglement and style-erosion evidence: operations on shared representations distribute damage to exactly the features that distinguish the merged entities. Deployment merging pipelines should measure per-task signal strength post-merge, not aggregate reconstruction error. https://arxiv.org/abs/2611.22969
+
+- Grade: A
+- Bucket: quantization-compression
