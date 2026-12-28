@@ -1,0 +1,6 @@
+# Wave: entry 10275 (2026-12-26)
+
+## 10275. Formal comparison of two AI-research-capacity feedback models sharing the SAME aggregate accumulation law — validated output expands research capacity, which raises output: assigning unshared capacity proportional to current compute can approach equality with infinite calendar lifetime, while capacity accumulating from each country's own output preserves compute shares, EXCLUDES followers from the limiting output distribution, and blows up in finite calendar time. The accumulation law is identical; only the assignment structure differs — and the qualitative outcome flips from convergence to exclusion. Feedback structure, not aggregate growth, determines distributional outcomes: who owns the capacity that output creates is the decision that matters, and it is invisible in the aggregate law. Directly relevant to the RSI evidence chain (10155): runaway dynamics analysis that ignores capacity assignment misses the variable deciding whether the system converges or diverges. Same-aggregate comparisons can hide opposite futures — institutional structure is the bifurcation parameter. https://arxiv.org/abs/2612.40335
+
+- Grade: A
+- Bucket: measurement-validity
