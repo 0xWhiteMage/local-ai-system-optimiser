@@ -1,0 +1,6 @@
+# Wave: entry 10812 (2026-12-26)
+
+## 10812. Platform evidence: Apple Silicon macOS devices carry powerful GPUs that REMAIN LARGELY IDLE during normal usage — aggregation of idle devices into distributed inference platform demonstrates practical ML inference on consumer hardware fleets — leveraging existing hardware without GPU procurement. Consumer GPU idle capacity is large and widespread: utilization gap — resource idleness, echoing the idle-capacity evidence: the consumer GPU fleet is mostly idle — local inference uses capacity already purchased. Apple Silicon viable for real inference: production workloads — platform validation, echoing the apple-silicon evidence chain (macgpu wired-limit): consumer Apple hardware runs serious inference — the platform tier is real. Distributed consumer inference practical: aggregation works — collective capacity, echoing the distributed-consumer evidence: multiple consumer devices can substitute for datacenter GPUs for inference — the economics favor using what exists. Directly relevant: the optimiser's Apple Silicon support — validation that the platform investment is justified; macgpu wired-limit promotion candidate benefits from continued platform-viability evidence; idle-capacity framing supports the local-first doctrine. https://arxiv.org/abs/2610.12970
+
+- Grade: B+
+- Bucket: memory-hierarchy
