@@ -1,0 +1,6 @@
+# Wave: entry 10281 (2026-12-26)
+
+## 10281. Survey-framework evidence on explicit scene graphs in the foundation-model era: multimodal models answer questions about objects, attributes and relations without explicit scene graphs, so it is not evident when building one is worth it. The proposed test is STATE SUFFICIENCY: for each task, ask whether the scene graph keeps all the information the task needs. Explicit intermediate representations are justified exactly when they are sufficient statistics for the downstream decision — otherwise they are lossy compressions that discard what the task requires while adding interface friction. The question generalizes to every pipeline intermediate: chain-of-thought, retrieval summaries, extracted structure — each is a compression whose value depends on whether it preserves decision-relevant information. Matches the memory-representation and requirements-normalization evidence: intermediates must be audited for sufficiency relative to the decision they serve, not for faithfulness to the input. Representation quality is decision-relative — there is no task-independent answer to whether explicit structure helps. https://arxiv.org/abs/2612.41457
+
+- Grade: A
+- Bucket: measurement-validity
