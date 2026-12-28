@@ -1,0 +1,6 @@
+# Wave: entry 10229 (2026-12-26)
+
+## 10229. Joint-optimization analysis of multi-agent memory systems for LLMs: memory construction and retrieval are typically handled by multiple agents optimized independently under a shared global objective like downstream QA accuracy — treating other agents as static environment. Two structural limitations: independent optimization ignores inter-agent dependencies and lacks co-adaptation; relying on sparse global rewards provides limited guidance for specialized agents and causes ambiguous credit assignment. Memory-system performance is a joint property: the retriever's optimum depends on what the constructor stored, and the constructor's optimum depends on what the retriever can find — independent hill-climbing by each component converges to coordination failures neither component can see. Component-wise optimization of pipeline systems is structurally deficient wherever components shape each other's input distributions — which is nearly everywhere. Matches the compile-step-lossy and evidence-budgeting evidence: pipeline stages must be co-designed because downstream performance is jointly determined. https://arxiv.org/abs/2603.12631
+
+- Grade: A
+- Bucket: memory-hierarchy
