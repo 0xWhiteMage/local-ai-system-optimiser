@@ -1,0 +1,6 @@
+# Wave: entry 10967 (2026-12-26)
+
+## 10967. Attention-sparsity evidence: token generation constrained by memory bandwidth for weights and KV transfers — approximately 90% of attention weight in generative inference concentrates on a SUBSET of key tokens — retaining key tokens while discarding others reduces KV size and bandwidth utilization. Attention mass is heavily concentrated: canonical quantification — sparsity structure, echoing the attention-concentration evidence: the 90% figure is the anchor measurement for the entire sparse-attention literature — most of the cache serves little of the computation. Concentration enables eviction: exploitability — compression foundation, echoing the eviction evidence: heavy-tailed attention means small retention budgets capture most mass — the entire KV-eviction field rests on this measurement. Token generation dominates workload share: phase composition — framing, echoing the decode-dominance evidence: generation is the majority of compute in typical use — hence memory bandwidth is the systemic constraint. Directly relevant: consumer long-context — attention concentration explains why cache compression works at all; quality sensitivity depends on whether user workloads hit the concentrated or diffuse cases; measure per workload. https://arxiv.org/abs/2403.09054
+
+- Grade: B+
+- Bucket: memory-hierarchy
