@@ -1,0 +1,6 @@
+# Wave: entry 10051 (2026-12-26)
+
+## 10051. Looped weight-space programming evaluation: LLMs explain algorithms far better than they execute them in text, but having the LLM write one algorithmic step into transformer weights and looping the block produces a 20K-weight transformer solving 100 percent of Maze-Hard test instances — while gradient descent on the SAME architecture solves 0 percent, and even a 16x wider variant trained with more computation than the strongest trained baselines still solves 0 percent. The written weights generalize far beyond checked sizes, up to 100,000-by-100,000 mazes, because the loop repeats a single deterministic step; the same recipe reaches 100 percent on eight more benchmarks for 1 to 37 dollars in tokens each. Learnability and solvability diverge absolutely: the solution exists in weight space where optimization cannot reach it, meaning gradient-descent failure is evidence about the loss landscape, not the expressiveness ceiling. Neural architecture evaluation that trains from scratch measures optimization accessibility, conflating it with architectural capability — known-solution written transformers now give test cases separating the two. https://arxiv.org/abs/2612.41432
+
+- Grade: A
+- Bucket: measurement-validity
