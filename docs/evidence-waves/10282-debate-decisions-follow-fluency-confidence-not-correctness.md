@@ -1,0 +1,6 @@
+# Wave: entry 10282 (2026-12-26)
+
+## 10282. Multi-agent debate analysis: final decisions in existing MAD systems may be influenced by arguments presented with greater fluency or confidence rather than actual correctness of reasoning — and intermediate reasoning errors embed within plausible complete trajectories, making it impossible to identify which steps are responsible. Restructuring debate around verifiable epistemic components — answer, assumptions, skeptical points, boundary conditions as structured fields — rather than exchanging complete reasoning trajectories. Debate without structure is rhetoric competition: when the unit of exchange is the polished trajectory, the judgment dimension becomes presentation quality because correctness is not separable from it. Matches the consensus-power-dynamics evidence (10255) and additive-rubric shopping (9966): multi-agent aggregation inherits the measurement properties of what agents can actually compare. Decomposition into checkable components converts debate from persuasion to verification — the same lesson as controlled error injection: correctness must be made separable before aggregation can select for it. https://arxiv.org/abs/2612.41017
+
+- Grade: A
+- Bucket: measurement-validity
