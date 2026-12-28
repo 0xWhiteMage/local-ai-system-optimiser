@@ -1,0 +1,6 @@
+# Wave: entry 10409 (2026-12-26)
+
+## 10409. Distributed-optimization communication analysis: with two-parameter asymptotic zero-error quantization — differential encoding with step size and scaling function controlling update size and dynamic-range reduction — one bit per scalar component suffices for both decision and auxiliary variables while keeping quantizers unsaturated. Extreme quantization is a design problem, not a fundamental limit: naive one-bit quantization destroys information, but matched differential encoding tracks the signal's evolution — the bits describe change, not magnitude, and change is small. Dynamic-range management is the hidden constraint: unsaturation conditions determine feasibility — the quantizer must track the signal's scale as it evolves, and failure to scale is what kills naive aggressive quantization, not the bit count itself. Matches the bit-aware-scaling evidence: precision floors are conditional on encoding design — the floor is much lower when encoding exploits temporal structure. For bandwidth-constrained distributed inference and federated settings, communication cost can drop orders of magnitude below naive precision scaling. The information lives in the deltas. https://arxiv.org/abs/2612.40233
+
+- Grade: B+
+- Bucket: quantization-compression
