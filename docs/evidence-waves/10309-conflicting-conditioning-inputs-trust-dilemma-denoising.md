@@ -1,0 +1,6 @@
+# Wave: entry 10309 (2026-12-26)
+
+## 10309. Video re-shooting analysis of the trust dilemma: the dominant paradigm lifts source video into a 4D point cloud and rasterizes along the target trajectory for geometric conditioning — but the point-cloud render and the source video provide CONFLICTING visual cues throughout denoising because both are directly used as conditions. The conflict compromises trajectory control, 3D consistency, and visual quality, particularly under distribution shift. Conditioning inputs are not additive information: when two conditions disagree, the generator must arbitrate per-step with no principled basis, and the arbitration drifts with the noise schedule. Pixel-aligned geometric conditions deserve priority exactly because they constrain what appearance conditioning cannot. Multiple-conditioning design needs conflict analysis before stacking inputs: every additional condition is a potential contradiction, not just additional guidance. Matches the reward-aggregation sign-inversion evidence (10288): combining signals requires structural arbitration because interactions between conditioning channels are not benign. Measure conditioning agreement before assuming more guidance helps. https://arxiv.org/abs/2608.28174
+
+- Grade: A
+- Bucket: correctness-validation
