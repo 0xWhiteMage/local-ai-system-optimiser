@@ -1,0 +1,6 @@
+# Wave: entry 10245 (2026-12-26)
+
+## 10245. Benchmark-saturation measurement for neural CFD surrogates: existing datasets vary one design in one fixed domain, so they cannot test the minimum bar for an aerodynamic foundation model — CFD-accurate prediction in seconds for new shapes in new enclosures. On the standard DrivAerML benchmark, larger models and longer training BARELY lower the best method's error: the benchmark is saturated, and scaling curves measured on it certify nothing about generalization. More training cases still help — but the benchmark only has 400, so the scaling signal itself is censored by dataset size. A saturated benchmark inverts the meaning of progress: effort goes into squeezing the last noise-floor fraction of a fixed-domain problem while the deployment question — transfer across shapes and enclosures — goes unmeasured. The fix is benchmark construction as well-posed problem generation: 3,815 solved problems across seven geometry families, eight enclosures, Reynolds 10^3 to 10^8, each stated as a solver receives it. Matches the scaling-improves-rate-not-class evidence: saturation is often a benchmark property, not a capability property. https://arxiv.org/abs/2611.17152
+
+- Grade: A
+- Bucket: measurement-validity
