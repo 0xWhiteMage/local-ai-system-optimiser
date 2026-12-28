@@ -1,0 +1,6 @@
+# Wave: entry 10330 (2026-12-26)
+
+## 10330. Cross-modal guidance analysis for intrinsic-image super-resolution: boundaries in RGB images do not necessarily correspond to boundaries in intrinsic maps — different intrinsic properties exhibit distinct geometric, material, and illumination discontinuities, making selective transfer of high-frequency detail from guidance difficult. Depth edges follow geometry, albedo edges follow materials, shading edges follow illumination — the same RGB image contains all three boundary sets entangled, and indiscriminate detail transfer injects false edges into whichever intrinsic property doesn't share them. Guidance is not generic high-frequency information: it's modality-specific structure that must be matched channel-by-channel to what the target actually varies with. Matches the entangled-representation and selective-distillation evidence: transfer is helpful exactly where the source structure is causally relevant to the target, harmful where it isn't — and uniform transfer can't tell the difference. Cross-modal pipelines need boundary-compatibility routing, not just feature concatenation. https://arxiv.org/abs/2612.41449
+
+- Grade: B+
+- Bucket: correctness-validation
