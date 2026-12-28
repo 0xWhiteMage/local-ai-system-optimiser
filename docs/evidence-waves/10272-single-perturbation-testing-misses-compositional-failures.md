@@ -1,0 +1,6 @@
+# Wave: entry 10272 (2026-12-26)
+
+## 10272. Compositional robustness-testing evidence across vision, language, and code generation benchmarks: deep learning models remain vulnerable particularly when multiple corruptions CO-OCCUR — single-perturbation testing misses the interaction structure. Testing formulated as bi-objective optimisation jointly maximising performance degradation and input fidelity, because perturbations exposing weakness without severely distorting inputs are the informative ones: a failure on a mangled input proves nothing. Pareto-front approximation over the discrete multi-perturbation space identifies configurations no single-axis sweep can find. Robustness certification on single perturbations is systematically optimistic: real deployment corruption is compositional (blur plus noise plus compression), and the failure surface in the joint space is not the sum of the marginal surfaces. Matches the measurement-decomposition evidence pattern: interaction effects dominate wherever components share mechanisms. Test design should search the composition space explicitly rather than extrapolating from axes. https://arxiv.org/abs/2612.41227
+
+- Grade: A
+- Bucket: measurement-validity
