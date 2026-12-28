@@ -1,0 +1,6 @@
+# Wave: entry 10221 (2026-12-26)
+
+## 10221. Theoretical and forensic analysis of AI-generated image editing: the diffusion process inherently suppresses local high-frequency variance, creating a statistical energy gap distinguishable from the natural entropy of optical imaging — the generation process leaves a physics-level signature even when outputs look photorealistic. Traditional forgery localization fails on synthetic data because it depends on physical noise absent in generated images; the intrinsic energy anomaly is a different signal class entirely. The framework captures these anomalies for pixel-level localization with parameter-efficient adaptation, plus an automated pipeline for continuous training-data synthesis to address the structural lag between forensic benchmarks and evolving generators. Forensic feasibility depends on which physical invariants generation preserves: diffusion edits are detectable not because they look wrong but because their frequency statistics are wrong. The at-chance forensic evidence is partly a methods-using-wrong-signal problem — the right physical invariant exists but traditional detectors don't measure it. Detection remains an arms race, but physics-level invariants are the high ground. https://arxiv.org/abs/2606.02178
+
+- Grade: A
+- Bucket: security-privacy
