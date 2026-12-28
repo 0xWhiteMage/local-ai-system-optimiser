@@ -1,0 +1,6 @@
+# Wave: entry 10240 (2026-12-26)
+
+## 10240. Statistical-guarantee analysis of text-to-image generation waste: diffusion and flow models spend substantial computation completing generations that are subsequently rejected on quality — early quality prediction can reduce this waste, but prediction accuracy alone provides no statistical guarantees on retained outputs. Two complementary calibration procedures: learn-then-test filtering with bad-among-kept rate control across prompts, and conformal risk control — using a single predictor per generative model and metric reusable across tasks and user-specified reliability levels. Generation compute is partly a rejection-sampling cost: the pipeline pays full diffusion price for outputs it will discard, so early-abort on predicted-reject converts wasted compute into throughput. Prediction without calibration is not enough — the filtering decision needs distribution-free error control because the cost of keeping a bad generation differs across uses. Matches the speculative-draft-length-prediction evidence (10014): inference pipelines repeatedly pay for work whose value is predictable early, and harvesting that predictability is a systems-level lever orthogonal to model quality. https://arxiv.org/abs/2612.41004
+
+- Grade: A
+- Bucket: measurement-validity
