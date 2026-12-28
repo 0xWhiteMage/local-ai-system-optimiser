@@ -1,0 +1,6 @@
+# Wave: entry 10129 (2026-12-26)
+
+## 10129. Post-training quantization analysis for vision-language models: existing methods partition tokens at modality level and treat tokens uniformly WITHIN each modality, overlooking intra-modality activation-distribution differences — the coarse-grained strategy degrades accuracy and wastes computation under low-bit quantization. Classifying tokens into dense, intermediate, and sparse groups by activation pattern with tailored per-group strategies — full channels for dense, channel pruning for sparse, dual-branch for intermediate — recovers accuracy while reducing computation. The natural granularity for quantization decisions is neither the tensor nor the modality but the activation-behavior class: tokens with dense activation need full precision paths while sparse-activation tokens can sacrifice channels nearly free. Quantization-error allocation should follow activation statistics, not architectural boundaries — modality-level partitioning is an artifact of implementation convenience rather than error structure. The compression-accuracy frontier is partly a granularity artifact: finer grouping moves both directions at once, consistent with the token-selectivity evidence throughout the compression literature. https://arxiv.org/abs/2612.38659
+
+- Grade: A-
+- Bucket: quantization-compression
