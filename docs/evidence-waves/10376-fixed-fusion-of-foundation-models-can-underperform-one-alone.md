@@ -1,0 +1,6 @@
+# Wave: entry 10376 (2026-12-26)
+
+## 10376. Geospatial foundation-model fusion analysis: fusion is fragile — a POORLY CHOSEN STRATEGY CAN PERFORM WORSE THAN A SINGLE MODEL. Treating every layer of every frozen model as a candidate pool, with the downstream task deciding which members to fuse and how many via label-ranking and validation-chosen count, beats fixed fusion and predefined rule/similarity selection. More models is not more information: fusion without task-relevance selection adds noise channels — irrelevant layers dilute relevant ones, and interference can go negative. Layer-level granularity matters: models are not monolithic — different layers carry different abstraction types, and whole-model fusion accepts each model's irrelevant depths along with its useful ones. Selection must be task-driven because relevance is task-relative: predefined rules and representation-similarity heuristics lose to direct validation measurement because they proxy what can be measured directly. Matches the fixed-fusion-ignores-relation evidence (10329): combination rules need input-conditioned routing, and fusion is a decision that measurement should make. The mere existence of multiple foundation models doesn't argue for their combination. https://arxiv.org/abs/2612.41252
+
+- Grade: A
+- Bucket: correctness-validation
