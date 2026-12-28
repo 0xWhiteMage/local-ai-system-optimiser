@@ -1,0 +1,6 @@
+# Wave: entry 10220 (2026-12-26)
+
+## 10220. Failure-mechanism analysis of pseudo-labeling under combined imaging noise and long-tailed class distributions: a vicious cycle degrades tail classes — noise entangles foreground and background features lowering confidence across all classes, while tail classes start with fewer samples and inherently lower confidence. Under fixed high-threshold filtering, tail-class predictions are systematically filtered out, receive no supervision from unlabeled data, and their features keep degrading in subsequent iterations. Noise and long-tail are not independent obstacles but MUTUALLY AMPLIFYING — addressing either alone is insufficient. Confidence filtering is class-selective censoring: the filter appears neutral but operates on a confidence distribution that class frequency itself shapes, so the filtering rule encode majority-class bias mechanically. Self-training pipelines inherit and amplify whatever imbalance the initial model has — the feedback loop makes it worse, not self-correcting. Threshold design must be class-conditional or the unlabeled data teaches the majority classes twice and the tail never. Matches the popularity-bias-tokenization evidence: representation allocation follows frequency, then compounds. https://arxiv.org/abs/2609.33668
+
+- Grade: A
+- Bucket: correctness-validation
