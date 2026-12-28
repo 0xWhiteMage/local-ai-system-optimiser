@@ -1,0 +1,6 @@
+# Wave: entry 10052 (2026-12-26)
+
+## 10052. Controlled decomposition of demographic-erasure costs across six medical vision foundation models on retinal photographs and chest radiographs: removing age and sex information costs up to 0.09 AUC, which the literature reads as a fairness-accuracy trade-off — but the cost has two explanations, shortcut use versus genuine biological correlation, and only a matched-control test separates them. Pairing diseased and healthy patients of the same age and sex and subtracting the cost of erasing randomly reassigned demographics shows NO cost exceeds the test resolution of 0.005 AUC: the apparent trade-off is entirely confounding artifact. Matching on age alone misreads four sex shortcuts as biology, and fine-tuning on a small confounded dataset nearly doubles age dependence at UNCHANGED AUC — accuracy is blind to growing demographic dependence. Fairness interventions do not cost accuracy when the demographics were shortcuts; measuring the cost requires disease-matched controls, because raw erasure-cost measurement cannot distinguish harming the shortcut from harming the biology. The fairness-accuracy dilemma framing rests on uncontrolled measurement. https://arxiv.org/abs/2612.41059
+
+- Grade: A
+- Bucket: measurement-validity
