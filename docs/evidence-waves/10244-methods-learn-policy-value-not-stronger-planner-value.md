@@ -1,0 +1,6 @@
+# Wave: entry 10244 (2026-12-26)
+
+## 10244. Analysis of model-based reinforcement learning with online planning for robotics: the planner exploits the model to find better actions than the learned policy alone — yet recent methods typically learn the value of the POLICY rather than the stronger planner-guided behavior. The training target and the deployment behavior are different objects: value learning is anchored to the weaker behavior while the system deploys the stronger one, so the critic systematically underestimates what the agent will actually do. Target-behavior mismatch is a general pattern — wherever a training surrogate differs from the deployment configuration, measured improvement partly reflects closing a gap that need not exist. Replacing action-value critics with state-value critics trained on planner-guided transitions aligns the learned object with the deployed object. Matches the low-precision-training deployment-mismatch and reflection-gap evidence: alignment of training target with deployment reality is a precondition for improvements to mean anything. Audit what behavior the value function describes before trusting the learning curves. https://arxiv.org/abs/2609.08853
+
+- Grade: A
+- Bucket: correctness-validation
