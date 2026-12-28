@@ -1,0 +1,6 @@
+# Wave: entry 10374 (2026-12-26)
+
+## 10374. 3D-tracking architecture comparison: modular pipelines built on off-the-shelf components vs unified feed-forward — decomposing world-space 3D motion into scene geometry, camera ego-motion, and pixel-wise object motion end-to-end outperforms prior camera-space methods by over 50%. Modular composition inherits component mismatches: each off-the-shelf piece was trained for its own objective on its own distribution — composing them passes errors downstream with no joint correction channel, and interface assumptions (what the depth estimator's output means to the tracker) are silently violated. End-to-end learning discovers the connections modules can't express: point tracking, depth, and pose estimation are intrinsically coupled — depth informs tracking ambiguity, tracking constrains pose — and unified training exploits the coupling modular design freezes out. Scalable training across heterogeneous data becomes possible: synthetic, RGB-D, unlabeled wild footage each supervise different aspects when the architecture is joint. Matches the fragmented-paradigms evidence: pipeline boundaries are organizational artifacts, and unification reveals shared structure wherever tried. Modularity is for humans, not for gradients. https://arxiv.org/abs/2507.12462
+
+- Grade: A
+- Bucket: correctness-validation
