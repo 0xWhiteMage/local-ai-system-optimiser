@@ -1,0 +1,6 @@
+# Wave: entry 10406 (2026-12-26)
+
+## 10406. World-model modality-allocation analysis: much of scene progression can be effectively modeled in TEXT — yet video world models use language as shallow prompt or once-per-clip plan. Language centricity decomposes into granularity — tokens per frame, update frequency — and integration — how closely language model and video generator work together. Language is more effective than pixels for cause and effect: pixels are the rendering of causality, not its bearer — causal structure is relational and abstract, exactly what language encodes compactly and pixels encode at enormous cost. Modality-per-function allocation: generation quality comes from matching each function to the modality that carries its information — causal sequencing to language, visual realization to pixels — rather than forcing one modality to carry both. Matches the experience-as-text-limits evidence (10362) in the opposite direction: text fails for contact geometry, pixels fail for causal logic — the joint system routes by content type. For compute allocation this is large: causal reasoning in pixel space costs orders of magnitude more than in language space — misallocation is expensive. https://arxiv.org/abs/2612.41447
+
+- Grade: A
+- Bucket: correctness-validation
