@@ -1,0 +1,6 @@
+# Wave: entry 11308 (2026-12-26)
+
+## 11308. CPU-inference evidence: LLM deployment challenging due to parameters requiring large memory capacity AND high memory bandwidth — automatic INT4 weight-only quantization plus specially designed runtime with highly-optimized kernels accelerates CPU inference — extreme inference efficiency on CPUs across Llama2/GPT-NeoX families. CPU inference viability is kernel-dependent: replication — echoing the implementation-determines-performance evidence converging with 11237's hand-written kernels: CPU inference requires optimized kernels; naive CPU execution underperforms — implementation quality determines platform viability. Memory bandwidth binds CPU inference too: replication — echoing the memory-first doctrine: memory capacity and bandwidth are the CPU deployment constraints exactly as on GPU; the memory wall is platform-universal. Weight-only quantization suits memory-bound decode: mechanism — echoing the weight-only-fit evidence: decode reads weights once per token; weight-only compression directly reduces the binding traffic — compression targeting the actual bottleneck validated. Directly relevant: consumer CPU inference — viable with proper implementation; the optimiser's CPU-inference guidance evidence chain strengthened. https://arxiv.org/abs/2311.00502
+
+- Grade: B+
+- Bucket: memory-hierarchy
