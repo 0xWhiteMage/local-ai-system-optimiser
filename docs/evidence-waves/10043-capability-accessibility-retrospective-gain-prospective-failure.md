@@ -1,0 +1,6 @@
+# Wave: entry 10043 (2026-12-26)
+
+## 10043. Formal analysis plus controlled MNIST and CIFAR-10 studies of neural plasticity: a network can already COMPUTE what a new task needs yet lack any way to USE that computation — capability and computational accessibility are distinct properties, and an access-only endpoint can exist even though every continuous transition preserving old service must temporarily damage the source. Retrospective analysis shows access to four relevant prior computations reduces the target-label frontier by 38.2 labels or 21.2 percent at matched service — but the prospective test FELL SHORT of its prespecified threshold, and the secondary CIFAR-10 analysis found no reliable saving at all. Transfer and reuse measurements confound the two directions: retrospective fitting can find reusable structure whether or not prospective access can exploit it, so transfer-learning claims based on retrospective analysis systematically overstate what continual learning can deliver. The edit path matters, not just the endpoint — reaching capability requires passing through states that break existing service, and bounded-excursion reachability is the operative constraint. https://arxiv.org/abs/2607.22748
+
+- Grade: A-
+- Bucket: correctness-validation
