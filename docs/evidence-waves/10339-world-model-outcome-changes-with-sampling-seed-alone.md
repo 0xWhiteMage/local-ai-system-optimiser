@@ -1,0 +1,6 @@
+# Wave: entry 10339 (2026-12-26)
+
+## 10339. Action-conditioned world-model fidelity analysis: predictions are useful for policy learning only if they faithfully reflect consequences of actions — yet pretrained models frequently violate this: under identical observations AND actions, changing only the SAMPLING SEED alters the predicted interaction outcome. Branching the denoising trajectory localizes the variation to EARLY denoising steps, which determine the interaction — later steps primarily affect visual detail. Stochastic outcome divergence is counterfactual corruption: the policy learning or planning consumer treats the prediction as THE consequence of the action, but the model produces a sample from a distribution over outcomes — and the variance is concentrated exactly in the steps determining what happens, not what it looks like. Visual fidelity is the wrong validation target: later-step detail can be photorealistic while early-step interaction physics is noise. Matches the visual-acuity-control-gap and planning-exploits-world-model-errors evidence (10323): world models fail in their causal core while passing perceptual inspection. Validation of action-conditioned models must measure outcome determinism under seed variation, not just visual quality. https://arxiv.org/abs/2612.39173
+
+- Grade: A
+- Bucket: measurement-validity
