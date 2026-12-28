@@ -1,0 +1,6 @@
+# Wave: entry 10009 (2026-12-26)
+
+## 10009. OpenMapTrust audit across 19 regions in nine countries pairing 49,786 human-audited OpenStreetMap claims with aerial and drone orthophotos: collaborative vector maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. Benchmarking 13 frozen foundation models reveals a cross-domain reversal — the leaders on matched national aerial imagery (fine-stride reconstruction, dense map supervision) are NOT the leaders across international and drone surveys, where open-world multi-scale self-distillation generalizes best and vision-language alignment maintains the most reliable calibration. Guided by calibrated uncertainty, selective verification exceeds 91 percent in-domain and 84 percent zero-shot accuracy on decidable claims at half coverage. Domain-matched benchmark leadership does not transfer: evaluation on the same distribution as training data measures fit, not robustness, and ground-truth quality itself must be verified object-by-object rather than assumed from source authority. https://arxiv.org/abs/2612.40468
+
+- Grade: A-
+- Bucket: measurement-validity
