@@ -1,0 +1,6 @@
+# Wave: entry 10279 (2026-12-26)
+
+## 10279. Jacobian-lens analysis of the Universal Brain Model pretrained on EEG, MEG, iEEG, fMRI and fNIRS — devices providing complementary views of the same neural processes, with analysis methods historically developed in isolation per device: adapting the language-model Jacobian lens to project each layer into output space tests whether the model learns representations COMMON to devices or encodes each separately. The question is structural for all multi-modal foundation models: unified pretraining on disjoint single-modality examples may produce a shared abstraction or a partitioned interior with a shared interface — and the answer determines what transfer is even possible. Device-specific expertise vs shared neural-process representation is measurable rather than assumable: input-output sensitivity decomposition per layer exposes which. Matches the heterogeneous-electrode and cross-sensor evidence: the representation question determines whether multi-source training is one model or several models sharing weights. Evaluation of foundation models should include interior-structure audits, not just downstream transfer scores. https://arxiv.org/abs/2612.39959
+
+- Grade: B+
+- Bucket: measurement-validity
