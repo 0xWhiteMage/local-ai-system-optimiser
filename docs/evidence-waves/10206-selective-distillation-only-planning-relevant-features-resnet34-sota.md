@@ -1,0 +1,6 @@
+# Wave: entry 10206 (2026-12-26)
+
+## 10206. Selective distillation for end-to-end driving: standalone perception models encode object geometry and road structure, but their representations are not optimized for trajectory planning — transferring everything transfers noise. The framework transfers only the features and anchor-level responses that govern planning decisions: planning-grounded probes on frozen teacher features evaluate candidate trajectories and select what to transfer; specialist refiners correct the student's own candidates. With a ResNet-34 backbone — small by current standards — the system reaches state of the art: 93.2 PDMS on NAVSIM-v1, 92.3 EPDMS on NAVSIM-v2, 45.7 on navhard. Distillation selectivity beats distillation volume: a small backbone with the RIGHT transferred knowledge outperforms large models with undifferentiated transfer. Compression-relevant evidence: the student's constraint is not capacity but signal quality — filter the teacher's knowledge by downstream-task relevance before transferring. Task-conditioned distillation is a compression technique: it reduces not the weights but the interference. https://arxiv.org/abs/2612.40291
+
+- Grade: A
+- Bucket: quantization-compression
