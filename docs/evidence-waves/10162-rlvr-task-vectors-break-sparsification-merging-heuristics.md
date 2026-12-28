@@ -1,0 +1,6 @@
+# Wave: entry 10162 (2026-12-26)
+
+## 10162. Model-merging analysis specific to reinforcement learning with verifiable rewards: RLVR task vectors exhibit apparent sparsity under low-precision representation and substantial heterogeneity in update energy across experts — two properties that make sparsification-based merging heuristics, developed for supervised fine-tuning, UNRELIABLE on RL-updated models. Existing spectral methods impose an uneven supply-determined allocation of delivered energy that strongly affects axis-wise recovery after merging; the fix explicitly reallocates delivered energy across experts with controlled budget equalization and retention floors preventing under-allocation. Merging methods are training-regime-specific: the structure of the update depends on HOW it was produced, so merging heuristics validated on SFT transfer poorly to the increasingly dominant RLVR pipeline. As post-training shifts toward verifiable-reward RL, the merging and compression toolbox must be re-validated rather than assumed. Precision-dependent sparsity also means low-bit storage changes the apparent update structure itself. https://arxiv.org/abs/2612.39741
+
+- Grade: A
+- Bucket: quantization-compression
