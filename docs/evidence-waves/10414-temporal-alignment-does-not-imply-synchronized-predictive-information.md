@@ -1,0 +1,6 @@
+# Wave: entry 10414 (2026-12-26)
+
+## 10414. Multimodal fusion analysis for precipitation nowcasting: methods fuse spatially and temporally aligned radar and satellite observations — but temporal alignment of observations does NOT imply synchronized predictive information; the modalities' predictive signals have different temporal structure. Alignment in time is not alignment in information: each modality's predictive content for a future time arrives at different lags — radar carries near-term evolution, satellite carries broader context — and naive synchronized fusion mixes information of different predictive vintages. The fusion question is when-each-modality-knows-what: predictive-signal timing is modality-specific physics, not a data-format detail — fusion should align predictive content, not observation timestamps. Matches the boundary-mismatch and selective-transfer evidence: joining streams requires understanding what each carries when — surface correspondence (same timestamp) is not deep correspondence (same predictive target). Multimodal architectures need lead-lag-aware fusion — the modalities' information clocks run at different speeds. Synchronization is a semantic property, not a temporal one. https://arxiv.org/abs/2612.40933
+
+- Grade: B+
+- Bucket: correctness-validation
