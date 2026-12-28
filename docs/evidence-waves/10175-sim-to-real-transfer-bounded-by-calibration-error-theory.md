@@ -1,0 +1,6 @@
+# Wave: entry 10175 (2026-12-26)
+
+## 10175. Unified real-to-sim-to-real calibration and domain-randomization system across dual-arm, wheeled-arm and humanoid embodiments: real robots and simulators suffer simultaneous kinematic, sensing and control mismatches, and most pipelines treat calibration and domain randomization separately. The system performs robust MAP estimation on a product manifold with second-moment covariance calibration to eliminate posterior collapse, then maps the calibrated posterior onto simulator-tunable parameters — yielding theoretical bounds LINKING CALIBRATION ERROR TO REAL-WORLD TRANSFER SUCCESS. Transfer quality is bounded by calibration quality: domain randomization cannot compensate for miscalibration because randomizing around a wrong center still centers wrong. No external metrology required — onboard sensors and low-cost calibration boards suffice — making the calibration step cheap enough to be non-optional. Simulation-trained deployment evidence: the sim-to-real gap is partly a measurement artifact of skipping calibration, and the bound quantifies exactly how much transfer success calibration error costs. https://arxiv.org/abs/2612.12589
+
+- Grade: A
+- Bucket: correctness-validation
