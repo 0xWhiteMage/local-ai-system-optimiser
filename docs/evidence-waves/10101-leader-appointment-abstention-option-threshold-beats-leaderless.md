@@ -1,0 +1,6 @@
+# Wave: entry 10101 (2026-12-26)
+
+## 10101. Evaluation of threshold-based leader selection in heterogeneous LLM-agent teams: appointing the wrong leader significantly degrades team performance, so the organizational question is not only who should lead but WHEN evidence is strong enough to justify appointing anyone — abstention is a decision option. Episode-local judgments and unstructured memory are brittle under prompt variability; aggregating a leadership-performance index across episodes and committing only past a threshold improves coordination efficiency and completion time versus both leaderless coordination and ablations removing aggregation or thresholding — while matching raw trajectory concatenation at substantially lower context overhead. Hierarchy is not free: its value is conditional on evidence quality about who should hold it, and premature structural commitment costs more than flat coordination. Organizational-structure decisions in multi-agent systems are themselves inference problems requiring accumulation discipline — default-flat with evidence-triggered hierarchy dominates default-hierarchy. https://arxiv.org/abs/2612.37485
+
+- Grade: A-
+- Bucket: correctness-validation
