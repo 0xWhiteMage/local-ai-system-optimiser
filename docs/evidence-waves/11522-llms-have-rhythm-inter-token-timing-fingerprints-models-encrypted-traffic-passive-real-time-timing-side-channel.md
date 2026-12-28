@@ -1,0 +1,6 @@
+# Wave: entry 11522 (2026-12-26)
+
+## 11522. Security-timing evidence: passive non-invasive fingerprinting identifies deployed models in real-time EVEN UNDER ENCRYPTED NETWORK TRAFFIC — inter-token timing creates unique temporal patterns — autoregressive generation rhythm is model-characteristic — verification without output access. Timing leaks model identity: security replication — echoing the side-channel evidence converging with 11121-5: inference timing is information-bearing; encryption doesn't protect timing metadata — timing side-channels persist under encryption. Temporal patterns are intrinsic: mechanism — echoing the autoregressive-timing evidence: token-by-token generation creates characteristic rhythms; timing structure reflects model architecture/size — inference timing is diagnostic information. Passive exploitation is feasible: doctrine — echoing the passive-attack evidence converging with 11341: no active probing needed; observation suffices — inference privacy requires timing-aware defenses. Directly relevant: consumer privacy nuance — consumer cloud-LLM use leaks model/usage patterns through timing even encrypted; local inference avoids network-level timing exposure — local deployment eliminates a surveillance dimension. https://arxiv.org/abs/2502.20589
+
+- Grade: B+
+- Bucket: security-privacy
