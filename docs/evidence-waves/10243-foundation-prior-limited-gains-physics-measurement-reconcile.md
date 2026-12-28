@@ -1,0 +1,6 @@
+# Wave: entry 10243 (2026-12-26)
+
+## 10243. Honest-negative evidence on medical foundation-model transfer for MRI reconstruction: pretrained representations are learned from multimodal datasets far larger than available k-space data, yet recent attempts to incorporate them into image formation through feature-based regularization or unrolling yielded LIMITED GAINS over task-specific reconstruction methods. Physics-aware adaptation instead establishes local equilibria at successive decoder stages of a frozen model, reconciling pretrained priors with subject-specific measurements while restricting learned content. The transfer bottleneck is the measurement-consistency constraint: priors trained on images cannot simply be bolted onto a physics inversion problem — the adaptation must respect what the measurements actually observed. Rich representation does not transfer across measurement-model mismatch: matches the cross-sensor-fusion and compile-step-lossy evidence that interface compatibility, not representation quality, determines transfer value. Foundation-model value in measurement pipelines is conditional on reconciling with the measurement process itself, not on the size of pretraining data. https://arxiv.org/abs/2612.39993
+
+- Grade: A
+- Bucket: correctness-validation
