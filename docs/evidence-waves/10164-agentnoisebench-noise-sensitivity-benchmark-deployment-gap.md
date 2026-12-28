@@ -1,0 +1,6 @@
+# Wave: entry 10164 (2026-12-26)
+
+## 10164. Systematic noise-robustness evaluation of tool-using LLM agents: real-world deployment performance diverges from benchmark settings because prevailing training and evaluation paradigms assume idealized interactions, overlooking inherent stochasticity. Noise categorized into user-noise and tool-noise; an automated pipeline injects controllable noise into existing agent-centric benchmarks while preserving task solvability — separating noise sensitivity from task corruption. Evaluations across diverse architectures and scales reveal consistent performance variations under noise conditions: agents calibrated on clean benchmarks carry unmeasured sensitivity into deployment. The measurement gap is structural: a benchmark can only certify the noise conditions it includes, so clean-benchmark scores are upper bounds on deployment performance, not estimates. Agent comparisons that ignore noise conditions may rank systems by their noise sensitivity rather than their capability — the ranking is conditional on the noise model. Deployment-relevant evaluation requires noise-injection as standard methodology. https://arxiv.org/abs/2602.11348
+
+- Grade: A
+- Bucket: measurement-validity
