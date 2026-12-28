@@ -1,0 +1,6 @@
+# Wave: entry 10134 (2026-12-26)
+
+## 10134. Decomposition analysis of on-policy self-distillation supervision: privileged teachers with reference-solution access fail consistently on long chain-of-thought reasoning models — marginal gains while destabilizing reflective reasoning — because the teacher's supervision is dominated by a reference-induced component driving rote memorization of reference-specific shortcuts, while the question-conditioned transferable component is ignored or ACTIVELY OPPOSED. Supervision signals are mixtures of transferable correction and solution-specific leakage: aggregate distillation losses cannot distinguish them, so the harmful component trains at full strength. Isolating the non-transferable component through a reference-only teacher and subtracting it purifies the signal. The result generalizes the token-selectivity and density evidence: distillation quality is a decomposition problem, and uniform application of a mixed signal is net-negative exactly where the reasoning is longest — the component structure matters more as trajectories lengthen. Distillation pipeline evaluation must measure what fraction of supervision is transferable, not just whether accuracy improves. https://arxiv.org/abs/2607.02234
+
+- Grade: A
+- Bucket: correctness-validation
