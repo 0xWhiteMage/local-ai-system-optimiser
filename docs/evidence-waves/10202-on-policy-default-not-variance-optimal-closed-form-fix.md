@@ -1,0 +1,6 @@
+# Wave: entry 10202 (2026-12-26)
+
+## 10202. Policy-gradient variance analysis: existing variance reduction focuses on estimator design under a fixed sampling policy, but the action-sampling distribution itself — left at the on-policy default — is NOT variance-optimal even when the state distribution is held on-policy. Variance decomposes sharply into an irreducible state term and a controllable action term; the action term can be minimized in closed form, yielding a strictly tighter nonconvex SGD bound than on-policy sampling whenever the score-weighted critic is action-dependent. Sample-efficiency gains verified empirically. The on-policy default is a convention, not an optimum: variance reduction has been looking at the estimator while the sampling distribution — a larger lever — sat unoptimized. Sample efficiency is a training-cost lever directly: fewer samples per unit of learning means less rollout compute, and the improvement is closed-form rather than architectural. Defaults in training pipelines deserve the same scrutiny as defaults in serving pipelines — convention calcifies into assumed necessity. https://arxiv.org/abs/2612.40903
+
+- Grade: A
+- Bucket: correctness-validation
