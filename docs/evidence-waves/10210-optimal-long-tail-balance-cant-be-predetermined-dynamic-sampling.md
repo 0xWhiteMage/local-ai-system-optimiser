@@ -1,0 +1,6 @@
+# Wave: entry 10210 (2026-12-26)
+
+## 10210. Autonomous-driving training-data analysis: real-world datasets contain redundant scenes creating biased distributions where safety-critical scenarios are highly rare, limiting exposure exactly where it matters. Crucially, the optimal balance between long-tail and common scenes CANNOT be determined in advance — it depends on the definition of rarity, training stability, and model characteristics — so static dataset construction is structurally mis-specified. The framework updates the training dataset dynamically according to the models' learning status using an ontology of driving decisions and causal factors, evaluating scenes by driving-relevant events rather than frequency. Improved data-efficiency and rare-scenario performance. Dataset composition is a training-state-dependent decision, not a preprocessing decision: the right mixture changes as the model learns, so curation must close the loop with learning status. Matches the BudgetMix evidence on cost-heterogeneous collection and the dynamic-data-value evidence — static data decisions waste exactly the rare-event exposure that safety-critical deployment needs. https://arxiv.org/abs/2612.39849
+
+- Grade: A
+- Bucket: measurement-validity
