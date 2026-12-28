@@ -1,0 +1,6 @@
+# Wave: entry 10120 (2026-12-26)
+
+## 10120. Evidence-grounded scientific-reasoning evaluation across eight frontier multimodal models on 235 multi-hop tasks averaging nine figure panels: answer accuracy consistently exceeds complete-evidence recovery rate by MORE THAN 20 percent — a gap answer-only evaluation is structurally unable to capture. Models reach correct conclusions without recovering the evidence chain: right answers through wrong or missing evidence are systematically common in multi-step scientific reasoning, so answer accuracy overstates the reliability of exactly the reasoning process scientific deployment depends on. Structured argument graphs linking claims, citations, visual evidence, and supporting regions make the evidence chain itself scorable. The gap is the measurement: a 20-point answer-evidence spread means one in five correct answers is coincidental or shortcut-supported — and deployment-critical uses (research agents, literature synthesis) require the chain, not the conclusion. Benchmark design determines whether evidence process or answer correctness is certified; the two diverge enough to invert assessments. https://arxiv.org/abs/2609.11243
+
+- Grade: A
+- Bucket: measurement-validity
