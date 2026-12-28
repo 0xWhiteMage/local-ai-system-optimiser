@@ -1,0 +1,6 @@
+# Wave: entry 10058 (2026-12-26)
+
+## 10058. Formal analysis of cost-accuracy optimization in semantic query engines where machine-learned models evaluate predicates: the choice of query plan affects not only cost but the RESULT itself — systems applying fixed per-operator thresholds or per-operator accuracy tuning ignore how errors propagate through joins. Selection pushdown, a classical optimization, is not quality-sound when escalation bands are calibrated on the plan own candidates: reordering operators that is correctness-preserving for exact predicates is accuracy-changing for learned ones. Calibrated per-decision confidence weighted by fan-out predicts output quality without ground-truth labels, and the reverse computation converts output-level accuracy targets into per-tuple prices. Classical database optimization theory assumes deterministic predicates, so its plan-equivalence results silently fail for learned components: the entire optimization apparatus must be re-derived when operators have error rates. Systems composition changes what correctness means — a join of 99-percent-accurate predicates is not a 99-percent-accurate join. https://arxiv.org/abs/2610.08089
+
+- Grade: A
+- Bucket: correctness-validation
