@@ -1,0 +1,6 @@
+# Wave: entry 10137 (2026-12-26)
+
+## 10137. Neural-architecture-search measurement across five benchmarks: architecture performance evaluation is the most time-consuming part of NAS, and even zero-cost proxies require backpropagation or input data. Proving that particular architectural topologies decrease local entropy of feature maps — degrading features toward bias — yields a data-free, running-free topology-only proxy that outperforms most state-of-the-art proxies in architecture selection while reducing computation time by THREE ORDERS OF MAGNITUDE. Search cost determines search coverage: when evaluation is expensive, the explored architecture space is a tiny biased fraction, and rankings derived within it inherit the sampling bias. Cheap proxies do not just accelerate search — they change what is findable, because evaluation economics rather than architecture quality bounded the exploration. The entropy mechanism matters beyond NAS: topology-induced feature degradation is predictable from structure alone, meaning part of architecture quality is determined before any training. Evaluation-cost reduction is capability expansion in any search-driven design process. https://arxiv.org/abs/2411.06236
+
+- Grade: A-
+- Bucket: measurement-validity
