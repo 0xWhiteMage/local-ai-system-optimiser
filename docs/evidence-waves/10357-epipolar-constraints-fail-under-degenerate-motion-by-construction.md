@@ -1,0 +1,6 @@
+# Wave: entry 10357 (2026-12-26)
+
+## 10357. Dynamic-SLAM failure-mode analysis: epipolar-constraint methods provide simple efficient dynamic-feature discrimination — but such constraints TEND TO FAIL under geometrically degenerate motion: pure rotation, long-range linear motion, coplanar scene structures — leading to misclassification, trajectory drift, inaccurate maps. Algebraic constraints have null spaces: the mathematical structure that makes them efficient also defines exactly the configurations where they carry no information — degenerate motion is not an edge case but a geometric inevitability the constraint cannot express. Degeneracy-awareness must be explicit: detecting when the constraint is uninformative and falling back to alternative evidence (semantic guidance, robust keyframe selection) converts silent failure into routed processing. Matches the world-model visual-vs-causal and detector-confidence evidence: efficient geometric tests answer their question well exactly until the geometry degenerates, and systems trusting them beyond their validity envelope inherit silent corruption. Every algebraic shortcut has a validity envelope that deployment data will eventually violate — instrument the envelope, don't just the estimate. https://arxiv.org/abs/2612.39860
+
+- Grade: A
+- Bucket: correctness-validation
