@@ -1,0 +1,6 @@
+# Wave: entry 10114 (2026-12-26)
+
+## 10114. Trajectory-based evaluation of emotional-support dialogue across 11 models, 112 scenarios, and 1,232 multi-turn dialogues: evaluations confined to static dialogues or surface emotional valence fail to capture how relationships evolve — trajectory measurement of working-alliance formation, rupture, and repair reveals systematic failures INVISIBLE to affect metrics, plus pronounced cross-client drift in valence scores themselves. Feeling better is not relating better: momentary emotional improvement and long-horizon relationship quality are different measurements, and optimizing the first can degrade the second. Trajectory metrics — baseline, velocity, centroid, recovery deficit, survival recovery — characterize capabilities that no pointwise evaluation can see: whether the system repairs ruptures matters more than whether it avoids them, and rupture-repair structure is only visible longitudinally. Evaluation-timescale selection is a measurement-design decision: pointwise and longitudinal evaluation of the same system measure different constructs, and deployment in ongoing interactions makes the longitudinal one authoritative. https://arxiv.org/abs/2612.36246
+
+- Grade: A
+- Bucket: measurement-validity
