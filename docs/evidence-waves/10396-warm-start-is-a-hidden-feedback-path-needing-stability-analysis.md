@@ -1,0 +1,6 @@
+# Wave: entry 10396 (2026-12-26)
+
+## 10396. Control-systems analysis of sampling-based predictive control: the warm start — mapping the updated control plan to the next sampling mean — is a HIDDEN FEEDBACK PATH, and the closed loop can be stabilised by designing the gain on this path while keeping horizon, covariance, temperature fixed. Hidden feedback is unanalyzed feedback: implementation conveniences — warm starts, momentum, carryover state — create coupling between iterations that the nominal algorithm analysis ignores because it's not in the mathematical specification. Stability is a closed-loop property: analyzing the controller per-step says nothing about the iteration dynamics the implementation creates — the hidden path can destabilise what the nominal design stabilised. Matches the off-policy-collapse and hidden-coupling evidence: deployed systems have feedback structure their design documents don't mention — analysis must cover the implemented system, not the intended one. Implementation details are control design: warm-start gain is a free parameter the implementation invents — treating it as fixed convention rather than tunable stabilization forfeits the design degree of freedom. Every iterative deployment should inventory its implicit feedback paths. https://arxiv.org/abs/2612.40082
+
+- Grade: B+
+- Bucket: correctness-validation
