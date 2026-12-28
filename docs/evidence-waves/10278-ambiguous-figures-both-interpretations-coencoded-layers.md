@@ -1,0 +1,6 @@
+# Wave: entry 10278 (2026-12-26)
+
+## 10278. Layerwise sparse-autoencoder analysis across nine VLM configurations and 13 stimulus families of ambiguous figures: feature pools for each interpretation traced across visual layers — responses detected in 114 of 117 model-family pairs for interpretation A and 116 for B. First coactivation occurs in the middle third in 68/114 pairs while joint activity peaks in the deep third in 96/114. Competing interpretations are simultaneously present in the representation before one wins: the output is a selection among encoded alternatives, not the single thing the network saw. Ambiguity resolution happens late and is steerable: top-feature steering and ablation shift interpretations, meaning the decision is made in the deep layers from a menu both of whose options were computed. Implication for probing methodology: representation-level evidence of X does not imply output-level X — the losing interpretation is also fully represented. Matches the decodable-but-too-weak-to-influence memory evidence (9997): encoding and use are separate measurements, and the gap between them is where behavior actually lives. https://arxiv.org/abs/2612.40730
+
+- Grade: A
+- Bucket: measurement-validity
