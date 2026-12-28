@@ -1,0 +1,6 @@
+# Wave: entry 10190 (2026-12-26)
+
+## 10190. Continuous-time reinforcement learning precision analysis with emulated seven-bit and three-bit fraction arithmetic: a critic estimating how fast value changes from observations milliseconds apart can see BOTH values round to the same number — catastrophic cancellation destroys the learning signal entirely. The tangent-slope fix improves mean normalized return by 0.241 on a linear quadratic regulator but REDUCES it by 0.640 in a pricing task — because even a short interval can contain a large jump in posted price, making the initial slope a poor guide. Method effectiveness inverts across problem structure: no precision workaround is safe universally. The secant approach — propagating the entire change through the network with computational divided differencing — retains the regulator gain AND raises seven-bit pricing return from 0.292 to 0.894, matching finite difference to three decimals. Low-precision arithmetic is a correctness constraint in temporal-difference learning, not just an efficiency choice: differencing nearly-equal values is exactly the operation quantization destroys. Directly relevant to low-bit inference and control loops on constrained hardware. https://arxiv.org/abs/2612.40149
+
+- Grade: A
+- Bucket: quantization-compression
