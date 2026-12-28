@@ -1,0 +1,6 @@
+# Wave: entry 10222 (2026-12-26)
+
+## 10222. Analysis of learning from deployed-agent interaction logs: user feedback implicitly signals where and how the model should improve, but the signal is both weak and mixed — weak because it arrives as free-form text with no success oracle and each remark covers only a fragment of what a task requires, mixed because a single remark may point to a flawed procedure, a missing fact, or a skill applied where it does not belong. Existing methods each maintain a single kind of store and therefore absorb only part of the signal: memory systems retain facts but never distill them into procedures, while skill-evolution methods distill procedures but discard facts and never learn when a skill should NOT be applied. Learning infrastructure determines what fraction of available feedback signal is absorbable — the store taxonomy is the bottleneck, not the feedback quality. Negative-skill learning (when not to apply) has no home in either store type. Deployed agents sitting on interaction logs are sitting on mostly-unabsorbable supervision unless the memory architecture matches the signal's mixed structure. Matches the exploration-memory-is-graph and provenance-revocation evidence: memory architecture decisions determine downstream capability ceilings. https://arxiv.org/abs/2612.41207
+
+- Grade: A
+- Bucket: memory-hierarchy
