@@ -1,0 +1,6 @@
+# Wave: entry 10347 (2026-12-26)
+
+## 10347. Simulation-engine design analysis for physical AI: a simulator's value depends on whether what transfers to real hardware, which depends on whether it captures the physics EACH TASK relies on — so physics is task-oriented: identify the physical mechanisms each task requires, reuse solvers that already model them, and add only what's missing. Uniform-fidelity simulation wastes compute on irrelevant physics while under-modeling the load-bearing kind: the fidelity requirement is not a scalar but a task-indexed vector — contact dynamics matter for manipulation, fluid dynamics not at all; soft-body deformation matters for cloth, not for rigid assembly. Building maximal-fidelity everything is the uniformity mistake in simulation: cost scales with simulated phenomena, transfer depends only on the task-relevant subset. Matches the capability-placement and selective-transfer evidence: allocation should follow measured task requirements, not uniform maximalism. The real-to-sim-to-real loop grounds the choice empirically — transfer failure identifies which physics is missing rather than guessing. For compute-constrained simulation, task-oriented fidelity multiplies effective throughput by skipping irrelevant physics. https://arxiv.org/abs/2612.40699
+
+- Grade: A
+- Bucket: correctness-validation
