@@ -1,0 +1,6 @@
+# Wave: entry 10034 (2026-12-26)
+
+## 10034. Cross-field reliability analysis of biological AI leaderboards — 16 configurations of six benchmarks spanning protein fitness, structure, single-cell, genomics, pathology, and drug discovery with 530 entrants and 840 tasks: NO single best model could be identified in 12 of 16 configurations. Rebuilding each leaderboard under alternative samples of experiments and scoring choices shows experimental design and scoring protocol reorder the leading models by SIMILAR amounts, together changing a median 16 percent of leading pairs — resolved pairs reversed in only 4 percent of rebuilds against 32 percent for unresolved pairs, and the new leader typically came from outside the original leading group. Rankings are less reliable for new kinds of tasks than for new experiments of kinds already included. Leaderboard positions measure benchmark construction choices as much as model quality: where the data cannot resolve a difference, design and scoring decisions fill the gap arbitrarily, and the literature reads them as capability orderings. Benchmark consumers should demand resolution analysis before trusting any ranking difference. https://arxiv.org/abs/2612.40659
+
+- Grade: A
+- Bucket: measurement-validity
