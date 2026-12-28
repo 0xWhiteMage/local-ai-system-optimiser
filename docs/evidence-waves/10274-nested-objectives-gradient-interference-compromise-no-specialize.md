@@ -1,0 +1,6 @@
+# Wave: entry 10274 (2026-12-26)
+
+## 10274. Analysis of bi-level meta-learning for LLM domain adaptation: coupling generalization and adaptation objectives into a single nested optimization induces severe gradient interference under heterogeneous task distributions — forcing models into compromise solutions that FAIL TO SPECIALIZE in either direction. The fix is temporal decoupling: unrolling the optimization into independent stages with strict hierarchy — foundation consolidation first, then knowledge-task alignment — so conflicting objectives never write simultaneously. Simultaneous optimization of conflicting objectives is not neutral averaging: gradient interference actively destroys the specialization both objectives wanted, producing solutions worse than either single objective would have given. The same pattern as the distillation gradient-stability evidence (10260): where two supervisory signals fight, the resolution is structural separation — temporal staging or parameter routing — not loss-weight tuning. Multi-objective training recipes should be audited for interference before their weights are tuned: the coupling itself may be the bottleneck. https://arxiv.org/abs/2612.40641
+
+- Grade: A
+- Bucket: correctness-validation
