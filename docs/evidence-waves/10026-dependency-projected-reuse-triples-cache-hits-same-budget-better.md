@@ -1,0 +1,6 @@
+# Wave: entry 10026 (2026-12-26)
+
+## 10026. Dependency-projected fitness reuse evaluation in reflective prompt search across four language models and 1152 workflow checkpoints: candidate revisions can share evaluation records when their task dependencies are unchanged, and with sound keys plus deterministic execution a hit preserves feedback exactly — memoized and full evaluation AGREED on selected genomes and held-out scores at every checkpoint. At equal fresh-execution budgets, reuse raises mean held-out success from 67.4 to 76.8 percent, and in replay of 665 archived requests, dependency-projected keys yield 304 record hits versus 108 for full-candidate keys — nearly tripling reuse. Prompt optimization is compute-limited by evaluation cost: most evaluations recompute scores for candidates whose dependency-relevant inputs did not change, and correctness-preserving memoization converts that waste directly into search quality. The reuse key must be dependency-projected, not candidate-exact — exact-match caching misses most shareable work because irrelevant parts of the candidate differ. Verification-first reuse only works because agreement was checkpoint-verified rather than assumed. https://arxiv.org/abs/2612.41113
+
+- Grade: A-
+- Bucket: measurement-validity
