@@ -1,0 +1,6 @@
+# Wave: entry 10303 (2026-12-26)
+
+## 10303. Few-shot learning analysis of semantic contamination: incorporating textual semantics compensates for limited visual examples, but high image-text agreement reflects BOTH intrinsic object properties and incidental context — making support prototypes susceptible to contextual contamination. Complementary semantic purification generates intrinsic and nuisance descriptions from labeled supports and compares agreement per token; counterfactual gating with ambiguity-dependent rejection margins guides sparse evidence allocation with fallback anchoring. Few-shot prototypes are mixtures: with few examples there is nothing to average the noise away, so the context in which the examples happen to sit becomes part of the learned class. The small-data regime is exactly where contamination hurts most and where detection is hardest — matching the long-tail pseudo-label censoring evidence. Prototype construction should separate intrinsic from incidental before use, because downstream the two are indistinguishable. In low-data adaptation pipelines, measured agreement is evidence about the context as much as about the object. https://arxiv.org/abs/2610.12095
+
+- Grade: A
+- Bucket: correctness-validation
