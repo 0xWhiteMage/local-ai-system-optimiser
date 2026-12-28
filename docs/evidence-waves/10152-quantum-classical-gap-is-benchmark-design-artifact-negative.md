@@ -1,0 +1,6 @@
+# Wave: entry 10152 (2026-12-26)
+
+## 10152. Pre-specified 336-configuration evaluation of quantum kernel methods with exact simulation on clinical datasets: the best quantum kernel is LEVEL with a tuned classical baseline — test AUC 0.930 versus 0.934 raw, 0.932 versus 0.932 processed. Benchmark design shapes the apparent quantum-classical gap from minus 0.004 to plus 0.032 depending purely on the choice of classical comparison — the entire published advantage range fits inside baseline-selection freedom. Architecture acts on performance mainly through kernel concentration: the ratio of mean kernel entry to the Haar floor correlates with validation AUC at +0.88 to +0.92, and kernel-target alignment computed on TRAINING data tracks performance — a design signal available before validation. Quantum-advantage claims require baseline-controlled comparison as the default, not the exception: an untuned classical baseline manufactures advantage. The honest-negative structure here — pre-specified sweep, exact simulation, paired comparison — is the template for evaluating any emerging-hardware claim, including the substrate-matching power evidence. https://arxiv.org/abs/2611.32942
+
+- Grade: A
+- Bucket: measurement-validity
