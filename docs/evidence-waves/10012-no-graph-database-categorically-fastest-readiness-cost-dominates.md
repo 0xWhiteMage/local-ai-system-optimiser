@@ -1,0 +1,6 @@
+# Wave: entry 10012 (2026-12-26)
+
+## 10012. Vendor-framing-controlled benchmark of eight graph database systems across three scales spanning three orders of magnitude on a twenty-query workload: NO system is categorically fastest — a native graph engine wins on narrow bounded-neighborhood shapes, a columnar engine wins on scan-or-join-heavy shapes, and a system implementing graph syntax via SQL/PGQ is measurably slower PURELY due to query-plan choice rather than execution quality. The dominant cost differential is not query latency but the cost of making data ready — ingest and preparation dominate the total-cost-ofownership model as a function of query volume. The categorical vendor claim that connected-data workloads need graph databases is measurement-false: performance is joint in engine and query shape, and the economically binding cost sits outside the benchmarked operation entirely. Benchmarks measuring only steady-state query latency miss the cost that determines which system is actually cheaper — data-readiness amortization depends on query volume, so the right system changes with deployment scale. https://arxiv.org/abs/2609.23315
+
+- Grade: A-
+- Bucket: measurement-validity
