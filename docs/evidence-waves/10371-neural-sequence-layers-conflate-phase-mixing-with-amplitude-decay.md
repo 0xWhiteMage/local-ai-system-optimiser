@@ -1,0 +1,6 @@
+# Wave: entry 10371 (2026-12-26)
+
+## 10371. Continuous-time sequence-modeling analysis: driven-dissipative systems and asynchronous sequences share a core challenge — preserving phase-coherent relational interactions while integrating forcing across irregular intervals. Existing methods suffer: standard integrators incur step-size stiffness or splitting errors across coarse irregular intervals, and heuristic neural sequence layers CONFLATE oscillatory phase mixing with dissipative amplitude decay. Phase and amplitude are physically distinct channels: phase carries relational timing information, amplitude carries energy — mixing them in one learned recurrence destroys the conservation structure each obeys separately. Irregular timing is where discretization assumptions break: fixed-step methods assume what event-driven data violates — intervals vary by orders of magnitude, and numerical error scales with exactly the heterogeneity the data exhibits. Matches the commitment-memory and streaming evidence: sequence models inherit discretization artifacts from their integrators, and the artifacts concentrate exactly where real data departs from the laboratory grid. Physical structure — what conserves, what dissipates — should be architectural, not learned away. https://arxiv.org/abs/2612.40287
+
+- Grade: B+
+- Bucket: correctness-validation
