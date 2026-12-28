@@ -1,0 +1,6 @@
+# Wave: entry 10358 (2026-12-26)
+
+## 10358. Neural combinatorial-optimization analysis of routing solvers: solvers either construct feasible routes one decision at a time — enforcing capacity during generation — or guide search with edge scores computed ONCE per instance. One-shot static guidance can't reflect how the search itself changes what edges are desirable: the value of an edge depends on partial-solution state — remaining capacity, covered demand, current position — and scores computed before search begins encode none of it. Construction-order enforcement vs guidance-quality is a design trade-off: sequential construction guarantees feasibility but commits early; static guidance permits global search but with stale information. The middle path — feasibility-aware construction with state-conditioned guidance — requires the guidance to be a function of search progress, not just instance data. Matches the fixed-decision-rule and static-partner evidence: per-instance constants are uniformity in the wrong place when the decision quality depends on evolving state — adaptive conditioning dominates wherever measured. Search guidance should be recomputed as the search state evolves. https://arxiv.org/abs/2612.40635
+
+- Grade: B+
+- Bucket: correctness-validation
