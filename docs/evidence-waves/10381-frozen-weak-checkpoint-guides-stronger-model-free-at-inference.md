@@ -1,0 +1,6 @@
+# Wave: entry 10381 (2026-12-26)
+
+## 10381. Self-guided diffusion training evidence: inference-time guidance adds sampling cost — so a frozen WEAK denoiser guides a stronger model during training only, extrapolating clean regression targets AWAY from the weak prediction to amplify underfit components, then being discarded. The weak model can be an early checkpoint of the same run, requires no backpropagation, leaves zero inference overhead. Weakness-as-training-signal: the weak denoiser's errors identify what remains unlearned — amplifying away from them is targeted supervision exactly where the strong model still shares the weakness. Self-improvement without external data: the guide emerges from training itself — early checkpoints are free artifacts every run produces — converting a byproduct into supervision. Guidance moved from inference to training: inference-time guidance pays per-sample cost forever; training-time guidance pays once and amortizes — the same capability shift, opposite cost structure. Matches the amortize-vs-search evidence: iterative inference-time computation should be folded into weights where possible. The asymmetry is the insight: weak models are useless as generators but valuable as error detectors. https://arxiv.org/abs/2610.25844
+
+- Grade: A
+- Bucket: quantization-compression
