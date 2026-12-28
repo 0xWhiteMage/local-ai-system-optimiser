@@ -1,0 +1,6 @@
+# Wave: entry 10325 (2026-12-26)
+
+## 10325. Action-decoding paradigm analysis for robotics: whether actions decode sequentially by autoregression or in parallel by discrete diffusion, once a token is generated it is typically FIXED and cannot be revised in subsequent iterations — early token errors cannot be effectively corrected later. Discrete flow matching instead iteratively refines the full action sequence across iterations, updating all tokens jointly. Commitment irreversibility is an architectural choice, not a necessity: both dominant paradigms bake in early decisions before downstream tokens exist to contextualize them, so error correction capability is designed out. The revision channel is the mechanism: joint iterative refinement converts generation from sequential commitment into iterative convergence — errors made early can be retracted when later context exposes them. Matches the irreversible-burn and early-evidence-fixation evidence: irreversibility structure determines error-recovery capability, and it deserves deliberate design attention rather than inheritance from whichever generation paradigm was convenient. For control applications the cost of early-error freezing is physical — wrong actions contact the world. https://arxiv.org/abs/2603.26320
+
+- Grade: A
+- Bucket: correctness-validation
