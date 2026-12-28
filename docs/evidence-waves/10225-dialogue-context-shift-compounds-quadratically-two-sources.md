@@ -1,0 +1,6 @@
+# Wave: entry 10225 (2026-12-26)
+
+## 10225. Theoretical analysis of interactive dialogue-agent training paradigms: both static-context RL on fixed offline logs and interactive RL with prompt-based simulators are fundamentally limited by context distribution shift — the mismatch between dialogue histories seen in training and those encountered in real conversation — which compounds QUADRATICALLY over turns and severely degrades dialogue quality. The shift decomposes into two distinct sources: policy-induced shift from training on static histories rather than self-generated trajectories, and simulator-induced shift from discrepancies between simulated and real human behavior. Long-horizon training validity degrades geometrically with horizon length: single-step evaluation cannot see it because the shift is a compounding process, not a constant gap. Both dominant training paradigms carry the defect — offline logs bake in the logging policy, simulators bake in the simulator's errors — so the choice is which distortion to accept, not whether to have one. Simulator quality bounds interactive-training quality absolutely; investment in simulator fidelity is investment in training validity. https://arxiv.org/abs/2605.26403
+
+- Grade: A
+- Bucket: correctness-validation
