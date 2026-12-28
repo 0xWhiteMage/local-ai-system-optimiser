@@ -1,0 +1,6 @@
+# Wave: entry 10350 (2026-12-26)
+
+## 10350. Panoramic-reconstruction resolution-allocation evidence: high resolution is important for accurate 3D reconstruction — but geometry benefits from higher resolution while POSE ACCURACY PEAKS AT MODERATE RESOLUTIONS, motivating task-specific processing rather than a shared resolution. Non-monotonic input scaling in a core perception task: more input resolution is not monotonically better even within one reconstruction system — different subtasks have different optimal input scales because the information they need distributes differently across spatial frequencies. Uniform resolution is twice wrong: it overpays compute for pose estimation past its peak and underserves geometry below its ceiling — the same input resolution can't be optimal for both. Dual-branch task-specific processing allocates input scale per subtask. Matches the adaptive-resolution and heterogeneity-routing cluster: uniform input commitments lose wherever subtasks measure differently — resolution is a routing dimension, not a global dial. Compute allocation should follow measured per-task input-scaling curves, and the curves are non-monotone, so even the direction of adjustment is empirical. https://arxiv.org/abs/2612.40650
+
+- Grade: A
+- Bucket: memory-hierarchy
