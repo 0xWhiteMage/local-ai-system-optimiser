@@ -1,0 +1,6 @@
+# Wave: entry 10296 (2026-12-26)
+
+## 10296. One-shot manipulation retargeting evidence for short-batch production: millimeter precision required despite changed appearance, scale and pose, no retraining budget. The method consumes one demonstration and trains nothing — it separates what is visually ambiguous from what is computable: a vision-language model answers a few multiple-choice questions (chiefly which marked points are the object's axial endpoints), and once those are fixed the six-degree-of-freedom pose follows in CLOSED FORM from keypoints built from segmentation and depth. The labor division is the design lesson: learned judgment is used exactly where the problem is ambiguous, and geometric computation handles everything determinate — no end-to-end network asked to learn what is already computable. Matches the measure-then-decide evidence (9923) and requirements-normalization: hybrid pipelines that allocate each subproblem to its cheapest adequate solver beat monolithic learned solutions in both cost and reliability. Deployment design should enumerate which steps are ambiguous before assigning any of them to a model. https://arxiv.org/abs/2612.41192
+
+- Grade: A
+- Bucket: correctness-validation
