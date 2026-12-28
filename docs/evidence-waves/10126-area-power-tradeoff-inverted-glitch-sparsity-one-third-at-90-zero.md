@@ -1,0 +1,6 @@
+# Wave: entry 10126 (2026-12-26)
+
+## 10126. Placed-and-routed 45nm silicon measurement of precision-scalable neural-network arithmetic units: propagating signs through the adder tree reduces area 4-7 percent but INCREASES power 16-27 percent, mainly through glitching — the area-optimized design is the power-pessimal design. Zero-aware tree nodes using one-bit flags to skip subtraction of zero operands prove exact, avoid most subtractions on real network operands, and cut power about one quarter — making the unit both smaller AND 7-17 percent lower power, with the gain growing to about one third when 90 percent of activations are zero. Sparsity is a power currency only when the arithmetic can spend it: the same zero operands cost full power in sparsity-blind logic and almost nothing in zero-aware logic — direct circuit-level confirmation of the primitive-substrate-matching evidence chain. Area and power are not just different optimization targets but actively opposed ones in arithmetic design — the standard area-minimization default in the literature produces power-pessimal hardware. Glitch power, invisible in functional simulation, dominates the difference. https://arxiv.org/abs/2612.40090
+
+- Grade: A
+- Bucket: power-governance
