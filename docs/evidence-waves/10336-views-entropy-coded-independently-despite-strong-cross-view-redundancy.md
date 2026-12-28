@@ -1,0 +1,6 @@
+# Wave: entry 10336 (2026-12-26)
+
+## 10336. 3D compression analysis of feed-forward Gaussian splatting: view-wise latent streams are entropy-coded INDEPENDENTLY despite strong cross-view redundancy and its dependence on inter-view geometry — conditioning each view's entropy model on previously decoded views and decoder-available geometry exploits the dependence. Independent-stream coding is the uniformity-in-the-wrong-place pattern in compression: treating correlated sources as independent pays the full entropy of each stream when their joint entropy is far lower — the redundancy is measurable and the coding scheme ignores it. The causal-ordering trick matters: cross-view conditioning requires decode order because the entropy model can only use what's already decoded — compression scheme design is jointly about what dependencies exist and what order makes them available. Matches the heterogeneity-routing cluster: uniform treatment of measurably heterogeneous structure loses everywhere; the fix is routing on measured dependence. Compression ratios are architectural-decision-dependent, not just content-dependent. https://arxiv.org/abs/2612.41138
+
+- Grade: B+
+- Bucket: memory-hierarchy
