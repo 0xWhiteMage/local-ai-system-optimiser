@@ -1,0 +1,6 @@
+# Wave: entry 11448 (2026-12-26)
+
+## 11448. Interconnect evidence: intra-node GPU communication typically uses single path — concurrently leveraging multiple paths including NVLink AND PCIe through host achieves up to 2.95× bandwidth improvement — single-path communication leaves interconnect capacity idle. Single-path communication underutilizes hardware: replication — echoing the utilization-evidence converging with bandwidth findings: default communication paths don't saturate available interconnect; multi-path usage is required for peak transfer — interconnect utilization requires deliberate parallelism. Communication optimization is implementation-level: mechanism — echoing the implementation-determinism evidence: theoretical interconnect bandwidth is rarely achieved by default software stacks; workflow optimization (CUDA graphs) unlocks realized bandwidth — realized communication performance is software-determined. Directly relevant: consumer multi-device limits — consumer systems rarely have NVLink-class interconnects; PCIe transfer limits constrain multi-GPU and offload scenarios — consumer inference is interconnect-limited in multi-device configurations, single-device deployment avoids the constraint. https://arxiv.org/abs/2604.22228
+
+- Grade: B+
+- Bucket: memory-hierarchy
