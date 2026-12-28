@@ -1,0 +1,6 @@
+# Wave: entry 10176 (2026-12-26)
+
+## 10176. Delegation-trust measurement framework for long-horizon agents across OSWorld, FinanceBench and EICU-AC: the relevant oversight question is not whether each action is locally valid but whether the evolving trajectory still corresponds to the task the user authorized — drift can accumulate quietly. An agent may call the RIGHT tool with plausible arguments at EVERY step while its prefix moves toward a broader role, an adjacent objective, or evidence unsupported by the task. Existing monitors mostly check local compliance, deliver final-trace verdicts, or score generic risk — none directly estimates the prefix-level relation. The proposed task-delegation-consistency monitor tracks deviations along role, goal and evidence axes with deterministic, replayable, auditable alarm decisions. Oversight granularity determines what is visible: step-level correctness certification is compatible with trajectory-level mission drift — agentic security requires monitoring the prefix-to-task relation, not just action validity. Matches the execution-path assurance evidence at enterprise scale. https://arxiv.org/abs/2608.17718
+
+- Grade: A
+- Bucket: security-privacy
