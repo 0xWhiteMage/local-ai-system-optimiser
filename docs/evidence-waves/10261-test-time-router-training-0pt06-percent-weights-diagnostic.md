@@ -1,0 +1,6 @@
+# Wave: entry 10261 (2026-12-26)
+
+## 10261. PlayForge test-time training evidence for multimodal game-creation agents: even frontier coding loops struggle to locate brief visual bugs in long playtest videos without burning massive token budgets, and often break working features during blind multi-round repair. Online MoE router training on a lightweight 3B-active local selector updates only 0.06 PERCENT of gating weights from agent inspection traces to extract diagnostic frames — tiny test-time adaptation of the cheapest component yields the diagnostic capability the frozen pipeline lacked. The perception bottleneck is routing, not capacity: what to look at is a cheap learned decision, while seeing everything is prohibitively expensive. Test-time adaptation need not mean test-time gradient descent on the model — micro-updates to selection machinery capture most of the value at trivial cost. Matches the uncertainty-triggered-compute evidence (10108): sparse diagnostic attention beats dense undirected attention whenever the informative moments are rare within long streams. Frozen-perception pipelines waste most of their token budget on non-diagnostic frames. https://arxiv.org/abs/2612.40781
+
+- Grade: A
+- Bucket: measurement-validity
