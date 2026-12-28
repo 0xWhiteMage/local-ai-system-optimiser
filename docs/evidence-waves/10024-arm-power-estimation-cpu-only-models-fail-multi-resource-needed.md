@@ -1,0 +1,6 @@
+# Wave: entry 10024 (2026-12-26)
+
+## 10024. GreenPipe edge-power measurement on a Raspberry Pi 4 in a containerized K3s testbed across three vision models, multiple precisions, thread counts, and serving scenarios: accurate online power estimation on ARM nodes without hardware power counters such as RAPL requires multi-resource regression models built from external power-meter measurements — CPU-only models FAIL to capture multi-resource behavior. System-level prediction error reaches 6.3-9.4 percent MAPE, improving over CPU-stress and utilization-only baselines by 26.9 percent MAPE on average. Power attribution and energy-per-inference analysis on consumer ARM hardware — the deployment target for edge AI — cannot borrow x86 power-modeling assumptions: utilization is not power when multiple resources saturate independently. Jointly reporting latency and energy per inference exposes trade-offs invisible in either alone — precision and thread-count choices move the two metrics in different directions. Energy evidence for edge inference requires direct meter calibration; modeled estimates without hardware counters are methodologically necessary but must be multi-resource. https://arxiv.org/abs/2609.04952
+
+- Grade: A-
+- Bucket: power-governance
