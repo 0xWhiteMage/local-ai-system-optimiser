@@ -1,0 +1,6 @@
+# Wave: entry 10862 (2026-12-26)
+
+## 10862. Memory-hierarchy evidence: high-bandwidth flash as capacity extension to HBM serving — system-level value modeled as expanded residency for read-mostly model state — benefits depend on PRESERVING the HBM-resident execution path while using the capacity tier to expand the resident set — more expert replicas, reduced model reloading, hot-model replication. Capacity tiers extend, not substitute: fast-path preservation — tiering principle, echoing the tier-design evidence: slower tiers add capacity value only when the hot path stays in fast memory — substitution degrades, extension improves. Read-mostly data is the tiering target: access-pattern match — placement criteria, echoing the read-mostly evidence: weights are read-mostly — ideal capacity-tier content; write-heavy state needs fast tiers. Residency expansion has quantifiable value: fewer reloads — reload avoidance, echoing the residency-value evidence: model reloading is pure cost — capacity that prevents it pays for itself. Directly relevant: consumer memory hierarchies — flash/SSD as capacity extension for model storage is exactly the consumer pattern; the fast-path-preservation principle validates keeping active working set in RAM/VRAM while cold model variants live on flash. https://arxiv.org/abs/2608.13127
+
+- Grade: B+
+- Bucket: memory-hierarchy
