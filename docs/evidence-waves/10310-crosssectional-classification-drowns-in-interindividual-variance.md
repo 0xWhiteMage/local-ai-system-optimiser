@@ -1,0 +1,6 @@
+# Wave: entry 10310 (2026-12-26)
+
+## 10310. Longitudinal measurement-design evidence for speech-based heart-failure monitoring: substantial inter-individual heterogeneity in vocal characteristics limits the accuracy of traditional cross-sectional classification — the between-person variance swamps the within-person signal the clinician actually needs. Intra-patient longitudinal tracking captures relative symptomatic change within individuals: a sequential encoder incorporating historical data at each timestamp assesses the clinical trajectory rather than modeling discrete visits independently. Measurement design determines what variance the signal must compete with: cross-sectional designs compare patients to population, longitudinal designs compare patients to themselves — and the noise floors differ by the entire inter-individual variance component. Matches the EEG-identity-confound evidence (10104): identity dominates cross-sectional features, so any clinical signal must be extracted from within-subject change. Deployment monitoring should prefer within-subject baselines whenever history exists — population models are the fallback when it doesn't, not the default. https://arxiv.org/abs/2602.19674
+
+- Grade: A
+- Bucket: measurement-validity
