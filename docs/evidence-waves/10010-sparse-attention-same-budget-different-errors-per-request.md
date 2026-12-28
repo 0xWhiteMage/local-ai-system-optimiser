@@ -1,0 +1,6 @@
+# Wave: entry 10010 (2026-12-26)
+
+## 10010. Training-free measurement across Wan2.1-14B, HunyuanVideo-13B, and LTX-2.3-22B video-diffusion models: sparse attention computing selected blocks exactly produces VERY DIFFERENT errors across heads and across generation requests at the same fraction of exact blocks — the error structure is request-dependent, so static offline head-allocation tables mistune every individual request. Estimating each head-projected error sensitivity from the final dense warm-up step and allocating the budget per-request improves PSNR to the dense output by 0.30-2.48 dB over the strongest baseline at matched sparsities near 85 percent, with the lowest LPIPS at those operating points. Sparsity allocation is a measurement problem, not a design problem: the information needed to allocate correctly exists in the warm-up computation the model already performs. Uniform-budget sparse attention wastes exact computation on heads and requests where approximation is free while starving those where it is costly — allocation efficiency bounds what sparsity can deliver before any kernel optimization begins. https://arxiv.org/abs/2612.40216
+
+- Grade: A-
+- Bucket: quantization-compression
