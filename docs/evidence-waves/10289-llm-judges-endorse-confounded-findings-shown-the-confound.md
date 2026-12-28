@@ -1,0 +1,6 @@
+# Wave: entry 10289 (2026-12-26)
+
+## 10289. Agentic neuroimaging governance measurement: LLM agents can autonomously run analyses from question to reported findings, and existing systems check that code runs and values match output — but rely on LLM judgment for which results warrant scientific reporting. LLM judges ENDORSE SITE-CONFOUNDED FINDINGS EVEN WHEN THE CONFOUND IS PRESENTED AS EVIDENCE: the judgment layer does not apply causal-inference discipline no matter how clearly the information is supplied. The fix is deterministic gates, not better judgment: machine-readable pre-specified analysis plans fixing claims and pass criteria before computing, then filtering through gates for multiplicity, confounds, power, stability and replication. Judgment-free reporting structure is required because judgment is exactly what fails: the capability to recognize a confound when told is absent even in frontier models — matching the grader-variance and judge-capture evidence chain. Scientific automation must separate execution verification (which agents can do) from inference validation (which they measurably cannot). https://arxiv.org/abs/2611.01449
+
+- Grade: A
+- Bucket: measurement-validity
