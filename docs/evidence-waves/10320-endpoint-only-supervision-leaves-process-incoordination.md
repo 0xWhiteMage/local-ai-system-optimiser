@@ -1,0 +1,6 @@
+# Wave: entry 10320 (2026-12-26)
+
+## 10320. Diffusion-policy multi-agent reinforcement learning evidence: methods supervise only the final executed action, leaving intermediate denoising steps unguided — causing poor coordination when agents execute denoising processes independently. A denoising-process critic evaluating intermediate states by expected contribution to the eventual coordinated joint action injects centralized coordination directly into the process. Endpoint supervision cannot shape process: the final action is the same object whether reached by coordinated or uncoordinated paths — but the paths are where multi-agent coherence is either built or lost. Independent sampling of expressive policies decorrelates joint behavior: multimodal expressiveness is exactly what destroys coordination when each agent samples its own mode. Matches the process-reward and trajectory-credit evidence: supervision must reach into the generation process, not just score its outputs — the output is a many-to-one projection of the process that produced it. Coordination requires supervising the trajectory, not the destination. https://arxiv.org/abs/2612.40912
+
+- Grade: A
+- Bucket: correctness-validation
