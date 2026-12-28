@@ -1,0 +1,6 @@
+# Wave: entry 10151 (2026-12-26)
+
+## 10151. Scaling-law analysis plus production deployment in large-scale personalized search: ranking systems built on item and query IDs treat each as independent categorical symbols, and as items rapidly appear and disappear the embeddings become difficult to train and maintain — the instability itself impedes learning and limits scaling. Semantic tokens possess greater scaling potential: the improved pipeline reduces sparse storage 72 percent while increasing AUC 0.85 percent, consistently outperforms as capacity scales, and in production A/B testing yields 0.26 percent improvement in user active days with 0.75 percent reduction in query-change ratio. Representation choice is a scaling-law parameter: the ID-based default fails not at small scale but asymptotically, because embedding quality degrades with churn faster than capacity compensates. Production A/B validation separates this from benchmark-only scaling claims — the user-facing metrics moved. Storage reduction and quality improvement together indicate the ID representation was paying both costs simultaneously. Churn-heavy deployment environments penalize identifier-based representations structurally. https://arxiv.org/abs/2601.22694
+
+- Grade: A
+- Bucket: memory-hierarchy
