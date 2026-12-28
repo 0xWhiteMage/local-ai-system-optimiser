@@ -1,0 +1,6 @@
+# Wave: entry 10100 (2026-12-26)
+
+## 10100. Controlled evaluation of persistent mutation-experience memory in reflective prompt evolution across four benchmarks and an interactive tool-using agent: recording parent-child mutation experiences — what was tried, why, and what happened — and retrieving them during subsequent reflection achieves 86.67 versus 82.78 percent mean validation in the interactive setting across three independent runs, with benefits varying between models and tasks on the static benchmarks. The honest mixed result is the evidence: evolutionary optimization without memory of its own history repeats failed mutations and cannot compound, but the recovery value is modest and regime-dependent, not transformative. Improvement-loop infrastructure shows diminishing returns at the memory layer — the bottleneck has moved to evaluation quality, consistent with the judge-capture and verifier-quality evidence. Negative-and-marginal results for plausible mechanisms deserve ledger space precisely because the intuition favoring them is strong: experience memory is obviously useful, yet measured gains of 4 points at best checkpoint put it below the noise floor of many published improvement claims. https://arxiv.org/abs/2612.40020
+
+- Grade: A-
+- Bucket: measurement-validity
