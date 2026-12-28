@@ -1,0 +1,6 @@
+# Wave: entry 11279 (2026-12-26)
+
+## 11279. Consumer-capability frontier evidence: 300M dense model achieves 466 TOKENS/SEC decoding on iPad Pro M5 with INT4 deployment footprint of only 173MB supporting 32K context — hardware-aware architecture selection and dependency-aware vocabulary pruning balance capability with memory/compute — co-design of architecture, data, training, inference system. On-device inference is fast at small scale: consumer-capability replication — echoing the consumer-capability evidence: hundreds of tokens per second on tablet-class hardware; the capability frontier on consumer devices keeps advancing with co-designed models. Hardware-aware architecture selection: doctrine — echoing the hardware-aware-design evidence converging with 11025's strategy-over-size: model architecture choices should target deployment hardware; co-design beats post-hoc optimization. Small models with long context: mechanism — 32K context at 300M parameters; capability is not just parameter count — architecture and training determine what small models can do. Directly relevant: consumer model selection — co-designed small models deliver real utility on-device; measurement of actual deployment throughput is the selection criterion. https://arxiv.org/abs/2611.12311
+
+- Grade: B+
+- Bucket: correctness-validation
