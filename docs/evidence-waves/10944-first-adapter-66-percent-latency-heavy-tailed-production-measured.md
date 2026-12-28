@@ -1,0 +1,6 @@
+# Wave: entry 10944 (2026-12-26)
+
+## 10944. Production evidence: Alibaba production diffusion inference characterization — adapter usage follows significant HEAVY-TAILED distribution — introducing the FIRST adapter incurs 66.1% execution-latency overhead with diminishing marginal costs afterwards — co-occurrence driven by base models (90.6% same-model). First-use costs dominate marginal costs: fixed-cost structure — economics, echoing the first-cost evidence: the first adaptation pays initialization/loading — subsequent ones amortize; cold-start costs dominate at the margin. Production usage is heavy-tailed: skew again — caching validation, echoing the power-law evidence: most adapters rare, few popular — caching works because production reality is skewed. Production characterization reveals what benchmarks miss: measurement value — methodology, echoing the production-measurement evidence: systematic quantitative study of production workloads was absent — assumptions about usage patterns were untested until measured. Directly relevant: consumer adapter/LoRA use — first-load latency is the dominant cost for occasional adapter use; keeping hot adapters resident amortizes; consumer inference with adapters should measure cold vs warm adapter latency separately. https://arxiv.org/abs/2609.23321
+
+- Grade: B+
+- Bucket: measurement-validity
