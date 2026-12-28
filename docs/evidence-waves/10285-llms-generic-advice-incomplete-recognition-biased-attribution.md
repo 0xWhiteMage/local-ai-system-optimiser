@@ -1,0 +1,6 @@
+# Wave: entry 10285 (2026-12-26)
+
+## 10285. GlucoReason-Bench measurement with 15,866 concept-level entries grounded in clinician annotations for continuous-glucose-monitoring management: leading LLMs reveal incomplete recognition of clinical findings, biased etiological attribution, and a preference for GENERIC management advice. The generic-advice attractor is the safe-completion failure mode: when patient-specific reasoning is uncertain, models retreat to population-level recommendations that are rarely wrong and rarely useful — the same regression-to-population-mean structure as imputation shrinkage (10284), but in generation rather than reconstruction. Clinical value is specificity-conditional: advice correct for the average patient may be useless or harmful for this patient, and benchmark measurement at the concept level catches what answer-level scoring misses. Domain deployment requires measuring the specificity distribution, not just correctness — a model can pass accuracy benchmarks while never once being usefully specific. Matches the psychological-precision evidence: capability and willingness-to-commit are separate dimensions. https://arxiv.org/abs/2612.08854
+
+- Grade: A
+- Bucket: measurement-validity
