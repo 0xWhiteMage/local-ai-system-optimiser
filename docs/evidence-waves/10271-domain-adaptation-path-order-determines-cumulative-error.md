@@ -1,0 +1,6 @@
+# Wave: entry 10271 (2026-12-26)
+
+## 10271. Gradual domain adaptation evidence: selecting the transfer path — which intermediate domains to visit and in what order — strongly influences stability, efficiency and final accuracy, yet prior works typically FIX both the number and ordering of domains, creating a tradeoff between adaptation efficiency and cumulative error. Path selection formulated as a sequential decision problem with unsupervised surrogate rewards based on Wasserstein distances between latent embeddings — no target labels needed for routing. Error accumulation is path-dependent: each hop adds its own adaptation error, so the path is a budget allocation problem where intermediate stops are investments whose return is reduced final distance. Transfer sequencing is a control problem hiding inside training recipes — the common practice of fixed paths treats a decision variable as a constant. Matches the evidence-budgeting pattern: the order in which you spend adaptation capacity determines how much of it compounds vs dissipates. Deployment pipelines facing distribution shift should measure inter-domain distances and route accordingly, rather than adapting directly or through arbitrary intermediates. https://arxiv.org/abs/2612.40257
+
+- Grade: A
+- Bucket: correctness-validation
