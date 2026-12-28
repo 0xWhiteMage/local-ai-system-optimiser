@@ -1,0 +1,6 @@
+# Wave: entry 10185 (2026-12-26)
+
+## 10185. Simplification analysis of physics-based dexterous retargeting: existing methods introduce increasingly complex training mechanisms — dynamics curricula, various contact supervision forms — but examining what actually makes retargeting difficult shows two aspects largely addressable BEFORE reinforcement learning: preserving hand-object spatial relationships across embodiments, and determining the actions needed to track resulting motion under robot dynamics. Addressing both provides favorable starting points for RL in state and action spaces; a streamlined framework built on kinematic and actuator-aware action references leaves RL to focus on contact interactions without elaborate training machinery — and matches or beats the complex pipelines. Complexity accumulation diagnosis: each published mechanism was added against the previous baseline, not against a well-designed simple baseline — so the literature measures the marginal value of complexity on top of a weak foundation. Problem decomposition upstream of learning removes difficulty that learning machinery would otherwise be credited with solving. Before adding training complexity, exhaust the formulation improvements. https://arxiv.org/abs/2612.40583
+
+- Grade: A
+- Bucket: measurement-validity
