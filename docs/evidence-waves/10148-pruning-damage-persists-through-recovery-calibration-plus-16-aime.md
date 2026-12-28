@@ -1,0 +1,6 @@
+# Wave: entry 10148 (2026-12-26)
+
+## 10148. Analysis of structured pruning for reasoning models: pruning damage that persists after offline distillation LIMITS subsequent on-policy recovery, because on-policy distillation relies on student-generated trajectories the damage corrupts. Recovery-aware calibration — identifying teacher-supported predictions disrupted by pruning and reweighting calibration to preserve them — improves post-recovery mathematical reasoning by up to 16.7 points on AIME across multiple models and pruning methods. Compression decisions are recovery-path decisions: what to prune cannot be decided by immediate accuracy alone because the recovery procedure inherits the damage asymmetrically — token positions heavily affected stay affected. Compression-recovery is a joint optimization: the standard sequence (prune by saliency, recover by distillation) ignores that the recovery bottleneck is trajectory generation quality, not weight fidelity. Preserving teacher-supported decision points matters more than preserving aggregate weight mass. Pruning ratios quoted without recovery dynamics overstate deployable compression. https://arxiv.org/abs/2610.11332
+
+- Grade: A
+- Bucket: quantization-compression
