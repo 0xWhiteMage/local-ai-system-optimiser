@@ -1,0 +1,6 @@
+# Wave: entry 10912 (2026-12-26)
+
+## 10912. Loading evidence: serverless LLM cold-start latency dominated by model loading which scales LINEARLY with model size — critical bottleneck limiting deployment — retaining parameters in unused GPU memory dramatically reduces transfer time; tensor-level sharing across models plus on-demand KV allocation. Loading is proportional to size with no shortcuts: transfer cost — physics, echoing the weight-streaming evidence: weights must cross the bus at least once — loading time is bandwidth times size, linear and unavoidable. Residency eliminates repeated loading: amortization — cache economics, echoing the residency evidence: a model kept in memory pays its loading cost once — repeated cold starts multiply the same transfer. Memory allocated to caching competes with serving: tension — capacity management, echoing the residency-tension evidence: retained parameters consume memory that could serve larger batches — the tradeoff is explicit. Directly relevant: consumer inference — llama.cpp/ollama users experience exactly this: model load time is the dominant startup cost; keeping models resident (or warm in page cache) is the optimization; supports advice around model residency and memory allocation for consumer inference workflows. https://arxiv.org/abs/2512.01357
+
+- Grade: B+
+- Bucket: memory-hierarchy
