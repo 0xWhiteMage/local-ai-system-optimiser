@@ -1,0 +1,6 @@
+# Wave: entry 10117 (2026-12-26)
+
+## 10117. Parallel streaming-video-reasoning measurement: assistants deciding whether to stay silent, record, or reply face a cost structure dominated by WAITING because replies are rare — yet common designs call the answer generator for every waiting decision, and separate monitors re-encode the same frames. A lightweight monitor scoring decisions without decoding, encoding each update once into a shared bounded cache with per-request private branches matching separate passes in exact arithmetic, improves all four proactive benchmarks with 41.4-99.4 percent fewer generator calls, raises first-alert accuracy 50.5 to 64.0 percent, cuts service time per update 3.53x, and makes monitoring 8.36x faster with 16 concurrent requests. The compute distribution of streaming systems is the inverse of intuition: the expensive operation is invoked mostly to produce nothing. Decision-frequency separation — cheap always-on monitoring versus rare expensive response — is the defining systems pattern for streaming inference, and exact-arithmetic branching removes the correctness excuse for not sharing encoding. Direct power-governance evidence: always-on workloads should spend nearly nothing while idle. https://arxiv.org/abs/2612.41453
+
+- Grade: A
+- Bucket: power-governance
