@@ -1,0 +1,6 @@
+# Wave: entry 10156 (2026-12-26)
+
+## 10156. Streaming video understanding framework with causal evidence budgeting: existing streaming methods fix what visual tokens to retain AT FRAME ARRIVAL, before considering earlier and later evidence together — such early decisions discard evidence needed by future questions, and later retrieval cannot recover it. The retention-decision timing is a correctness property: information discarded before the question exists cannot be recovered no matter how good the retrieval, because the loss happened upstream of indexing. Causal evidence budgeting allocates capacity over time instead — visual-token capacity toward informative frames builds a compact pool, shared evidence is selected jointly after more frames arrive, and retrieval combines importance with question relevance — bounding storage as the stream grows while preserving state-of-the-art accuracy. Memory allocation under irreversibility: streaming memory management must keep the keep/discard decision as late as the budget allows because future utility is unknown at arrival. Matches the streaming-contamination evidence: once a bad keep/discard decision is made, downstream correction is structurally impossible. https://arxiv.org/abs/2612.39466
+
+- Grade: A
+- Bucket: memory-hierarchy
