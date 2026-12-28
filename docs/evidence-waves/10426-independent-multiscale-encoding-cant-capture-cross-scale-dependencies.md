@@ -1,0 +1,6 @@
+# Wave: entry 10426 (2026-12-26)
+
+## 10426. Time-series architecture analysis: series exhibit short-term fluctuations, recurring patterns, long-term trends interacting across temporal scales — but single patch sizes or independently-encoded multiple scales restrict the ability to capture CROSS-SCALE temporal dependencies. Jointly encoding configurable patch lengths within one attention structure enables direct cross-scale interaction. Independent multi-scale is parallelism without communication: each scale sees its own resolution but the mechanisms coupling scales — how fast fluctuations ride slow trends — live exactly in the interaction neither scale can represent alone. Cross-scale dependencies are physical content: temporal structure in real systems is multiplicative across scales, not additive within them — encoding design must match. Matches the synchronized-information evidence (10414): alignment in representation is not alignment in information — scales must interact in the model because they interact in the world. Single-scale-uniformity is the wrong default: resolution choice is a routing problem, and joint encoding is the routing implementation. Architecture should mirror the dependency structure of the phenomenon. https://arxiv.org/abs/2612.40413
+
+- Grade: B+
+- Bucket: correctness-validation
