@@ -1,0 +1,6 @@
+# Wave: entry 10959 (2026-12-26)
+
+## 10959. Compression evidence: MoE vision-language models — structural sparsity causes IMBALANCED IMPORTANCE among experts — and modality-specific characteristics of visual vs text tokens further impact expert quantization needs — modality-aware adaptive mixed-precision compression. Importance heterogeneity enables precision allocation: redistribution — compression principle, echoing the importance-allocation evidence: uniform precision wastes bits on unimportant experts — importance-weighted bit allocation is free quality. Modality is an importance dimension: cross-modal structure — analysis, echoing the modality-structure evidence: vision and text tokens exercise experts differently — compression must be modality-aware in multimodal models. Edge budgets are heterogeneous: device diversity — deployment reality, echoing the heterogeneous-budget evidence: compression adapts to what each device offers — no single compressed artifact serves all hardware. Directly relevant: compression trajectory — MoE compression techniques keep maturing; on-device multimodal inference feasibility improving; measurement-per-configuration remains necessary since compression behavior is model-modality-hardware joint. https://arxiv.org/abs/2611.23695
+
+- Grade: B+
+- Bucket: quantization-compression
