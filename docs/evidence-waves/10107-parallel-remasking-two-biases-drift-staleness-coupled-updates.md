@@ -1,0 +1,6 @@
+# Wave: entry 10107 (2026-12-26)
+
+## 10107. MCMC-grounded analysis of parallel token generation in masked diffusion language models: self-correction by remasking introduces two fundamental biases — drift bias from unbalanced transitions deviating from desired sampling dynamics, and staleness bias from simultaneously updating coupled tokens using each other's outdated values. Both are characterized theoretically: the induced transition kernels deviate from the intended distribution, undermining the correctness motivation of diffusion-based generation even as it speeds up decoding. Parallel generation is not free parallelism — token coupling means simultaneous updates read stale context exactly where tokens depend on each other, so generation quality degradation is concentrated in coupled spans. Speed-parallelism in language generation has a correctness budget set by token independence: positions that are nearly independent parallelize cleanly, positions with strong mutual dependence serialize in effect whether or not the implementation admits it. Corrected samplers suppressing high-interference parallel updates trade parallelism back for correctness explicitly — the parallelism-correctness frontier is a design axis, not a constant. https://arxiv.org/abs/2612.39913
+
+- Grade: A-
+- Bucket: correctness-validation
