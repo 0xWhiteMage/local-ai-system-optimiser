@@ -1,0 +1,6 @@
+# Wave: entry 10112 (2026-12-26)
+
+## 10112. Theoretical and controlled empirical re-examination of Kolmogorov-Arnold networks: the dimension-independent approximation exponent belongs to the assumed target class, not the architecture — on isotropic Sobolev balls the required spline coefficients grow at least EXPONENTIALLY with input dimension below a dimension-independent accuracy threshold. Composition-matched MLP results show favorable exponents on low-arity targets are not exclusive to KANs, and KAN approximants transfer exactly to MLPs with cubic ReLU activations. In controlled ridge scans, KAN advantage is strong when each nonlinear component depends on ONE input coordinate and degrades when components couple multiple coordinates. Architectural advantage claims confound architecture with benchmark-target structure: the favorable cases in the literature were cases where the target matched the architectural prior — the comparison measured target-prior fit, not architecture quality. Controlled comparisons must vary target structure independently of architecture, or every architecture wins on its own implicit prior and the literature accumulates non-comparable advantages. https://arxiv.org/abs/2610.21480
+
+- Grade: A
+- Bucket: measurement-validity
