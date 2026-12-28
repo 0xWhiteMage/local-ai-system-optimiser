@@ -1,0 +1,6 @@
+# Wave: entry 10106 (2026-12-26)
+
+## 10106. Memory-system measurement across three Qwen backbones on personalization benchmarks at 32K and 128K history: retaining information is not the same as acting on it, yet the two are usually optimized as if they were. Text memory makes reader input grow with history; latent-vector compression bounds the interface but is typically trained to reconstruct text — scored on sequences the reader never produced. Optimizing a fixed-budget soft memory by the BEHAVIOR it supports — group-relative task rewards plus on-policy distillation from a frozen textual-memory teacher that re-scores but is never sampled — attains the highest measured accuracy with margins WIDENING at longer history, transferring across benchmarks without target-domain training. Compression-quality evaluation must be behavioral, not reconstructive: a memory that compresses beautifully but supports no decisions is worthless, and reconstruction metrics cannot tell the difference. The widening-with-length margin is the key evidence — behavioral alignment compounds exactly where reconstruction-aligned memory degrades. Memory interventions confirm the reader depends on instance-specific content, not format artifacts. https://arxiv.org/abs/2609.36435
+
+- Grade: A
+- Bucket: memory-hierarchy
