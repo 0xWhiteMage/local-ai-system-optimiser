@@ -1,0 +1,6 @@
+# Wave: entry 10377 (2026-12-26)
+
+## 10377. Temporal-depth consistency analysis: feed-forward models produce fluctuating depth on moving content, while optimization-based stabilization methods stabilize mainly STATIC BACKGROUNDS, leaving dynamic regions largely unconstrained — exactly where consistency matters most. Training-free decomposition of moving content into approximately-rigid pieces restores constraint. Stabilization-by-smoothing has a selection bias: temporal regularization is easy to apply where nothing moves — the loss terms that anchor static structure are trivially satisfiable — but the dynamic regions are where unconstrained flicker lives, because motion invalidates the static-prior assumptions. Constraints must be motion-model-aware: piecewise-rigid decomposition converts the unsolvable global problem into locally valid rigid constraints — the trick is finding the granularity where the simple model is true. Matches the regime-conditional memory and free-space-representation evidence: the hard cases are systematically the ones simple methods can't touch, and progress comes from restructuring the problem rather than strengthening the misapplied regularizer. Temporal consistency claims need evaluation on moving content specifically, not scene-average. https://arxiv.org/abs/2612.40637
+
+- Grade: B+
+- Bucket: correctness-validation
