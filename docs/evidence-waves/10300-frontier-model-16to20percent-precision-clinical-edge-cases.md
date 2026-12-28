@@ -1,0 +1,6 @@
+# Wave: entry 10300 (2026-12-26)
+
+## 10300. EdgeCase-EHR measurement on case reports reformulated into realistic single-hospitalization records — community-curated signals about atypical patients: on admission-time outcome prediction, the best frontier model reaches only 16.7-20.4 percent precision on sepsis and acute organ failure, and models miss most of the authors' insights, especially on mechanisms and research questions. Retrospective reports mix visits and hindsight, so the pipeline applies verified corrections to limit temporal leakage and misattribution — the leakage correction itself is part of the measurement contribution. Average-case benchmarks certify nothing about anomaly performance: the edge cases are exactly where clinical value concentrates, and performance there is far below headline accuracy. Capability is distribution-tail-conditional: precision collapses on the cases that motivated the literature. Matches the fine-scale vegetation failure (10262) and resolution-conditional capability pattern — aggregate performance is a statement about the common cases, and deployment value often lives in the uncommon ones. Fine-tuning open models beats zero-shot prompting, suggesting the gap is partly exposure, not capability ceiling. https://arxiv.org/abs/2612.41423
+
+- Grade: A
+- Bucket: measurement-validity
