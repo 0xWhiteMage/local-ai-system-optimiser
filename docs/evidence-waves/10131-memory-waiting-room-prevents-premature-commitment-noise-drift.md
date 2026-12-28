@@ -1,0 +1,6 @@
+# Wave: entry 10131 (2026-12-26)
+
+## 10131. Memory-consolidation evaluation across three long-horizon dialogue benchmarks: agents must keep user memories stable for personalization while adapting to genuine change, but existing systems append every observation or overwrite by heuristic — making transient noise indistinguishable from real belief drift. Confidence-weighted beliefs with effective-surprisal gating — combining semantic deviation and contradiction evidence, downweighted when retrieval is diffuse — map each turn to maintain, profile, or correct: the profile stage acts as an explicit WAITING ROOM preventing premature commitment to noisy evidence, with consistent state-of-the-art accuracy. Memory governance is a classification problem before it is a storage problem: observations need evidentiary status, and most memory-system failures are misclassified evidence rather than missing capacity. The two-threshold structure acknowledges that commit-or-ignore is a false binary — ambiguous evidence warrants a third state with explicit downgrade paths. Long-horizon memory quality is determined by admission policy, echoing the harmful-entry-rate evidence: uncontrolled accumulation poisons personalization. https://arxiv.org/abs/2610.29467
+
+- Grade: A-
+- Bucket: memory-hierarchy
