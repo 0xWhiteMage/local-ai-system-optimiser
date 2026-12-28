@@ -1,0 +1,6 @@
+# Wave: entry 10405 (2026-12-26)
+
+## 10405. Statistical-inference uniformity analysis: the popular simultaneous-confidence-interval scheme assigns intervals of EQUAL LENGTH to all symbols regardless of empirical frequencies — while adaptive length proportional to estimated standard error achieves asymptotically exact coverage with better efficiency. Equal allocation is false fairness: rare events have wide uncertainty, frequent events narrow — uniform interval width overcovers the frequent and undercovers the rare, wasting the coverage budget exactly backwards. Precision-proportional allocation is the statistical version of the heterogeneity-routing pattern: measured uncertainty should determine resource allocation — here interval width — rather than uniform construction. The uniformity is invisible because it's symmetric: equal treatment feels principled — but symmetry of construction is not symmetry of fit, and the data's asymmetry is information the procedure discards. Matches the granularity-tradeoff and resolution-routing evidence: allocation proportional to measured local structure dominates uniform allocation wherever compared. Even inside classical statistics, default uniformity persists — audit the defaults. https://arxiv.org/abs/2612.40581
+
+- Grade: B+
+- Bucket: measurement-validity
