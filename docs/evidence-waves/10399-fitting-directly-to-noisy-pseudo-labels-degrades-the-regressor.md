@@ -1,0 +1,6 @@
+# Wave: entry 10399 (2026-12-26)
+
+## 10399. Pseudo-label noise-inheritance evidence for pose regression: metric ground truth is costly — so predictions from pretrained models provide pseudo-labels for unlabeled pairs, but these pseudo-labels are often noisy and directly fitting a pose regressor to them can DEGRADE its accuracy. Noise inheritance is not noise averaging: training on corrupted targets doesn't average the noise away — it imports the noise structure into the student's systematic error, because gradient descent fits correlation including the teacher's biases. The teacher-student noise asymmetry: teacher noise that's random per-example partially averages, but teacher noise that's systematic — model bias — transfers in full. Degradation possible means no free lunch: pseudo-labeling is advertised as supervision amplification, but the amplification applies to error as much as signal — net effect depends on noise structure, which must be measured not assumed. Matches the pseudo-label-vicious-cycle and imbalance evidence: selection and weighting of pseudo-labels is a measurement problem — which labels to trust is answerable only by validation against clean data. Unlabeled data is abundant, trust is scarce — the scarce resource controls quality. https://arxiv.org/abs/2612.40170
+
+- Grade: B+
+- Bucket: correctness-validation
