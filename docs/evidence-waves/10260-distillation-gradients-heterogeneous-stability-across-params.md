@@ -1,0 +1,6 @@
+# Wave: entry 10260 (2026-12-26)
+
+## 10260. Gradient-stability analysis of cross-architecture knowledge distillation: most methods optimize the student as a single parameter set, implicitly assuming teacher-driven and label-driven losses update all reachable parameters under uniform preference. Examining stability across parameter subsets shows teacher-driven and label-supervised gradients exhibit DIFFERENT empirical cross-mini-batch stability profiles on front representation-oriented vs back decision-proximal parameter groups. The uniform-update assumption is empirically false in heterogeneous students: the two supervisory signals fight differently in different parts of the network, so applying both everywhere is applying each where it does not belong. Parameter-subset gradient routing controls which signal writes where while preserving the objective — training-time routing of supervision by measured stability, not architecture symmetry. Matches the token-level credit assignment evidence: uniform treatment of heterogeneous update targets is a recurring source of training inefficiency, and measurement of the heterogeneity precedes exploiting it. https://arxiv.org/abs/2612.19647
+
+- Grade: A
+- Bucket: correctness-validation
