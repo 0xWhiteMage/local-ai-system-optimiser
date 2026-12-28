@@ -1,0 +1,6 @@
+# Wave: entry 10153 (2026-12-26)
+
+## 10153. Theoretical counterexample construction for diffusion and flow-matching samplers: small estimation errors do NOT guarantee Wasserstein convergence of Euler samplers even when learned continuous dynamics are close to exact — fixed smooth score estimates with arbitrarily small mean squared errors produce numerical samples converging to learned endpoints while all positive-order absolute moments DIVERGE, sending Wasserstein distance to any fixed distribution to infinity. Even with bounded globally-Lipschitz networks in fixed architectures, small errors give no uniform guarantee on the number of sampling steps. Model accuracy does not imply sampler accuracy: the approximation-estimation-convergence chain assumed throughout the diffusion literature has a gap that lives in the tails — mean squared error is blind to the moment growth that destroys the sampler. Projecting the denoiser onto a bounded convex set containing the data restores convergence without increasing score error: boundedness assumptions are load-bearing, not technicalities. Empirical sampler evaluation must measure tail behavior, not just average quality — averages certify samplers whose tails are broken. https://arxiv.org/abs/2607.08757
+
+- Grade: A
+- Bucket: correctness-validation
