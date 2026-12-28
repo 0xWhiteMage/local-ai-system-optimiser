@@ -1,0 +1,6 @@
+# Wave: entry 10270 (2026-12-26)
+
+## 10270. Analysis of GRPO post-training for autonomous driving: under structured driving rewards, variance-dependent scaling changes the relative optimization emphasis across rollout groups — and different treatments of that scaling induce COMPLEMENTARY driving specializations. Removing standard-deviation normalization yields a safety-oriented expert; variance-gated scaling produces a progress-oriented expert from the SAME base policy. The normalization constant is a policy-shaping hyperparameter, not a variance-reduction detail: how you scale by reward variance selects which behaviors get amplified, determining the specialist the training produces. One base policy, multiple experts through pure scaling choice — the diversity costs no extra base training. Implication for evaluation: comparing RL variants without controlling variance treatment confounds optimization machinery with capability — the scaling is part of the policy being trained, not the estimator. Matches the probability-reward and dynamic-sampling evidence: reward-shaping details are behavior-shaping decisions wearing statistical clothing. https://arxiv.org/abs/2612.38396
+
+- Grade: A
+- Bucket: correctness-validation
