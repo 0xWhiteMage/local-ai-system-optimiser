@@ -1,0 +1,6 @@
+# Wave: entry 10290 (2026-12-26)
+
+## 10290. Controlled substitution experiment on deep-research agents across 60 task-profile pairs: fixing research notes and user message, omitting or replacing the planning brief tests how much the brief shapes the report's apparent reader after search is complete. With alternatives chosen per reader, models match 49 of 60 controls to the original reader — in 20 of those the match survives omission but NOT replacement; swapping in another user's brief moves the report to the new user in 31 of 34 changed cases. The planning brief is a persistent behavioral attractor: its framing propagates through search into final output even though the research itself is complete and fixed. Input-framing leakage is not just a prompt-injection surface but a workflow-design property: whatever upstream documents shape, downstream outputs inherit — matches the early-evidence-fixation evidence (10156). Agent pipelines should treat upstream briefs as part of the output's provenance: the reader-targeting of a report is decided before research begins, and midstream evidence does not fully correct it. https://arxiv.org/abs/2612.38410
+
+- Grade: A
+- Bucket: measurement-validity
