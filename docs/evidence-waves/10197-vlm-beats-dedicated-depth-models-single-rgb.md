@@ -1,0 +1,6 @@
+# Wave: entry 10197 (2026-12-26)
+
+## 10197. Spatial-coding benchmark evaluating vision-language models reconstructing real scenes as executable 3D programs across driving, indoor and tabletop environments: a frontier VLM given a single uncalibrated RGB image outperforms ALL FIVE evaluated dedicated depth models in both macro-average absolute relative error and delta-1 accuracy across six datasets. The specialist-depth-estimation advantage has inverted at the frontier — generalist spatial coding through language-model reasoning beats specialized geometric pipelines on their own metrics. Depth-assisted reconstruction reduces mean geometric errors and improves downstream task success across all three simulated domains, and trajectories planned in reconstructed scenes transfer to physical robotic manipulation — closing the loop from perception through reconstruction to control. Specialist-generalist comparisons must be re-run continuously: the crossover point moves with model generations, and infrastructure decisions premised on specialist superiority age badly. Matches the specialist-beats-foundation evidence — the ordering is domain-dependent and time-dependent, not a fixed law. https://arxiv.org/abs/2612.39846
+
+- Grade: A
+- Bucket: measurement-validity
