@@ -1,0 +1,6 @@
+# Wave: entry 10234 (2026-12-26)
+
+## 10234. Target-side sparsification evidence for speculative decoding: existing methods improve only the draft side while the target model is kept dense and unchanged. Counter-intuitively, skipping selected TARGET layers reduces verification cost while simultaneously INCREASING draft acceptance and preserving or even improving downstream task performance — full-depth target verification is not optimal under domain-specific inference. Acceptance- and metric-aware breadth search explores multi-layer skip configurations stored per domain. Target-side computation is partially redundant for verification purposes: the target does not need its full representational depth to check drafts it would have written similarly at shallower depth. Combined with the consumer-hardware speculation advantage (10063), this pushes speculative decoding further toward the highest-leverage consumer-inference technique: two orthogonal multiplicative levers (draft depth and target depth) now both documented as tunable without quality loss. Verification depth, like draft depth, is a workload-conditional parameter worth sweeping. https://arxiv.org/abs/2609.26100
+
+- Grade: A
+- Bucket: quantization-compression
