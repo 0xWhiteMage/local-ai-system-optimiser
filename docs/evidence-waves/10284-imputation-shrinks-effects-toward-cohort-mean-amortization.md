@@ -1,0 +1,6 @@
+# Wave: entry 10284 (2026-12-26)
+
+## 10284. Controlled measurement of reconstruction substitution in EEG science across cognitive comparisons: population-trained imputers recover realistic-looking waveforms, but substituting them for corrupted trials introduces cross-subject amortization bias — population models target cohort expectations while individual responses vary widely. Direct substitution SHRINKS measured contrasts toward cohort means (beta 0.83), degrades interval coverage, and yields LARGER error than simply rejecting 25 percent of trials across 19 of 21 comparisons. Realistic-looking reconstruction is not valid measurement: plausibility is evaluated against the population distribution, but scientific inference needs the individual truth — and the gap systematically biases effect sizes downward. The honest baseline comparison is the tell: imputation must beat trial REJECTION, not corruption — and here it mostly doesn't. Matches the regression-to-mean self-rewriting erosion evidence (10113): any system generating from a population prior pulls individual measurements toward the mean, and downstream statistics inherit the shrinkage silently. Data-quality interventions change the estimand — the bias is structural, not noise. https://arxiv.org/abs/2612.25230
+
+- Grade: A
+- Bucket: measurement-validity
