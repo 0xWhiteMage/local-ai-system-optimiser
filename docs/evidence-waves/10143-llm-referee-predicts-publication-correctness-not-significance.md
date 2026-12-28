@@ -1,0 +1,6 @@
+# Wave: entry 10143 (2026-12-26)
+
+## 10143. Refereeing evaluation using post-training-cutoff conference papers in accounting and finance, comparing LLM verdicts with publication outcomes over the following two years: papers scored one standard deviation higher are about 30 percent more likely to reach a leading journal, net of author reputation — but the predictive information comes entirely from judgments of correctness and exposition, NOT originality or significance. A referee guide stressing importance does not help, and the correctness-contribution split holds for a newer model. LLMs can check whether research is right but not whether it matters: the decomposition is stable across model generations, suggesting it is structural rather than capability-limited — significance judgment requires field-level context that technical correctness does not. The division of labor this implies — technical check to the model, contribution judgment to people — matches the peer-review scaling evidence: reviewer scarcity is partly correctness-checking scarcity, and that portion is automatable. Using LLM review scores as overall quality proxies overstates what they measure. https://arxiv.org/abs/2610.18435
+
+- Grade: A
+- Bucket: measurement-validity
