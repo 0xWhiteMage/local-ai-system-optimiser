@@ -1,0 +1,6 @@
+# Wave: entry 10163 (2026-12-26)
+
+## 10163. Deployment-time measurement on TOFU and MUSE benchmarks across multiple unlearning backbones: knowledge suppressed by LLM unlearning RESURFACES under adaptive multi-turn attacks — direct confirmation that static unlearning is cosmetic under adversarial re-questioning, matching the name-suppression evidence. The defence requires continual test-time adaptation: a fact-aware detector identifies leakage in drafts, triggering selective LoRA updates guided by a history-isolated reference, with accepted updates persisting across interactions to accumulate protection plus rollback constraints limiting utility damage. Frozen-adapter evaluation and matched-history replay demonstrate persistent protection beyond output interception, transferring even to facts and authors excluded from the online adaptation. Security significance: unlearning is not a one-shot transformation but an ongoing adversarial process — any system certifying unlearning as a permanent state is certifying a snapshot. Deployment-time defence cost is continuous, so the economics of unlearning-as-compliance must include perpetual adaptation. https://arxiv.org/abs/2612.40435
+
+- Grade: A
+- Bucket: security-privacy
