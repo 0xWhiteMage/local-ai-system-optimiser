@@ -1,0 +1,6 @@
+# Wave: entry 10299 (2026-12-26)
+
+## 10299. Cross-lingual multimodal fact-verification measurement across 81 configurations: small vision-language models suffer severe, disproportionate accuracy collapse on low-resource languages while large proprietary models remain robust — and closing the gap traditionally requires prohibitive scale or language-specific fine-tuning. Inference-time offset vectors estimated from parallel claim-evidence instances substantially recover accuracy and F1 in low-resource settings, outperforming translation-based and steering baselines — with calibration offset norms exposed as a diagnostic proxy. The capability exists but is misaligned: the collapse is a representational offset, not a knowledge absence, so arithmetic correction at inference recovers what retraining would cost prohibitive scale to fix. Matches the wired-limit and runtime-configuration evidence pattern: deployment-time corrections targeting the right structural parameter outperform brute-force capacity increases. The offset-norm diagnostic is itself valuable — the magnitude of correction needed measures the representation gap before any repair is attempted. Low-resource deployment need not mean low capability — it may mean uncalibrated capability. https://arxiv.org/abs/2611.27421
+
+- Grade: A
+- Bucket: correctness-validation
