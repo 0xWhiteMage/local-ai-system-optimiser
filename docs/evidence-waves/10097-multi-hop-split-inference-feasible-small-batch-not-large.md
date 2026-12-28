@@ -1,0 +1,6 @@
+# Wave: entry 10097 (2026-12-26)
+
+## 10097. Architecture evaluation of multi-hop split inference chained through software-defined networking with sub-models as transparent proxies: feasibility holds particularly for latency-sensitive inference at SMALL batch sizes, with dynamic path reconfiguration adapting to changing network conditions. The batch-size dependence is structural: splitting distributes compute at the cost of network round-trips, and batching amortizes network cost in favor of the datacenter-style consolidation the split was meant to avoid — split inference and batching efficiency pull in opposite directions. Interactive single-stream edge inference is exactly the small-batch regime where splitting wins, meaning consumer and edge deployment economics favor distribution while throughput-optimized serving favors consolidation — the two literatures measure the same architecture in opposite regimes and both are right. Inference-serving evidence must name its batch-size regime as load-bearing: latency-sensitive single-user results do not transfer to throughput-oriented multi-tenant serving or vice versa. https://arxiv.org/abs/2509.10001
+
+- Grade: A-
+- Bucket: memory-hierarchy
