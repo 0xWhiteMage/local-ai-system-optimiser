@@ -1,0 +1,6 @@
+# Wave: entry 10344 (2026-12-26)
+
+## 10344. World-action-model representation analysis: view-indexed video predictors expend multi-billion-parameter backbones on photometric appearance, and Lagrangian 3D surface-point trajectories define no state variable at fixed workspace coordinates — leaving vacated free-space clearance and newly exposed occluded structures unsupervised. Manipulation depends on what's NOT there: free space is where motion goes, occluded structure is what interaction reveals — but surface-centric and appearance-centric representations allocate no capacity to either. State representation determines what's supervisable: view-indexed models can be trained on pixel error, point-tracked models on trajectory error — neither produces a learning signal about empty space or hidden geometry because neither represents them. A view-invariant volumetric workspace representation operating from calibrated RGB without depth sensors demonstrates the representational alternative. Matches the capability-placement evidence: what a model can learn is bounded by what its state can express — supervision can't reach structure the representation doesn't contain. Representation choice is capability design, not compression detail. https://arxiv.org/abs/2612.40194
+
+- Grade: A
+- Bucket: correctness-validation
