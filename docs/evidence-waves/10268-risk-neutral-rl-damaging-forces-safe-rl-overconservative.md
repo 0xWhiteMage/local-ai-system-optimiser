@@ -1,0 +1,6 @@
+# Wave: entry 10268 (2026-12-26)
+
+## 10268. Contact-rich manipulation evidence across four real-robot tasks: complex contact dynamics turn small pose errors into large interaction forces, and existing methods fail in opposite directions — imitation learning suffers distribution shift, risk-neutral reinforcement learning generates HARDWARE-DAMAGING forces, and safe RL becomes unstable or over-conservative under non-convex contact constraints. Decoupling reward maximization from inference-time cost-aware action refinement — a differentiable cost critic refines action chunks with high predicted cumulative cost before execution — reduces cost-boundary exceedances and peak contact forces. Risk neutrality in physical learning is dangerous by construction: the expected reward objective does not price variance in damage, so unconstrained optimization walks exactly into the regimes hardware cannot tolerate. The decoupling pattern generalizes: separating what-to-achieve learning from what-to-avoid enforcement lets each be optimized in the form it is best expressed — matching the compile-specialist evidence that structure separation beats joint training when constraints and objectives have different geometries. https://arxiv.org/abs/2612.40531
+
+- Grade: A
+- Bucket: correctness-validation
