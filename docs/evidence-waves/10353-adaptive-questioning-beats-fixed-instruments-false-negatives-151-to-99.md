@@ -1,0 +1,6 @@
+# Wave: entry 10353 (2026-12-26)
+
+## 10353. Adaptive-assessment measurement evidence from depression screening: among 152 people with identical answers on three questionnaire items, adding a speech score raised AUC from 0.50 to 0.60 — identical fixed-item responses conceal heterogeneous true states that fixed instruments cannot further discriminate. An adaptive policy asking up to five questions averaged 4.07 items while reducing false negatives 151 to 99 compared with fixed questions plus speech. Fixed instruments hit an information ceiling: once responses are identical, additional fixed items repeat already-exhausted questions — only adaptive selection targeting the remaining uncertainty adds information. Measurement cost and accuracy are jointly improvable when the instrument adapts: fewer average items AND fewer errors, because each question is chosen for its discrimination value on this respondent rather than population-average value. Matches the adaptive-compute and per-input-policy evidence: uniform measurement is uniform waste — adaptive allocation dominates on both cost and accuracy margins simultaneously. Instrument design should treat question selection as a sequential decision problem, not a fixed form. https://arxiv.org/abs/2612.39864
+
+- Grade: B+
+- Bucket: measurement-validity
