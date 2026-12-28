@@ -1,0 +1,6 @@
+# Wave: entry 10233 (2026-12-26)
+
+## 10233. Empirical study of requirements-to-code traceability link recovery across four public datasets under two frameworks: automated techniques have advanced greatly, but the large semantic gap between vague natural-language requirements and precise code still hinders recovery — and most existing approaches optimize the traceability ALGORITHM while ignoring the inherent quality of the requirement descriptions, preventing fundamental reduction of the gap. Normalizing the requirements themselves — decomposing raw requirements into standardized use-case specifications — strengthens semantic representation and mitigates divergence where algorithm improvement could not. Input-quality is the binding constraint: when inputs are vague, retrieval sophistication hits a ceiling set by the input, not the algorithm. Matches the prefill-attention and evidence-structure evidence: pipeline stages upstream of the algorithm often dominate downstream performance, yet attract less optimization attention because they are unglamorous. Before tuning retrieval, measure how much of the failure is input-side. Applies broadly to RAG pipelines: chunk quality bounds retrieval quality. https://arxiv.org/abs/2608.15726
+
+- Grade: A
+- Bucket: measurement-validity
