@@ -1,0 +1,6 @@
+# Wave: entry 10180 (2026-12-26)
+
+## 10180. Diagnostic simulation benchmark for whole-body humanoid loco-manipulation with 18 tasks, 62 scored stages, 1,800 demonstrations and 4,320 evaluation trials: in 48 of 61 pairwise comparisons with IDENTICAL whole-task success rates, mean stage scores revealed differences in how far methods progressed — binary task success is a saturation-prone metric that hides exactly the variation needed for policy selection. Under shifted initial conditions all six methods dropped more on grasp adjustment and object placement than on approach and alignment — failure-mode decomposition is stage-specific. Simulator calibrated against real-world measurements preserved the real-world ranking on all four tasks in zero-shot evaluation — simulation fidelity is measurable and rank-preserving when deliberately validated. Measurement granularity determines selection power: aggregate success rates discard the variance structure; staged evaluation without interrupting execution keeps it. Benchmark design lesson generalizes — decompose outcomes into stages, validate the simulator against reality, and measure where methods stop, not just whether they finish. https://arxiv.org/abs/2612.41209
+
+- Grade: A
+- Bucket: measurement-validity
