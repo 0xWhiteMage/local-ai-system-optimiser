@@ -1,0 +1,6 @@
+# Wave: entry 10067 (2026-12-26)
+
+## 10067. Controlled comparison of world-action versus vision-language-action robot policies with pretrained backbones, identical 638M action experts, same demonstrations, and same training schedules — removing the confounds that usually contaminate architecture comparisons: the world-action model wins 62 of 114 tasks across three simulation benchmarks with 20 ties, and its lead GROWS under perturbation from 1.05 points to 6.43 and 9.08. On real-world tasks it completes 78 versus 72 percent of standard trials and 40 versus 26.7 percent with distractors; the gap also widens with more data, where the VLA actually declines. Robustness differences are invisible at nominal conditions: the architectures are nearly tied in-distribution while diverging multi-fold under distribution shift, so benchmark comparisons at nominal settings systematically under-measure the deployment-relevant difference. Most published architecture comparisons conflate backbone, expert, and data differences — controlling them reveals the architecture effect itself is moderate at baseline but compounding under stress. Evaluation emphasizing perturbation conditions changes the ranking conclusion. https://arxiv.org/abs/2612.41454
+
+- Grade: A
+- Bucket: measurement-validity
