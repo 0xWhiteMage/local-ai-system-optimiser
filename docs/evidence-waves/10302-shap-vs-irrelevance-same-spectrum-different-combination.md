@@ -1,0 +1,6 @@
+# Wave: entry 10302 (2026-12-26)
+
+## 10302. Unified spectral framework comparing explanation notions for Boolean classifiers: SHAP values, abductive explanations and formal feature irrelevance disagree because they combine the SAME spectral terms differently — SHAP reweights interactions by their order, whereas irrelevance is governed by exact cancellations. The disagreement is a weighting-scheme choice, not a factual one: explanation methods do not measure different things, they aggregate the same interaction terms with different importance weights. Yields bounds on the SHAP value of irrelevant features. Explanation choice is value-laden even when methods are mathematically rigorous: the spectral content is objective, but which combination answers the user's question depends on what the question is. Implication for audit pipelines: reporting one explanation method's output as THE explanation conceals an aggregation choice — irrelevance-certified features can carry nonzero SHAP values and vice versa. Matches the grader-variance and explanation-method evidence: the measurement instrument's internal weights are part of the result. https://arxiv.org/abs/2612.40833
+
+- Grade: A
+- Bucket: measurement-validity
