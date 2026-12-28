@@ -1,0 +1,6 @@
+# Wave: entry 10124 (2026-12-26)
+
+## 10124. Theoretical and empirical analysis of transformer scaling in sequential recommendation: increasing model size improves accuracy while SIMULTANEOUSLY amplifying popularity bias — over-recommending popular items at the expense of niche ones, reinforcing Matthew-effect and filter-bubble dynamics. The mechanism is identified: attention aggregation and feed-forward projections synergistically induce severe spectral collapse in predictions as depth increases, directly translating scale into bias amplification. Constraining attention column-sums and feed-forward spectral norms mitigates the collapse while improving both accuracy and long-tail metrics. Scaling is not a neutral capability multiplier: it systematically reshapes output distributions in ways accuracy metrics do not capture — the same scale-up that improves the benchmark degrades the ecosystem the benchmark ignores. Spectral properties of the prediction distribution are a load-bearing health metric invisible to accuracy evaluation. Mechanism-level mitigation beats post-hoc debiasing because the bias is architectural, not data-residual. https://arxiv.org/abs/2606.21911
+
+- Grade: A
+- Bucket: measurement-validity
