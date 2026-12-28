@@ -1,0 +1,6 @@
+# Wave: entry 10077 (2026-12-26)
+
+## 10077. Parallel-decoding measurement with a continuous diffusion language model adapted from a Qwen3-0.6B checkpoint: joint denoising of token blocks outperforms the autoregressive baseline trained on the same checkpoint and same instruction data — 52.44 versus 50.61 pass@1 on HumanEval, 78.85 versus 78.01 on GSM8K — without next-token-prediction verification, and the same model serves as a strong speculative drafter averaging 15.97/13.98 accepted draft tokens per proposal under strict greedy verification and 28.33/25.78 under top-p verification with single-token repair. Acceptance-length ceilings reported in the speculation literature are partly drafter-architecture artifacts: a drafter trained for parallel block generation rather than autoregressive continuation accepts several times more tokens per proposal. Since speculation speedup scales with accepted length per verification, drafter architecture — not just target-verification cost — is a first-order inference-optimisation lever for bandwidth-bound consumer decoding. Confidence along the denoising trajectory predicts which leading tokens are committable, making adaptive commitment length practical. https://arxiv.org/abs/2612.40371
+
+- Grade: A-
+- Bucket: memory-hierarchy
