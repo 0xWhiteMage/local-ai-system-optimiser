@@ -1,0 +1,6 @@
+# Wave: entry 10113 (2026-12-26)
+
+## 10113. Systematic study of feedback-free self-evolution of expert-written agent skills: models rewriting skills round after round without any task, run, or judgment LOSE value rather than improve — every tested model performs worse with self-rewritten skills on every benchmark, by 15 points on average after thirty rounds. Rewriting pulls skills toward the model's own prior — what it would write from the topic alone — and gives up FIRST the knowledge outside that prior. An expert skill is valuable largely for what the model does not write on its own: self-improvement without external feedback is knowledge erosion toward the prior, systematically deleting exactly the content that justified the skill. Restoring the out-of-prior knowledge recovers much of the lost pass rate, and marking it in place raises pass rate 4.8 points. The self-improvement literature's default assumption — that iterative refinement by the model improves artifacts — is inverted when feedback is absent: unopinionated rewriting is regression to the mean. External grounding is not optional for self-evolution loops; it is the entire mechanism. https://arxiv.org/abs/2611.25534
+
+- Grade: A
+- Bucket: measurement-validity
