@@ -1,0 +1,6 @@
+# Wave: entry 10128 (2026-12-26)
+
+## 10128. Training-free sampler measurement for continuous diffusion language models: extrapolating changes in model predictions to strengthen cross-position feedback generates 1024-token passages in just 16 function evaluations — 45x faster than 1024-step native sampling while MORE THAN HALVING generative perplexity at higher within-sample entropy, with blind evaluations favoring the few-step output on both datasets. Fewer compute steps AND better text: accurate integration of the probability-flow ODE produces incompatible combinations of individually plausible tokens when the model underestimates dependence — the fine-grained sampler is precisely wrong, and fewer steps with feedback get closer to the joint distribution than the exact marginal following. Speed-quality tradeoffs in iterative generation are partly sampler-design artifacts: the presumed compute-quality frontier moved in both directions simultaneously from a pure algorithm change on a frozen model. The noise levels where positions influence each other are a narrow band — concentrating evaluations there is the leverage. Consumer-inference implication: diffusion decoding speed depends on sampler quality, not model retraining. https://arxiv.org/abs/2612.41338
+
+- Grade: A
+- Bucket: memory-hierarchy
