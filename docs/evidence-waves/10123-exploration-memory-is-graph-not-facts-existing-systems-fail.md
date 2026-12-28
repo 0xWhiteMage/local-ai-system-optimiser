@@ -1,0 +1,6 @@
+# Wave: entry 10123 (2026-12-26)
+
+## 10123. Graph-based evaluation of long-term memory in exploration tasks — 224 dialogues and 2,018 questions derived from exploration-graph structures: scientific research and software development proceed along evolving trial-and-error trajectories requiring memory not just of facts but of how solutions were tested against intermediate outcomes and how attempts were revised or revived. Existing long-term memory research focuses on factual recall and updates, overlooking the interconnected structure — and the benchmark poses a significant challenge to existing retrieval- and memory-based systems while graph-organized memory with neighbor-expansion retrieval performs substantially better and generalizes externally. Memory architecture should match task topology: flat fact-stores are structurally wrong for exploration because the VALUE of a memory lies in its revision lineage and branching relationships, not its content alone. Forgetting a fact and forgetting that the fact was already falsified are different failures — only graph memory represents the second. Memory evaluation must test counterfactual-structure questions, not just retrieval of stored content. https://arxiv.org/abs/2611.06414
+
+- Grade: A-
+- Bucket: memory-hierarchy
