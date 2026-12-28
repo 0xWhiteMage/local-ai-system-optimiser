@@ -1,0 +1,6 @@
+# Wave: entry 10125 (2026-12-26)
+
+## 10125. Stencil-computation measurement on Arm Scalable Matrix Extension: organizing execution around output lifetimes with rolling accumulation achieves up to 12.98x over auto-vectorized implementations and 2.29x on average over state-of-the-art stencil methods — while existing matrix-based mappings generally cannot execute one-dimensional stencils on matrix units at all, and utilization depends strongly on stencil shape. Matrix-unit capability is not utilization: hardware with matrix acceleration leaves most of it idle for regular-grid workloads because the natural data layout mismatches the outer-product computation pattern, and fixed output blocks pay startup and retirement costs dominating small-grid execution. Reorganizing computation around output lifetimes rather than input layout is what unlocks the hardware — algorithm-hardware shape matching, not the hardware itself. Arm matrix-extension evidence is directly relevant to consumer ARM inference: the utilization gap between auto-vectorized and shape-matched execution is an order of magnitude on the same silicon, consistent with the runtime-engineering-lever evidence on GPU. https://arxiv.org/abs/2612.41088
+
+- Grade: A-
+- Bucket: memory-hierarchy
