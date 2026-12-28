@@ -1,0 +1,6 @@
+# Wave: entry 10415 (2026-12-26)
+
+## 10415. Tool-calling benchmark statistical-validity evidence: 13,720 predictions across 28 configurations — the leaderboard leader's 1.01-point advantage has a paired 95% interval of [-1.93, 4.17]: statistically indistinguishable from the runner-up despite the ranking. Leaderboard position is noise dressed as order: small gaps dominate published leaderboards, and unpaired or missing interval analysis converts sampling variation into model rankings. Composition controls measured discrimination: removing post-result stops and then easy decisions WIDENS median pairwise gaps from 2.76 to 4.17 points — which decisions count determines which differences appear; benchmark difficulty composition is a measurement parameter, not a fixed property. Repeated runs expose variance: nine repeated runs quantify what single runs hide — deterministic-appearing benchmarks have execution variance that rankings ignore. Matches the pairing-structure and evaluation-inversion evidence: single-number comparisons without paired analysis certify noise. Benchmark consumers should demand paired intervals before treating rankings as information — and most published rankings wouldn't survive. The honest leaderboard reports intervals, not just positions. https://arxiv.org/abs/2612.39880
+
+- Grade: A
+- Bucket: measurement-validity
