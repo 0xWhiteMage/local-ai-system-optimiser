@@ -1,0 +1,6 @@
+# Wave: entry 10105 (2026-12-26)
+
+## 10105. Evaluation of proactive video assistants: deciding at each step only whether to respond or remain silent means that if an event appears imminent but never occurs, an assistant can ignore the changing evidence and STILL predict every binary label correctly — the label space cannot represent preparation, so preparation quality is invisible to the benchmark. A four-state controller — wait, prepare, cancel preparation, respond — with targets recomputed from reviewed evidence and the student's own action history outperforms continued fine-tuning on all eight timing metrics, gaining 2.92-8.00 points across three benchmarks, while state-guided compression cuts median controller latency 31.7 percent. Label-space design determines what evaluation can measure: binary supervision structurally cannot teach cancellation, since only pending preparations can be canceled and nothing in the label records the pending state. Real-time interaction quality lives in the states between input and output — systems and benchmarks that compress interaction to response-or-not miss the temporal structure where the capability differences actually are. https://arxiv.org/abs/2612.36752
+
+- Grade: A
+- Bucket: measurement-validity
