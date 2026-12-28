@@ -1,0 +1,6 @@
+# Wave: entry 10254 (2026-12-26)
+
+## 10254. Registered-endpoint measurement of the presentation-processing cost in mammography AI on 1,200 simulated mammograms: the field trains almost only on for-presentation images, and the cost is commonly attributed to reduced dynamic range — measured step by step on identical exposures. The selected classifier reaches AUC 0.935 on detector-linear data vs 0.917 after logarithmic attenuation, percentile windowing and 8-bit quantization — a paired difference of 0.018 (95% CI 0.007-0.030, p significant). The measurement chain itself destroys task-relevant signal before the model ever sees it: each display-oriented transformation is lossy, and the cumulative cost is detectable even at small effect sizes when measured properly with pairing. Training-data provenance is a measurement-chain property: what the imaging pipeline chose to throw away for human viewers bounds what AI can learn. Matches the mammography-geometry artifact evidence (9973) — the modality keeps producing measurement-validity lessons: artifact signals inflate, processing pipelines deflate, and neither is visible without deliberate decomposition. Sensor-to-model data lineage deserves the same scrutiny as the model. https://arxiv.org/abs/2612.01857
+
+- Grade: A
+- Bucket: measurement-validity
