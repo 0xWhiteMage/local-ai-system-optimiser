@@ -1,0 +1,6 @@
+# Wave: entry 10122 (2026-12-26)
+
+## 10122. Counterfactual-perturbation evaluation of code LLMs — minimal input changes with maximal output consequences: many models drop more than 10 percent versus original problems, exposing that benchmarks measuring difficulty and diversity overlook detail SENSITIVITY entirely. Models solving hard problems can miss the meaning of small specification changes — correctness on the original is partly pattern-completion robust to nothing. Instruction fine-tuning with sensitivity as a third selection dimension improves counterfactual performance over 2 percent and LiveCodeBench more than 10 percent: sensitivity is trainable and transfers to general performance, suggesting it was never a separate capability but a measurement dimension the training distribution ignored. Evaluation dimensions left unmeasured become capabilities left untrained: benchmark composition silently determines optimization targets, and the sensitivity gap only became visible when someone built the perturbation benchmark. General measurement lesson: capability dimensions absent from evaluation suites decay regardless of their deployment importance. https://arxiv.org/abs/2505.14597
+
+- Grade: A
+- Bucket: measurement-validity
