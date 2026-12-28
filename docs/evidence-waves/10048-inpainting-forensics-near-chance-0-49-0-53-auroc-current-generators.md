@@ -1,0 +1,6 @@
+# Wave: entry 10048 (2026-12-26)
+
+## 10048. InpaintTrace benchmark of 24,000 object-level manipulations from six inpainting and editing models with temporal release-order evaluation: five publicly available localization checkpoints yield pixel-level AUROC 0.487 to 0.530 — essentially CHANCE — on current generators. Fine-tuning on the benchmark raises in-domain AUROC to 0.843, but the temporal protocol exists precisely because detectors trained on past generators face unseen future ones: forensic capability trails generation capability and the gap is structural, since every deployed detector was trained on already-obsolete generators. Manipulation detection as currently deployed provides almost no evidence about current-generation content: a negative forensic scan carries near-zero information, so authentication cannot rest on detection. The in-domain fine-tuning gain itself demonstrates the measurement trap — detector benchmark numbers reflect generator-epoch alignment, not forensic power. Provenance infrastructure (signing at creation) remains the only evidence channel that does not degrade as generation improves. https://arxiv.org/abs/2612.40548
+
+- Grade: A
+- Bucket: security-privacy
