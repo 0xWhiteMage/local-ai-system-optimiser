@@ -1,0 +1,6 @@
+# Wave: entry 10212 (2026-12-26)
+
+## 10212. Algebraic evaluation of video generation and editing models — 1,080 human-curated items testing six laws (identity, idempotence, inverse, commutativity, non-commutativity, last-write-wins) across six task families, 10 open models and 27 model-task pairs: NO model follows instructions reliably — human raters pass 10.8 percent of a weighted sample, and no law beyond Identity exceeds 6.4 percent. Visual quality is high (0.713) while operation accuracy is low (0.252) — output quality measurement certifies operational incompetence. About 94 percent of rated two-step paths fail at the start or first step, BEFORE the algebraic law is even tested. A no-op should change nothing, a repeated edit should add nothing, an undo should restore the start — these are the compositional contracts editing systems implicitly promise, and current models break them almost always. Benchmarks judging each output in isolation cannot see operational failure: the defect only exists across operation sequences. The two-stage judge validated against blinded humans at kappa 0.65 versus 0.29 for direct questioning — measurement design matters as much as the finding. https://arxiv.org/abs/2612.41416
+
+- Grade: A
+- Bucket: measurement-validity
