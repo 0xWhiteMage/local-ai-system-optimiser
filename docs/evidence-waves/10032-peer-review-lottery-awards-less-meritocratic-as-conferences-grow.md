@@ -1,0 +1,6 @@
+# Wave: entry 10032 (2026-12-26)
+
+## 10032. Scaling-law analysis of ML conference peer review grounded in independent-committee outcomes and calibrated to NeurIPS 2014 and 2021 experimental data: submissions per tier follow power laws in conference size — acceptances scale as N^1.05 remaining size-invariant but coin tosses, orals N^0.59 and spotlights N^0.70 live in the middle, while Best Papers scale as N^0 — a lottery among good papers becoming ever LESS meritocratic as submissions grow. Chairs give about half of awards to papers the scores would not pick, usually without saying why, and more reviewers cannot fix the award process because the chair unilaterally decides. The quality signal of the venue system degrades with scale exactly where it matters most: growth adds noise to the top tier faster than it adds scrutiny. Bibliometric evaluation of researchers and systems inherits this noise — best paper awards measure committee variance, not paper quality differentials, and the degradation is a scaling law not a fixable glitch. Meta-evidence infrastructure measuring science itself has the same measurement-validity obligations as any benchmark. https://arxiv.org/abs/2612.39915
+
+- Grade: A
+- Bucket: measurement-validity
