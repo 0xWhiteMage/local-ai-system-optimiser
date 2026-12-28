@@ -1,0 +1,6 @@
+# Wave: entry 10133 (2026-12-26)
+
+## 10133. Evaluation of retrieval-augmented personalization for brain-computer interfaces across two datasets and frozen foundation-model embeddings: within-session stores with TRUE labels improve accuracy 7-22 points, but self-labelled stores gain at most about two — the improvement is oracle-dependent. Across sessions, earlier-session stores change accuracy by minus 0.4 to plus 2.4 points — effectively nothing. The mechanism is exposed: when the query's own session is in the store it supplies 19 percent of entries but 33-84 percent of RETRIEVALS — the retrieval neighbourhood is dominated by session identity rather than the workload state it is supposed to personalize on, and neighbours match the query's task level barely above chance (0.35-0.39 versus 0.33). Retrieval finds the recording conditions, not the cognitive state: embedding similarity in neurophysiological data indexes session artefacts. The oracle-vs-self-labelled gap shows the gain attributed to retrieval architecture was substantially a label-quality gain. Cross-session generalization — the actual deployment requirement — is where the technique fails, and within-session evaluation systematically overstates it. https://arxiv.org/abs/2612.33768
+
+- Grade: A
+- Bucket: measurement-validity
