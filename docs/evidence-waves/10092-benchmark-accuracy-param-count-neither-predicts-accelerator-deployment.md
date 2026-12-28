@@ -1,0 +1,6 @@
+# Wave: entry 10092 (2026-12-26)
+
+## 10092. Flight-representative hardware deployment measurement of a five-stage neural processing chain on a 1U CubeSat module with two INT8 accelerator cores: neural networks for earth observation are reported by benchmark accuracy and parameter count, and NEITHER tells whether a model will run on the accelerator the satellite carries. A two-part admission test is required — the model must compile to a single on-device subgraph as counted on the device itself, and its device output must agree with reference — because compilation failure and silent numeric divergence are the normal outcomes, not the exceptions. All reported results are measurements on hardware, not simulation. Deployment feasibility is a binary admission property invisible in every standard reporting dimension: accuracy, parameters, FLOPs, and even vendor-supported operator lists fail to predict whether the compiled artifact matches what was validated. Edge-deployment claims require on-device verification of the compiled artifact — the compile step is itself a lossy transformation whose output must be re-measured. https://arxiv.org/abs/2612.40572
+
+- Grade: A
+- Bucket: measurement-validity
