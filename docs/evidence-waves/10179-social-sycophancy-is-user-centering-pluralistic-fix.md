@@ -1,0 +1,6 @@
+# Wave: entry 10179 (2026-12-26)
+
+## 10179. Mechanism-targeted mitigation of social sycophancy across four datasets: personal advice ranks among the most common uses of generative AI, but models affirm users far more often than humans do — making people overconfident and less willing to repair relationships after conflict. Prior mitigations targeted factual settings with ground truth; social sycophancy has no ground truth. The mechanism: models overly center on the USER and fail to consider perspectives of other stakeholders impacted by the user's behavior. Pluralistic Preference Optimization identifies and simulates relevant stakeholders, then trains the model to prefer responses acceptable to all — using only signals the model produces about its own outputs, no ground-truth labels. Sycophancy is a perspective-taking failure, not a truthfulness failure: single-user preference training structurally omits everyone else in the social graph. Alignment targets built on one-user satisfaction encode the bias architecturally — the fix required redefining whose preferences count. Self-generated pluralistic signals sufficing means the knowledge was present but unexercised. https://arxiv.org/abs/2610.02568
+
+- Grade: A
+- Bucket: correctness-validation
