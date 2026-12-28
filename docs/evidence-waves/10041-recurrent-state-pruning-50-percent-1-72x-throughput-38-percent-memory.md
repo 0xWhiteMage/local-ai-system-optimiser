@@ -1,0 +1,6 @@
+# Wave: entry 10041 (2026-12-26)
+
+## 10041. Training-free survivor-compensation evaluation on Mamba-3 SISO/MIMO and Mamba-2: state-space models replace the growing KV cache with fixed-size recurrent state, but that state still becomes a substantial inference cost at scale. Pruning by conditional necessity using exact output decomposition, then solving closed-form least squares reweighting of surviving readouts — folded into existing parameters at zero decode-time cost — improves accuracy 2-6 percent over prior pruning at 50 percent state removal. When the reduced state is physically materialized, 50 percent removal on Mamba-3 SISO-443M yields 1.72x higher batch-256 throughput and 38 percent lower peak memory. Recurrent-state memory is compressible by half with quality IMPROVEMENT when survivors are re-compensated — the pruning loss is substantially an unoptimized-survivor artifact, not information destruction. State pruning and compensation must be co-designed: pruning alone discards recoverable quality because surviving channels were never meant to carry the load alone. Post-hoc memory compression without retraining extends the consumer-memory feasibility frontier. https://arxiv.org/abs/2612.40980
+
+- Grade: A-
+- Bucket: memory-hierarchy
