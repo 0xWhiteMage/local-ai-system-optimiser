@@ -1,0 +1,6 @@
+# Wave: entry 10130 (2026-12-26)
+
+## 10130. Real-time agent measurement with a 9.5B full-duplex multimodal model unifying continuous speech, live screen observation, tool invocation, and GUI control on a shared timeline: cascade and foreground-background pipelines struggle with pause timing and cannot reliably halt or redirect actions mid-execution — the architecture itself forecloses interruption. Closed-loop online reinforcement learning on live Ubuntu desktops — optimizing multi-step execution from environment feedback directly — reaches 55 percent Pass@1 and 94.8 percent Tool F1 on spoken tool calling, surpassing all released open-weight baselines and ranking first on overlap discrimination ahead of GPT-Live and Gemini Live. Real-time capability at consumer scale is a training-paradigm property: the same 9.5B backbone without closed-loop RL cannot handle interruptions, and pipeline composition cannot repair what the interaction architecture prohibits. The halt-and-redirect capability is the decisive test — mid-execution control is where turn-based designs fail regardless of accuracy. Small open models with correct interaction architecture beat large models with wrong ones at real-time control. https://arxiv.org/abs/2612.40869
+
+- Grade: A-
+- Bucket: correctness-validation
