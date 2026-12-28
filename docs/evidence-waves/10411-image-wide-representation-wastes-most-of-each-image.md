@@ -1,0 +1,6 @@
+# Wave: entry 10411 (2026-12-26)
+
+## 10411. Self-supervised training data-efficiency analysis: encoders need many images — but a scene contains many objects, and aligning per-object rather than image-wide representations extracts MORE SIGNAL from every image. Image-level supervision is granularity waste: treating each image as one training signal discards the compositional structure — a scene with eight objects offers eight alignment opportunities the image-wide loss compresses into one. Masks change the supervision unit: human or segmentation-model masks restructure what one image teaches — the data multiplication is free because the objects were always there; only the training signal ignored them. Data efficiency is supervision design: the same pixels support wildly different amounts of learning depending on what the loss asks about them — scarcity is often allocation failure in disguise. Matches the top-5-percent-token and training-data-value evidence: supervision density varies by orders of magnitude with design, and uniform-per-item treatment is uniform waste. For compute-constrained training, per-object supervision multiplies effective dataset size without collecting anything new. https://arxiv.org/abs/2607.02404
+
+- Grade: B+
+- Bucket: correctness-validation
