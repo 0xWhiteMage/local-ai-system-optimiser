@@ -1,0 +1,6 @@
+# Wave: entry 11332 (2026-12-26)
+
+## 11332. Implementation-determines-performance evidence: optimizing Qwen-1.8B on ARM Yitian 710 — Int8 quantization plus operator vectorization plus compiler optimization level — prefill 1.6×, DECODE 24× faster, memory 1/5, accuracy loss negligible. Decode improvement magnitude extraordinary: replication — echoing the implementation-gap evidence converging with 11237's hand-written kernels: decode performance can improve over an order of magnitude through implementation optimization alone; stock implementations leave massive performance unclaimed — the implementation-quality evidence chain extends. Compiler flags matter measurably: mechanism — echoing the toolchain evidence converging with software-stack findings: compilation optimization level is part of inference performance; toolchain configuration is a performance decision. Vectorization is portable performance: doctrine — echoing the SIMD evidence: explicit vectorization of operators yields large gains on ARM; portable optimization exists but requires implementation effort. Directly relevant: consumer CPU inference — implementation quality dominates; consumer inference tooling benefits from optimized compilation — measurement of actual deployment validated. https://arxiv.org/abs/2406.10816
+
+- Grade: B
+- Bucket: memory-hierarchy
