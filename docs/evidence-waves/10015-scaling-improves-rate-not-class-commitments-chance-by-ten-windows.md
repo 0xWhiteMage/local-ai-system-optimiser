@@ -1,0 +1,6 @@
+# Wave: entry 10015 (2026-12-26)
+
+## 10015. Dynamical-systems analysis of autoregressive error accumulation validated on seven trained language models across four families at every tested size, decoder, and window length: per-step error sets the RATE of accumulation but the contraction coefficient of the model own kernel sets the CLASS — error grows linearly on horizons shorter than the mixing time and saturates beyond it, and a label conserved exactly while everything else mixes gives long memory with bounded error. Empirically, a value committed in context is recovered at 0.91-0.99 while its text remains in the window, at 0.55-0.69 one window-length after it has left, and at CHANCE by ten window-lengths — under rules fixed before the runs. Scaling improves the rate and leaves the class: bigger models forget more slowly but forget in the same way, because what is never forgotten must be a conserved quantity and present models carry none beyond one or two window-lengths. Context extension cannot fix commitment memory — the binding constraint is architectural conservation, not window size. Long-horizon agent reliability claims require evidence about conserved quantities, not benchmark longevity. https://arxiv.org/abs/2612.07486
+
+- Grade: A
+- Bucket: memory-hierarchy
