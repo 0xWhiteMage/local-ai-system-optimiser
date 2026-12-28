@@ -1,0 +1,6 @@
+# Wave: entry 10394 (2026-12-26)
+
+## 10394. Driving world-model review evidence: applications vary considerably in requirements — a simulated driving sequence may provide useful TRAINING DATA yet offer little insight into how surrounding traffic would respond to an alternative manoeuvre. Future-state representation choice — sensor observations, structured scene states, latent states — affects which questions the model can answer. Counterfactual validity is the hard requirement: training data generation needs realism of the marginal distribution, but planning needs response-of-others to ego actions — a conditional that passive observation barely constrains. Representation determines question-answering power: sensor-level generation can look perfect while encoding nothing about agent interaction; latent states may capture interaction but lose interpretability. Matches the world-model-seed-noise evidence (10339): visual fidelity and causal fidelity are different measurements — models pass one while failing the other. Evaluation must match intended use: a world model validated for data generation is unvalidated for planning — the same artifact, different validity envelopes. Application-specific validation is not optional bureaucracy — the uses genuinely test different properties. https://arxiv.org/abs/2612.40879
+
+- Grade: A
+- Bucket: measurement-validity
