@@ -1,0 +1,6 @@
+# Wave: entry 10215 (2026-12-26)
+
+## 10215. Analysis of Jacobian-volume density scoring in joint-embedding models on FashionMNIST and CIFAR-10: gaussianized 32-dimensional heads use over 98 percent of rank, have low covariance error, and support accurate linear probes at 74.5-89.3 percent — every standard embedding-health metric passes — yet out-of-distribution detection AUROC falls as low as 0.02 against chance 0.5, ranking inputs BACKWARDS. Pretrained LeJEPA, I-JEPA, DINO and DINOv2 likewise score patch-shuffled and semantically-close out-of-distribution images ABOVE in-distribution ones. Embedding quality and density estimation are independent properties: representation-learning validation metrics certify nothing about the density structure that downstream zero-shot uses assume. Any pipeline using embeddings for density, anomaly detection, or normality scoring must validate that use specifically — probe accuracy is silent about it. Inverse rankings are worse than useless because they are confidently wrong. Matches the attention-decodability evidence: representation properties do not transfer across uses by default. https://arxiv.org/abs/2612.41268
+
+- Grade: A
+- Bucket: measurement-validity
