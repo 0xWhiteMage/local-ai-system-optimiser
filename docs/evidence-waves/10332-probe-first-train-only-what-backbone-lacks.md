@@ -1,0 +1,6 @@
+# Wave: entry 10332 (2026-12-26)
+
+## 10332. Video-diffusion adaptation analysis for novel view synthesis: existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations — while probing a frozen video model reveals it can ALREADY transfer content from reference to target view; what it lacks is only precise camera control. Preserving what the backbone does well and training only the missing component — accurate routing of conditioning signals to target frames — outperforms invasive adaptation. Probe-before-adapt is the methodology: adaptation design typically assumes what needs training based on task structure rather than measuring what the pretrained model already does — and the assumption is often wrong, wasting training on capabilities that exist and destroying them with invasive modifications. Matches the dormant-transfer, freezing-beats-finetuning, and distilled-interfaces evidence: pretrained representations contain more than their native tasks exercise, modification destroys what it doesn't measure, and surgical interventions require knowing where the deficit actually is. Localization of the missing capability precedes efficient training. https://arxiv.org/abs/2612.06207
+
+- Grade: A
+- Bucket: correctness-validation
