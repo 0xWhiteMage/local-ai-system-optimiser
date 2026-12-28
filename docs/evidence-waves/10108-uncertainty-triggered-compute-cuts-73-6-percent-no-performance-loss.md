@@ -1,0 +1,6 @@
+# Wave: entry 10108 (2026-12-26)
+
+## 10108. Multi-agent reinforcement-learning measurement across three environments including 115-dimensional Google Research Football: the synchronous deployment paradigm forces every agent to run deep network inference at every micro-frame regardless of necessity — dense throughput acting as a fundamental barrier to edge deployment under thermal and metabolic budgets. Letting agents autonomously modulate execution frequency using policy entropy and value-divergence uncertainty triggers reduces computational overhead by a statistically dominant 73.6 percent — entirely during off-ball execution — WITHOUT deteriorating task performance, while preventing premature policy collapse. Most deployed inference is executed at moments when nothing needs deciding: frame-rate computation is a latency-of-decision artifact, not a decision-quality requirement. Emergent temporal role specialization appears without constraint — agents learn when they are decision-relevant. The power-governance implication is direct: event-triggered inference is a massive untapped energy lever in always-on sensing and control, and the same structure applies to token generation in interactive agents where most ticks carry no decision. https://arxiv.org/abs/2603.23722
+
+- Grade: A
+- Bucket: power-governance
