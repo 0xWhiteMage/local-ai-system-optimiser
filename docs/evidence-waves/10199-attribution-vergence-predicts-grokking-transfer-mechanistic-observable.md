@@ -1,0 +1,6 @@
+# Wave: entry 10199 (2026-12-26)
+
+## 10199. Mechanistic-interpretability measurement framework connecting internal computation to macroscopic behaviors: existing methods analyze isolated components or global representations, leaving open whether the STRUCTURE of attributed contributions admits a general observable. Attribution Vergence quantifies structural reorganization across feature aggregation via change in Renyi-2 effective dimensionality, grounded through attribution preservation, axiomatic compatibility and information-theoretic interpretation. On grokking and generative adversarial transfer it shows stronger behavioral responses than prior analysis tools; profiles reveal source-model indicators shared across transfer targets and support intervention-validated hypotheses about grokking mechanisms. Mechanistic state is measurable as a scalar structural observable: the reorganization of attribution — not its magnitude — tracks behavioral transition. Adversarial-transfer risk assessment gains an internal predictor: shared source-model indicators mean transferability is visible in mechanism before it manifests in behavior. Intervention validation closes the loop — the observable isn't just correlated but causally implicated. https://arxiv.org/abs/2612.40643
+
+- Grade: A
+- Bucket: correctness-validation
