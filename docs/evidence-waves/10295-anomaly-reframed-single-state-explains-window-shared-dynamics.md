@@ -1,0 +1,6 @@
+# Wave: entry 10295 (2026-12-26)
+
+## 10295. Reframing evidence for time-series anomaly detection: existing methods define anomalies as deviations from normal patterns via trajectory distances, prediction or reconstruction errors — but normal trajectories differ substantially across runs, while anomalous trajectories may incur SMALL reconstruction errors. Both directions fail: the error-based definition is neither necessary nor sufficient for abnormality. CISE instead tests whether a single initial state satisfying normal constraints can simultaneously explain an ENTIRE observation window under shared dynamics — trajectories of the same system differ in waveform yet obey shared dynamical laws, so consistency-with-dynamics is the invariant the error-based methods miss. Definitional reframing beats error-signal refinement: the hard part of anomaly detection is the definition, and the definition must be in terms of what stays constant across normal variation — the dynamics, not the waveform. Matches the detector-confidence evidence: proxy measurements fail in both directions when the proxy doesn't share the invariance structure of the quantity of interest. https://arxiv.org/abs/2612.40863
+
+- Grade: A
+- Bucket: measurement-validity
