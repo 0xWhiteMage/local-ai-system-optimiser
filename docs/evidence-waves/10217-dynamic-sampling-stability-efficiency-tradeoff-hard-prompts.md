@@ -1,0 +1,6 @@
+# Wave: entry 10217 (2026-12-26)
+
+## 10217. Theoretical analysis of Dynamic Sampling in GRPO-variant RL training: dynamic sampling contributes most to accuracy gain through improved training stability, but the analysis shows it REDUCES training efficiency — it asymmetrically amplifies advantages of correct and incorrect responses depending on prompt difficulty. On hard prompts, INCORRECT responses undergo much greater amplification than correct ones, leading the model to avoid generating observed incorrect responses rather than capitalizing on correct ones — avoidance learning instead of capability learning on exactly the hard prompts where capability matters. Stability and efficiency are different optimization targets that a single mechanism can trade off: the stability improvement is real but its cost is hidden inside difficulty-conditional learning dynamics. Difficulty-aware correction amplifies correct-response advantage directly. Training-dynamics analysis must decompose by difficulty stratum: aggregate reward curves hide that hard-prompt learning has inverted sign. Matches the judge-trained-refusal evidence — training mechanisms teach avoidance invisibly. https://arxiv.org/abs/2608.27982
+
+- Grade: A
+- Bucket: correctness-validation
