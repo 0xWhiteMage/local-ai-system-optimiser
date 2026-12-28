@@ -1,0 +1,6 @@
+# Wave: entry 11322 (2026-12-26)
+
+## 11322. NPU-offloading evidence: mobile-sized LLMs hit unacceptably high prefill latency — first system using on-device NPU offloading — prompt-level chunking maintaining dependencies — tensor-level OUTLIER EXTRACTION running on CPU/GPU in parallel with minimal overhead — block-level scheduling. Outliers need different hardware than bulk: mechanism — echoing the precision-heterogeneity evidence converging with mixed-precision findings: outlier tensors don't fit NPU quantization assumptions; extracting them to CPU/GPU parallel execution preserves both speed and accuracy — hardware-assignment-by-value-structure validated. Prefill dominates mobile UX: replication — echoing the prefill-bottleneck evidence: mobile inference latency is prefill-dominated in interactive tasks; optimizing prefill is optimizing user experience — bimodal doctrine at consumer level. Privacy drives on-device: replication — echoing the privacy-motivation evidence converging with 11201/11276: privacy concerns are a stated primary driver of on-device inference research; the motivation evidence keeps accumulating. Directly relevant: consumer mobile inference — NPU offload architecture is validated; heterogeneous execution within consumer SoCs is the design pattern. https://arxiv.org/abs/2407.05858
+
+- Grade: B+
+- Bucket: memory-hierarchy
