@@ -1,0 +1,6 @@
+# Wave: entry 10352 (2026-12-26)
+
+## 10352. Robot-policy shortcut-persistence evidence: vision-language-action models predicting future visual goals achieve strong manipulation — but policies learn SHORTCUTS from visual-goal conditioning that limit spatial generalization, and these shortcuts CONTINUE TO DOMINATE even when additional geometric information is provided. Shortcut persistence defeats additive fixes: once a cheap predictive feature drives behavior, supplying the harder correct feature doesn't displace it — the learned routing still prefers the shortcut because it was shaped when the shortcut was the only signal. Correction requires architectural decoupling, not data augmentation: explicitly separating task-relevant relational modeling from shortcut-bearing pathways, because mixed-stream training can't unlearn preferential dependence. Matches the subliminal-trait and frozen-feature evidence: learned dependencies are sticky in the direction of acquisition order — what the model learns first gates what it can use later. Training sequencing and architectural routing are levers; adding information alone is not. Evaluation must test generalization specifically where shortcut and correct-feature predictions diverge, because aligned cases can't reveal the dependence. https://arxiv.org/abs/2612.40603
+
+- Grade: A
+- Bucket: correctness-validation
