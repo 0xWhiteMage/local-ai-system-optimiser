@@ -1,0 +1,6 @@
+# Wave: entry 10383 (2026-12-26)
+
+## 10383. Volumetric-video representation analysis: dynamic view synthesis methods are limited to short 1-2 second clips with large memory footprints on longer videos — because there are generally VARIOUS DEGREES of temporal redundancy across content, which uniform representation can't exploit. Temporal hierarchy allocates representation capacity by measured redundancy: fast-changing content gets dense temporal sampling, near-static content shares structure across long spans. Uniform frame-rate representation is the wrong-place-uniformity pattern in time: memory cost scales with duration regardless of content dynamics — while actual information scales with change, not time. The clipping constraint is memory architectural: short clips aren't a quality limit but a capacity limit — uniform allocation prices long content out regardless of how compressible it is. Matches the visual-memory-5000x evidence (10145): repetition compresses, change doesn't — and the ratio varies by orders of magnitude across content. Memory-constrained long-horizon generation is feasible exactly when representation cost tracks information rather than duration. Hierarchy depth should adapt to measured temporal coherence. https://arxiv.org/abs/2412.09608
+
+- Grade: B+
+- Bucket: memory-hierarchy
