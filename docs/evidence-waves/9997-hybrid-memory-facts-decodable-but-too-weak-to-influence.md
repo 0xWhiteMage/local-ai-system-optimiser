@@ -1,0 +1,6 @@
+# Wave: entry 9997 (2026-12-26)
+
+## 9997. Intervention analysis across 1.3B model series and open-weight hybrids from 4B to 35B separating attention, recurrent state, and the recent-input buffer: the division of memory labor depends on BOTH the model and the content — adding softmax-attention layers sharply reduces how much a model relies on its recurrent state for specific facts, and when a third of layers use softmax attention but cannot attend to the facts, replacing the state has only 5-15 percent of its effect in a pure linear-attention model. Crucially, the facts remain DECODABLE from the linear-attention outputs — but their signal is too weak to influence the answer. Representation does not imply use: probing evidence that information is present in a state cannot establish that the computation depends on it, so interpretability methods measuring decodability systematically overstate memory capacity. Hybrid architectures route memory by architecture and content jointly — no fixed compression-versus-cache verdict exists, and quantization or compression of recurrent state affects models differently by attention fraction. https://arxiv.org/abs/2612.28608
+
+- Grade: A
+- Bucket: memory-hierarchy
