@@ -1,0 +1,6 @@
+# Wave: entry 10160 (2026-12-26)
+
+## 10160. Disk-based approximate nearest neighbour search extensions evaluated on datasets up to one billion vectors: residual quantization improves candidate distance estimates without increasing per-vector code size, query-dependent entry points bypass the initial traversal from the medoid, locality-aware block placement plus query-local caching and immediate neighborhood expansion reuse retrieved nodes, and asynchronous I/O overlaps traversal with disk reads. Even with the ORIGINAL disk layout the enhanced traversal reduces logical reads substantially — the gains are search-structure improvements, not layout-dependent tuning. Billion-scale vector search is memory-hierarchy-constrained: the medoid-fixed entry assumption wastes reads because any informative entry point beats a universal one, and sequential synchronous I/O serializes compute against disk. Quantization here is a distance-ESTIMATION improvement not a compression-cost tradeoff — residual refinement corrects the coarse code rather than shrinking it. Systems evidence for memory-hierarchy optimization: entry-point selection, reuse locality and I/O overlap each attack a distinct serialization. https://arxiv.org/abs/2612.40938
+
+- Grade: A
+- Bucket: memory-hierarchy
