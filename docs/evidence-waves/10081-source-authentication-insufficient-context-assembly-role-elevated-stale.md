@@ -1,0 +1,6 @@
+# Wave: entry 10081 (2026-12-26)
+
+## 10081. Security analysis of long-horizon agent context assembly: agents build provider requests from instructions, tool results, summaries, checkpoints, and handoffs — and source authentication alone cannot prevent the final request from becoming incomplete, role-elevated, cross-scope, stale, or detached from its later effect. Authenticating the inputs does not authenticate the composition: every transformation in the pipeline — summarization, compression, handoff — is an authority-laundering opportunity because lossy text drops the provenance metadata that authorization depends on. A protocol carrying typed fragments with source authority, role ceilings, scope, purpose, validity, and lineage OUTSIDE the lossy text, with proof-carrying transformations, establishes non-amplification, obligation preservation, scope-safe mobility, freshness, and effect confinement formally. Agent security evidence must track what survives compression, not just what enters the pipeline — the handoff-compression epistemic degradation documented elsewhere is simultaneously a security degradation, because epistemic status and authorization status are both metadata the text does not carry. https://arxiv.org/abs/2612.40743
+
+- Grade: A
+- Bucket: security-privacy
