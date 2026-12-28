@@ -1,0 +1,6 @@
+# Wave: entry 10205 (2026-12-26)
+
+## 10205. Theorem-driven mechanism for scaling behavior in normalized residual networks: inserting a new residual block at intermediate depth can yield provable test-risk improvement, decomposed into representational gain, optimization gain, and generalization transfer. Under first-order descent near zero initialization, the expanded hypothesis class contains an auxiliary jumpboard model with strictly smaller test risk than the original with high probability; norm control tailored to post-normalized architectures yields the Rademacher bound that transfers the gain to test performance. Scaling is not magic but decomposable mechanism: each of the three gains can in principle fail independently — representation without optimization transfer, or optimization without generalization — so empirical scaling curves are the joint outcome of separable factors. Depth expansion specifically works through the jumpboard structure: the new block initialized near zero lets the expanded class contain the old model almost exactly while adding capability — improvement is structurally conservative, not exploratory. Scaling investments should be evaluated against which of the three gains is actually binding. https://arxiv.org/abs/2605.08297
+
+- Grade: B+
+- Bucket: correctness-validation
