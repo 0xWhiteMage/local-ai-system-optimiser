@@ -1,0 +1,6 @@
+# Wave: entry 10095 (2026-12-26)
+
+## 10095. End-to-end simulation evaluation of edge inference scheduling: wireless schedulers prioritizing transfers by data size and link rate cannot determine which additional inputs a task needs, when they must arrive to leave time for inference, or when the server should answer with what it has — transport-layer optimization is structurally blind to application-layer value. Server-driven selective fetching weighing expected contribution to a timely correct answer against airtime and memory cost, accounting for computation remaining before deadline, achieves higher mean weighted utility than baselines at EVERY tested load. The right transfer order is a function of the inference task, not the network state: a byte is not a byte when inputs differ in marginal inference value and deadlines differ in slack. Cross-layer information is the leverage — the same radios, same bandwidth, and same inputs produce different timely-accuracy outcomes purely from authorization order. Edge-inference capacity planning that treats the network as a transport problem misallocates the scarcest resource. https://arxiv.org/abs/2612.40395
+
+- Grade: A-
+- Bucket: memory-hierarchy
