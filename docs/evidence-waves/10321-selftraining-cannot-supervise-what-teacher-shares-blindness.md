@@ -1,0 +1,6 @@
+# Wave: entry 10321 (2026-12-26)
+
+## 10321. Unsupervised stereo-matching analysis of occlusion supervision: photometric supervision lacks valid correspondences in occluded regions, while teacher and student in conventional binocular self-training SHARE THE SAME TARGET VIEW — and therefore the same occlusions. The blind spots are correlated by construction: self-training cannot teach what the teacher cannot see. Multi-baseline geometric consistency fixes it by giving teacher and student different target views, so the teacher observes correspondences occluded from the student — with predictions from teacher-visible regions supervising student-occluded regions after disparity alignment. Teacher-student asymmetry must be designed in the observation dimension, not just the capacity dimension: the value of a teacher is its access to information the student lacks, and identical viewpoints nullify the arrangement regardless of model quality. Also: even when supervision is available, the small proportion of occluded pixels limits their training contribution — minority-region supervision needs reweighting, echoing the tail-censoring evidence. Self-improvement loops should be audited for correlated blindness before expecting them to fix their own gaps. https://arxiv.org/abs/2508.10838
+
+- Grade: A
+- Bucket: correctness-validation
