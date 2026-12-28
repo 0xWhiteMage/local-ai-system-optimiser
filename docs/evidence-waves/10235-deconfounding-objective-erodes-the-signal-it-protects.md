@@ -1,0 +1,6 @@
+# Wave: entry 10235 (2026-12-26)
+
+## 10235. Controlled analysis of contrastive authorship embeddings on held-out authors: prior work notes models wrongly correlate authorship with topic preference, but the content-decoupled training objective that fixes this makes embeddings both content-robust AND partly STYLE-INVARIANT — the deconfounding objective erodes the very signal it was meant to isolate. Style and content are entangled in authorship such that removing one dimensionally removes part of the other: the disentanglement framing assumes a separability the underlying phenomenon does not have. Measurement implication generalizes: whenever a confound is removed by training objective rather than by data design, check whether the correction consumes signal — invariance to X and sensitivity to Y are only independent objectives when X and Y are independent in the phenomenon. Peak performance is a stopping point on an erosion curve, not an optimum the objective converges to. Matches the unlearning-cosmetic evidence: transformations applied to representations operate on entangled features, not on the semantic categories we name in the objective. https://arxiv.org/abs/2612.38836
+
+- Grade: A
+- Bucket: measurement-validity
