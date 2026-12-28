@@ -1,0 +1,6 @@
+# Wave: entry 10327 (2026-12-26)
+
+## 10327. Versatile safe-RL formulation evidence: safe RL trains reward-maximizing agents subject to pre-defined safety constraints — yet learning versatile safe policies adapting to varying constraint requirements DURING DEPLOYMENT WITHOUT RETRAINING remains largely unexplored. Conditioned constrained policy optimization approximates value functions under unseen threshold conditions and encodes arbitrary constraint thresholds during optimization. Training-time constraint freezing is a deployment mismatch: the safety requirement is a runtime parameter in practice — different contexts, regulations, and risk appetites — but standard training bakes one choice into the policy irreversibly. Constraint-conditioning converts safety from a training decision into a deployment interface: the same policy serves multiple constraint regimes because the threshold is input, not architecture. Matches the compliance-placement and factored-control evidence: which quantities are parameters vs constants at deployment is a design decision made at training time, usually accidentally. Safety-critical systems should expose their constraint interfaces explicitly rather than hardcoding a single point. https://arxiv.org/abs/2310.03718
+
+- Grade: A
+- Bucket: security-privacy
