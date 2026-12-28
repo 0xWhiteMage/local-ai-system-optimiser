@@ -1,0 +1,6 @@
+# Wave: entry 10422 (2026-12-26)
+
+## 10422. Robot-perception modality analysis: most vision-language-action models rely solely on RGB observations — limiting their ability to perceive physical properties difficult or impossible to infer from RGB: temperature, sound, radar response. Adaptive multimodal sensing integrates novel sensors as ON-DEMAND tools: the model generates sensor-token and target description selecting the sensing modality per task. Some information is not in the light: no visual processing depth recovers temperature or material properties the photon stream never carried — the information-theoretic floor under RGB-only perception is absolute. On-demand activation beats always-on fusion: sensors cost power, compute, and calibration — querying them when the task requires beats permanent fusion of mostly-irrelevant streams — matching the event-triggered-inference evidence (10108). Modality selection is a reasoning output: the decision of what to sense is itself task-dependent inference — perception becomes active rather than passive. Matches the adaptive-allocation cluster: uniform sensory commitment loses to measured need — heterogeneity in what tasks require should drive heterogeneity in what systems activate. https://arxiv.org/abs/2606.17598
+
+- Grade: A
+- Bucket: power-governance
