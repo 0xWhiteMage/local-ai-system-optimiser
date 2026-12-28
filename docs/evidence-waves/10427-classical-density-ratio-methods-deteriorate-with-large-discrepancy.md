@@ -1,0 +1,6 @@
+# Wave: entry 10427 (2026-12-26)
+
+## 10427. Density-ratio estimation validity analysis: classical direct methods are efficient at inference but performance SERIOUSLY DETERIORATES when the discrepancy between distributions is large; score-based methods are accurate in such settings but require repeated evaluations and numerical integration. The efficiency-accuracy frontier shifts with the input: methods benchmarked on mild discrepancies certify performance in the regime where everything works — the large-discrepancy regime is where the choice matters and where cheap methods fail. Distribution-shift magnitude is the load-bearing parameter: importances weighting, domain adaptation, off-policy evaluation all depend on density ratios — and they matter most exactly when distributions differ substantially, which is when estimation is hardest. Adversarial tightening: the use case and the failure mode scale together — you need the ratio most when it's least estimable. Matches the correction-is-OOD and source-tuned-overshoot evidence: validity envelopes contract exactly where the tool is needed most. Method selection should be conditioned on measured discrepancy magnitude, not assumed. https://arxiv.org/abs/2604.10672
+
+- Grade: B+
+- Bucket: measurement-validity
