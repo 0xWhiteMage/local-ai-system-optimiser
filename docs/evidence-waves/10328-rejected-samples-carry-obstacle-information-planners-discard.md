@@ -1,0 +1,6 @@
+# Wave: entry 10328 (2026-12-26)
+
+## 10328. Motion-planning analysis of sampling-based planners: valid states are hard to sample in narrow passages — and standard batch-size and neighbor-count rules ignore where samples lie in obstacles, even though those invalid samples provide problem-specific information about the obstacle geometry. Adapting batch size and neighbor count from global and local invalid-sample ratios exploits the rejection distribution rather than discarding it. Failed samples are measurements: every rejected sample localizes constraint violation in configuration space, and the density of rejections maps the obstacle structure the planner is trying to avoid — free information that uniform sampling rules pay for and then throw away. The negative-evidence principle generalizes: in search, testing, and optimization, failed probes carry distributional information about the failure region's shape. Matches the anomaly-score and evidence-balance evidence: what doesn't work is data too, and methods designed around positive results alone waste half the measurements they make. Sampling strategies should adapt to the rejection structure they themselves generate. https://arxiv.org/abs/2612.40455
+
+- Grade: A
+- Bucket: correctness-validation
