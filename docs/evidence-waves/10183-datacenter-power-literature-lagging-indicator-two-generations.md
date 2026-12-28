@@ -1,0 +1,6 @@
+# Wave: entry 10183 (2026-12-26)
+
+## 10183. Analysis of evidence freshness in data-center power technology: conference and journal publications are a LAGGING indicator in fast-moving infrastructure areas — by the time a paper clears months of peer review, the architecture it describes is already two generations old, while patents file in weeks. The real frontier is in patent filings by large-scale data-center developers; a single patent family covers several topologies and control strategies across multiple independent claims, versus one contribution per paper. Evidence-compilation implication for power-governance optimisation: published measurement literature on datacenter and accelerator power behavior systematically trails deployment reality — the lag is structural, so negative evidence gaps (no published measurements of a power behavior) carry less information than in slow-moving fields, and practitioner evidence carries relatively more. Evidence freshness is a field-dependent parameter: in fast-moving infrastructure the peer-reviewed record is a trailing snapshot, and evaluation of that record must weight the lag. https://arxiv.org/abs/2612.40118
+
+- Grade: B+
+- Bucket: power-governance
