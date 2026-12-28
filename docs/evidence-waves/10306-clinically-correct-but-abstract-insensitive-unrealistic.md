@@ -1,0 +1,6 @@
+# Wave: entry 10306 (2026-12-26)
+
+## 10306. Caregiver-centric evaluation framework evidence: LLM healthcare evaluations emphasize clinical correctness, retrieval faithfulness and general text quality — necessary but insufficient for dementia caregiver support, where a response may be FACTUALLY ACCURATE while too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care. Ten metrics across five categories including safety, actionability and empathy. Correctness is one dimension of a multi-dimensional service: optimizing for measured correctness alone produces technically-true useless answers — the generic-advice attractor again (10285), now with the evaluation-side diagnosis. The user's actual objective is composite, and single-dimension evaluation selects for the measured dimension at the expense of the rest. Matches the additive-rubric and decision-conditional value evidence: evaluation frameworks must cover the deployment objective's actual dimensionality or they certify the wrong system. Where user welfare is the objective, correctness-per-response is a component, not the target. https://arxiv.org/abs/2612.41344
+
+- Grade: A
+- Bucket: measurement-validity
