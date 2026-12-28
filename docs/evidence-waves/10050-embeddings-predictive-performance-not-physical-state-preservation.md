@@ -1,0 +1,6 @@
+# Wave: entry 10050 (2026-12-26)
+
+## 10050. Benchmark of frozen embeddings across three environmental systems — 509 river basins over four decades, a 3,000-year ocean climate simulation, and 793 soil methane sites — comparing 13 methods including contrastive, joint-embedding, and frozen foundation models: whether embeddings preserve the information needed to characterize the physical state is largely untested by standard predictive evaluation, and substantial differences separate methods on physical-state capture even where predictive performance is comparable. Prediction and state-preservation are different measurement axes: an embedding can predict the target by retaining only target-relevant features while discarding the physics needed for robustness, corruption tolerance, and dynamics consistency. Scientific-ML evaluation requires four distinct tests — current and future prediction, decoded-state physics and latent-dynamics predictability, corruption robustness, and training-constraint consistency — because each failure mode is invisible to the others. Foundation-model reuse in science inherits whatever state-information loss the pretraining objective never needed to prevent. https://arxiv.org/abs/2612.40380
+
+- Grade: A-
+- Bucket: measurement-validity
