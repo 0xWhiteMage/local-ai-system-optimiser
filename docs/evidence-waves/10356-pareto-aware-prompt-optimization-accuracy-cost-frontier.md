@@ -1,0 +1,6 @@
+# Wave: entry 10356 (2026-12-26)
+
+## 10356. Multi-objective prompt-optimization framework evidence: practical optimization involves competing objectives — maximizing task accuracy while minimizing inference cost — yet single-objective reflective optimization collapses the trade-off to an arbitrary point. Pareto-aware candidate selection plus diversity-aware archiving discovers and retains distinct accuracy-cost trade-offs. Single-objective prompt optimization hides the frontier: the accuracy-maximizing prompt often pays with longer instructions, more tokens, more cost — and whether that's worth it is a deployment decision the optimizer shouldn't pre-empt. Template-based cost-aware methods restrict the search to anticipated trade-off shapes; open reflective mutation discovers unanticipated ones. Matches the forecast-accuracy-vs-decision-value evidence: optimization targets must include the costs deployment actually pays, and multi-objective structure preserves the choice rather than encoding one answer. The frontier is the deliverable, not the point: different deployments have different cost tolerances, and an optimizer returning one point forces re-optimization per deployment while the frontier serves all. https://arxiv.org/abs/2612.41428
+
+- Grade: B+
+- Bucket: memory-hierarchy
