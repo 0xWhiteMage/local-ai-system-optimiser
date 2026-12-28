@@ -1,0 +1,6 @@
+# Wave: entry 10025 (2026-12-26)
+
+## 10025. Distributed-sensing energy measurement comparing CNN encoders on Raspberry Pi 5 against spiking encoders on Loihi 2 neuromorphic hardware: shrinking the CNN on a general-purpose edge CPU does not recover the energy budget — sparsity at the ALGORITHM level cuts latency, not watts. Energy proportionality requires a primitive whose output is inherently sparse and a substrate whose power scales with that sparsity: leaky integrate-and-fire neurons firing only at threshold crossings on hardware charging per spike rather than per clock tick. The spiking encoder retains 94.1 percent of CNN reconstruction quality at 8.5 percent average firing rate across ten benchmarks; the neuromorphic chip consumes 17.7 mJ per inference versus 162 mJ for the Pi 5 — 9x lower, 31x in dynamic energy — and the complete node 48 mJ, 3.4x below the Pi at acceptable latency. Power consumption is set by what the SUBSTRATE charges for, not what the algorithm avoids computing: algorithmic sparsity on dense hardware saves time while burning the same energy because the hardware executes the zeros anyway. Edge-energy optimization must match the computational primitive to the substrate charging model. https://arxiv.org/abs/2612.40014
+
+- Grade: A
+- Bucket: power-governance
