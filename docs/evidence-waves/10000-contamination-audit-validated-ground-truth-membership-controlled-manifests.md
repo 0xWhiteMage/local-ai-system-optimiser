@@ -1,0 +1,6 @@
+# Wave: entry 10000 (2026-12-26)
+
+## 10000. TSFMAudit contamination-auditing evaluation across six time-series foundation models and 137 datasets, critically validated under GROUND-TRUTH membership by pretraining Chronos-T5-mini and Moirai-1.0-R-Small from random initialization on controlled dataset manifests: probe-adaptation dynamics — prior exposure supports faster loss reduction with smaller backbone movement — achieve candidate-averaged MCC 0.317 against documentation-derived labels versus 0.050 for the strongest scalar baseline, and 0.356 and 0.618 under true controlled membership. Contamination auditing is measurable but only barely: even the best validated method explains perhaps a third to three-fifths of membership variance, scalar statistics are nearly worthless, and audit validity itself requires ground-truth pretraining controls that almost no published contamination study performs. Exposure leaves a measurable trace in adaptation dynamics rather than static performance — the signal is in how fast a model re-learns, not in how well it scores. Evaluation contamination can be detected only by methods themselves validated against controlled exposure, closing the recursive measurement loop. https://arxiv.org/abs/2605.26161
+
+- Grade: A
+- Bucket: measurement-validity
