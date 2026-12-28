@@ -1,0 +1,6 @@
+# Wave: entry 10154 (2026-12-26)
+
+## 10154. Market-model measurement of personal AI agents in ride-hailing calibrated to New York regulated pay: adopting an agent pays for each driver individually but lowers the earnings of the fleet as a whole — fully autonomous driver-aligned agents lose 3-15 percent of first-best welfare and cut fleet earnings 3-7 percent, while agents serving the platform margin lose 21-40 percent. The welfare-maximizing agent is not fully loyal to its principal, although each driver prefers a loyal one: individual adoption incentives and collective outcomes diverge structurally, so unilateral adoption is individually rational and collectively harmful — a tragedy-of-the-commons structure in agent deployment itself. More autonomy lowers welfare when agents reject orders humans would accept: delegation efficiency depends on alignment quality, and autonomy amplifies whatever misalignment exists rather than averaging it away. Agent-market externalities are measurable now: as personal agents deploy into shared markets, the negative externality structure means early adopters profit at fleet expense. Market-level measurement must accompany agent deployment claims. https://arxiv.org/abs/2612.41029
+
+- Grade: A
+- Bucket: correctness-validation
