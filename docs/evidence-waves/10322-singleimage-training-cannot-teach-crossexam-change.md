@@ -1,0 +1,6 @@
+# Wave: entry 10322 (2026-12-26)
+
+## 10322. Medical vision-language training evidence: ranking responses to a single medical image does not directly teach a model how the likelihood of a finding should CHANGE ACROSS examinations — the clinically central quantity is the delta, not the state. A pairing loss comparing likelihood of the same statement across two examinations whose reference reports explicitly disagree about the finding teaches exactly the cross-exam dimension static supervision cannot reach. Static supervision produces static reasoning: models trained per-image learn to describe what is present, while clinical decisions turn on progression — the supervision distribution decides which capability exists. Change-detection capability requires change-labeled training: no amount of per-image accuracy bootstraps into temporal reasoning because the information connecting examinations is absent from every individual example. Matches the longitudinal-vs-cross-sectional evidence (10310): within-patient change is the deployable signal, and training infrastructure must be built around pairs, not points. Training-data design should start from the deployment question — progression, not presence. https://arxiv.org/abs/2612.40579
+
+- Grade: A
+- Bucket: correctness-validation
