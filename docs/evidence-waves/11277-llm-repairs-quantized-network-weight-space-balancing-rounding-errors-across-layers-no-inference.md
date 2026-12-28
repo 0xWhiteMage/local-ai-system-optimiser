@@ -1,0 +1,6 @@
+# Wave: entry 11277 (2026-12-26)
+
+## 11277. Quantization-repair mechanism evidence: frontier LLM given complete weights of a CNN as text produces 4-bit network without tools/data/inference — standard RTN drops accuracy 81.4% to 60.4% — LLM recovers to 77.95% by BALANCING ROUNDING ERRORS across layers. Small-scale but mechanism-revealing: quantization damage is partially repairable by cross-layer error balancing — errors in one layer can be compensated by correlated adjustments in others, echoing 11269's cross-block compensation. Weight-space reasoning about quantization is possible: methodology — a model reasoning about weight values can find compensations without running inference; quantization optimization is partly a structure-understanding problem not just a search problem. RTN is far from optimal: replication — echoing the naive-quantization-gap evidence: round-to-nearest leaves large quality on the table; the gap between naive and optimized quantization is where consumer compression quality lives. Directly relevant: compression mechanism science — cross-layer error structure is thecompression frontier; consumer tools using naive RTN leave quality unclaimed; measured compression selection validated once more. https://arxiv.org/abs/2611.33031
+
+- Grade: B
+- Bucket: quantization-compression
