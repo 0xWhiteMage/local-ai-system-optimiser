@@ -1,0 +1,6 @@
+# Wave: entry 10253 (2026-12-26)
+
+## 10253. Controlled generalization study of gradient compression for data-parallel training along three axes: the SPACE in which compression error is measured (gradients vs latent activations from simulated updates), the error measure, and the measurement frequency. Gradient-based and activation-based error measurement with different measures and frequencies induce DISTINCT layer-wise compression dynamics — and can improve both task performance and compression ratio. The measurement choice is part of the compression algorithm: optimizing compression against gradient-space error is a proxy objective, and the proxy mismatch is itself tunable. Where you measure error determines what you preserve: activation-space measurement anticipates downstream effect, gradient-space measurement only numerical fidelity. Matches the decision-cost-vs-forecast-error evidence (10194): proxy-metric optimization is the norm in systems compression, and the choice of proxy is a free parameter most papers never report varying. Compression objectives should be audited for proxy fidelity before comparing compression ratios. https://arxiv.org/abs/2612.40589
+
+- Grade: A
+- Bucket: quantization-compression
