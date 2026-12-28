@@ -1,0 +1,6 @@
+# Wave: entry 10338 (2026-12-26)
+
+## 10338. Robot-control paradigm analysis: LLM zero-shot control — synthesizing control programs or directly predicting end-effector poses — is effective for quasi-static pick-and-place but BOTH paradigms break down on dynamic, fine-grained manipulation where the robot must react continuously to visual feedback at every control step. Open-loop-program and direct-pose inference share the same structural deficit: neither closes the perception-action loop at control frequency — the program commits before seeing execution, and direct prediction amortizes feedback through the LLM's latency. Instead, a VLM emitting compact weight tokens that instantiate a closed-loop visual policy — executing immediately with no demonstrations or gradient updates — transfers the loop closure into a fast network the slow reasoning system configures once. The compile-dont-be-the-controller pattern again: slow capable systems should produce fast artifacts rather than serve in the fast loop. Matches the compiled-specialist evidence (10040): capability is migratory, and migration direction is from slow-general to fast-specialized at runtime. Latency structure determines what can close feedback loops. https://arxiv.org/abs/2612.40615
+
+- Grade: A
+- Bucket: correctness-validation
