@@ -1,0 +1,6 @@
+# Wave: entry 10223 (2026-12-26)
+
+## 10223. Reproducible dynamic parameter identification for a low-cost 7-DOF robot arm: limited sensing and drivetrain nonidealities can yield models that predict measured torques well but are PHYSICALLY unsuitable for model-based control — fit quality and physical validity diverge. The pipeline identifies a 39-parameter model without CAD inertial data, but acceptance is decided by a SEPARATE positive-definiteness audit of the identified inertia matrix over 221,875 sampled configurations — a physical-consistency check the fit metrics cannot substitute for. Covers 40 identification records of 39 trajectories at four sampling intervals with held-out validation. Prediction accuracy certifies interpolation, not physical structure: a physically impossible inertia matrix can fit the training torques perfectly while any controller built on it misbehaves. Model validation for control must audit the physical constraints the application depends on, not just prediction error. Matches the heavy-tails and tail-behavior evidence: fit metrics measure average fidelity, deployment depends on structural properties averages don't see. https://arxiv.org/abs/2605.15949
+
+- Grade: A
+- Bucket: correctness-validation
