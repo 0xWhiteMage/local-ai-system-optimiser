@@ -1,0 +1,6 @@
+# Wave: entry 10333 (2026-12-26)
+
+## 10333. Attention multiple-instance-learning certification analysis: a small subset of instances can collectively dominate a prediction even when individual attention weights are capped — individual-level constraints do not bound coalition-level influence. Constraining total attention mass for every subset through size-dependent envelopes yields certified robust accuracy exceeding individual-cap upper bounds by 4.58 points across three pathology datasets. The aggregation fallacy in constraint design: caps on individual contribution assume influence is additive and bounded by the largest individual share — but coordinated small contributions multiply past any individual cap because the cap constrains each element, not their sum. Security and robustness constraints must be specified at the granularity where adversarial optimization actually operates: attackers optimize coalitions, not individuals. Matches the audit-access and false-premise evidence: guarantees are only as strong as the level at which they're enforced, and enforcement at the wrong granularity certifies nothing. Any capped-influence mechanism — voting, attention, memory contribution — needs coalition-level bounds or its individual caps are decorative. https://arxiv.org/abs/2612.40613
+
+- Grade: A
+- Bucket: security-privacy
