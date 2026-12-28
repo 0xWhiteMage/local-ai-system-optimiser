@@ -1,0 +1,6 @@
+# Wave: entry 10947 (2026-12-26)
+
+## 10947. Edge-reality evidence: deploying even a 0.5B model on edge FPGA platform — memory bandwidth constraints, energy consumption named as the challenges — hybrid execution offloading compute-intensive ops to FPGA, compression rate 55%, achieving 5.1 tokens/second. Small-model edge inference is slow in absolute terms: reality check — deployment context, echoing the edge-constraint evidence: single-digit tokens per second on constrained platforms — edge inference feasibility depends heavily on platform class; consumer expectations should calibrate to hardware tier. Hybrid execution is mandatory not optional: workload division — structure, echoing the hybrid-execution evidence: compute-intensive to accelerator, light work to CPU — homogeneous execution wastes the platform. Compression is part of deployment not an optimisation: requirement — integration, echoing the compression-integration evidence: quantization is how models fit at all, not how they go faster — compression is table stakes on edge. Directly relevant: consumer hardware tiering — the optimiser's platform-aware advice validated: performance expectations and tuning leverage differ enormously by hardware class; measurement per platform is the only honest guide. https://arxiv.org/abs/2504.17376
+
+- Grade: B+
+- Bucket: measurement-validity
