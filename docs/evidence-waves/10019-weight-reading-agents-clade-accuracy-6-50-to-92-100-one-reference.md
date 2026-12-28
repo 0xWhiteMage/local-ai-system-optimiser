@@ -1,0 +1,6 @@
+# Wave: entry 10019 (2026-12-26)
+
+## 10019. Controlled weight-reading evaluation of five LLM agents on biological sequence models in a sandbox prohibiting forward passes and internet, with weights scrambled without changing function: from weights alone the best agent correctly orders checkpoints in all 54 attempts and identifies the type of edit in 69 of 72 — but finds the training clade correctly in only 13 of 36 and 7 of 12 attempts despite locating the right reference models. Across all five LLMs, clade accuracy rises from 6-50 percent with transformer blocks alone to 92-100 percent with ONE labelled reference per clade. Weight-space inspection is partially readable: temporal structure and edit identity are strongly encoded, provenance semantics weakly. Model-provenance auditing from weights is feasible but reference-dependent — the weights record their history in a form machines can partially read, which is dual-use: supply-chain verification gains a tool, and proprietary training composition gains an exposure surface. Scrambled-weight controls are essential — naive weight-reading results can reflect format artifacts rather than learned content. https://arxiv.org/abs/2612.39780
+
+- Grade: A-
+- Bucket: security-privacy
