@@ -1,0 +1,6 @@
+# Wave: entry 10035 (2026-12-26)
+
+## 10035. Controlled recursive-self-improvement experiment chaining three teachers where each trains the next: allowing the first teacher to retain successful revisions raises the third-generation pupil mean score by only 0.000356 against discarding revisions — the intergenerational improvement effect is real but tiny. The measurement-validity result is deeper: the full update rule wins 23 paired comparisons on terminal score and loses 25, yet given both lists of gains and agreement on all verdicts but WITHOUT the pairings, ANY win count from 4 to 41 is consistent with the data. Aggregate summaries of paired experiments are non-identifiable: the same means, gains, and verdicts support radically different conclusions about which rule is better, so published aggregate statistics on self-improvement can be compatible with nearly any ordering. Self-improvement claims require paired-comparison disclosure, not distributional summaries — the pairing structure IS the evidence, and dropping it destroys the measurement. Recursively improving systems need measurement infrastructure as careful as the improvement machinery itself. https://arxiv.org/abs/2612.40618
+
+- Grade: A
+- Bucket: measurement-validity
