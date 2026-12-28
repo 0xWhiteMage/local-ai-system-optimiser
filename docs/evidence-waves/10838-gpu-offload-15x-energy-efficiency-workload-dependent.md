@@ -1,0 +1,6 @@
+# Wave: entry 10838 (2026-12-26)
+
+## 10838. Energy-efficiency evidence: systematic characterization of five flagship scientific workloads on production supercomputer nodes — GPU offload yields 4-12× higher throughput and up to 15× better energy efficiency versus CPU-only, with strong workload dependence — measurement via lightweight instrumentation. Acceleration efficiency gains are real but variable: 4-15× range — workload-dependence again, echoing the acceleration-variance evidence: the energy benefit of GPU offload is large but not uniform — per-workload measurement required. Energy and throughput align at scale: efficiency correlation — aligned gains, echoing the alignment evidence: faster completion at similar power means better energy — the alignment holds for well-offloaded workloads. Production measurement methodology: lightweight instrumentation — practical measurement, echoing the instrumentation evidence: energy measurement infrastructure exists on production systems — measurement is feasible everywhere. Directly relevant: consumer platform selection — the energy-efficiency case for accelerated inference is strong but workload-dependent; the optimiser's measured-tuning doctrine applies to energy as much as speed. https://arxiv.org/abs/2606.23265
+
+- Grade: B+
+- Bucket: power-governance
