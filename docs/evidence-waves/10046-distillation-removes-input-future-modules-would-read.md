@@ -1,0 +1,6 @@
+# Wave: entry 10046 (2026-12-26)
+
+## 10046. Distilled-workflow analysis in multilingual assistants: intermediate messages in a language-model workflow can support tasks unspecified when the workflow was built, but distillation eliminating the cost of generating those messages also removes the input a future module would read — the optimization destroys an interface whose value was never measured. Training students to predict message embeddings and freezing them lets classifiers trained on a separate archive attach unchanged: one set of English-trained classifiers transfers to five language-specific students, and keeping only directions orthogonal to the original task classifiers, new classifiers still identify slot content at 77.05 percent mean ranking accuracy — the messages retain substantial task-independent information beyond what they were optimized for. Compression evaluation must measure what is preserved beyond the target task: optimizing for the original service alone collapses degrees of freedom that carry reusable structure, converting a multi-use artifact into a single-use one. Workflow distillation is an interface-erasing operation whose cost only becomes visible when requirements change. https://arxiv.org/abs/2611.19299
+
+- Grade: A-
+- Bucket: quantization-compression
