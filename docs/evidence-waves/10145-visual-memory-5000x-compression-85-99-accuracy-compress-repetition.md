@@ -1,0 +1,6 @@
+# Wave: entry 10145 (2026-12-26)
+
+## 10145. Long-horizon visual-memory measurement across three benchmarks and two vision-language models: exploiting temporal redundancy across hours and days — compressing repetition WITHOUT erasing changes — achieves 5000x compression relative to raw video while retaining 85-99 percent of uncompressed-frame question-answering accuracy. At 2000x compression it delivers 43 percent higher accuracy than the strongest baseline, and even at 8000x it outperforms the best 1000x baseline using one-eighth the storage. Variable-rate tokenization guided by learned rate selection preserves new evidence while compressing recurring content: the compression ratio achievable is orders of magnitude beyond fixed-rate schemes because personal video is massively redundant at the frame level but sparse in actual change. Memory economics for always-on capture are dominated by redundancy structure, not resolution — the binding constraint is change detection, not storage. Consumer-relevant: wearable and ambient memory become storage-feasible on-device at these ratios. Rate allocation matching evidence density is the mechanism — uniform compression destroys exactly the rare-change content that matters. https://arxiv.org/abs/2612.38416
+
+- Grade: A
+- Bucket: memory-hierarchy
