@@ -1,0 +1,6 @@
+# Wave: entry 10004 (2026-12-26)
+
+## 10004. State-aware attack-defense evaluation across 187 malicious tasks and four target models in tool-using agents: decomposing harmful goals into benign-looking subtasks and steering toward harmful environment states beats the strongest attack baseline by 18.8-35.9 points, because safety depends on environment state shaped by earlier actions and tool outputs reveal only partial state. The defensive counterpart — actively investigating environment state through read-only queries BEFORE execution — cuts verified attack success from 48.0 to 4.0 percent while preserving 95.79 percent of benign trajectories, generalizing across four attack methods and unseen tool domains. Static interaction-history inspection cannot assess action safety because the danger is in the state, not the text: the same action is benign or harmful depending on what earlier actions made true. Agent-security monitors that read only messages are structurally blind to state-dependent harm; read-only environment investigation is the measurable fix, and its cost is queryable state access rather than blocking capability. https://arxiv.org/abs/2609.34518
+
+- Grade: A
+- Bucket: security-privacy
