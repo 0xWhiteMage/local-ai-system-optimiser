@@ -1,0 +1,6 @@
+# Wave: entry 9975 (2026-12-26)
+
+## 9975. Quantization-Conditioned-Backdoor threat analysis across four LLMs and three PGD-based attacks: backdoors can be implanted so the model exhibits malicious behavior only AFTER quantization while remaining benign at high precision — the safety evaluation of the full-precision model certifies nothing about the deployed quantized artifact. Module-local quantization effects isolated from upstream drift by evaluating high-precision and quantized modules on identical states from the quantized trajectory reveal same-state operator discrepancies, repairable in closed form along dominant directions without attack information or gradient optimization. Quantization is a security-relevant transformation, not just compression: the precision-reduction step is an attack surface that inverts the assurance chain — evaluating the wrong artifact. Deployment pipelines quantizing after alignment must re-verify post-quantization behavior, and the quantization step itself needs treating as a trust boundary. Directly relevant to experimental-tier quantization guidance: compression changes what the model IS, not just what it costs. https://arxiv.org/abs/2611.32755
+
+- Grade: A
+- Bucket: security-privacy
