@@ -1,0 +1,6 @@
+# Wave: entry 12277 (2026-12-26)
+
+## 12277. ICL-mechanism evidence: whether in-context learning is gradient descent depends on initialization conditions — mechanistic understanding is conditional — simplified theoretical views are restrictive. ICL THEORY CONDITIONAL: MEASUREMENT CROWN — echoing the iclmech evidence converging with 12231/12214: the ICL-gradient-descent connection is initialization-dependent; theoretical claims are conditional — measurement-validity gains theoretical-precision evidence. Restrictive assumptions: mechanism — echoing the restrictive evidence converging with 12271/12022: simplified theoretical analyses use restrictive assumptions; real behavior is more complex — theory must account for realistic conditions. Optimization-like inference: doctrine — echoing the optlike evidence converging with 12182/12183: attention performs optimization-like inference under realistic conditions; mechanistic understanding is advancing — transformer science deepens. Directly relevant: measurement doctrine — theoretical understanding of LLM mechanisms is condition-dependent; consumer expectations should account for complexity — measurement doctrine sharpens. https://arxiv.org/abs/2512.04268
+
+- Grade: A
+- Bucket: measurement-validity
