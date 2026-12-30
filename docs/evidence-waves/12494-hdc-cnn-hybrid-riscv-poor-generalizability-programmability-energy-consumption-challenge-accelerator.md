@@ -1,0 +1,6 @@
+# Wave: entry 12494 (2026-12-26)
+
+## 12494. HDC-CNN evidence: hybrid accelerators combining hyperdimensional computing and CNNs limited by poor generalizability and programmability — energy consumption remains a major challenge. ACCELERATOR PROGRAMMABILITY: MEMORY CROWN — echoing the hdccnn evidence converging with 12193/12245: novel accelerator adoption is limited by programmability, not just performance; the software barrier recurs across architectures — memory doctrine gains adoption-barrier evidence. Energy challenge persistence: mechanism — echoing the enerchallenge evidence converging with 12138/12141: training and inference energy consumption remains a major challenge; alternatives pursue lightweight computation — power chain gains alternative-architecture evidence. Accuracy-efficiency tradeoff: doctrine — echoing the acctrade evidence converging with 12486/12088: lightweight brain-inspired alternatives suffer lower accuracy on complex tasks; efficiency trades against capability — compression advisory gains alternative evidence. Directly relevant: memory doctrine — consumer alternative-architecture expectations should account for programmability barriers — memory doctrine sharpens. https://arxiv.org/abs/2511.05053
+
+- Grade: B+
+- Bucket: memory-hierarchy
