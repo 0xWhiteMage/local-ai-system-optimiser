@@ -1,0 +1,6 @@
+# Wave: entry 11888 (2026-12-26)
+
+## 11888. Virtualization-measurement evidence: GPU sharing demand unprecedented — MIG hardware isolation LIMITED to high-end datacenter GPUs — software virtualization alternatives exist but LACK STANDARDIZED EVALUATION — comprehensive benchmarking framework needed. Consumer GPUs lack isolation: security crown — echoing the isolation evidence converging with 11710/11671: hardware memory isolation unavailable on consumer GPUs; software sharing lacks hardware protection — consumer GPU sharing is unprotected by hardware. Evaluation gap: mechanism — echoing the evaluation-gap evidence converging with 11856/11489: software virtualization solutions lack standardized evaluation; the tooling exists but measurement doesn't — consumer sharing technology is unmeasured. Sharing demand structural: doctrine — echoing the sharing evidence converging with 11807/11817: multi-tenancy demand is structural across deployment scales; sharing is the norm not exception — consumer multi-workload GPU use is the expected case. Directly relevant: consumer sharing risk — consumer users sharing GPUs across workloads lack hardware isolation; software virtualization is unmeasured — consumer security guidance should treat GPU sharing as risky. https://arxiv.org/abs/2512.22125
+
+- Grade: A
+- Bucket: security-privacy
