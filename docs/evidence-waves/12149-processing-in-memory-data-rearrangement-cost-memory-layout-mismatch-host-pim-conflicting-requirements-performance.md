@@ -1,0 +1,6 @@
+# Wave: entry 12149 (2026-12-26)
+
+## 12149. PIM-layout evidence: processing-in-memory acceleration faces data rearrangement costs — host processors and PIM cores have conflicting memory-layout requirements — memory-layout mismatch is a performance limiter — memory hierarchy integration hard. PIM INTEGRATION COSTS: MEMORY CROWN — echoing the pim evidence converging with 12053/11876: memory-centric computing requires data layout transformations; memory access patterns conflict across compute domains — memory doctrine explains PIM integration difficulty. Rearrangement overhead: mechanism — echoing the rearrange evidence converging with 12112/12019: data rearrangement consumes the bandwidth PIM provides; interface costs erode architectural benefits — memory-movement overhead is universal. Compilation gap: doctrine — echoing the compgap evidence converging with 12116/12072: compilation support for heterogeneous memory architectures lags; tooling immaturity limits adoption — consumer exotic-architecture benefits are tooling-limited. Directly relevant: memory doctrine — memory hierarchy innovation faces systematic integration costs; architectural benefits require software co-evolution — memory doctrine gains integration-difficulty evidence. https://arxiv.org/abs/2511.15503
+
+- Grade: A
+- Bucket: memory-hierarchy
