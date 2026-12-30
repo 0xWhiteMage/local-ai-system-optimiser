@@ -1,0 +1,6 @@
+# Wave: entry 12104 (2026-12-26)
+
+## 12104. Hardware-modeling evidence: hardware-aware performance modeling captures memory-hierarchy effects, communication, and memory feasibility — modeling enables what-if analysis without deployment — memory-hierarchy effects are modelable. Memory hierarchy modelable: memory crown — echoing the modeling evidence converging with 11746/11971: memory-hierarchy-aware models predict performance without deployment; analytical modeling complements measurement — memory doctrine gains predictive-validity evidence. Communication-congestion: mechanism — echoing the congestion evidence converging with 12064/12085: interconnect congestion determines distributed performance; network-aware modeling is required — distributed performance is communication-structured. Degraded-link analysis: doctrine — echoing the degraded evidence converging with 12039/11954: performance analysis must include degraded/failed hardware scenarios; reliability affects performance — consumer distributed setups face degradation sensitivity. Directly relevant: consumer distributed — consumer multi-device deployments can use modeling for configuration exploration before measurement; modeling+measurement complement — memory doctrine sharpens distributed methodology. https://arxiv.org/abs/2512.19606
+
+- Grade: A
+- Bucket: memory-hierarchy
