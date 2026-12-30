@@ -1,0 +1,6 @@
+# Wave: entry 12582 (2026-12-26)
+
+## 12582. Distributed-attention evidence: Ulysses all-to-all can't scale beyond attention-head count, Ring-Attention removes the limit at high per-GPU communication cost — Ring preserves Q locality while sacrificing KV locality. ATTENTION PARALLELISM TRADEOFF: MEMORY CROWN — echoing the meshatt evidence converging with 12437/12382: long-context scaling forces a parallelism-strategy choice with structural communication tradeoffs; no free scaling exists — memory doctrine gains attention-parallelism evidence. Locality-sacrifice mechanism: mechanism — echoing the qloc evidence converging with 12573/12466: preserving one operand's locality sacrifices the other's; communication cost is locality-determined — memory doctrine gains locality-analysis evidence. Head-count parallelism ceiling: doctrine — echoing the headceil evidence converging with 12287/12178: parallelism degree is architecturally capped by attention structure; algorithm-hardware co-design determines scaling — memory doctrine gains ceiling evidence. Directly relevant: memory doctrine — consumer long-context multi-GPU setups face structural communication tradeoffs; strategy choice matters — memory doctrine sharpens. https://arxiv.org/abs/2512.20968
+
+- Grade: A
+- Bucket: memory-hierarchy
