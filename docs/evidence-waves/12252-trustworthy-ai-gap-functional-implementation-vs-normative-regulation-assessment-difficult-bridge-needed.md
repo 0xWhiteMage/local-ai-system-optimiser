@@ -1,0 +1,6 @@
+# Wave: entry 12252 (2026-12-26)
+
+## 12252. TAI-gap evidence: functional trustworthy-AI implementation and normative regulation remain disconnected — assessing AI trustworthiness is difficult — compliance-capability gap documented. TRUST ASSESSMENT GAP: MEASUREMENT CROWN — echoing the tai evidence converging with 12203/12216: trustworthiness can't be assessed uniformly; implementation-regulation mismatch persists — measurement-validity gains governance dimension. Semantic bridging needed: mechanism — echoing the semantic evidence converging with 12167/12168: trustworthiness requires conceptual language bridging implementation and norms; assessment methodology is immature — measurement infrastructure for trust is needed. Stakeholder translation: doctrine — echoing the stakeholder evidence converging with 12159/12164: developers and regulators need translation frameworks; trustworthiness is multi-stakeholder — consumer protection requires coordination. Directly relevant: measurement doctrine — consumer users can't easily assess system trustworthiness; verification infrastructure is lacking — measurement doctrine sharpens on trust. https://arxiv.org/abs/2512.20671
+
+- Grade: A
+- Bucket: measurement-validity
