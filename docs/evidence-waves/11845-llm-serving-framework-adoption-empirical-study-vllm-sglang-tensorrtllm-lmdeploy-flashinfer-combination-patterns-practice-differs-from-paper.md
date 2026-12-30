@@ -1,0 +1,6 @@
+# Wave: entry 11845 (2026-12-26)
+
+## 11845. Framework-adoption evidence: empirical study of LLM serving framework adoption in open-source practice — vLLM/SGLang/TensorRT-LLM/LMDeploy/FlashInfer analyzed — adoption individually and in combination varies by model category — practice patterns differ from individual technique papers. Practice diverges from papers: measurement crown — echoing the practice-gap evidence converging with 11752/11824: real-world framework usage doesn't mirror research emphasis; deployment practice has its own logic — literature guidance needs practice-grounding. Frameworks compose: mechanism — echoing the composition evidence converging with 11659/11701: frameworks are adopted in combination not isolation; serving stacks are multi-component — consumer deployment involves framework composition choices. Category-dependent adoption: doctrine — echoing the dependency evidence converging with 11545/11844: adoption varies by LLM category; no uniform best framework — consumer framework selection is model-dependent. Directly relevant: consumer framework guidance — consumer framework choice should consider actual adoption patterns and combinations; framework selection is empirical — the optimiser's framework-neutrality is practice-aligned. https://arxiv.org/abs/2608.03036
+
+- Grade: A
+- Bucket: measurement-validity
