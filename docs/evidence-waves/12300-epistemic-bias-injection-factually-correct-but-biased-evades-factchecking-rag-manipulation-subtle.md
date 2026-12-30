@@ -1,0 +1,6 @@
+# Wave: entry 12300 (2026-12-26)
+
+## 12300. EBI evidence: epistemic bias injection uses factually correct yet epistemically biased content — evades fact-checking and linguistic analysis — RAG manipulation is subtle. BIAS INJECTION UNDETECTABLE: CORRECTNESS CROWN — echoing the ebi evidence converging with 12249/11942: manipulation can be factually accurate yet biasing; detection through fact-checking fails — consumer RAG deployment faces subtle manipulation. Unvetted source risk: mechanism — echoing the unvetted evidence converging with 12262/12098: RAG databases populated from unvetted sources are attackable; retrieval supply chains are insecure — consumer RAG security is supply-chain-dependent. Selective retrieval manipulation: doctrine — echoing the selective evidence converging with 12219/12166: adversaries manipulate what context gets retrieved; retrieval control is influence control — correctness verification must include retrieval audit. Directly relevant: correctness — consumer RAG users should know factually-accurate manipulation exists; bias detection requires more than fact-checking — correctness doctrine gains epistemic-manipulation evidence. https://arxiv.org/abs/2512.00804
+
+- Grade: A+
+- Bucket: correctness-reliability
