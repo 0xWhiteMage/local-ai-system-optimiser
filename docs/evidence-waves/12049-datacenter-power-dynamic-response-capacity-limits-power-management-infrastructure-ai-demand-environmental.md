@@ -1,0 +1,6 @@
+# Wave: entry 12049 (2026-12-26)
+
+## 12049. Power-infrastructure evidence: AI datacentre power management capacity and limits investigated — power infrastructure is fundamental constraint — dynamic response approaches characterized — power governance at infrastructure scale. Power infrastructure binds: POWER CHAIN — echoing the infrastructure evidence converging with 11836/11827: AI power demand stresses infrastructure; power management is a first-order constraint — power chain gains infrastructure-scale validation. Dynamic response: mechanism — echoing the dynamic evidence converging with 11967/12044: dynamic power response capability varies; infrastructure flexibility is limited — power management capability is infrastructure-dependent. Environmental frame: doctrine — echoing the environmental evidence converging with 12031/12036: power management is environmentally motivated; sustainability drives power governance — power chain motivation replicates. Directly relevant: power-chain promotion — power management importance is infrastructure-validated at scale; the chain's relevance continues compounding — promotion case strengthened. https://arxiv.org/abs/2510.11119
+
+- Grade: A
+- Bucket: power-thermal
