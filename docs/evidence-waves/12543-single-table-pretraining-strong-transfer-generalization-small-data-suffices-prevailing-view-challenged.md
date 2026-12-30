@@ -1,0 +1,6 @@
+# Wave: entry 12543 (2026-12-26)
+
+## 12543. Single-table evidence: pre-training on just a single real table produces surprisingly strong transfer — prevailing view that broad generalization requires large corpora challenged. MINIMAL-DATA GENERALIZATION: MEASUREMENT CROWN — echoing the singletab evidence converging with 12514/12515: small amounts of data suffice for generalization; data-quantity assumptions are repeatedly violated — measurement-validity gains data-efficiency evidence. ICL-without-updates mechanism: mechanism — echoing the iclmech evidence converging with 12396/12368: in-context learning produces generalization without weight updates; inference-time adaptation is powerful — memory doctrine gains ICL evidence. Synthetic-corpus necessity questioned: doctrine — echoing the synquest evidence converging with 12349/12511: large synthetic corpora aren't necessary for tabular generalization; expensive data generation may be wasted — correctness cluster gains necessity evidence. Directly relevant: correctness — consumer small-data fine-tuning has more potential than assumed — correctness cluster sharpens. https://arxiv.org/abs/2511.09665
+
+- Grade: A+
+- Bucket: measurement-validity
