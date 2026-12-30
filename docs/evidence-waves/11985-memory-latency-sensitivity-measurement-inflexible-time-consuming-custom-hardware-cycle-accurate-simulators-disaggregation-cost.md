@@ -1,0 +1,6 @@
+# Wave: entry 11985 (2026-12-26)
+
+## 11985. Latency-measurement evidence: memory latency sensitivity measurement relies on custom hardware or cycle-accurate simulators — inflexible and time-consuming — disaggregation increases memory latency through network fabric — latency characterization is measurement-hard. Latency measurement hard: memory crown — echoing the latency-measurement evidence converging with 11957/11873: memory latency sensitivity lacks accessible measurement tooling; characterization is expensive — consumer memory performance prediction is measurement-limited. Disaggregation costs latency: mechanism — echoing the disaggregation evidence converging with 11966/11864: remote memory access adds network latency; disaggregation trades latency for capacity — memory architecture choices are latency-coupled. Analysis tooling needed: doctrine — echoing the tooling evidence converging with 11983/11977: performance analysis tooling for memory behavior is advancing; measurement infrastructure improves — consumer memory analysis tooling will improve. Directly relevant: consumer memory performance — consumer memory-hierarchy performance depends on latency sensitivity which is hard to measure; disaggregated memory costs latency — memory doctrine gains latency-measurement evidence. https://arxiv.org/abs/2512.13176
+
+- Grade: A
+- Bucket: memory-hierarchy
