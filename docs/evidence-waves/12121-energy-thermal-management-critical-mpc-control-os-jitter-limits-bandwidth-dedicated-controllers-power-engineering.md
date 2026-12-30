@@ -1,0 +1,6 @@
+# Wave: entry 12121 (2026-12-26)
+
+## 12121. Power-control-engineering evidence: energy/thermal management is critical for many-core processors — OS overheads create jitter limiting control bandwidth — dedicated control hardware enables deterministic power management — power governance is control-systems engineering. POWER MANAGEMENT IS ENGINEERING: POWER CHAIN — echoing the control evidence converging with 11833/11967: effective power management requires high-bandwidth deterministic control; OS-level management has structural jitter limits — power chain gains control-theory depth. Jitter mechanism: mechanism — echoing the jitter evidence converging with 12054/12048: operating system interference degrades control-loop performance; management quality depends on execution substrate — power management implementation quality varies. Dedicated hardware: doctrine — echoing the dedicated evidence converging with 12049/12036: hardware-accelerated power management outperforms software-only approaches; power governance is moving into silicon — power management sophistication is increasing. Directly relevant: power-chain promotion — the chain gains engineering-depth evidence: power management quality is implementation-dependent, supporting measured-governance framing — promotion case strengthens. https://arxiv.org/abs/2510.09163
+
+- Grade: A
+- Bucket: power-thermal
