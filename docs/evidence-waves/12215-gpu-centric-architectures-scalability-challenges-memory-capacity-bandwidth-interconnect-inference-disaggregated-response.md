@@ -1,0 +1,6 @@
+# Wave: entry 12215 (2026-12-26)
+
+## 12215. GPU-scalability evidence: traditional GPU-centric architectures face inference scalability challenges from memory capacity, bandwidth, AND interconnect scaling — memory is the architectural constraint — disaggregation is the response. GPU-CENTRIC LIMITS: MEMORY CROWN — echoing the gpulim evidence converging with 12138/12192: monolithic GPU architecture hits memory walls at scale; memory scaling lags compute scaling — memory doctrine has architectural-infrastructure validation. Three-way memory constraint: mechanism — echoing the threeway evidence converging with 12053/12086: capacity, bandwidth, AND interconnect all limit simultaneously; memory constraint is multi-dimensional — memory optimization is multi-objective. Disaggregation necessity: doctrine — echoing the disagg evidence converging with 12207/12005: infrastructure disaggregation is the architectural response; memory scaling requires architectural change — memory doctrine drives infrastructure evolution. Directly relevant: memory doctrine — GPU-centric design is increasingly memory-limited; architectural evolution is memory-driven — doctrine replication at infrastructure scale. https://arxiv.org/abs/2511.10753
+
+- Grade: A+
+- Bucket: memory-hierarchy
