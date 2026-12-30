@@ -1,0 +1,6 @@
+# Wave: entry 12704 (2026-12-26)
+
+## 12704. Federated-finale evidence: federated fine-tuning performance degrades under unreliable server-client connections and heterogeneous data — most methods assume homogeneous network conditions or require prior failure knowledge. HOMOGENEITY ASSUMPTION FAILURE: MEMORY CROWN — echoing the fftdeg evidence converging with 12661/12415: real federated conditions violate method assumptions; deployment reality diverges from evaluation — memory doctrine gains federated evidence. Edge-computation motivation: mechanism — echoing the edgefft evidence converging with 12676/12535: avoiding training-from-scratch reduces edge burden; federated fine-tuning is the edge-viable path — small-model experiment-candidate gains edge evidence. Failure-knowledge impracticality: doctrine — echoing the failknow evidence converging with 12598/12421: requiring prior connection-failure knowledge is impractical; methods must handle unknown failures — memory doctrine gains robustness evidence. Directly relevant: memory doctrine — consumer distributed/federated fine-tuning faces real-network degradation — memory doctrine sharpens. https://arxiv.org/abs/2512.22035
+
+- Grade: B+
+- Bucket: memory-hierarchy
