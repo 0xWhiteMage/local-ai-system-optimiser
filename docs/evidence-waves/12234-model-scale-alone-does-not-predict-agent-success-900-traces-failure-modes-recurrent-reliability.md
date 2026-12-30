@@ -1,0 +1,6 @@
+# Wave: entry 12234 (2026-12-26)
+
+## 12234. Agent-scale evidence: model scale alone does not predict agentic success — 900 execution traces across 3 models — failure modes are recurrent and behavioral — agentic capability isn't scale-determined. SCALE DOESN'T PREDICT AGENCY: CORRECTNESS CROWN — echoing the agentscale evidence converging with 12092/12175: agentic performance depends on behavioral factors beyond scale; small-model agent viability is real — experiment-candidate evidence strengthens. Behavioral analysis needed: mechanism — echoing the behavioral evidence converging with 12187/12188: aggregate scores hide per-trial behavioral structure; fine-grained analysis reveals failure modes — measurement methodology must be behavioral. Recurrent failure modes: doctrine — echoing the recurrent evidence converging with 12190/12191: agent failures are systematic not random; reliability is structurally limited — consumer agent deployment faces systematic failure patterns. Directly relevant: experiment-candidates — small-model agentic operation gains positive evidence: scale doesn't determine success — the experiment domain is validated. https://arxiv.org/abs/2512.07497
+
+- Grade: A+
+- Bucket: correctness-reliability
