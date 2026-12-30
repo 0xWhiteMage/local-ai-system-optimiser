@@ -1,0 +1,6 @@
+# Wave: entry 12632 (2026-12-26)
+
+## 12632. Interpretability-utility evidence: high-stakes pedagogical models are required to be interpretable — yet no study has investigated whether interpretability actually helps human decision-making. INTERPRETABILITY UTILITY UNTESTED: MEASUREMENT CROWN — echoing the ktutil evidence converging with 12417/12211: the field's foundational requirement is an untested assumption; interpretability is demanded but its benefit unverified — measurement-validity gains assumptions evidence. Decision-support gap: mechanism — echoing the decsup evidence converging with 12423/12213: human-AI decision support quality is unmeasured even where mandated; requirement doesn't equal benefit — measurement-validity gains support evidence. High-stakes compounding: doctrine — echoing the highcomp evidence converging with 12369/12473: high-stakes domains adopt unvalidated practices; institutional requirements can be hollow — correctness cluster gains institutional evidence. Directly relevant: measurement doctrine — consumer-facing AI requirements (explainability mandates) may not deliver assumed benefits — measurement doctrine sharpens. https://arxiv.org/abs/2511.02718
+
+- Grade: A+
+- Bucket: measurement-validity
