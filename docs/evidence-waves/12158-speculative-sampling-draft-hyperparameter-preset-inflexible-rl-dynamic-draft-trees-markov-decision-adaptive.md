@@ -1,0 +1,6 @@
+# Wave: entry 12158 (2026-12-26)
+
+## 12158. Speculation-rigidity evidence: speculative sampling's draft-token count is a preset hyperparameter lacking flexibility — RL-based dynamic draft trees adapt generation — fixed speculation configuration is suboptimal — adaptive speculation methodology. FIXED SPECULATION SUBOPTIMAL: MEMORY CROWN — echoing the specfix evidence converging with 12116/12069: static speculation configuration can't adapt to context-dependent difficulty; dynamic adaptation improves speculation — speculation optimization is adaptivity-validated. MDP formulation: mechanism — echoing the mdp evidence converging with 12082/12002: draft generation is a sequential decision process; reinforcement learning optimizes speculation policy — speculation is formally a control problem. Offline RL training: doctrine — echoing the offlinerl evidence converging with 12071/12144: offline training enables deployment-time adaptation without online cost; pre-trained adaptation policies are practical — adaptive-methods engineering is maturing. Directly relevant: consumer speculation — consumer users configuring speculative decoding should prefer adaptive methods over fixed hyperparameters; speculation tuning is moving to learned policies — memory doctrine tracks speculation evolution. https://arxiv.org/abs/2512.14069
+
+- Grade: A
+- Bucket: memory-hierarchy
