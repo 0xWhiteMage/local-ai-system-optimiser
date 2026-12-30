@@ -1,0 +1,6 @@
+# Wave: entry 12840 (2026-12-26)
+
+## 12840. Satisficing evidence: deep Q-learning maximization amplifies early estimation errors — a two-phase satisficing-first framework with ensembles of lightweight weak learners produces stable low-variance estimates before aggressive optimization. SATISFICING-FIRST POSITIVE: MEASUREMENT CROWN — echoing the satenq evidence converging with 12740/12830: good-enough-before-optimal staging stabilizes learning; curriculum principles extend beyond data ordering to objective staging — data-curation experiment-candidate gains objective-staging evidence. Maximization-bias amplification mechanism: mechanism — echoing the maxbias evidence converging with 12769/12804: optimization operators amplify estimation errors; aggressive optimization of uncertain objectives is destabilizing — measurement-validity gains optimization evidence. Weak-ensemble compute-efficiency: doctrine — echoing the weaken evidence converging with 12809/12780: lightweight ensembles can substitute for heavy monolithic training; consumer compute-constrained training benefits — small-model experiment-candidate gains ensemble evidence. Directly relevant: data-curation/small-model — consumer training should stage objectives — data-curation experiment-candidate sharpens. https://arxiv.org/abs/2512.22910
+
+- Grade: A
+- Bucket: measurement-validity
