@@ -1,0 +1,6 @@
+# Wave: entry 12460 (2026-12-26)
+
+## 12460. Continual-learning efficiency evidence: conventional processors are least efficient at online continual learning — each small update pays full dispatch at full power — neuromorphic event-driven alternative. UPDATE DISPATCH TAX: POWER CROWN — echoing the cldispatch evidence converging with 12138/12202: conventional processors pay full power for small continual-learning updates; the architecture mismatch is fundamental — power chain gains update-cost evidence. Event-driven efficiency: mechanism — echoing the eventdriven evidence converging with 12138/12135: event-driven neurogenesis and reward-gated plasticity eliminate waste; spiking architectures recast the problem — memory doctrine gains neuromorphic evidence. Tight power budget constraint: doctrine — echoing the tightbudget evidence converging with 12133/12142: edge AI adaptation must fit power budgets; continual learning is where the constraint binds hardest — power chain gains constraint evidence. Directly relevant: memory doctrine — consumer edge continual learning is power-inefficient on conventional hardware; expectation calibration needed — memory doctrine sharpens. https://arxiv.org/abs/2511.01553
+
+- Grade: A+
+- Bucket: memory-hierarchy
