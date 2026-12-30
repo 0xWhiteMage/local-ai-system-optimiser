@@ -1,0 +1,6 @@
+# Wave: entry 12491 (2026-12-26)
+
+## 12491. Learned-cost-model evidence: hand-designed analytical throughput models rely on proxy features and introduce error — learned prediction is 31-52% more accurate — complete measurement is expensive. ANALYTICAL MODEL ERROR: MEASUREMENT CROWN — echoing the learnedcost evidence converging with 12128/12470: hand-designed performance models are structurally erroneous; measurement-informed learning beats intuition — measurement-first doctrine gains cost-model evidence. Measurement expense: mechanism — echoing the meascost evidence converging with 12323/12217: complete throughput measurement is expensive; prediction substitutes for exhaustive measurement — measurement-validity gains substitution evidence. Mapping-diversity difficulty: doctrine — echoing the mapdiv evidence converging with 12113/12259: different mappings have different throughputs and resource consumption; configuration space requires navigation — measurement doctrine gains mapping evidence. Directly relevant: measurement doctrine — consumer performance prediction should distrust hand-designed heuristics; measurement-derived models win — measurement doctrine sharpens. https://arxiv.org/abs/2511.01872
+
+- Grade: A+
+- Bucket: measurement-validity
