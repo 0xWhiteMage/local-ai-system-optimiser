@@ -1,0 +1,6 @@
+# Wave: entry 12742 (2026-12-26)
+
+## 12742. Mixed-difficulty evidence: training directly on mixed-difficulty samples causes gradient starvation and policy degradation in RL reasoning training — curriculum strategies mitigate but face their own challenges. MIXED-DIFFICULTY HAZARD: DATA CROWN — echoing the adacurl evidence converging with 12740/12675: uniform sample treatment damages training; difficulty-aware sequencing is protective — data-curation experiment-candidate gains mechanism evidence. Named-pathology pair: mechanism — echoing the pathpair evidence converging with 12413/12614: gradient starvation and policy degradation are named failure modes; mechanism identification enables mitigation — correctness cluster gains pathology evidence. Annotation-cost tension: doctrine — echoing the annotcost evidence converging with 12717/12562: high-quality CoT annotation is labor-intensive; quality-data costs motivate automated alternatives — data-curation experiment-candidate gains cost evidence. Directly relevant: data-curation advisory — consumer RL fine-tuning should sequence by difficulty — data-curation experiment-candidate strengthens. https://arxiv.org/abs/2511.09478
+
+- Grade: A
+- Bucket: memory-hierarchy
