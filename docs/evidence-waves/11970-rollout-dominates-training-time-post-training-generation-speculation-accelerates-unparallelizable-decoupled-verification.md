@@ -1,0 +1,6 @@
+# Wave: entry 11970 (2026-12-26)
+
+## 11970. Rollout-bottleneck evidence: rollout GENERATION dominates post-training time — sequential generation is unparallelizable — speculative decoding accelerates training rollouts — memory-bound generation binds training too — speculation economics extend to training. Generation dominates training: memory crown — echoing the generation-bound evidence converging with 11908/11875: autoregressive generation is the bottleneck in post-training rollouts; memory-bound generation pervades — memory doctrine extends to training infrastructure. Unparallelizable structure: mechanism — echoing the sequential evidence converging with 11875/11933: sequential token generation resists parallelization; the dependency chain is fundamental — generation cost is structurally fixed without speculation. Speculation transfers: doctrine — echoing the transfer evidence converging with 11934/11907: speculative decoding benefits extend from inference to training rollouts; technique portability exists — speculation methodology generalizes. Directly relevant: consumer fine-tuning — consumer post-training/fine-tuning is generation-bound; training efficiency depends on generation speed — memory doctrine applies to consumer training. https://arxiv.org/abs/2511.16193
+
+- Grade: A
+- Bucket: memory-hierarchy
