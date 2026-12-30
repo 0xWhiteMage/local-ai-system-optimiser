@@ -1,0 +1,6 @@
+# Wave: entry 12746 (2026-12-26)
+
+## 12746. Edge-maintenance evidence: client devices support local inference but lack retraining capability — placing performance-maintenance burden on providers under concept drift and limited budgets; resource allocation frameworks capture the interaction. RETRAINING-CAPABILITY ASYMMETRY: MEMORY CROWN — echoing the conceptalloc evidence converging with 12676/12581: edge devices consume but can't maintain models; drift maintenance is a provider-side resource problem — memory doctrine gains edge evidence. Concept-drift dynamics: mechanism — echoing the drift evidence converging with 12614/12598: concept drift forces continuous retraining; maintenance cost is dynamics-driven — memory doctrine gains drift evidence. Budget-limited allocation: doctrine — echoing the budgetlim evidence converging with 12580/12658: resource allocation under limited budgets is the operational reality; optimal allocation beats uniform — adaptive-selection experiment-candidate gains allocation evidence. Directly relevant: memory doctrine — consumer edge deployment faces drift-maintenance asymmetry — memory doctrine sharpens. https://arxiv.org/abs/2512.12816
+
+- Grade: A
+- Bucket: memory-hierarchy
