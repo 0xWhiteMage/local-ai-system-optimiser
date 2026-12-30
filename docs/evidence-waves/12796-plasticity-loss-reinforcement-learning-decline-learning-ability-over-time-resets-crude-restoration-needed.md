@@ -1,0 +1,6 @@
+# Wave: entry 12796 (2026-12-26)
+
+## 12796. Plasticity evidence: reinforcement-learning networks progressively lose ability to learn from new experiences — plasticity loss; periodic parameter resets restore it but are crude destructive interventions. PLASTICITY DECLINE: MEMORY CROWN — echoing the altnet evidence converging with 12752/12782: learning ability itself degrades with continued training; the plasticity-stability dilemma is structural — memory doctrine gains training evidence echoing continual-learning clusters. Reset-crudeness caveat: mechanism — echoing the resets evidence converging with 12460/12746: brute-force restoration discards accumulated knowledge; preserving plasticity without destruction is open — continual-learning advisory gains method evidence. Declining-adaptability implication: doctrine — echoing the adaptdecl evidence converging with 12614/12747: adaptability declines through self-training loops; consumer fine-tuning iteration may hit plasticity walls — correctness cluster gains adaptation evidence. Directly relevant: data-curation advisory — continual fine-tuning consumers should monitor plasticity — data-curation experiment-candidate strengthens. https://arxiv.org/abs/2512.01034
+
+- Grade: A
+- Bucket: memory-hierarchy
