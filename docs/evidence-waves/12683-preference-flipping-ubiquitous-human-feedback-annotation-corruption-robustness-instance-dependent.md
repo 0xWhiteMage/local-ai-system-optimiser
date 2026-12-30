@@ -1,0 +1,6 @@
+# Wave: entry 12683 (2026-12-26)
+
+## 12683. Preference-flipping evidence: preference flipping is ubiquitous in human feedback collection causing annotation corruption — alignment algorithms need robustness against flipped pairs. FEEDBACK CORRUPTION UBIQUITY: CORRECTNESS CROWN — echoing the flipdpo evidence converging with 12358/12616: human preference data is systematically noisy; label corruption is inherent not incidental — correctness cluster gains annotation-noise evidence. Instance-dependent robustness: mechanism — echoing the instdep evidence converging with 12672/12674: robustness should be instance-dependent; uniform treatment of corrupt labels is suboptimal — correctness cluster gains robustness evidence. Intention-model dissection: doctrine — echoing the intentdis evidence converging with 12473/12395: the human intention model underlying preferences can be formally dissected; noise structure is analyzable — measurement-validity gains intention evidence. Directly relevant: correctness — consumer preference fine-tuning inherits annotation corruption; robust algorithms matter — correctness cluster sharpens. https://arxiv.org/abs/2512.00709
+
+- Grade: A
+- Bucket: correctness-reliability
