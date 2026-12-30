@@ -1,0 +1,6 @@
+# Wave: entry 12257 (2026-12-26)
+
+## 12257. PEFT-subspace evidence: PEFT methods restrict training to limited subspaces reducing performance — adaptive layer selection by gradient signal improves — fine-tuning methodology evidence. PEFT SUBSPACE COST: MEMORY CROWN — echoing the subspace evidence converging with 11862/12233: parameter-efficient methods have structural performance costs; efficiency-capability tradeoff is real — consumer fine-tuning faces quantified tradeoffs. Gradient-guided selection: mechanism — echoing the gradsel evidence converging with 12232/12090: adaptive selection of trainable components outperforms uniform restriction; importance-guided training works — training optimization is selection-sensitive. SLM specificity: doctrine — echoing the slmspec evidence converging with 12011/12253: efficiency methods matter differently for small models; scale determines optimal methodology — consumer small-model fine-tuning needs specific guidance. Directly relevant: consumer training — consumer fine-tuning users should know PEFT capability costs; adaptive methods mitigate — positioning doctrine sharpens on training. https://arxiv.org/abs/2512.15764
+
+- Grade: A
+- Bucket: memory-hierarchy
