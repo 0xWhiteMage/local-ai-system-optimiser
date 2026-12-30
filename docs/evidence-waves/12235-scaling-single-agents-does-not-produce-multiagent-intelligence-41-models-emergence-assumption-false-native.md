@@ -1,0 +1,6 @@
+# Wave: entry 12235 (2026-12-26)
+
+## 12235. Multiagent-scaling evidence: scaling single-agent capability does NOT produce multi-agent intelligence — 41 models, 7 benchmarks — spontaneous emergence assumption is false — multi-agent capability needs native design. NO MULTI-AGENT EMERGENCE: CORRECTNESS CROWN — echoing the multiagent evidence converging with 11926/12038: multi-agent intelligence doesn't emerge from scaling; capabilities must be explicitly built — consumer multi-agent expectations should be calibrated. Four core capabilities: mechanism — echoing the fourcap evidence converging with 12126/12191: multi-agent intelligence requires understanding, planning, communication, adaptation; capability is multi-dimensional — agentic doctrine gains structure. Native design required: doctrine — echoing the native evidence converging with 12204/12225: multi-agent capability must be trained/designed natively; post-hoc combination insufficient — consumer multi-agent deployment is design-limited. Directly relevant: agentic deployment — consumer users shouldn't expect scaled single agents to collaborate effectively; multi-agent systems need purpose-built models — agentic doctrine sharpens. https://arxiv.org/abs/2512.08743
+
+- Grade: A+
+- Bucket: correctness-reliability
