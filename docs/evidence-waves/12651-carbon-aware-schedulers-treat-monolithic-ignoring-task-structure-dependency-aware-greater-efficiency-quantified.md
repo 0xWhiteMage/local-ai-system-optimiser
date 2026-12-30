@@ -1,0 +1,6 @@
+# Wave: entry 12651 (2026-12-26)
+
+## 12651. Carbon-scheduling evidence: most carbon-aware schedulers treat workloads as monolithic tasks ignoring dependency structure — dependency-aware scheduling enables greater carbon efficiency with quantified maximum benefit. MONOLITHIC-SCHEDULING WASTE: POWER CROWN — echoing the dagcarbon evidence converging with 12393/12489: carbon efficiency is limited by scheduling granularity; structural knowledge unlocks savings — power chain gains granularity evidence. Dependency-aware positive: mechanism — echoing the depaware evidence converging with 12583/12568: task-structure-aware scheduling improves outcomes; granularity adaptation is the lever — adaptive-selection experiment-candidate gains carbon evidence. Quantified-benefit methodology: doctrine — echoing the quantben evidence converging with 12470/12491: maximum-benefit quantification enables deployment decisions; measurement precedes adoption — measurement-validity gains quantification evidence. Directly relevant: power chain — consumer batch workloads can shift carbon-aware scheduling to task granularity — power chain sharpens. https://arxiv.org/abs/2512.07799
+
+- Grade: A
+- Bucket: power-thermal
