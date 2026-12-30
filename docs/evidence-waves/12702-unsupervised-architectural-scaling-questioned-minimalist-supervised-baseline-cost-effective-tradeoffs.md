@@ -1,0 +1,6 @@
+# Wave: entry 12702 (2026-12-26)
+
+## 12702. Paradigm-cost evidence: continuous unsupervised architectural scaling may not be the most cost-effective pursuit — a deliberately minimalist supervised baseline quantifies supervision-vs-complexity trade-offs. PARADIGM COST-EFFECTIVENESS: MEASUREMENT CROWN — echoing the stand evidence converging with 12471/12217: scaling within a paradigm may be dominated by switching paradigms; architecture complexity isn't free progress — measurement-validity gains paradigm evidence. Archived-signal utilization: mechanism — echoing the archsig evidence converging with 12674/12514: historical incident data is supervision signal; ignoring it forces architectural compensation — data-curation experiment-candidate gains signal-utilization evidence. Minimalist-baseline methodology: doctrine — echoing the minbase evidence converging with 12682/12491: deliberately minimal baselines expose the cost of complexity; evaluation needs floor references — measurement-validity gains baseline evidence. Directly relevant: measurement doctrine — consumer anomaly/monitoring models may not need complex architectures — measurement doctrine sharpens. https://arxiv.org/abs/2511.16145
+
+- Grade: A
+- Bucket: measurement-validity
