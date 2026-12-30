@@ -1,0 +1,6 @@
+# Wave: entry 11962 (2026-12-26)
+
+## 11962. CPU-inference evidence: KV cache allocation/copying overheads DOMINATE performance as sequence length increases — memory management is the CPU inference bottleneck — allocation strategy determines efficiency — memory-first doctrine for CPU inference. Memory ops dominate: memory crown — echoing the memory-ops evidence converging with 11908/11936: KV memory management costs exceed compute at scale; memory operations are the bottleneck — memory doctrine extends to allocation mechanics. Allocation strategy matters: mechanism — echoing the allocation evidence converging with 11916/11856: allocation/copy/update strategy determines overhead; memory management is design-sensitive — consumer inference performance depends on allocator quality. CPU inference reality: doctrine — echoing the cpu evidence converging with 11846/11876: CPU inference is memory-management-bound not compute-bound; the memory wall applies universally — consumer CPU inference optimization is memory-focused. Directly relevant: consumer CPU inference — consumer CPU inference performance is dominated by memory management overheads; allocator quality matters more than compute — memory doctrine sharpens CPU guidance. https://arxiv.org/abs/2511.12031
+
+- Grade: A
+- Bucket: memory-hierarchy
