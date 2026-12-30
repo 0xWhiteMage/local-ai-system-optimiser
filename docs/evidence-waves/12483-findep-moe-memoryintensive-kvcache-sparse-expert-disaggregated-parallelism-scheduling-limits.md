@@ -1,0 +1,6 @@
+# Wave: entry 12483 (2026-12-26)
+
+## 12483. FinDEP evidence: MoE inference is memory-intensive from KV caches and sparse expert activation — disaggregated expert parallelism lacks shared-expert support and efficient scheduling. MOE MEMORY INTENSITY: MEMORY CROWN — echoing the findep evidence converging with 12475/12226: MoE memory costs come from both KV caches and expert storage; the dual cost compounds at scale — memory doctrine gains dual-cost evidence. Scheduling limitation: mechanism — echoing the schedlim evidence converging with 12431/12360: current disaggregation lacks efficient task scheduling; performance is scheduling-limited not hardware-limited — memory doctrine gains scheduling evidence. Task-overlap optimisation: doctrine — echoing the taskoverlap evidence converging with 12381/12382: fine-grained scheduling maximising computation-communication overlap improves throughput; orchestration recovers efficiency — memory doctrine gains overlap evidence. Directly relevant: memory doctrine — consumer MoE serving faces both memory walls; scheduling quality matters as much as hardware — memory doctrine sharpens. https://arxiv.org/abs/2512.21487
+
+- Grade: A
+- Bucket: memory-hierarchy
