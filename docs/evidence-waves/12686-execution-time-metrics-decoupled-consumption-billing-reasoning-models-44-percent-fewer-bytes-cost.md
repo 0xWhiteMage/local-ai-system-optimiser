@@ -1,0 +1,6 @@
+# Wave: entry 12686 (2026-12-26)
+
+## 12686. Cost-metric evidence: efficiency metrics prioritizing execution time are fundamentally decoupled from consumption-based cloud billing — reasoning models process 44.5% fewer bytes than non-reasoning in query workloads. METRIC-BILLING DECOUPLING: MEASUREMENT CROWN — echoing the costsql evidence converging with 12204/12371: the measured metric isn't the billed cost; efficiency evaluation can optimize the wrong quantity — measurement-validity gains metric-decoupling evidence. Reasoning-efficiency positive: mechanism — echoing the reaseff evidence converging with 12223/12386: reasoning models reduce bytes processed despite longer thinking; reasoning quality cuts downstream cost — memory doctrine gains reasoning-economics evidence. Consumption-based evaluation need: doctrine — echoing the consemb evidence converging with 12658/12470: cost evaluation must use consumption metrics matching billing; deployment-economic measurement is distinct — measurement-validity gains billing evidence. Directly relevant: measurement doctrine — consumer cloud-AI cost optimization needs billing-aligned metrics — measurement doctrine sharpens. https://arxiv.org/abs/2512.22364
+
+- Grade: A+
+- Bucket: measurement-validity
