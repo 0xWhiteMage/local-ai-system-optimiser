@@ -1,0 +1,6 @@
+# Wave: entry 12009 (2026-12-26)
+
+## 12009. Energy-scaling evidence: principled methods to predict energy consumption across configurations are LACKING — FLOPs-based scaling-law adaptation predicts GPU energy — energy prediction methodology advancing — power measurement becomes predictive. Energy prediction gap: POWER CHAIN — echoing the prediction-gap evidence converging with 11959/11854: energy consumption prediction across configurations lacks principled methods; energy estimation is immature — power-chain measurement methodology is incomplete. Scaling-law adaptation: mechanism — echoing the scalinglaw evidence converging with 11517/11571: compute-scaling frameworks adapt to energy prediction; theoretical structure exists — energy consumption has discoverable regularities. Hardware-dependent: doctrine — echoing the hardwaredep evidence converging with 11955/11975: energy predictions must be hardware-aware; configuration-specific measurement needed — energy modeling requires hardware grounding. Directly relevant: power-chain measurement — power governance energy claims need configuration-aware prediction; measurement methodology is advancing but incomplete — the chain's measurement-framing deepens. https://arxiv.org/abs/2511.17031
+
+- Grade: A
+- Bucket: power-thermal
