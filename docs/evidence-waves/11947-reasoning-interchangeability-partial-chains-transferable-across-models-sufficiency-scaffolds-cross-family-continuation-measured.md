@@ -1,0 +1,6 @@
+# Wave: entry 11947 (2026-12-26)
+
+## 11947. Reasoning-transfer evidence: partially-completed reasoning chains can be continued by DIFFERENT models — intermediate reasoning traces are transferable scaffolds — cross-model reasoning continuity measurable — reasoning is partly model-independent structure. Reasoning is transferable: correctness crown — echoing the transfer evidence converging with 11933/11843: reasoning chains have model-independent logical structure; continuation across models is possible — reasoning quality transcends individual model implementations. Scaffold sufficiency: mechanism — echoing the scaffold evidence converging with 11871/11926: intermediate traces carry sufficient structure for continuation; reasoning decomposes into transferable steps — multi-model reasoning pipelines are architecturally possible. Measurability: doctrine — echoing the measurability evidence converging with 11894/11927: reasoning continuity quality is measurable; cross-model evaluation methodology exists — distributed/multi-model reasoning can be validated. Directly relevant: consumer multi-model inference — consumer mixed-model pipelines can share reasoning chains; heterogeneous deployment is architecturally valid — consumer positioning gains multi-model-composition evidence. https://arxiv.org/abs/2512.20647
+
+- Grade: A
+- Bucket: correctness-validation
