@@ -1,0 +1,6 @@
+# Wave: entry 12540 (2026-12-26)
+
+## 12540. Gradient-compression evidence: gradients as large as the model move every iteration dominating training time — compressors designed for smooth scientific data are suboptimal for gradients. GRADIENT MOVEMENT WALL: MEMORY CROWN — echoing the gradmove evidence converging with 12433/12199: gradient movement dominates distributed training time; communication is the bottleneck again — memory doctrine gains gradient evidence. Domain-mismatch compression: mechanism — echoing the domainmis evidence converging with 12088/12522: predictors designed for smooth scientific data fail on gradients; compression must be domain-aware — compression advisory gains domain evidence. Error-bounded effectiveness: doctrine — echoing the errorbound evidence converging with 12441/12486: error-bounded lossy compression is proven effective for gradients; bounded-error methods are viable — compression advisory gains positive evidence. Directly relevant: memory doctrine — consumer distributed training is gradient-movement-bound; compression ratio depends on predictor choice — memory doctrine sharpens. https://arxiv.org/abs/2511.05770
+
+- Grade: A
+- Bucket: memory-hierarchy
