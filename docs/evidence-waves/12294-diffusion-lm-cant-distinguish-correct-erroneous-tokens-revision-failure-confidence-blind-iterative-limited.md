@@ -1,0 +1,6 @@
+# Wave: entry 12294 (2026-12-26)
+
+## 12294. DLM-revision evidence: masked diffusion language models can't distinguish correct from erroneous tokens — iterative revision fails in practice — corrective behavior is architecturally undermined. DLM CAN'T REVISE: CORRECTNESS CROWN — echoing the dlmrev evidence converging with 12237/12211: iterative refinement requires confidence discrimination the architecture doesn't provide; self-correction is structurally limited — correctness cluster gains DLM-honesty evidence. Training-supervision gap: mechanism — echoing the supgap evidence converging with 12225/12152: standard training supervises only masked positions; confidence learning is absent — training methodology determines revision capability. Confidence-guided refinement: doctrine — echoing the confref evidence converging with 12163/12255: corrective behavior requires explicit confidence training; revision capability is trainable but not default — correctness improvement is method-dependent. Directly relevant: correctness — consumer expectations for iterative DLM refinement should be calibrated; revision isn't free — correctness doctrine sharpens on parallel architectures. https://arxiv.org/abs/2512.15596
+
+- Grade: A
+- Bucket: correctness-reliability
