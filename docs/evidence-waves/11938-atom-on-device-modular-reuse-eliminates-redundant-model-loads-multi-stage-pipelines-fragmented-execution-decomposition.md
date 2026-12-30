@@ -1,0 +1,6 @@
+# Wave: entry 11938 (2026-12-26)
+
+## 11938. Modular-reuse evidence: multi-stage on-device pipelines suffer redundant model loads and fragmented execution — decomposing models into reusable modules eliminates repetition — reuse-centric design for mobile efficiency — architectural restructure beats compression alone. Redundancy dominates pipelines: memory crown — echoing the pipeline evidence converging with 11913/11897: multi-stage pipelines reload models repeatedly; execution fragmentation wastes resources — consumer pipeline efficiency needs architectural restructuring. Module reuse works: mechanism — echoing the reuse evidence converging with 11918/11899: visual encoders and language decoders are reusable across subtasks; decomposition enables reuse — on-device efficiency is architecture-exploitable. Beyond compression: doctrine — echoing the beyond evidence converging with 11876/11910: efficiency gains beyond compression exist in execution structure; system design matters as much as model size — consumer optimization spans architecture not just weights. Directly relevant: consumer mobile efficiency — consumer multi-stage inference benefits from modular reuse design; pipeline efficiency is architecturally determined — consumer positioning gains pipeline-design evidence. https://arxiv.org/abs/2512.17108
+
+- Grade: A
+- Bucket: memory-hierarchy
