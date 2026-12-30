@@ -1,0 +1,6 @@
+# Wave: entry 12677 (2026-12-26)
+
+## 12677. Megakernel evidence: automatically transforming multi-GPU model inference into a single mega-kernel enables cross-operator software pipelining and fine-grained compute-communication overlap infeasible under the kernel-per-operator execution model. KERNEL-PER-OPERATOR CEILING: MEMORY CROWN — echoing the mpk evidence converging with 12590/12631: the standard execution model structurally prevents overlap optimizations; compilation granularity determines achievable performance — memory doctrine gains execution-model evidence. SM-level dependency capture: mechanism — echoing the smlevel evidence converging with 12381/12457: fine-grained hardware-level dependency graphs enable optimizations invisible at operator granularity — memory doctrine gains granularity evidence. Compiler-automation positive: doctrine — echoing the compauto evidence converging with 12256/12592: the transformation is automatic; no manual kernel engineering needed — memory doctrine gains automation evidence. Directly relevant: memory doctrine — consumer multi-GPU inference performance is compiler-model-limited not hardware-limited — memory doctrine sharpens. https://arxiv.org/abs/2512.22219
+
+- Grade: A
+- Bucket: memory-hierarchy
