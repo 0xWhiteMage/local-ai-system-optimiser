@@ -1,0 +1,6 @@
+# Wave: entry 12589 (2026-12-26)
+
+## 12589. Liquid-cooling evidence: coolant leaks in GPU-centric AI datacentres result in substantial energy loss through unplanned shutdowns and extended repair periods — IoT monitoring with leak forecasting mitigates. LEAK ENERGY TAX: POWER CROWN — echoing the leak evidence converging with 12281/12194: liquid cooling's reliability risk carries energy costs beyond the cooling design itself; infrastructure failure modes dominate operational energy — power chain gains leak evidence. Predictive-monitoring positive: mechanism — echoing the predmon evidence converging with 12580/12470: probabilistic forecasting plus instant detection mitigates unplanned shutdowns; monitoring infrastructure pays for itself — power chain gains monitoring evidence. GPU-centric cooling necessity: doctrine — echoing the gpucool evidence converging with 12421/12215: extreme heat loads force liquid cooling adoption; thermal management is a first-order datacentre concern — power chain gains cooling-necessity evidence. Directly relevant: power chain — consumer high-density GPU setups inherit thermal-management criticality at smaller scale — power chain sharpens. https://arxiv.org/abs/2512.21801
+
+- Grade: B+
+- Bucket: power-thermal
