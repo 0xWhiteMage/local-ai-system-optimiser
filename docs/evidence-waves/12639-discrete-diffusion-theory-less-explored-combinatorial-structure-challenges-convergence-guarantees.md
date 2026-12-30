@@ -1,0 +1,6 @@
+# Wave: entry 12639 (2026-12-26)
+
+## 12639. DDM-theory evidence: continuous diffusion is relatively well understood but discrete state-space diffusion remains far less explored — combinatorial structure poses significant challenges; sharp convergence guarantees are now established. DISCRETE-THEORY GAP: MEASUREMENT CROWN — echoing the ddmthy evidence converging with 12636/12637: the theory-practice gap is paradigm-dependent; discrete diffusion theory lags practice — measurement-validity gains theory-gap evidence. Convergence-guarantee positive: mechanism — echoing the convguar evidence converging with 12571/12396: sharp non-asymptotic convergence guarantees are derivable; theoretical maturity is progressing — measurement-validity gains positive evidence. Combinatorial challenge structure: doctrine — echoing the combstruct evidence converging with 12419/12368: discrete combinatorial structure is fundamentally harder than continuous; modality determines theoretical difficulty — measurement-validity gains structure evidence. Directly relevant: measurement doctrine — consumer diffusion-LM deployment uses theoretically-immature technology — measurement doctrine sharpens. https://arxiv.org/abs/2512.00580
+
+- Grade: A
+- Bucket: measurement-validity
