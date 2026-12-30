@@ -1,0 +1,6 @@
+# Wave: entry 11941 (2026-12-26)
+
+## 11941. Weight-compression evidence: long-context modeling reframed as continual learning — context compressed into weights at test time — standard architecture plus test-time training — alternative to growing KV cache — memory paradigm diversity increasing. Alternative memory paradigm: memory crown — echoing the paradigm evidence converging with 11823/11936: context can be compressed into model weights rather than cached as KV state; memory management has paradigm alternatives — the KV-cache paradigm isn't the only option. Compression into weights: mechanism — echoing the weight evidence converging with 11765/11922: information can transfer from activations to parameters; memory representation is flexible — long-context handling has multiple architectural realizations. Continual-learning framing: doctrine — echoing the framing evidence converging with 11895/11715: deployment-time learning reframes inference; test-time adaptation blurs train/inference boundaries — consumer inference may incorporate adaptation. Directly relevant: consumer memory doctrine — consumer long-context inference may eventually use weight-compression rather than KV-growth; memory paradigms are diversifying — memory doctrine tracks paradigm evolution. https://arxiv.org/abs/2512.23675
+
+- Grade: A
+- Bucket: memory-hierarchy
