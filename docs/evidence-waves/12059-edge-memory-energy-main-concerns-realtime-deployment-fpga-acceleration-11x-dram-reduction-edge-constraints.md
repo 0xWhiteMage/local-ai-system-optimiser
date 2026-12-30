@@ -1,0 +1,6 @@
+# Wave: entry 12059 (2026-12-26)
+
+## 12059. Edge-constraint evidence: memory AND energy are the main edge deployment concerns — iterative computation inefficient on edge accelerators — architecture redesign achieves 11× DRAM reduction — edge feasibility is architecture-determined. Memory+energy bind edge: memory crown — echoing the edgebind evidence converging with 11940/11914: edge deployment is jointly memory and energy constrained; optimization must address both — consumer edge positioning is dual-constrained. Architecture iteration inefficient: mechanism — echoing the iterative evidence converging with 11987/11846: iterative solvers map poorly to parallel edge hardware; algorithm-hardware fit determines efficiency — consumer edge inference benefits from architecture-aware algorithm selection. FPGA gains real: doctrine — echoing the fpga evidence converging with 11876/11846: FPGA re-engineering achieves order-of-magnitude memory reduction; edge acceleration is viable — consumer edge has heterogeneous-acceleration headroom. Directly relevant: consumer edge — consumer edge deployment requires joint memory-energy optimization; architecture-aware redesign unlocks feasibility — memory doctrine sharpens edge guidance. https://arxiv.org/abs/2512.02283
+
+- Grade: A
+- Bucket: memory-hierarchy
