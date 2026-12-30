@@ -1,0 +1,6 @@
+# Wave: entry 12209 (2026-12-26)
+
+## 12209. Safety-instability evidence: LLM agent refusals shift unexpectedly and inconsistently with context length, type, AND placement — long-context agent safety is unstable — safety mechanisms are context-sensitive. SAFETY IS CONTEXT-UNSTABLE: CORRECTNESS CROWN — echoing the safetyinst evidence converging with 11931/12100: agent safety behavior varies with irrelevant context properties; refusal reliability is contextual — consumer users can't rely on consistent safety behavior. Agentic evaluation gap: mechanism — echoing the agenteval evidence converging with 11928/12018: agentic setup is relatively unexplored from both capability and safety perspectives; agent evaluation lags deployment — agentic measurement-validity gap confirmed. Unexpected performance shifts: doctrine — echoing the shift evidence converging with 12187/12126: task performance shifts unexpectedly with context variations; agent behavior is contextually fragile — consumer agent deployment faces behavioral unpredictability. Directly relevant: correctness — consumer agent users should verify safety behavior under realistic context conditions; nominal safety evaluation insufficient — correctness verification extends to context-sensitivity. https://arxiv.org/abs/2512.02445
+
+- Grade: A+
+- Bucket: correctness-reliability
