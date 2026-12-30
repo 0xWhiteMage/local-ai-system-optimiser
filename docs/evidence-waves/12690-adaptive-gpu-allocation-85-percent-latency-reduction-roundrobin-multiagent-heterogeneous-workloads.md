@@ -1,0 +1,6 @@
+# Wave: entry 12690 (2026-12-26)
+
+## 12690. Adaptive-allocation evidence: multi-agent LLM systems on serverless GPUs face heterogeneous workload allocation challenges — adaptive allocation achieves 85% latency reduction compared to round-robin scheduling. 85-PERCENT ADAPTIVE GAIN: ADAPTIVE CROWN — echoing the adaptgpu evidence converging with 12568/12576: adaptive allocation massively outperforms naive scheduling in agentic workloads; the gain is quantified and large — adaptive-selection experiment-candidate gains strongest quantified evidence. Heterogeneous-workload structure: mechanism — echoing the heterwork evidence converging with 12650/12687: agents vary in computational demands; workload heterogeneity is the optimization opportunity — memory doctrine gains workload evidence. Cost-effective scaling need: doctrine — echoing the costscale evidence converging with 12686/12580: serverless cost-effectiveness requires allocation sophistication; naive scaling wastes money — positioning gains serverless evidence. Directly relevant: adaptive experiment-candidate — consumer multi-agent deployment benefits enormously from adaptive over naive scheduling — experiment-candidate sharpens strongly. https://arxiv.org/abs/2512.22149
+
+- Grade: A+
+- Bucket: memory-hierarchy
