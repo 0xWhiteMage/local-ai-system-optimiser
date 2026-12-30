@@ -1,0 +1,6 @@
+# Wave: entry 12619 (2026-12-26)
+
+## 12619. Reward-dimension evidence: GRPO mainly rewards correctness — misaligned with the multi-dimensional objectives required in high-stakes fields where reasoning must also be faithful and comprehensive. CORRECTNESS-ONLY REWARD GAP: CORRECTNESS CROWN — echoing the clinr1 evidence converging with 12337/12355: single-dimension reward optimization misses faithfulness and comprehensiveness; the objective mismatch is structural — correctness cluster gains reward-dimension evidence. High-stakes multi-objective: mechanism — echoing the highmulti evidence converging with 12369/12370: medical/high-stakes deployment needs multi-dimensional reward design; correctness is necessary not sufficient — correctness cluster gains domain-objective evidence. Objective-design fix: doctrine — echoing the objdesign evidence converging with 12609/12450: multi-objective policy optimization is implementable; reward engineering is the lever — correctness cluster gains positive evidence. Directly relevant: correctness — consumer high-stakes fine-tuning with correctness-only rewards misses faithfulness — correctness cluster sharpens. https://arxiv.org/abs/2512.00601
+
+- Grade: A
+- Bucket: correctness-reliability
