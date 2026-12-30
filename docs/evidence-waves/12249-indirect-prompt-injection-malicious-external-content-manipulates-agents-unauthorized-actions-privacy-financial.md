@@ -1,0 +1,6 @@
+# Wave: entry 12249 (2026-12-26)
+
+## 12249. IPI-threat evidence: indirect prompt injection lets malicious external content manipulate agent behavior — unauthorized actions, privacy leakage, financial loss — agentic systems have real-world attack surface. PROMPT INJECTION REAL: CORRECTNESS CROWN — echoing the ipi evidence converging with 12098/12236: agent interaction with external environments creates injection vulnerability; real-world agents are attackable — consumer agent deployment is security-critical. Real-world consequence: mechanism — echoing the realworld evidence converging with 12189/11928: agents execute real-world tasks so manipulation has real consequences; digital attacks become physical — agentic security is high-stakes. Defense taxonomy: doctrine — echoing the defense evidence converging with 12242/12221: existing defenses either constrain execution or detect injection; protection methodologies exist — consumer agent defense options documented. Directly relevant: correctness — consumer agent users must treat external content as hostile; agent security requires active defense — correctness doctrine gains operational security. https://arxiv.org/abs/2512.06716
+
+- Grade: A+
+- Bucket: correctness-reliability
