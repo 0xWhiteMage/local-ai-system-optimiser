@@ -1,0 +1,6 @@
+# Wave: entry 12178 (2026-12-26)
+
+## 12178. Attention-sparsity evidence: attention connectivity reducible to ~0.4% of edges while retaining original pretraining loss — attention is massively structurally sparse — sparsity exposes interpretable organization — attention redundancy quantified. ATTENTION IS 99.6% REDUNDANT: MEMORY CROWN — echoing the attsparse evidence converging with 11918/12151: attention connectivity is overwhelmingly redundant; sparse structure preserves capability — memory/compute requirements of attention are mostly eliminable in principle. Structural prior: mechanism — echoing the prior evidence converging with 12177/12153: sparsity serves as structural prior improving interpretability; sparsity has value beyond efficiency — sparse methods offer understanding dividends. Post-training applicability: doctrine — echoing the posttrain evidence converging with 12118/12078: post-training sparsification without performance sacrifice is achievable; deployment-time sparsity is viable — consumer sparse-attention adoption is practical. Directly relevant: memory doctrine — attention compute/memory costs have massive theoretical reduction headroom; future architectures will exploit this — doctrine tracks sparsity-exploitation progress. https://arxiv.org/abs/2512.05865
+
+- Grade: A+
+- Bucket: memory-hierarchy
