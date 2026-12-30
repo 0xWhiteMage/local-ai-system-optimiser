@@ -1,0 +1,6 @@
+# Wave: entry 12132 (2026-12-26)
+
+## 12132. Variable-length evidence: reasoning-capable LLMs have highly variable generation lengths — FCFS scheduling suffers head-of-line blocking — generation-length unpredictability creates serving challenges — reasoning workloads need length-aware scheduling. REASONING VARIES WILDLY: MEMORY CROWN — echoing the varlen evidence converging with 12015/12115: reasoning generation length is unpredictable and highly variable; serving efficiency suffers from length uncertainty — memory doctrine gains scheduling-difficulty evidence. HOL blocking: mechanism — echoing the hol evidence converging with 12005/12055: long-running tasks block short ones in naive scheduling; queueing structure determines latency — consumer serving latency is scheduling-dependent. Length prediction: doctrine — echoing the lenpred evidence converging with 12050/12129: generation length can be approximately predicted from prompts; prediction enables better scheduling — measurement-driven prediction applies to serving. Directly relevant: consumer serving — consumer users serving reasoning models face variable-length-driven latency structure; scheduler choice matters — memory doctrine sharpens serving guidance. https://arxiv.org/abs/2510.03243
+
+- Grade: A
+- Bucket: memory-hierarchy
