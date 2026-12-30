@@ -1,0 +1,6 @@
+# Wave: entry 12625 (2026-12-26)
+
+## 12625. Lifelong-triad evidence: lifelong learning demands resolving stability-plasticity while maintaining scalability under bounded parameter growth — existing PEFT methods fail this triad: shared-parameter approaches suffer catastrophic interference, task-isolated expansions preclude transfer and scale linearly. LIFELONG TRIAD FAILURE: CORRECTNESS CROWN — echoing the mose evidence converging with 12624/12439: no existing efficient fine-tuning method satisfies all three lifelong requirements; the triad is structural — correctness cluster gains triad evidence. Interference-isolation dilemma: mechanism — echoing the interiso evidence converging with 12350/12518: sharing causes interference while isolation prevents transfer; modularity with controlled sharing is the resolution — compression advisory gains modularity evidence. Bounded-growth constraint: doctrine — echoing the boundgrow evidence converging with 12293/12615: unbounded parameter growth is unscalable; continual learning must fit capacity budgets — memory doctrine gains growth evidence. Directly relevant: compression advisory — consumer continual fine-tuning faces a structural triad; method choice determines which constraint breaks — compression advisory sharpens. https://arxiv.org/abs/2511.06237
+
+- Grade: A
+- Bucket: correctness-reliability
