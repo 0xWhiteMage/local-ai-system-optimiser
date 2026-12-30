@@ -1,0 +1,6 @@
+# Wave: entry 12162 (2026-12-26)
+
+## 12162. Sync-inference evidence: synchronous inference causes action stalls and increased reaction latency — robots can't respond during inference — asynchronous inference enables continuous control — inference-control coupling limits real-time deployment. SYNC INFERENCE STALLS: MEMORY CROWN — echoing the sync evidence converging with 12087/12127: synchronous inference blocking creates control gaps; inference latency directly degrades real-time performance — consumer real-time deployment is inference-latency-coupled. Asynchronous necessity: mechanism — echoing the async evidence converging with 12107/12005: asynchronous execution decouples inference from action; pipelining enables continuous operation — consumer real-time systems need asynchronous design. Environmental blindness: doctrine — echoing the blind evidence converging with 12018/12054: inference-time environmental blindness is structurally dangerous; dynamic environments need continuous perception — deployment architecture affects safety. Directly relevant: consumer real-time — consumer users deploying real-time AI should design asynchronous inference pipelines; synchronous deployment has structural latency walls — memory doctrine sharpens real-time guidance. https://arxiv.org/abs/2512.01031
+
+- Grade: A
+- Bucket: memory-hierarchy
