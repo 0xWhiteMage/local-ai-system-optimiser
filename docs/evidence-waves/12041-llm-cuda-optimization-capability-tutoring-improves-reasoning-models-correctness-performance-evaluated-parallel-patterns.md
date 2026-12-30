@@ -1,0 +1,6 @@
+# Wave: entry 12041 (2026-12-26)
+
+## 12041. LLM-optimization-capability evidence: reasoning models can generate optimized CUDA — tutoring improves performance — capability varies by optimization type and parallel pattern — AI-assisted optimization capability characterized. AI optimization real: measurement crown — echoing the aiopt evidence converging with 11977/11983: LLMs can perform real performance optimization; AI-assisted systems tuning is capability-validated — automated optimization evidence accumulates. Tutoring matters: mechanism — echoing the tutoring evidence converging with 11851/11835: guidance quality determines optimization output; prompt/context engineering affects results — AI optimization benefits from domain knowledge injection. Pattern-dependent: doctrine — echoing the pattern evidence converging with 11992/11926: optimization capability varies by task type; AI capability is non-uniform — consumer AI-assisted optimization has variable reliability. Directly relevant: optimiser methodology — AI-assisted optimization is capability-validated but non-uniform; measurement-verified AI optimization is the validated pattern — the optimiser's AI-measurement loop is literature-supported. https://arxiv.org/abs/2510.16933
+
+- Grade: A
+- Bucket: measurement-validity
