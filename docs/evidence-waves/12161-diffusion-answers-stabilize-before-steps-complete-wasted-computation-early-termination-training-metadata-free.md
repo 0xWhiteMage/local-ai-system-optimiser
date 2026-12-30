@@ -1,0 +1,6 @@
+# Wave: entry 12161 (2026-12-26)
+
+## 12161. Early-termination evidence: diffusion LLM answers often stabilize before all denoising steps complete — fixed-step inference wastes computation — adaptive early termination exploits training-time metadata — iterative inference has redundant computation. FIXED STEPS WASTE: MEMORY CROWN — echoing the earlyterm evidence converging with 12060/11883: iterative inference converges before completion; fixed computation budgets waste resources — consumer diffusion-style inference has efficiency headroom. Training metadata leverage: mechanism — echoing the metadata evidence converging with 12128/12046: training dynamics generate metadata about parameter importance usable at inference; training-inference information flow is exploitable — optimization information crossfers across phases. Adaptive stopping: doctrine — echoing the adaptstop evidence converging with 12158/12016: inference-time adaptive termination criteria improve efficiency without quality loss; dynamic computation allocation validated — adaptive-methods evidence replicates. Directly relevant: consumer inference — consumer users running iterative/diffusion inference should use adaptive termination; fixed-step defaults waste compute — memory doctrine sharpens inference-efficiency guidance. https://arxiv.org/abs/2512.00670
+
+- Grade: A
+- Bucket: memory-hierarchy
