@@ -1,0 +1,6 @@
+# Wave: entry 12096 (2026-12-26)
+
+## 12096. SLM-domain evidence: SLMs enable accurate cost-effective domain-specific translation in security operations — prompting+fine-tuning+architecture framework — small-model viability validated in specialized domains — cost structure favors SLMs. SLM domain viability: positioning crown — echoing the slmdomain evidence converging with 11930/12092: domain-specialized tasks are SLM-feasible with appropriate adaptation; small models serve production workloads — consumer small-model deployment is domain-viable. Token-cost reduction: mechanism — echoing the token evidence converging with 12076/11935: error-aware prompting achieves results at fraction of full-specification tokens; careful prompt engineering is cost leverage — consumer SLM economics benefit from prompt optimization. Three-knob methodology: doctrine — echoing the knobs evidence converging with 12071/12060: prompting, fine-tuning, and architecture are independent optimization knobs; systematic exploration is the methodology — consumer optimization has structured dimensions. Directly relevant: consumer positioning — domain-specialized SLM deployment is production-validated; consumer small-model use cases keep expanding — positioning evidence accumulates. https://arxiv.org/abs/2512.06660
+
+- Grade: A
+- Bucket: memory-hierarchy
