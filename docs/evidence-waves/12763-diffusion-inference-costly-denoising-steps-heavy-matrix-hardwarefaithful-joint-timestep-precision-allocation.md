@@ -1,0 +1,6 @@
+# Wave: entry 12763 (2026-12-26)
+
+## 12763. DiffPro evidence: diffusion inference is costly due to many denoising steps and heavy matrix operations — hardware-faithful joint timestep and per-layer-precision tuning reduces latency and memory without training. JOINT-ALLOCATION POSITIVE: COMPRESSION CROWN — echoing the diffpro evidence converging with 12640/12759: sensitivity-aware bit allocation generalizes across model classes; post-training compression is deployment-practical — compression experiment-candidate gains diffusion evidence. Hardware-faithful requirement: mechanism — echoing the hwfaith evidence converging with 12591/12728: working with exact deployment integer kernels is necessary; simulation-mismatched compression fails in practice — measurement-validity gains hardware evidence. Training-free constraint: doctrine — echoing the trainfree evidence converging with 12621/12550: no-training compression is consumer-accessible; retraining requirements block adoption — compression experiment-candidate gains accessibility evidence. Directly relevant: compression advisory — consumer diffusion deployment benefits from joint precision-timestep optimization — compression-configuration experiment-candidate strengthens. https://arxiv.org/abs/2511.11446
+
+- Grade: A
+- Bucket: memory-hierarchy
