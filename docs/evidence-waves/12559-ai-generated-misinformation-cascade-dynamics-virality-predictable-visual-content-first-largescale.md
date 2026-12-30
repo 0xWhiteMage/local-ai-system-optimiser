@@ -1,0 +1,6 @@
+# Wave: entry 12559 (2026-12-26)
+
+## 12559. Misinformation-cascade evidence: first large-scale analysis of AI-generated image misinformation propagation — virality predictable at post level (AUC 0.83) and cascade level (AUC 0.998). MISINFORMATION DYNAMICS: CORRECTNESS CROWN — echoing the miscascade evidence converging with 12299/12300: AI-generated visual misinformation spreads through measurable cascade dynamics; virality is structurally predictable — correctness cluster gains cascade evidence. Visual-understudied gap: mechanism — echoing the visualgap evidence converging with 12472/12300: prior research focused on textual misinformation; visual content's role was understudied — measurement-validity gains modality-gap evidence. Community-ideology interaction: doctrine — echoing the community evidence converging with 12212/12462: propagation differs across ideologically diverse communities; community context shapes spread — correctness cluster gains community evidence. Directly relevant: correctness — consumer exposure to AI-generated visual misinformation follows predictable dynamics — correctness cluster sharpens. https://arxiv.org/abs/2512.04639
+
+- Grade: A
+- Bucket: correctness-reliability
