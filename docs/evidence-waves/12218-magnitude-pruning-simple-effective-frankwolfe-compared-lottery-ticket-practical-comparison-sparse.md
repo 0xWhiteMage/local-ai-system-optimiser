@@ -1,0 +1,6 @@
+# Wave: entry 12218 (2026-12-26)
+
+## 12218. Pruning-comparison evidence: simple magnitude-based pruning compared against sophisticated Frank-Wolfe methods — practical pruning method comparison documented — lottery-ticket motivated compression methodology. PRACTICAL PRUNING COMPARISON: MEMORY CROWN — echoing the pruncomp evidence converging with 12201/12155: compression methods are empirically compared; practical effectiveness varies — compression reality gains method-comparison evidence. Simplicity competitive: mechanism — echoing the simplicity evidence converging with 12217/12144: simple methods are competitive with sophisticated ones; complexity doesn't guarantee improvement — consumer compression should start simple. CNN specificity: doctrine — echoing the cnn evidence converging with 12011/12017: compression effectiveness is architecture-specific; evidence doesn't transfer across architectures — compression reality gains architecture-specificity. Directly relevant: experiment-candidates — compression advisory gains practical-method evidence: simple methods often suffice — compression guidance can be practical. https://arxiv.org/abs/2512.01147
+
+- Grade: A
+- Bucket: memory-hierarchy
