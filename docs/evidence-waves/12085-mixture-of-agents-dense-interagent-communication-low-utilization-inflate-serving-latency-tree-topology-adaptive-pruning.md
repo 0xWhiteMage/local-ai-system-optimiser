@@ -1,0 +1,6 @@
+# Wave: entry 12085 (2026-12-26)
+
+## 12085. MoA-serving evidence: mixture-of-agents inference suffers dense inter-agent communication and low hardware utilization jointly inflating latency — multi-agent serving cost structure quantified — topology and adaptive pruning reduce costs. Multi-agent serving costly: memory crown — echoing the moa evidence converging with 11945/12058: multi-agent inference multiplies communication and compute costs; naive multi-agent deployment is inefficient — consumer multi-agent economics need careful design. Communication dominates: mechanism — echoing the commdom evidence converging with 11953/12064: inter-agent communication is a first-order latency cost; agent interaction structure determines efficiency — memory/movement doctrine extends to agent systems. Adaptive termination: doctrine — echoing the adaptterm evidence converging with 11932/12060: semantic agreement enables early termination of agent invocations; adaptive computation saves multi-agent cost — adaptive-methods evidence replicates in agentic systems. Directly relevant: consumer multi-agent — consumer users deploying multi-agent systems face latency-inflating communication costs; structured designs are needed — positioning doctrine gains honest multi-agent cost framing. https://arxiv.org/abs/2512.18126
+
+- Grade: A
+- Bucket: memory-hierarchy
