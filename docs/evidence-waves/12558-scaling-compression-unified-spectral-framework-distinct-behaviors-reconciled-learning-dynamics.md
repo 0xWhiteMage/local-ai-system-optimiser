@@ -1,0 +1,6 @@
+# Wave: entry 12558 (2026-12-26)
+
+## 12558. Spectral-unification evidence: learning dynamics and compression phenomena unified under generalized spectral framework — apparently distinct scaling behaviors reconciled. SCALING UNIFICATION: MEASUREMENT CROWN — echoing the spectral evidence converging with 12505/12396: scaling laws and compression scaling share common functional structure; theory consolidation continues — measurement-validity gains unification evidence. Regime-consistency limitation: mechanism — echoing the regimecon evidence converging with 12326/12455: scaling laws are consistent within specific regimes but diverge across them; regime boundaries matter — measurement-validity gains regime evidence. Representation-spectral connection: doctrine — echoing the repconn evidence converging with 12519/12395: spectral evolution of representations governs both learning and compression; representational structure is the common substrate — measurement-validity gains substrate evidence. Directly relevant: measurement doctrine — consumer compression expectations can draw on unified scaling theory — measurement doctrine sharpens. https://arxiv.org/abs/2511.07892
+
+- Grade: A
+- Bucket: measurement-validity
