@@ -1,0 +1,6 @@
+# Wave: entry 11988 (2026-12-26)
+
+## 11988. Partition-overhead evidence: model partitioning across GPUs adds communication and synchronization overhead — HBM capacity limits force partitioning — measured performance slowdowns across configurations — memory capacity limits create communication costs. Capacity forces communication: memory crown — echoing the partition evidence converging with 11884/11864: exceeding single-device memory capacity forces communication-heavy partitioning; memory walls create interconnect costs — memory doctrine includes partitioning economics. Overhead measured: mechanism — echoing the measured evidence converging with 11973/11986: partitioning overhead is measurable and significant; distribution costs are quantifiable — consumer multi-device expectations should include communication costs. Configuration-dependent: doctrine — echoing the configuration evidence converging with 11971/11823: performance varies across batch/table/dimension configurations; workload parameters determine overhead — consumer configuration choices affect distribution costs. Directly relevant: consumer multi-device — consumer multi-GPU/memory-constrained deployment pays communication overhead; partitioning isn't free capacity — memory doctrine quantifies distribution costs. https://arxiv.org/abs/2512.05831
+
+- Grade: A
+- Bucket: memory-hierarchy
