@@ -1,0 +1,6 @@
+# Wave: entry 12170 (2026-12-26)
+
+## 12170. RL-diversity evidence: RL training causes significant diversity loss — mode-seeking reverse KL concentrates probability mass — reasoning capability gains cost output diversity — alignment-training tradeoff mechanism. RL COSTS DIVERSITY: CORRECTNESS CROWN — echoing the rldiv evidence converging with 11937/12100: reasoning-focused RL training narrows output distributions; capability training has diversity costs — consumer use of RL-trained models faces reduced output variety. Mode-seeking mechanism: echoing the modeseek evidence converging with 11933/12013: reverse KL optimization concentrates mass on high-probability regions; distributional narrowing is mathematically inherent — training-objective effects are mechanistically understood. Filtering alternative: doctrine — echoing the filtering evidence converging with 12169/12068: explicit filtering preserves correct-answer diversity; alternative training paradigms avoid mode collapse — training methodology is evolving beyond naive RL. Directly relevant: consumer deployment — consumer users should know RL-tuned reasoning models produce less diverse outputs; diversity-critical applications need awareness — correctness doctrine sharpens model-selection guidance. https://arxiv.org/abs/2512.05962
+
+- Grade: A+
+- Bucket: measurement-validity
