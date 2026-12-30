@@ -1,0 +1,6 @@
+# Wave: entry 12331 (2026-12-26)
+
+## 12331. Reasoning-interpretability evidence: reasoning model algorithms remain poorly understood — tree-jump representation enables analysis — interpretability gap exists. REASONING OPAQUE: MEASUREMENT CROWN — echoing the reasonop evidence converging with 12248/12168: underlying reasoning algorithms are poorly understood despite capability success; interpretability lags capability — measurement-validity gains reasoning-interpretability evidence. Tree representation: mechanism — echoing the tree evidence converging with 12178/12287: reasoning can be represented as tree traversal; structural analysis is possible — measurement methodology for reasoning advances. Jump analysis: doctrine — echoing the jump evidence converging with 12287/12153: reasoning transitions reveal computational structure; behavioral analysis illuminates mechanism — measurement doctrine gains reasoning-analysis methodology. Directly relevant: measurement doctrine — consumer users should know reasoning model internals are poorly understood; capability doesn't imply transparency — measurement doctrine sharpens. https://arxiv.org/abs/2512.00831
+
+- Grade: A
+- Bucket: measurement-validity
