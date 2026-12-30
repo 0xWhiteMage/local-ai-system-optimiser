@@ -1,0 +1,6 @@
+# Wave: entry 12301 (2026-12-26)
+
+## 12301. Domain-collapse evidence: supervised learning on single-domain data INEVITABLY produces domain feature collapse — information-theoretic proof — OOD detection catastrophically fails for fundamental reasons. DOMAIN COLLAPSE INEVITABLE: CORRECTNESS CROWN — echoing the collapse evidence converging with 12254/12280: single-domain training discards domain information completely; OOD failure is mathematically structural — correctness cluster gains information-theoretic foundation. Information bottleneck consequence: mechanism — echoing the infobottle evidence converging with 12231/12214: information-bottleneck optimization causes the collapse; the failure is optimization-inherent — training methodology has fundamental tradeoffs. Detection impossibility: doctrine — echoing the impossible evidence converging with 12272/12165: OOD detection can't work when domain information is absent; the limitation is information-theoretic — correctness verification has fundamental limits. Directly relevant: correctness — consumer users deploying models outside training domains should know detection is structurally limited; distribution shift is dangerous — correctness doctrine gains theoretical depth. https://arxiv.org/abs/2512.04034
+
+- Grade: A+
+- Bucket: correctness-reliability
