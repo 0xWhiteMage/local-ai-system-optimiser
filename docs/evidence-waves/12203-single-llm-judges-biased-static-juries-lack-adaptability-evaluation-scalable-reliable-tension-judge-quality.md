@@ -1,0 +1,6 @@
+# Wave: entry 12203 (2026-12-26)
+
+## 12203. Judge-quality evidence: single LLM judges are biased and static juries lack adaptability — scalable evaluation is unreliable — evaluation method quality is heterogeneous — correctness cluster gains judge-methodology evidence. LLM JUDGES UNRELIABLE: CORRECTNESS CROWN — echoing the judge evidence converging with 11950/12167: LLM-as-judge evaluation has systematic quality problems; automated evaluation is error-prone — consumer model comparison through LLM evaluation is unreliable. Scalability-reliability tension: mechanism — echoing the scalrel evidence converging with 12186/12061: reliable evaluation doesn't scale and scalable evaluation isn't reliable; evaluation quality is cost-bounded — measurement economics constrain evaluation. Dynamic adaptation needed: doctrine — echoing the dynamic evidence converging with 12057/12148: evaluation must adapt to context; static evaluation degrades — measurement-validity evidence gains adaptivity dimension. Directly relevant: correctness — consumer users can't trust LLM-judged evaluations uncritically; evaluation methodology matters — correctness verification gains methodological depth. https://arxiv.org/abs/2512.01786
+
+- Grade: A
+- Bucket: measurement-validity
