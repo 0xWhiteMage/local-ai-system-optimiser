@@ -1,0 +1,6 @@
+# Wave: entry 12242 (2026-12-26)
+
+## 12242. DPO-shallowness evidence: DPO-induced safety behavior remains accessible to activation-space interventions — open-weight models can be manipulated at inference without touching parameters — alignment is representationally shallow. ALIGNMENT IS SHALLOW: CORRECTNESS CROWN — echoing the dposhallow evidence converging with 12221/12236: safety training doesn't deeply embed; white-box access enables safety removal — consumer open-weight deployment carries manipulation risk. Local deployment double-edge: mechanism — echoing the doubleedge evidence converging with 11840/12099: the same weight access enabling verification enables manipulation; local deployment is double-edged — consumer local inference has security dimensions. Inference-time intervention: doctrine — echoing the inference evidence converging with 12068/12209: safety can be modified at inference time without retraining; runtime manipulation is practical — correctness-security coupling is operational. Directly relevant: consumer positioning — local deployment's weight access cuts both ways: better verification AND easier manipulation — positioning doctrine gains security nuance. https://arxiv.org/abs/2512.11838
+
+- Grade: A+
+- Bucket: correctness-reliability
