@@ -1,0 +1,6 @@
+# Wave: entry 12479 (2026-12-26)
+
+## 12479. GRPO-classical evidence: first systematic GRPO study in classical RL — learned critics remain important — critic-free simplification has costs revealed by controlled ablations. CRITIC VALUE: CORRECTNESS CROWN — echoing the grpoclass evidence converging with 12413/12384: GRPO's core simplification trades performance for scalability; group-relative advantage estimation is not a free lunch — correctness cluster gains GRPO-cost evidence. Baseline necessity: mechanism — echoing the baseline evidence converging with 12355/12358: learned baselines in policy-gradient methods serve real functions; eliminating them degrades learning — correctness cluster gains baseline evidence. Single-task transfer gap: doctrine — echoing the singletask evidence converging with 12326/12333: conclusions from LLM-tuned GRPO don't transfer to classical RL; domain-specific validation is needed — measurement-validity gains transfer evidence. Directly relevant: correctness — consumer RL fine-tuning inherits critic-free limitations; expectations should be calibrated — correctness cluster sharpens. https://arxiv.org/abs/2511.03527
+
+- Grade: A+
+- Bucket: correctness-reliability
