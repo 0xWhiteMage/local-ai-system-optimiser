@@ -1,0 +1,6 @@
+# Wave: entry 12642 (2026-12-26)
+
+## 12642. Full-stack-alignment evidence: even perfect alignment to operator intentions can produce bad outcomes when the operating organization's goals misalign with other institutions and individuals — concurrent alignment of AI systems AND institutions is needed. ALIGNMENT LEVELS: CORRECTNESS CROWN — echoing the fullstack evidence converging with 12473/12516: model-level alignment is necessary but insufficient; institutional alignment is a separate unsolved problem — correctness cluster gains institutional-alignment evidence. Operator-organization gap: mechanism — echoing the oporg evidence converging with 12484/12240: aligned tools serve misaligned principals; the alignment chain has multiple links — correctness cluster gains chain evidence. Without-imposition positive: doctrine — echoing the noimpose evidence converging with 12550/12468: full-stack alignment is framed as achievable without imposing particular values; pluralism-compatible governance is possible — correctness cluster gains positive-governance evidence. Directly relevant: correctness — consumer evaluation of AI systems should include the deploying organization's incentives — correctness cluster sharpens. https://arxiv.org/abs/2512.03399
+
+- Grade: A
+- Bucket: correctness-reliability
