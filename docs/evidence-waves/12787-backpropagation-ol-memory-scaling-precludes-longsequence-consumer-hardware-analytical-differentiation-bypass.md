@@ -1,0 +1,6 @@
+# Wave: entry 12787 (2026-12-26)
+
+## 12787. Memory-wall evidence: gradient-based training of state-space models is bottlenecked by O(L) memory scaling during backpropagation — precluding long-sequence modeling on consumer-grade hardware; exact analytical differentiation bypassing the computational graph removes the wall. BACKPROP MEMORY WALL: MEMORY CROWN — echoing the pgf evidence converging with 12627/12432: backpropagation's memory scaling is the consumer constraint; long sequences are memory-blocked not compute-blocked — memory doctrine gains training evidence. Consumer-hardware preclusion: mechanism — echoing the consumerpre evidence converging with 12676/12581: memory constraints preclude consumer-scale long-sequence work; hardware capability is memory-defined — memory doctrine gains consumer evidence. Graph-bypass positive: doctrine — echoing the graphbypass evidence converging with 12677/12711: bypassing intermediate-graph materialization removes memory walls; algorithmic reformulation beats hardware scaling — memory doctrine gains positive evidence. Directly relevant: memory doctrine — consumer long-sequence training is memory-wall-bound — memory doctrine sharpens. https://arxiv.org/abs/2512.23068
+
+- Grade: A
+- Bucket: memory-hierarchy
