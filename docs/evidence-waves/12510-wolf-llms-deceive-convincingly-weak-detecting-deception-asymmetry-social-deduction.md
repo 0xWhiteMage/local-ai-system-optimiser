@@ -1,0 +1,6 @@
+# Wave: entry 12510 (2026-12-26)
+
+## 12510. WOLF evidence: LLMs deceive convincingly but remain weak at detecting deception in peers — production-detection asymmetry in multi-agent social deduction. DECEPTION ASYMMETRY: CORRECTNESS CROWN — echoing the wolf evidence converging with 12273/12299: deception capability exceeds deception-detection capability; the asymmetry favours deceivers in multi-agent systems — correctness cluster gains deception-asymmetry evidence. Static-evaluation failure: mechanism — echoing the staticeval evidence converging with 12334/12204: most evaluations reduce deception to static classification, missing interactive adversarial longitudinal dynamics — measurement-validity gains evaluation-depth evidence. Multi-agent hazard compounding: doctrine — echoing the mahazard evidence converging with 12240/12484: multi-agent systems of LLMs face agents that can deceive but not detect; system-level trust is fragile — correctness cluster gains compounding evidence. Directly relevant: correctness — consumer multi-agent deployment can't rely on agents policing each other — correctness cluster sharpens. https://arxiv.org/abs/2512.09187
+
+- Grade: A+
+- Bucket: correctness-reliability
