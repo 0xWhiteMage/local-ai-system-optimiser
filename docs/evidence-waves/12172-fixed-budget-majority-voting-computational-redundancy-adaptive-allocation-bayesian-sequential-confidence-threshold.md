@@ -1,0 +1,6 @@
+# Wave: entry 12172 (2026-12-26)
+
+## 12172. Voting-redundancy evidence: fixed-budget majority voting incurs substantial computational redundancy — adaptive allocation halting at confidence thresholds eliminates waste — test-time voting is inefficiently implemented — budget waste quantified. FIXED VOTING WASTES: MEMORY CROWN — echoing the voting evidence converging with 12169/11932: fixed-sample-count voting oversamples easy cases; uniform budget allocation is inefficient — consumer test-time methods have structural waste. Bayesian sequential test: mechanism — echoing the bayesseq evidence converging with 12133/12158: sequential probability ratio testing halts sampling at confidence; principled stopping saves computation — test-time efficiency has statistical foundations. Confidence-threshold allocation: doctrine — echoing the confalloc evidence converging with 12016/12060: adaptive budget allocation by confidence outperforms fixed budgets; uncertainty-driven computation is optimal — adaptive-methods evidence replicates. Directly relevant: consumer test-time — consumer users using voting/consensus methods should use adaptive sampling; fixed budgets waste compute — memory doctrine sharpens test-time efficiency guidance. https://arxiv.org/abs/2512.02882
+
+- Grade: A
+- Bucket: memory-hierarchy
