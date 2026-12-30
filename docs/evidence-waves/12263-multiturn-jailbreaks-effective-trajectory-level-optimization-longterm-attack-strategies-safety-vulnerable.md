@@ -1,0 +1,6 @@
+# Wave: entry 12263 (2026-12-26)
+
+## 12263. Multiturn-jailbreak evidence: multi-turn jailbreak attacks are effective against deployed LLMs — trajectory-level optimization enables long-term attack strategies — conversational safety is vulnerable. MULTI-TURN SAFETY FAILS: CORRECTNESS CROWN — echoing the multiturn evidence converging with 12236/12240: multi-turn interaction enables gradual safety erosion; conversation length is attack surface — consumer conversational AI is vulnerable over time. Turn-level insufficiency: mechanism — echoing the turnlevel evidence converging with 12248/12211: turn-level defenses miss long-term strategies; temporal attack structure matters — correctness verification requires temporal scope. Automated attack training: doctrine — echoing the autoattack evidence converging with 12221/12098: attacks can be trained automatically via RL; attack capability scales — defensive posture must assume automated adversaries. Directly relevant: correctness — consumer users in extended conversations face escalating manipulation risk; long sessions are less safe — correctness doctrine sharpens. https://arxiv.org/abs/2512.07761
+
+- Grade: A
+- Bucket: correctness-reliability
