@@ -1,0 +1,6 @@
+# Wave: entry 12092 (2026-12-26)
+
+## 12092. SLM-agentic evidence: SLM effectiveness within agentic frameworks remains poorly understood — controlled experiments on four frameworks characterize energy/resource tradeoffs — small-model agentic viability is an open empirical question. SLM AGENTIC UNKNOWN: EXPERIMENT CROWN — echoing the slmagentic evidence converging with 11930/11996: agentic framework design assumes large-model capabilities; SLM substitution effects are unmeasured — small-model agentic deployment is experiment-candidate territory. Energy framing: mechanism — echoing the energyframe evidence converging with 12067/11898: agentic issue resolution has measurable energy characteristics; efficiency evaluation must include energy — measurement-driven evaluation of agentic systems is emerging. Tradeoff characterization: doctrine — echoing the tradeoff evidence converging with 12022/12070: SLM deployment in complex frameworks is a cost-capability tradeoff; viability is workload-dependent — consumer SLM adoption needs measured expectations. Directly relevant: experiment-candidates — small-model agentic operation is a validated experiment domain: controlled measurement determines viability per-framework — the optimiser's experimental tier has a clear research frontier. https://arxiv.org/abs/2512.09543
+
+- Grade: A+
+- Bucket: measurement-validity
