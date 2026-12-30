@@ -1,0 +1,6 @@
+# Wave: entry 12783 (2026-12-26)
+
+## 12783. Physical-deployment evidence: LLM agents proficient in the digital realm face significant physical-world deployment gaps — forming and maintaining robust spatial mental models is the core challenge spanning spatial reasoning, long-horizon state tracking, and active exploration. DIGITAL-PHYSICAL GAP: CORRECTNESS CROWN — echoing the cubebench evidence converging with 12779/12408: digital proficiency doesn't transfer to physical deployment; spatial mental models are the missing capability — correctness cluster gains embodiment evidence. Three-challenge decomposition: mechanism — echoing the threechal evidence converging with 12647/12698: spatial reasoning, state tracking, and partial-observation exploration decompose the challenge; isolation enables measurement — measurement-validity gains decomposition evidence. Generative-benchmark positive: doctrine — echoing the genbench evidence converging with 12748/12770: generative benchmarks resist memorization; procedural generation enables unlimited evaluation — measurement-validity gains methodology evidence. Directly relevant: correctness — consumer robotics/physical AI faces mental-model gaps — correctness cluster sharpens. https://arxiv.org/abs/2512.23328
+
+- Grade: B+
+- Bucket: correctness-reliability
