@@ -1,0 +1,6 @@
+# Wave: entry 12099 (2026-12-26)
+
+## 12099. Finetuning-privacy evidence: cloud fine-tuning services raise sensitive data leakage concerns — device-cloud privacy-utility struggle — inference attacks possible — split learning alternatives emerge — local fine-tuning privacy advantage validated. CLOUD FINE-TUNING LEAKS: POSITIONING CROWN — echoing the finetune evidence converging with 12080/11896: uploading private datasets to cloud fine-tuning exposes sensitive data; privacy-motivated users need local or split approaches — consumer positioning gains fine-tuning privacy validation. Inference attacks real: mechanism — echoing the inference evidence converging with 11893/11978: even collaborative frameworks expose users to inference attacks; partial sharing isn't sufficient protection — privacy protection requires architectural design. Utility-privacy balance: doctrine — echoing the balance evidence converging with 11842/12078: privacy-preserving methods trade utility; differential privacy degrades fine-tuning performance — privacy protection has measurable costs. Directly relevant: consumer positioning — local fine-tuning's privacy advantage over cloud services is validated; privacy-sensitive users have structural reason to deploy locally — positioning evidence accumulates. https://arxiv.org/abs/2512.08809
+
+- Grade: A
+- Bucket: memory-hierarchy
