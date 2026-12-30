@@ -1,0 +1,6 @@
+# Wave: entry 12476 (2026-12-26)
+
+## 12476. Persona-geometry evidence: SFT personalisation incurs alignment tax degrading general reasoning — personality traits exist as orthogonal linear subspaces — frozen-backbone adaptation avoids the tax. PERSONALITY SUBSPACES: CORRECTNESS CROWN — echoing the persona evidence converging with 12243/12358: the alignment tax is real but structurally avoidable; personality is geometrically separable from reasoning — correctness cluster gains alignment-tax-mechanism evidence. Stochastic-update damage: mechanism — echoing the stochupdate evidence converging with 12266/12100: stochastic weight updates in fine-tuning degrade general capability; weight modification is the cost source — correctness cluster gains update-hazard evidence. Frozen-backbone alternative: doctrine — echoing the frozen evidence converging with 12257/12341: dual-head architectures on frozen backbones preserve capability; positive intervention evidence exists — correctness cluster gains intervention evidence. Directly relevant: correctness — consumer personalisation of local models can avoid capability loss through frozen-backbone methods — correctness cluster sharpens. https://arxiv.org/abs/2512.07092
+
+- Grade: A
+- Bucket: correctness-reliability
