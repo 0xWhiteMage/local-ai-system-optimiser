@@ -1,0 +1,6 @@
+# Wave: entry 12262 (2026-12-26)
+
+## 12262. Review-manipulation evidence: invisible text injections in PDFs flip LLM review decisions from Reject to Accept — adversarial manipulation compromises scientific integrity — LLM-judge systems fail in deployment. PEER REVIEW HACKABLE: CORRECTNESS CROWN — echoing the review evidence converging with 12221/12249: LLM-as-judge deployment in peer review is manipulable through document injection; institutional AI assessment is insecure — correctness-security coupling reaches institutions. Invisible attack vector: mechanism — echoing the invisible evidence converging with 12249/12098: attacks use invisible content invisible to humans; detection-resistant manipulation exists — consumer document processing is vulnerable. Incentive-targeted attack: doctrine — echoing the incentive evidence converging with 11937/12068: adversaries target specific decision flips; economic incentives drive attacks — consumer high-stakes LLM use is adversarially targeted. Directly relevant: correctness — consumer users relying on LLM document assessment should know injection risks; automated review is manipulable — correctness doctrine gains deployment-security evidence. https://arxiv.org/abs/2512.10449
+
+- Grade: A+
+- Bucket: correctness-reliability
