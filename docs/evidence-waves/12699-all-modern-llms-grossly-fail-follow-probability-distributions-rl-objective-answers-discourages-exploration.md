@@ -1,0 +1,6 @@
+# Wave: entry 12699 (2026-12-26)
+
+## 12699. Distribution-following evidence: all modern LLMs tested grossly fail to produce outputs following requested probability distributions — RL training against objectively-correct benchmarks discourages probabilistic exploration. DISTRIBUTION BLINDNESS: CORRECTNESS CROWN — echoing the failmix evidence converging with 12333/12223: benchmark-driven training destroys distributional competence; correctness optimization is exploration destruction — correctness cluster gains distribution evidence. Scientific-idea implication: mechanism — echoing the sciidea evidence converging with 12648/12471: scientific discovery requires distributional exploration; current training paradigm blocks it — correctness cluster gains discovery evidence. Training-paradigm causality: doctrine — echoing the traincaus evidence converging with 12328/12325: the failure is training-induced not capability-intrinsic; objective-answer RL is the mechanism — correctness cluster gains causality evidence. Directly relevant: correctness — consumer models can't be trusted for calibrated stochastic outputs — correctness cluster sharpens. https://arxiv.org/abs/2511.14630
+
+- Grade: A+
+- Bucket: correctness-reliability
