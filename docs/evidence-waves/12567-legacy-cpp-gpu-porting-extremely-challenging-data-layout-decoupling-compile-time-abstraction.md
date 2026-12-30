@@ -1,0 +1,6 @@
+# Wave: entry 12567 (2026-12-26)
+
+## 12567. GPU-porting evidence: adapting large object-oriented C++ codebases for GPU acceleration is extremely challenging — data-layout decoupling with compile-time abstraction enables minimal-overhead portability. PORTING COMPLEXITY WALL: MEMORY CROWN — echoing the marionette evidence converging with 12193/12245: heterogeneous GPU porting difficulty is structural; layout-interface coupling blocks adoption — memory doctrine gains porting evidence. Layout-decoupling fix: mechanism — echoing the layoutdec evidence converging with 12466/12438: data layout must be decoupled from interface description for portability; compile-time abstractions avoid runtime overhead — memory doctrine gains layout evidence. Consumer relevance: doctrine — echoing the marcon evidence converging with 12268/12480: consumer GPU utilisation of existing software depends on solving the porting problem; hardware capability is software-gated — positioning gains porting evidence. Directly relevant: memory doctrine — consumer GPU acceleration value is gated by software porting difficulty; hardware alone doesn't deliver — memory doctrine sharpens. https://arxiv.org/abs/2511.04853
+
+- Grade: B+
+- Bucket: memory-hierarchy
