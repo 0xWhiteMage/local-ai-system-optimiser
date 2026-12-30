@@ -1,0 +1,6 @@
+# Wave: entry 12529 (2026-12-26)
+
+## 12529. AutoHet evidence: heterogeneous GPU 3D parallelism faces symmetric tensor parallelism requirements, gradient synchronization in asymmetric pipelines, and memory-compute tradeoffs. HETEROGENEOUS PARALLELISM COSTS: MEMORY CROWN — echoing the autohet evidence converging with 12480/12508: heterogeneous parallel training requires redesigning parallelism strategies; homogeneous assumptions pervade current frameworks — memory doctrine gains heterogeneous-parallelism evidence. Symmetric-TP constraint: mechanism — echoing the symmtp evidence converging with 12226/12482: tensor parallelism needs symmetry that heterogeneous GPUs violate; parallelism strategies are hardware-sensitive — memory doctrine gains constraint evidence. Memory-compute tradeoff navigation: doctrine — echoing the memcompute evidence converging with 12432/12181: memory utilisation and computational efficiency trade off; heterogeneous environments sharpen the tradeoff — memory doctrine gains tradeoff evidence. Directly relevant: memory doctrine — consumer heterogeneous multi-GPU training inherits parallelism-design complexity — memory doctrine sharpens. https://arxiv.org/abs/2512.20953
+
+- Grade: A
+- Bucket: memory-hierarchy
