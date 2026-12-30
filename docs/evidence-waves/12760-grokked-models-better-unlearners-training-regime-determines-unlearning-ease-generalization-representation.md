@@ -1,0 +1,6 @@
+# Wave: entry 12760 (2026-12-26)
+
+## 12760. Grokking-unlearning evidence: applying unlearning before versus after the grokking transition differs significantly — grokked checkpoints unlearn better across vision and language; training regime determines unlearning ease. REGIME-DEPENDENT UNLEARNING: CORRECTNESS CROWN — echoing the grokkunlearn evidence converging with 12571/12723: delayed generalization creates better representations for removal; unlearning difficulty is training-history-dependent — correctness cluster gains regime evidence. Representation-quality link: mechanism — echoing the repqual evidence converging with 12389/12731: grokking's representation quality connects to unlearning; generalization and removal share structure — correctness cluster gains representation evidence. Practical-timing guidance: doctrine — echoing the timing evidence converging with 12672/12740: when you unlearn relative to training stage matters; post-grokking timing is favorable — data-curation experiment-candidate gains timing evidence. Directly relevant: correctness — consumer unlearning outcomes depend on training completion state — correctness cluster sharpens. https://arxiv.org/abs/2512.03437
+
+- Grade: A
+- Bucket: correctness-reliability
