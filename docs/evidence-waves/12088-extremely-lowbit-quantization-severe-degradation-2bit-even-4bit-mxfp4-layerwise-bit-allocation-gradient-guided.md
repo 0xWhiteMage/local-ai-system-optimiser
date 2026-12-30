@@ -1,0 +1,6 @@
+# Wave: entry 12088 (2026-12-26)
+
+## 12088. Lowbit-floor evidence: extremely low-bit quantization causes severe performance degradation at 2 bits AND even at 4 bits in some formats — layer-wise bit allocation guided by gradient information needed — compression floor evidence deepens. 4-BIT ISN'T ALWAYS SAFE: COMPRESSION CROWN — echoing the floor evidence converging with 12073/11847: even 4-bit compression degrades in some format/method combinations; the safe compression floor is format-dependent — consumer compression guidance must be format-specific. Layer-wise allocation: mechanism — echoing the alloc evidence converging with 12077/11910: bit allocation should be layer-adaptive using sensitivity signals; uniform precision is structurally wrong — layer-adaptive compression evidence replicates again. Stabilization needed: doctrine — echoing the stab evidence converging with 12065/12078: aggressive compression requires stabilization techniques; naive application fails — compression is technique-sensitive engineering. Directly relevant: compression experiment-candidate — the advisory's bit-width guidance now has format-dependence: 4-bit is a floor for SOME formats not all; measurement per-format required — evidence keeps compounding. https://arxiv.org/abs/2512.04746
+
+- Grade: A+
+- Bucket: memory-hierarchy
