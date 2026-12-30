@@ -1,0 +1,6 @@
+# Wave: entry 12040 (2026-12-26)
+
+## 12040. Placement-tradeoff evidence: edge offers low latency while cloud offers low cost — placement optimization is multi-objective — constrained edge devices can't serve large models — partitioning/offloading is the resolution — placement is an economic decision. Placement multi-objective: positioning crown — echoing the placement evidence converging with 11968/11939: inference placement trades latency against cost; no single placement dominates — consumer deployment placement is workload-dependent. Edge constraint real: mechanism — echoing the constraint evidence converging with 11996/11951: edge devices can't serve the largest models; capability ceilings force hybrid architectures — consumer edge deployment has honest capability limits. Partitioning resolution: doctrine — echoing the partitioning evidence converging with 11978/11988: model partitioning across tiers resolves capability-placement tension; distributed deployment is the pattern — consumer deployment will partition workloads. Directly relevant: consumer positioning — consumer deployment decisions involve latency-cost-capability tradeoffs; the optimiser's advisory role includes placement guidance — positioning evidence gains placement-economics dimension. https://arxiv.org/abs/2510.22909
+
+- Grade: A
+- Bucket: measurement-validity
