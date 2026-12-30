@@ -1,0 +1,6 @@
+# Wave: entry 12609 (2026-12-26)
+
+## 12609. Game-alignment evidence: current safety alignment relies on sequential adversarial training — generate then defend — but framing safety as a non-zero-sum game with jointly-trained attacker/defender via online RL drives iterative improvement. SEQUENTIAL-DEFENCE INSUFFICIENCY: CORRECTNESS CROWN — echoing the gamealign evidence converging with 12242/12485: static sequential adversarial training can't track evolving attack strategies; co-adaptive training is the stronger paradigm — correctness cluster gains alignment-game evidence. Continuous-adaptation dynamic: mechanism — echoing the contadapt evidence converging with 12607/12407: each side continuously adapts to the other; safety is an equilibrium not a state — correctness cluster gains equilibrium evidence. Positive methodology: doctrine — echoing the gamemeth evidence converging with 12550/12468: game-theoretic joint training is implementable and improves robustness — correctness cluster gains positive-methodology evidence. Directly relevant: correctness — consumer fine-tuning for safety faces a moving-target problem; one-shot alignment is fragile — correctness cluster sharpens. https://arxiv.org/abs/2512.20806
+
+- Grade: A
+- Bucket: correctness-reliability
