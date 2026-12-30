@@ -1,0 +1,6 @@
+# Wave: entry 12620 (2026-12-26)
+
+## 12620. MMRL-reward evidence: agentic reasoning models are almost universally optimized using sparse outcome-based rewards on final answers — richer rewards from reasoning tokens improve learning but different samples need different scoring functions. OUTCOME-REWARD SPARSITY: CORRECTNESS CROWN — echoing the mmrl evidence converging with 12213/12319: outcome-only rewards dominate practice; the reasoning process itself is unmeasured in training — correctness cluster gains reward-sparsity evidence. Adaptive-verifier need: mechanism — echoing the adaptver evidence converging with 12583/12568: heterogeneous samples need heterogeneous scoring; adaptive reward computation is the fix — adaptive-selection experiment-candidate gains reward evidence. Fine-grained guidance value: doctrine — echoing the finegui evidence converging with 12344/12541: richer supervision improves learning significantly; investment in reward quality pays — correctness cluster gains positive evidence. Directly relevant: correctness — consumer RL fine-tuning with outcome-only rewards is the weak default — correctness cluster sharpens. https://arxiv.org/abs/2512.03438
+
+- Grade: A
+- Bucket: correctness-reliability
