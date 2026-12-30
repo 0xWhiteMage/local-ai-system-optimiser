@@ -1,0 +1,6 @@
+# Wave: entry 12532 (2026-12-26)
+
+## 12532. Adam-sharpness evidence: Adam implicitly reduces a unique form of sharpness through adaptive updates — solutions are qualitatively different from SGD — most theory studies SGD as proxy. SGD-PROXY INVALID: MEASUREMENT CROWN — echoing the adamsharp evidence converging with 12455/12456: theoretical understanding built on SGD doesn't describe Adam; the dominant optimiser is theoretically underexplored — measurement-validity gains optimiser evidence. Adaptive-sharpness mechanism: mechanism — echoing the adaptsharp evidence converging with 12455/12416: Adam wanders minimizer manifolds minimizing an adaptive sharpness measure; implicit bias is optimiser-specific — measurement-validity gains implicit-bias evidence. Solution-quality difference: doctrine — echoing the solqual evidence converging with 12456/12368: Adam and SGD find qualitatively different solutions; optimiser choice shapes what is learned — correctness cluster gains optimiser-choice evidence. Directly relevant: correctness — consumer fine-tuning outcomes depend on optimiser implicit biases, not just data — correctness cluster sharpens. https://arxiv.org/abs/2511.02773
+
+- Grade: A+
+- Bucket: measurement-validity
