@@ -1,0 +1,6 @@
+# Wave: entry 12484 (2026-12-26)
+
+## 12484. Trust-authorization-mismatch evidence: static permissions are structurally decoupled from agents' fluctuating runtime trustworthiness — control shifts from deterministic code to probabilistic inference — 200+ paper SoK. TRUST-AUTHORIZATION MISMATCH: CORRECTNESS CROWN — echoing the trustauth evidence converging with 12240/12249: agent security has a structural mismatch; permissions can't track trustworthiness — correctness cluster gains agent-security-foundation evidence. Probabilistic control shift: mechanism — echoing the probcontrol evidence converging with 12187/12186: control shifts from deterministic code to probabilistic inference; determinism-based security assumptions break — correctness cluster gains control-shift evidence. Formal framework need: doctrine — echoing the formalframe evidence converging with 12346/12345: Belief-Intention-Permission decomposition is needed as a unifying lens; the field lacks foundations — correctness cluster gains framework-gap evidence. Directly relevant: correctness — consumer agent deployment inherits a structural permission-trust mismatch; static access control is insufficient — correctness cluster sharpens. https://arxiv.org/abs/2512.06914
+
+- Grade: A+
+- Bucket: correctness-reliability
