@@ -1,0 +1,6 @@
+# Wave: entry 12050 (2026-12-26)
+
+## 12050. Memory-estimation evidence: accurate GPU memory estimation is fundamental to scheduling but existing methods fail — static analysis and historical ML miss runtime dynamics — estimation difficulty documented — memory prediction is measurement-hard. Memory prediction hard: memory crown — echoing the prediction evidence converging with 11971/11879: memory requirement prediction fails through static or historical methods; runtime dynamics defeat estimation — consumer memory planning faces prediction difficulty. OOM prevention: mechanism — echoing the oom evidence converging with 11982/11965: accurate estimation prevents out-of-memory failures and underutilization; estimation quality determines efficiency — memory management depends on prediction quality. Runtime dynamics: doctrine — echoing the dynamics evidence converging with 11963/12039: memory behavior is dynamically determined; static analysis insufficient — measure-first doctrine extends to memory estimation. Directly relevant: consumer memory planning — consumer memory requirement prediction is unreliable without measurement; dynamic measurement beats static estimation — memory doctrine gains estimation-difficulty evidence. https://arxiv.org/abs/2510.21048
+
+- Grade: A
+- Bucket: memory-hierarchy
