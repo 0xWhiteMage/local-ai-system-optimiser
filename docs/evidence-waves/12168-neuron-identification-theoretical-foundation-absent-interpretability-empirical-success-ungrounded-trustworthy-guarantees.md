@@ -1,0 +1,6 @@
+# Wave: entry 12168 (2026-12-26)
+
+## 12168. Interpretability-foundation evidence: neuron identification methods achieve empirical success but lack theoretical foundation — interpretability is ungrounded — first theoretical guarantees derived — mechanistic interpretation matures. INTERPRETABILITY UNGROUNDED: MEASUREMENT CROWN — echoing the interp evidence converging with 11922/12084: interpretability methods are empirically-driven without theoretical backing; explanation reliability is unguaranteed — consumer interpretability trust should be calibrated. Inverse-learning frame: mechanism — echoing the inverse evidence converging with 12128/12071: neuron identification is the inverse of learning; theoretical analysis of the inverse problem yields guarantees — interpretability science is maturing theoretically. Trustworthy explanation: doctrine — echoing the trustworthy evidence converging with 12167/12097: reliable explanations require theoretical guarantees; empirical success isn't sufficient — measurement-validity doctrine extends to explanation validity. Directly relevant: correctness cluster — mechanistic interpretability progress supports future verification tooling; current explanations are empirically-limited — correctness doctrine tracks interpretability maturation. https://arxiv.org/abs/2512.18092
+
+- Grade: A
+- Bucket: measurement-validity
