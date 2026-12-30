@@ -1,0 +1,6 @@
+# Wave: entry 12621 (2026-12-26)
+
+## 12621. Memorization-mitigation evidence: diffusion models unintentionally reproduce training examples raising privacy/copyright concerns — existing inference-time mitigation manipulating CFG or prompt embeddings struggles to reduce memorization without compromising alignment; training-free latent-feature modification works. INFERENCE-MITIGATION TRADEOFF: CORRECTNESS CROWN — echoing the captain evidence converging with 12278/12374: inference-time memorization mitigation trades alignment; existing methods are inadequate — correctness cluster gains mitigation evidence. Training-free positive: mechanism — echoing the trainfree evidence converging with 12550/12613: direct latent-feature modification during generation mitigates without retraining; consumer deployable — correctness cluster gains positive-defence evidence. Deployment-scale urgency: doctrine — echoing the depurg evidence converging with 12520/12521: scaled deployment multiplies memorization exposure; privacy risk grows with adoption — correctness cluster gains urgency evidence. Directly relevant: correctness — consumer image-generation deployment has training-free memorization mitigation available — correctness cluster sharpens. https://arxiv.org/abs/2512.10655
+
+- Grade: A
+- Bucket: correctness-reliability
