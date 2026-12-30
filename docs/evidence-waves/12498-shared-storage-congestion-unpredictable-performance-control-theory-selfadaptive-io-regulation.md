@@ -1,0 +1,6 @@
+# Wave: entry 12498 (2026-12-26)
+
+## 12498. Storage-congestion evidence: shared HPC environments suffer resource congestion causing unpredictable performance — control-theory self-adaptive I/O rate regulation responds. CONGESTION UNPREDICTABILITY: MEASUREMENT CROWN — echoing the congest evidence converging with 12111/12324: shared-resource congestion causes slowdowns and timeouts; performance unpredictability is environmental — measurement-validity gains congestion evidence. Workload-specific optimization failure: mechanism — echoing the workloadspec evidence converging with 12113/12491: traditional I/O optimizations are workload-specific and need deep expertise; generalization fails — measurement-validity gains generalization evidence. Control-theory response: doctrine — echoing the controlresp evidence converging with 12121/12281: control theory dynamically regulates rates; feedback control is the general-purpose answer — power chain gains control evidence. Directly relevant: measurement doctrine — consumer shared-system performance varies with others' load; unpredictability is structural — measurement doctrine sharpens. https://arxiv.org/abs/2511.16177
+
+- Grade: A
+- Bucket: measurement-validity
