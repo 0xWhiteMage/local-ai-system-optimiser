@@ -1,0 +1,6 @@
+# Wave: entry 12169 (2026-12-26)
+
+## 12169. BoN-suboptimal evidence: standard best-of-n test-time compute is inherently suboptimal — fundamental limits proven — reward-filtered sequential inference approaches optimal frontier — test-time compute methodology gaps. BEST-OF-N ISN'T OPTIMAL: MEMORY CROWN — echoing the bon evidence converging with 12070/11933: common test-time scaling methods provably waste computation; naive sampling parallelism is inefficient — consumer test-time compute can be structurally improved. Reward filtering: mechanism — echoing the rewardfilt evidence converging with 12161/11936: selectively incorporating high-reward generations concentrates computation on superior candidates; quality-guided allocation wins — test-time compute should be quality-directed. Optimal frontier: doctrine — echoing the frontier evidence converging with 12154/12082: computationally-optimal inference has a frontier approachable by better methods; test-time optimization is a design space — consumer inference-time optimization has principled headroom. Directly relevant: consumer inference — consumer users using best-of-n should know it's provably suboptimal; reward-filtered methods dominate — memory doctrine sharpens test-time-compute guidance. https://arxiv.org/abs/2512.04558
+
+- Grade: A+
+- Bucket: memory-hierarchy
