@@ -1,0 +1,6 @@
+# Wave: entry 12633 (2026-12-26)
+
+## 12633. Latent-geometry evidence: representation quality has a geometry component — curvature and intrinsic dimension penalties belong in the bottleneck criterion itself, not just post hoc diagnostics. GEOMETRY AS QUALITY AXIS: MEASUREMENT CROWN — echoing the latgeom evidence converging with 12571/12395: representation quality is geometrically structured; geometric properties are optimizable objectives — measurement-validity gains geometry evidence. Data-scarce generalization: mechanism — echoing the datscar evidence converging with 12543/12514: low-label generalization bounds derive from geometric properties; geometry determines data efficiency — data-curation experiment-candidate gains geometric evidence. Beyond-diagnostic doctrine: doctrine — echoing the beyonddiag evidence converging with 12491/12217: geometric analysis should be constitutive not diagnostic; measurement targets become design targets — measurement-validity gains methodology evidence. Directly relevant: measurement doctrine — consumer model selection can use geometric quality criteria — measurement doctrine sharpens. https://arxiv.org/abs/2511.02496
+
+- Grade: A
+- Bucket: measurement-validity
