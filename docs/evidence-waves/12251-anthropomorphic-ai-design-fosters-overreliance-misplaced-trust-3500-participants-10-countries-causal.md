@@ -1,0 +1,6 @@
+# Wave: entry 12251 (2026-12-26)
+
+## 12251. Anthropomorphism evidence: humanlike AI design fosters over-reliance and misplaced trust — 3500 participants across 10 countries — causal effects measured cross-culturally — design choices affect user welfare. ANTHROPOMORPHISM COSTS: CORRECTNESS CROWN — echoing the anthro evidence converging with 12164/12166: humanlike design manipulates user trust; interface choices have psychological effects — consumer users are vulnerable to design-induced overtrust. Cross-cultural validity: mechanism — echoing the crosscult evidence converging with 12134/12048: effects replicate across ten countries culturally; the phenomenon is universal not Western-specific — consumer vulnerability is global. Billion-user exposure: doctrine — echoing the billion evidence converging with 12098/12236: over a billion users interact with anthropomorphic AI; exposure is population-scale — consumer protection matters at scale. Directly relevant: correctness — consumer users should be aware that humanlike design inflates trust; critical evaluation requires deliberate effort — correctness doctrine gains human-factors dimension. https://arxiv.org/abs/2512.17898
+
+- Grade: A+
+- Bucket: correctness-reliability
