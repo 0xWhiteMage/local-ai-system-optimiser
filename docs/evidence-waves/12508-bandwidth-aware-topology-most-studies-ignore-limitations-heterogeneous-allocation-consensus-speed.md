@@ -1,0 +1,6 @@
+# Wave: entry 12508 (2026-12-26)
+
+## 12508. Bandwidth-topology evidence: most network-topology studies ignore bandwidth limitations — heterogeneous bandwidth requires allocation-aware design — consensus speed depends on it. BANDWIDTH-IGNORED DESIGN: MEMORY CROWN — echoing the bwtopo evidence converging with 12382/12437: topology design without bandwidth awareness is incomplete; heterogeneous real networks violate uniform assumptions — memory doctrine gains topology evidence. Consensus-speed coupling: mechanism — echoing the consensus evidence converging with 12415/12199: parameter synchronisation speed depends on network topology; communication structure determines training speed — memory doctrine gains synchronisation evidence. Heterogeneous allocation: doctrine — echoing the hetalloc evidence converging with 12480/12268: heterogeneous bandwidth scenarios need maximum-allocation strategies; uniformity assumptions fail — memory doctrine gains heterogeneity evidence. Directly relevant: memory doctrine — consumer multi-machine training over real networks is bandwidth-limited; topology matters — memory doctrine sharpens. https://arxiv.org/abs/2512.07536
+
+- Grade: A
+- Bucket: memory-hierarchy
