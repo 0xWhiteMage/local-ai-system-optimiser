@@ -1,0 +1,6 @@
+# Wave: entry 12253 (2026-12-26)
+
+## 12253. RL-bootstrap evidence: label-free RL is highly dependent on base model's pre-existing reasoning capability — can't bootstrap reasoning in weak models — RL training is scale-dependent. RL NEEDS PRIOR CAPABILITY: CORRECTNESS CROWN — echoing the rlboot evidence converging with 12235/12234: reasoning improvement methods require existing capability; bootstrapping has floors — consumer small-model fine-tuning expectations should be calibrated. Systematic limitation: mechanism — echoing the systematic evidence converging with 12011/12092: the limitation holds systematically across model sizes 0.5B-7B; scale-dependence is measured — compression/scale reality gains training dimension. Unsupervised limits: doctrine — echoing the unsup evidence converging with 12237/12225: unsupervised/label-free methods have fundamental limitations; supervision-free training isn't universal — training methodology doctrine sharpens. Directly relevant: consumer training — consumer users fine-tuning small models should know RL can't create reasoning from nothing; base capability determines trainability — positioning doctrine sharpens. https://arxiv.org/abs/2511.04902
+
+- Grade: A+
+- Bucket: correctness-reliability
