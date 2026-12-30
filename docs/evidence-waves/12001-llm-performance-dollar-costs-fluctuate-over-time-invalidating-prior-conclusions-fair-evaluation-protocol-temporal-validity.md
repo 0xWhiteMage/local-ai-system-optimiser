@@ -1,0 +1,6 @@
+# Wave: entry 12001 (2026-12-26)
+
+## 12001. Temporal-validity evidence: LLM performance and API dollar costs FLUCTUATE OVER TIME — potentially invalidating conclusions from prior research — fair evaluation protocols needed — evaluation validity is temporal. Conclusions expire: MEASUREMENT CROWN — echoing the expiry evidence converging with 11921/11778: model performance drift invalidates prior evaluation conclusions; evaluation results are time-stamped — consumer reliance on dated evaluations is misplaced. Cost fluctuates too: mechanism — echoing the cost-flux evidence converging with 11953/11655: API pricing and performance both change; economic conclusions expire with technical ones — consumer cost expectations need currency. Protocol engineering: doctrine — echoing the protocol evidence converging with 11950/11948: fair evaluation protocols controlling for temporal drift are constructible; measurement methodology responds — rigorous evaluation can account for drift. Directly relevant: consumer evaluation — consumer evaluation of published comparisons must account for result age; drift invalidates old benchmarks — measurement-validity doctrine gains temporal-invalidation evidence. https://arxiv.org/abs/2511.01203
+
+- Grade: A+
+- Bucket: measurement-validity
