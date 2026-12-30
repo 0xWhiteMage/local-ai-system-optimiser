@@ -1,0 +1,6 @@
+# Wave: entry 12753 (2026-12-26)
+
+## 12753. Annotation-diversity evidence: annotation disagreement is meaningful diversity not error — traditional agreement metrics oversimplify; whether LLMs can evaluate what they cannot annotate is questionable. DISAGREEMENT-AS-SIGNAL: MEASUREMENT CROWN — echoing the annotdiv evidence converging with 12683/12719: label disagreement carries information; forcing consensus destroys measurement validity — measurement-validity gains annotation evidence. Evaluation-annotation gap: mechanism — echoing the evalannot evidence converging with 12369/12510: evaluation capability and annotation capability differ; LLM judges may lack the underlying competence — measurement-validity gains capability evidence. Subjectivity structure: doctrine — echoing the subjectiv evidence converging with 12449/12667: subjective tasks have irreducible disagreement; measurement must represent distribution not consensus — measurement-validity gains subjectivity evidence. Directly relevant: measurement doctrine — consumer content-moderation evaluation embeds annotation bias — measurement doctrine sharpens. https://arxiv.org/abs/2512.09662
+
+- Grade: A
+- Bucket: measurement-validity
