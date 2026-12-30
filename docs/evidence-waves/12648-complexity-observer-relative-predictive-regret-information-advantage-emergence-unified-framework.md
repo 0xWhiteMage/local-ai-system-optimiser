@@ -1,0 +1,6 @@
+# Wave: entry 12648 (2026-12-26)
+
+## 12648. Complexity-theory evidence: complexity is not intrinsic but observer-relative — a system is complex when easy for some observers and hard for others creating information advantage; unifies emergence notions. OBSERVER-RELATIVE COMPLEXITY: MEASUREMENT CROWN — echoing the caa evidence converging with 12419/12396: emergence is a system-observer relation not a system property; measurement of complexity depends on the measurer — measurement-validity gains complexity-theory evidence. Predictive-regret formulation: mechanism — echoing the pregret evidence converging with 12435/12334: predictive regret quantifies observer-system mismatch; evaluation is relational — measurement-validity gains relational evidence. Unification positive: doctrine — echoing the unify evidence converging with 12449/12516: multiscale entropy, predictive information, and observer-dependent notions unify; theoretical consolidation progresses — measurement-validity gains unification evidence. Directly relevant: measurement doctrine — consumer assessment of model capability is observer-relative; evaluation design determines conclusions — measurement doctrine sharpens. https://arxiv.org/abs/2511.04590
+
+- Grade: A
+- Bucket: measurement-validity
