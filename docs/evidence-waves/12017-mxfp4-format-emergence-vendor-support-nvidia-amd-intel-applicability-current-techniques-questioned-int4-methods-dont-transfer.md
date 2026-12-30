@@ -1,0 +1,6 @@
+# Wave: entry 12017 (2026-12-26)
+
+## 12017. Format-transfer evidence: vendor-supported MXFP4 format raises questions about applicability of INT4-designed compression techniques — methods don't transfer across numerical formats — comprehensive benchmarking needed per format — compression validity is format-specific. Format specificity: compression crown — echoing the format evidence converging with 12011/11960: compression techniques designed for one format fail on others; numerical format determines method validity — consumer compression method validity is hardware-format-coupled. Vendor convergence: mechanism — echoing the vendorconv evidence converging with 11694/11620: NVIDIA/AMD/Intel converging on FP4 hardware support; format standardization is happening — consumer hardware increasingly supports low-precision formats. Benchmarking per format: doctrine — echoing the performat evidence converging with 11971/11975: compression methods need re-validation per numerical format; measurement is format-specific — compression evaluation must match deployment format. Directly relevant: consumer compression — consumer compression benefit depends on hardware-format-method alignment; method reputation doesn't transfer across formats — compression guidance must be format-aware. https://arxiv.org/abs/2511.04214
+
+- Grade: A
+- Bucket: quantization-compression
