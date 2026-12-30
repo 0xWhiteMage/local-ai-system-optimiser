@@ -1,0 +1,6 @@
+# Wave: entry 12022 (2026-12-26)
+
+## 12022. Architecture-task-dependence evidence: optimal compute allocation architectures and model combinations VARY ACROSS TASKS — fixed-collaboration assumptions suboptimal — multi-LLM collaboration graph optimization — test-time compute allocation is task-specific. Optimal varies by task: memory crown — echoing the taskdep evidence converging with 11999/11926: test-time compute optimization is task-dependent; universal configurations don't exist — consumer compute allocation should be task-aware. Architecture search: mechanism — echoing the archsearch evidence converging with 11971/11935: searching collaboration architectures under budget improves efficiency; configuration optimization applies to multi-model systems — consumer multi-model deployment benefits from architecture search. Fixed budget optimization: doctrine — echoing the budget evidence converging with 11945/11932: fixed-compute-budget optimization is the honest framing; efficiency is budget-relative — consumer efficiency assessment should be budget-normalized. Directly relevant: consumer compute allocation — consumer test-time compute allocation should vary by task; fixed strategies are suboptimal — memory doctrine extends to compute architecture. https://arxiv.org/abs/2511.00086
+
+- Grade: A
+- Bucket: memory-hierarchy
