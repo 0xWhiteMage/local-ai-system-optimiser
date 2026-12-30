@@ -1,0 +1,6 @@
+# Wave: entry 11953 (2026-12-26)
+
+## 11953. Token-inflation evidence: MCP-enabled agent interactions DRAMATICALLY inflate token usage — system prompts, tool definitions, context histories — monetary costs escalate quickly with token-based pricing — agent cost structure is context-dominated. Agent costs hidden: measurement crown — echoing the cost-structure evidence converging with 11655/11760: agent framework overhead inflates token consumption beyond user-visible content; cost accounting must include context overhead — consumer agent economics include hidden inflation. Protocol overhead: mechanism — echoing the protocol evidence converging with 11919/11945: standardized tool-integration protocols carry context costs; interoperability isn't free — agent capability has measurable token cost. Pricing interaction: doctrine — echoing the pricing evidence converging with 11872/11831: token-based pricing makes context inflation directly monetary; cost structure is protocol-determined — consumer agent deployment should measure token overhead. Directly relevant: consumer agent economics — consumer agent frameworks carry substantial token-usage overhead; measured token efficiency should guide framework choice — agent cost measurement is a consumer necessity. https://arxiv.org/abs/2511.07426
+
+- Grade: A+
+- Bucket: measurement-validity
