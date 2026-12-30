@@ -1,0 +1,6 @@
+# Wave: entry 12244 (2026-12-26)
+
+## 12244. DOD-OOD evidence: the growing CPU-memory performance gap necessitates hardware-aware software design — data-oriented design outperforms object-oriented on cache utilization — memory wall affects software design. MEMORY WALL SHAPES SOFTWARE: MEMORY CROWN — echoing the dod evidence converging with 12053/12128: memory-gap growth makes software design memory-determining; cache utilization differentiates paradigms — memory doctrine extends to software-design methodology. Cache utilization measured: mechanism — echoing the cache evidence converging with 12178/11917: data layout determines cache behavior; memory-access patterns are performance-critical — consumer software performance is memory-pattern-determined. Multi-thread interaction: doctrine — echoing the mt evidence converging with 12032/12111: memory behavior changes with threading; concurrent memory access has distinct patterns — memory doctrine gains concurrency dimension. Directly relevant: memory doctrine — software design paradigm determines memory efficiency; consumer software choices have memory-performance implications — doctrine replication at software level. https://arxiv.org/abs/2512.07841
+
+- Grade: A
+- Bucket: memory-hierarchy
