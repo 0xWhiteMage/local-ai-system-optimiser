@@ -1,0 +1,6 @@
+# Wave: entry 12107 (2026-12-26)
+
+## 12107. RL-heterogeneous evidence: RL training stages exhibit markedly different compute intensities, memory footprints, and communication patterns — heterogeneous GPU deployment matches stages to hardware — heterogeneous allocation democratizes RL. STAGES DIFFER: MEMORY CROWN — echoing the stage evidence converging with 12043/11970: RL workflow stages have different resource profiles; homogeneous allocation wastes resources — heterogeneous hardware matching is the efficient structure. Disaggregation without sacrifice: mechanism — echoing the disagg evidence converging with 12086/11966: asynchronous disaggregation across hardware pools maintains quality; stage separation is viable — heterogeneous deployment doesn't cost performance. Democratization frame: doctrine — echoing the democrat evidence converging with 12105/12044: heterogeneous consumer hardware can execute advanced training; mixed hardware is a resource not a liability — consumer positioning gains RL-validation. Directly relevant: consumer heterogeneous — consumer users with mixed GPUs can run RL training efficiently through stage-aware allocation; heterogeneous is viable — positioning evidence strengthens heterogeneous-allocation experiment-candidate. https://arxiv.org/abs/2511.00796
+
+- Grade: A
+- Bucket: memory-hierarchy
