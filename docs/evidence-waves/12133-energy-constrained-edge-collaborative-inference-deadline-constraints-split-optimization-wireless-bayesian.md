@@ -1,0 +1,6 @@
+# Wave: entry 12133 (2026-12-26)
+
+## 12133. Energy-edge-collaborative evidence: energy-constrained edge devices need collaborative inference under deadline constraints — energy and delay jointly constrain split optimization — wireless edge inference is energy-deadline-coupled. Energy+deadline couple: POWER CHAIN — echoing the energyedge evidence converging with 12059/12087: edge inference is simultaneously energy and latency constrained; optimization is jointly constrained — consumer edge deployment is multi-constrained. Split decision variable: mechanism — echoing the splitvar evidence converging with 12062/12047: split point selection determines energy-latency tradeoff; partitioning is the key decision — consumer split inference has a configuration space. Bayesian optimization applied: doctrine — echoing the bayes evidence converging with 12084/12071: constrained Bayesian optimization solves the split problem; principled search methods apply — measurement-driven optimization methodology replicates. Directly relevant: consumer edge — consumer edge deployment optimization is a constrained multi-objective problem; principled optimization methods are applicable — optimiser methodology validation extends to edge constraints. https://arxiv.org/abs/2510.23503
+
+- Grade: A
+- Bucket: power-thermal
