@@ -1,0 +1,6 @@
+# Wave: entry 12615 (2026-12-26)
+
+## 12615. Agent-evolution evidence: model-centric agent architectures can't self-evolve post-deployment — improving personalisation/capability/efficiency typically requires continuous retraining incurring prohibitive computational overhead with an inherent accuracy-efficiency trade-off. RETRAINING-DEPENDENCE WALL: MEMORY CROWN — echoing the mobimem evidence converging with 12190/12191: weight-update-based adaptation is too expensive for deployed agents; memory-based evolution is the alternative — memory doctrine gains agent-evolution evidence. Memory-centric positive: mechanism — echoing the memcent evidence converging with 12177/12527: iterative self-evolution without retraining is achievable through memory architecture; evolution cost shifts from compute to storage — memory doctrine gains positive evidence. Accuracy-efficiency tradeoff: doctrine — echoing the acceff evidence converging with 12319/12293: continuous fine-tuning trades inference efficiency for accuracy; the trade-off is inherent — compression advisory gains tradeoff evidence. Directly relevant: memory doctrine — consumer agent deployment should prefer memory-based adaptation over retraining — memory doctrine sharpens. https://arxiv.org/abs/2512.15784
+
+- Grade: A
+- Bucket: memory-hierarchy
