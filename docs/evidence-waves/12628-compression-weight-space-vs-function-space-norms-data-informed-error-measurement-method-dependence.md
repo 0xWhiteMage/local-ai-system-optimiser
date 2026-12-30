@@ -1,0 +1,6 @@
+# Wave: entry 12628 (2026-12-26)
+
+## 12628. Compression-norm evidence: classical low-rank compression minimizes isotropic weight-space norms (Frobenius) — data-informed norms measuring error in function space are the better compression target. FUNCTION-SPACE COMPRESSION: COMPRESSION CROWN — echoing the datanorm evidence converging with 12486/12591: what you minimize determines compression quality; weight-space error is a proxy, function-space error is the objective — compression advisory gains norm-choice evidence. Method-dependence reinforcement: mechanism — echoing the methdep evidence converging with 12432/12475: compression outcomes are method-dependent; the objective function choice is a first-order decision — compression advisory gains reinforcement. Tensorization practicality: doctrine — echoing the tensorprac evidence converging with 12441/12293: tensor decomposition plus low-rank structure reduces memory and compute footprint post-training; deployable compression exists — compression advisory gains positive evidence. Directly relevant: compression advisory — consumer compression should prefer function-space-error methods over weight-space — compression advisory sharpens. https://arxiv.org/abs/2511.04494
+
+- Grade: A
+- Bucket: memory-hierarchy
