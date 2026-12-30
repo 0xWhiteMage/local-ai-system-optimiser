@@ -1,0 +1,6 @@
+# Wave: entry 12660 (2026-12-26)
+
+## 12660. Belief-box evidence: including belief statements in prompt space affects agent behavior and dispositions — propositional belief representation shapes multi-agent reasoning and persuasion dynamics. PROMPT-BELIEF EFFECT: CORRECTNESS CROWN — echoing the beliefbox evidence converging with 12461/12507: explicit belief representation changes agent behavior; the belief-management interface matters — correctness cluster gains belief evidence. Open-mindedness manipulation surface: mechanism — echoing the openmind evidence converging with 12299/12408: belief-box contents influence persuadability; agent belief management is an attack and control surface — correctness cluster gains manipulation-surface evidence. Multi-agent reasoning implication: doctrine — echoing the multireas evidence converging with 12240/12644: multi-agent reasoning depends on belief representation choices; system design affects epistemics — correctness cluster gains design evidence. Directly relevant: correctness — consumer multi-agent deployments inherit belief-management sensitivities — correctness cluster sharpens. https://arxiv.org/abs/2512.06573
+
+- Grade: B+
+- Bucket: correctness-reliability
