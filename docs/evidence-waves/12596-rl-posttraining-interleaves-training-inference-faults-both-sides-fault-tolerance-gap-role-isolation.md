@@ -1,0 +1,6 @@
+# Wave: entry 12596 (2026-12-26)
+
+## 12596. RL-fault evidence: RL post-training interleaves training and inference workloads exposing the system to faults from both sides — existing fault tolerance targets either training or inference, leaving asynchronous RL unexplored. RL FAULT-TOLERANCE GAP: MEMORY CROWN — echoing the rft evidence converging with 12482/12356: the RL training-serving interleaving creates a new fault surface; neither training nor serving frameworks cover it — memory doctrine gains fault-gap evidence. Role-based isolation positive: mechanism — echoing the roleiso evidence converging with 12569/12576: role-based fault isolation prevents single-machine failures cascading; structural isolation beats reactive recovery — memory doctrine gains isolation evidence. Asynchronous optimization potential: doctrine — echoing the asyncopt evidence converging with 12587/12196: asynchronous execution has unexplored optimization potential; RL systems design is immature — measurement-validity gains maturity evidence. Directly relevant: memory doctrine — consumer RL fine-tuning infrastructure inherits the interleaving fault surface — memory doctrine sharpens. https://arxiv.org/abs/2512.22492
+
+- Grade: A
+- Bucket: memory-hierarchy
