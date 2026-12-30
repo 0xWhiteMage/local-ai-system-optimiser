@@ -1,0 +1,6 @@
+# Wave: entry 12739 (2026-12-26)
+
+## 12739. Companion-gap evidence: existing empathic AIs remain reactive and short-term — lacking autobiographical memory, identity modeling, predictive emotional regulation, and narrative coherence — while significant-other functions stabilize human identity. RELATIONAL-DEPTH GAP: CORRECTNESS CROWN — echoing the signifai evidence converging with 12507/12646: current companion AI lacks the memory architecture for genuine relational function; emotional regulation needs persistent identity modeling — correctness cluster gains relational evidence. Relational-anchor need: mechanism — echoing the relanchor evidence converging with 12668/12720: humans need relational anchors for identity stability; AI substitution is structurally motivated — correctness cluster gains motivation evidence. Memory-architecture requirement: doctrine — echoing the memarch evidence converging with 12625/12339: long-term relational function requires autobiographical memory; memory architecture determines relational capability — memory doctrine gains architecture evidence. Directly relevant: correctness — consumer companion AI lacks depth for the functions users seek — correctness cluster sharpens. https://arxiv.org/abs/2512.00418
+
+- Grade: B+
+- Bucket: correctness-reliability
