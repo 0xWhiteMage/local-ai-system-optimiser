@@ -1,0 +1,6 @@
+# Wave: entry 12503 (2026-12-26)
+
+## 12503. Agent-scaling evidence: quantitative scaling principles for agent systems established across 260 controlled configurations — performance varies predictably with coordination, capability, system and task factors. AGENT SCALING LAWS: MEASUREMENT CROWN — echoing the agentscale evidence converging with 12235/12234: agent-system scaling is quantitatively predictable; architecture choice has measurable consequences — measurement-validity gains agent-scaling evidence. Architecture-controlled comparison: mechanism — echoing the archcontrol evidence converging with 12326/12186: five canonical architectures compared under standardized tools, prompts, and compute; controlled methodology enables valid inference — measurement-validity gains methodology evidence. Coordination-capability interaction: doctrine — echoing the coordcap evidence converging with 12126/12127: performance depends on the interaction of coordination structure and model capability; neither factor alone determines outcomes — correctness cluster gains interaction evidence. Directly relevant: measurement doctrine — consumer agent architecture choices are evidence-informable; scaling principles guide configuration — measurement doctrine sharpens. https://arxiv.org/abs/2512.08296
+
+- Grade: A+
+- Bucket: measurement-validity
