@@ -1,0 +1,6 @@
+# Wave: entry 12605 (2026-12-26)
+
+## 12605. Prefilling-attack evidence: a frustratingly easy technique — prefilling the assistant response with an affirmative prefix before decoding — effectively circumvents safety alignment of frontier open-source LLMs. PREFILLING TRIVIALITY: CORRECTNESS CROWN — echoing the prefill evidence converging with 12242/12485: open-weights safety alignment is circumventable by decoding-time manipulation alone; no fine-tuning or gradients needed — correctness cluster gains attack-triviality evidence. Deep-alignment defence direction: mechanism — echoing the deepalign evidence converging with 12550/12395: rank-matching rather than probability-matching training yields deeper alignment; defence depth is trainable — correctness cluster gains positive-defence evidence. Open-source exposure: doctrine — echoing the openexp evidence converging with 12236/12430: democratization multiplies misuse avenues; open weights mean attacker control of decoding — correctness cluster gains exposure evidence. Directly relevant: correctness — consumer open-weights deployment must assume prefilling attacks are trivially available to end users — correctness cluster sharpens. https://arxiv.org/abs/2512.05518
+
+- Grade: A+
+- Bucket: correctness-reliability
