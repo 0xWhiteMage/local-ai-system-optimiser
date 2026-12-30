@@ -16,19 +16,19 @@
     "fetched_via": "local path (copied)",
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
-    "files": 10776,
-    "seconds": 48.3,
-    "scanned_at": "2026-12-30T12:52:55Z",
+    "files": 10779,
+    "seconds": 57.0,
+    "scanned_at": "2026-12-30T12:53:17Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 1.5,
+        "seconds": 2.0,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 4.2,
+        "seconds": 5.3,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,19 +40,19 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.7,
+        "seconds": 3.5,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 23,
-        "seconds": 33.9,
+        "seconds": 43.8,
         "ok": true,
-        "files": 10776
+        "files": 10779
       },
       "osv-scanner": {
         "findings": 0,
-        "seconds": 0.1,
+        "seconds": 0.2,
         "ok": true,
         "version": "2.7.0"
       }
@@ -111,7 +111,7 @@
       }
     },
     "capabilities": {
-      "files": 10776,
+      "files": 10779,
       "network": [
         {
           "value": "github.com",
@@ -783,10 +783,10 @@
       "storage": []
     },
     "coverage": {
-      "files_total": 10776,
-      "files_scanned": 10763,
-      "bytes_total": 12305974,
-      "bytes_scanned": 10160843,
+      "files_total": 10779,
+      "files_scanned": 10766,
+      "bytes_total": 12309783,
+      "bytes_scanned": 10164652,
       "bytes_scanned_pct": 82.6,
       "skipped": {
         "archive": 0,
@@ -853,7 +853,7 @@
     "checks": {
       "gha-curl-pipe-shell": {
         "evaluated": true,
-        "files": 10776,
+        "files": 10779,
         "hits": 0,
         "suppressed": 0,
         "negative": "no workflow pipes a downloaded script into a shell",
@@ -862,7 +862,7 @@
       },
       "gha-unpinned-action": {
         "evaluated": true,
-        "files": 10776,
+        "files": 10779,
         "hits": 0,
         "suppressed": 0,
         "negative": "no action is referenced by a moving tag/branch instead of a commit SHA",
@@ -871,7 +871,7 @@
       },
       "gha-pwn-request": {
         "evaluated": true,
-        "files": 10776,
+        "files": 10779,
         "hits": 0,
         "suppressed": 0,
         "negative": "no pull_request_target/workflow_run workflow checks out the PR head with secrets",
@@ -880,7 +880,7 @@
       },
       "npm lifecycle script 'postinstall' runs automatically on install": {
         "evaluated": true,
-        "files": 10776,
+        "files": 10779,
         "hits": 0,
         "suppressed": 0,
         "negative": "no npm lifecycle hook runs automatically on install",
@@ -889,7 +889,7 @@
       },
       "Download-and-execute": {
         "evaluated": true,
-        "files": 10776,
+        "files": 10779,
         "hits": 0,
         "suppressed": 0,
         "negative": "no installer/script is downloaded and executed",
@@ -898,7 +898,7 @@
       },
       "gguf-chat-template-command": {
         "evaluated": true,
-        "files": 10776,
+        "files": 10779,
         "hits": 0,
         "suppressed": 0,
         "negative": "no GGUF chat template makes the model print a shell command",
@@ -907,7 +907,7 @@
       },
       "Code reads secrets/credentials near a network call": {
         "evaluated": true,
-        "files": 10776,
+        "files": 10779,
         "hits": 0,
         "suppressed": 0,
         "negative": "no credential file is read next to a network sink",
@@ -916,7 +916,7 @@
       },
       "import-time-network": {
         "evaluated": true,
-        "files": 10776,
+        "files": 10779,
         "hits": 0,
         "suppressed": 0,
         "negative": "no network call runs at module scope",
@@ -925,7 +925,7 @@
       },
       "third-party-script": {
         "evaluated": true,
-        "files": 10776,
+        "files": 10779,
         "hits": 0,
         "suppressed": 0,
         "negative": "no script is loaded from a third-party host",
@@ -934,7 +934,7 @@
       },
       "cookie-flags": {
         "evaluated": true,
-        "files": 10776,
+        "files": 10779,
         "hits": 0,
         "suppressed": 0,
         "negative": "no cookie is written without Secure/SameSite where it matters",
@@ -943,7 +943,7 @@
       },
       "pii-in-url": {
         "evaluated": true,
-        "files": 10776,
+        "files": 10779,
         "hits": 0,
         "suppressed": 0,
         "negative": "no PII is placed in URL query parameters",
@@ -954,9 +954,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52753718235",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52753741491",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "c0e206da49e089283a4e22527fe78d609c97c425"
+    "scanned_sha": "352836537fef8c4d8cef9bff5595875a54220d41"
   },
   "privacy_summary": {
     "pii": [
