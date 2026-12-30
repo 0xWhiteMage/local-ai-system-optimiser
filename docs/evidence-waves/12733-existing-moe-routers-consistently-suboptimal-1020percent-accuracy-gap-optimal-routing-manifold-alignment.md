@@ -1,0 +1,6 @@
+# Wave: entry 12733 (2026-12-26)
+
+## 12733. Router-suboptimality evidence: evaluations reveal consistent router suboptimality in existing MoE LLMs — a severe 10-20% accuracy gap to optimal routing; aligning routing-weight manifolds with task embeddings closes it. ROUTER GAP MEASURED: MEMORY CROWN — echoing the routergap evidence converging with 12425/12497: production MoE leaves significant accuracy on the table through routing; the sparsity benefit is partly unrealized — memory doctrine gains routing evidence. Manifold-alignment positive: mechanism — echoing the manifold evidence converging with 12643/12731: representation geometry alignment improves routing generalization; geometric methods fix routing — compression experiment-candidate gains positive evidence. Efficient-scaling premise qualified: doctrine — echoing the scaleprem evidence converging with 12509/12561: MoE scales capability without inference-cost increase only when routing is right; routing quality caps the benefit — memory doctrine gains qualification evidence. Directly relevant: memory doctrine — consumer MoE model quality depends on routing quality — memory doctrine sharpens. https://arxiv.org/abs/2511.07419
+
+- Grade: A+
+- Bucket: memory-hierarchy
