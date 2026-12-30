@@ -1,0 +1,6 @@
+# Wave: entry 12231 (2026-12-26)
+
+## 12231. Token-dynamics evidence: token behavior in transformers is characterizable as dynamical systems — convergence/divergence depends on model parameters — positional encoding affects dynamics — theoretical understanding deepens. TOKEN DYNAMICS THEORIZED: MEASUREMENT CROWN — echoing the tokdyn evidence converging with 12214/12182: transformer behavior has mathematical dynamical structure; architecture is theoretically analyzable — measurement-validity gains theoretical foundation. Parameter dependence: mechanism — echoing the param evidence converging with 12022/12004: token convergence properties depend on parameters; behavior is architecture-determined — consumer architecture choice has behavioral implications. Positional encoding role: doctrine — echoing the posenc evidence converging with 12004/12151: positional encoding affects token dynamics; position representation is architecturally significant — memory doctrine gains positional-theory depth. Directly relevant: measurement doctrine — transformer behavior is increasingly theoretically understood; design principles are emerging — measurement doctrine deepens theoretically. https://arxiv.org/abs/2512.03058
+
+- Grade: A
+- Bucket: measurement-validity
