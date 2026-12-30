@@ -1,0 +1,6 @@
+# Wave: entry 12223 (2026-12-26)
+
+## 12223. Verbosity-training evidence: RLVR pipelines filtering easy problems skew output length upward — models conflate thinking longer with thinking better — reasoning verbosity is training-induced not capability-required. VERBOSITY IS TRAINING ARTIFACT: MEMORY CROWN — echoing the verbosity evidence converging with 12173/11932: long reasoning is partly a training-data artifact; inference cost inflation is methodology-created — consumer reasoning costs are partly unnecessary. Length regularization: mechanism — echoing the lengthreg evidence converging with 12172/12013: training-data composition controls length distribution; efficiency is tunable through training design — inference efficiency has training-leverage points. Inference cost coupling: doctrine — echoing the inference evidence converging with 12184/12015: training choices determine inference costs; deployment efficiency is training-shaped — consumer inference economics are upstream-influenced. Directly relevant: consumer economics — consumer users paying inference costs should know verbosity is partly artifactual; efficient reasoning models exist — positioning doctrine sharpens on efficiency. https://arxiv.org/abs/2511.01937
+
+- Grade: A+
+- Bucket: memory-hierarchy
