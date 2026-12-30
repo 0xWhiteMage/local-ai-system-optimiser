@@ -1,0 +1,6 @@
+# Wave: entry 12600 (2026-12-26)
+
+## 12600. Rollback-recovery evidence: non-blocking log-based rollback recovery allows failed operators to recover independently without interrupting other active operators in distributed data pipelines. INDEPENDENT-RECOVERY POSITIVE: MEMORY CROWN — echoing the logio evidence converging with 12596/12598: independent operator recovery avoids job-scale failure amplification; recovery granularity determines failure cost — memory doctrine gains recovery-granularity evidence. Lineage-capture necessity: mechanism — echoing the lineage evidence converging with 12345/12346: fine-grained data lineage capture is required for correct recovery; provenance infrastructure enables resilience — correctness cluster gains lineage evidence. Serverless-tailored design: doctrine — echoing the servtail evidence converging with 12566/12586: serverless-scalable architectures need tailored recovery protocols; paradigm-specific design is required — memory doctrine gains paradigm evidence. Directly relevant: memory doctrine — consumer pipeline reliability benefits from fine-grained rather than monolithic recovery — memory doctrine sharpens. https://arxiv.org/abs/2512.16038
+
+- Grade: B+
+- Bucket: memory-hierarchy
