@@ -1,0 +1,6 @@
+# Wave: entry 12663 (2026-12-26)
+
+## 12663. DP-optimizer evidence: implementing differentially-private optimizers that retain strong performance while preserving privacy remains a significant challenge — decoupled weight decay and bias correction interact with privatization. PRIVACY-OPTIMIZER INTERACTION: CORRECTNESS CROWN — echoing the dpadamw evidence converging with 12640/12532: optimizer design and privacy mechanisms interact; you can't bolt privacy onto standard optimizers — correctness cluster gains optimizer-privacy evidence. Component-wise analysis need: mechanism — echoing the compwise evidence converging with 12413/12358: optimizer components (weight decay, bias correction) need separate privacy analysis; the interactions are subtle — measurement-validity gains component evidence. Formal-guarantee frame: doctrine — echoing the formalg evidence converging with 12641/12451: differential privacy offers formal leakage guarantees; the guarantee-performance tradeoff is the design space — correctness cluster gains guarantee evidence. Directly relevant: correctness — consumer privacy-preserving fine-tuning faces optimizer-level subtleties — correctness cluster sharpens. https://arxiv.org/abs/2511.07843
+
+- Grade: B+
+- Bucket: correctness-reliability
