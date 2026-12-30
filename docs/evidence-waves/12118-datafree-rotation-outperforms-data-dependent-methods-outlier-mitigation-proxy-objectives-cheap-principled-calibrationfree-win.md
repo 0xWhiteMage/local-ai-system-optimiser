@@ -1,0 +1,6 @@
+# Wave: entry 12118 (2026-12-26)
+
+## 12118. Datafree-win evidence: data-free rotation methods outperform data-dependent calibration methods for quantization — cheap proxy objectives suffice — calibration-free compression validated — outlier mitigation without data. CALIBRATION-FREE CAN WIN: COMPRESSION CROWN — echoing the datafree evidence converging with 12078/12091: principled data-free methods beat expensive data-dependent ones; calibration data isn't always necessary — compression practicality improves for privacy-constrained consumers. Fourth-power proxy: mechanism — echoing the proxy evidence converging with 12065/12017: minimizing weight fourth-power reduces outliers effectively; simple proxies capture compression-relevant structure — compression methodology has cheap principled tools. Rotation fusibility: doctrine — echoing the fusible evidence converging with 12112/12025: rotations can be fused into weights without runtime cost; compile-time transformations avoid runtime overhead — compression implementation quality matters. Directly relevant: compression experiment-candidate — the advisory can recommend calibration-free methods as default; privacy-preserving compression is validated — advisory content sharpens. https://arxiv.org/abs/2512.24124
+
+- Grade: A
+- Bucket: memory-hierarchy
