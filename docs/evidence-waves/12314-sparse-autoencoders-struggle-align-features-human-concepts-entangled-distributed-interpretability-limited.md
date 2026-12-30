@@ -1,0 +1,6 @@
+# Wave: entry 12314 (2026-12-26)
+
+## 12314. SAE-alignment evidence: sparse autoencoders struggle to align features with human-defined concepts — entangled distributed representations — interpretability is methodologically limited. INTERPRETABILITY ALIGNMENT HARD: CORRECTNESS CROWN — echoing the sae evidence converging with 12168/11922: decomposition into interpretable features doesn't guarantee conceptual alignment; interpretability methods have fidelity limits — correctness verification through interpretability is limited. Hidden knowledge opacity: mechanism — echoing the hidden evidence converging with 12266/12242: factual knowledge in hidden spaces is difficult to inspect or control; model internals are opaque — consumer model understanding is structurally limited. Curriculum alignment: doctrine — echoing the curriculum evidence converging with 12168/12248: post-training alignment can improve feature-concept correspondence; interpretability is improvable — correctness methodology advances. Directly relevant: correctness — consumer users hoping to understand model internals should know interpretability is incomplete; mechanistic verification is hard — correctness doctrine sharpens. https://arxiv.org/abs/2512.02004
+
+- Grade: A
+- Bucket: correctness-reliability
