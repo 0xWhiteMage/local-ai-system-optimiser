@@ -1,0 +1,6 @@
+# Wave: entry 12465 (2026-12-26)
+
+## 12465. Probe-robustness evidence: activation probes are defeatable by lightweight black-box red-teaming — no fine-tuning, gradients, or architectural access needed. MONITORING EVASION: MEASUREMENT CROWN — echoing the probred evidence converging with 12367/12272: low-cost activation monitoring fails under realistic adversarial pressure; evasion requires only prompted LLM feedback loops — measurement-validity gains probe-evasion evidence. Cheap attack surface: mechanism — echoing the cheapatk evidence converging with 12290/12262: the attack needs only off-the-shelf LLMs with iterative feedback and in-context learning; defence can't rely on attack cost — correctness cluster gains cheap-attack evidence. Robustness underexplored: doctrine — echoing the robustunder evidence converging with 12122/12417: real-world robustness of interpretability monitors remains underexplored; deployment outruns validation — measurement-validity gains validation-gap evidence. Directly relevant: correctness — consumer-facing safety monitoring based on probes is not adversarially robust — correctness cluster sharpens. https://arxiv.org/abs/2511.00554
+
+- Grade: A+
+- Bucket: measurement-validity
