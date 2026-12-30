@@ -1,0 +1,6 @@
+# Wave: entry 12260 (2026-12-26)
+
+## 12260. FFN-memory evidence: full fine-tuning memory overhead comes from cached intermediate activations — ZeRO/FSDP need extra hardware or reduce speed — training memory is activation-bound. TRAINING MEMORY ACTIVATION-BOUND: MEMORY CROWN — echoing the revffn evidence converging with 12095/12196: activation caching dominates fine-tuning memory; memory-bound training is structural — memory doctrine gains training-mechanism evidence. Distribution costs: mechanism — echoing the distcost evidence converging with 12199/12215: memory-distribution techniques cost speed or hardware; memory relief isn't free — consumer training memory optimization has costs. Reversible-computation direction: doctrine — echoing the reversible evidence converging with 12177/11911: reversible computation reduces memory without distribution; architectural approaches exist — memory optimization has architectural paths. Directly relevant: consumer training — consumer fine-tuning memory requirements are activation-dominated; memory optimization is possible but method-dependent — positioning doctrine sharpens. https://arxiv.org/abs/2512.20920
+
+- Grade: A
+- Bucket: memory-hierarchy
