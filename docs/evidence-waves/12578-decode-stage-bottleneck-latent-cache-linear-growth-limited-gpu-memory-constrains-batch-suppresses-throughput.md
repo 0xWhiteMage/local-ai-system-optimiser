@@ -1,0 +1,6 @@
+# Wave: entry 12578 (2026-12-26)
+
+## 12578. Decode-bottleneck evidence: latent-cache linear growth with sequence length conflicts with limited GPU memory — constraining feasible batch size and suppressing decode-stage throughput even with sparse attention. CACHE-MEMORY BATCH CEILING: MEMORY CROWN — echoing the ess evidence converging with 12293/12177: cache growth structurally caps batch size; memory capacity not compute determines decode throughput — memory doctrine gains decode-ceiling evidence. Sparse-attention insufficient alone: mechanism — echoing the sparseinsuf evidence converging with 12178/12432: even sparse attention leaves the cache-capacity bottleneck; attention optimization migrates rather than eliminates memory pressure — memory doctrine gains bottleneck-migration evidence. Offload-centric architecture positive: doctrine — echoing the offloadarch evidence converging with 12561/12573: offload-centric cache management extends the feasible envelope; intelligent tiering is the operative fix — memory doctrine gains tiering evidence. Directly relevant: memory doctrine — consumer long-context serving is cache-memory-capped; batch sizing is a memory decision — memory doctrine sharpens. https://arxiv.org/abs/2512.10576
+
+- Grade: A
+- Bucket: memory-hierarchy
