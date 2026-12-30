@@ -1,0 +1,6 @@
+# Wave: entry 12206 (2026-12-26)
+
+## 12206. Startup-cost evidence: LLM initialization costs are expensive on resource preemption — retaining context in GPU memory is valuable — memory retention economics matter — startup amortization is a memory problem. STARTUP COST MEMORY DIMENSION: MEMORY CROWN — echoing the startup evidence converging with 11980/12054: model loading/initialization cost is significant; keeping models resident has value — memory doctrine gains startup-cost evidence. Preemption penalty: mechanism — echoing the preempt evidence converging with 12054/12140: preemptible resources repeatedly pay startup costs; interrupted inference is expensive — consumer spot/preemptible usage has hidden costs. Context persistence value: doctrine — echoing the persist evidence converging with 11911/11936: retaining state in memory across interruptions is valuable; memory residency beats reloading — memory allocation should account for restart costs. Directly relevant: consumer economics — consumer users on interruptible resources should account for startup costs; resident models have economic value — positioning doctrine sharpens. https://arxiv.org/abs/2510.14024
+
+- Grade: A
+- Bucket: memory-hierarchy
