@@ -1,0 +1,6 @@
+# Wave: entry 12213 (2026-12-26)
+
+## 12213. Verifier-validity evidence: heuristic verifier scores have no guarantees of correctness — LLM judges and reward models are unreliable decision rules — verification methodology has validity gaps. VERIFIERS UNRELIABLE: CORRECTNESS CROWN — echoing the verifier evidence converging with 12203/12211: agent evaluation verifiers lack correctness guarantees; automated verification is statistically uncontrolled — consumer agent evaluation through standard verifiers is unreliable. Statistical control needed: mechanism — echoing the statcontrol evidence converging with 12186/11950: verification decisions need provable error control; heuristic scores are insufficient — measurement methodology must be statistical. Black-box conversion: doctrine — echoing the blackbox evidence converging with 11835/12071: black-box scores can be converted to controlled decision rules; methodology fixes exist — measurement-validity improvement paths documented. Directly relevant: correctness — consumer users using LLM-judge evaluation should know its statistical invalidity; verification methodology is advancing — correctness doctrine gains methodological depth. https://arxiv.org/abs/2512.03109
+
+- Grade: A+
+- Bucket: measurement-validity
