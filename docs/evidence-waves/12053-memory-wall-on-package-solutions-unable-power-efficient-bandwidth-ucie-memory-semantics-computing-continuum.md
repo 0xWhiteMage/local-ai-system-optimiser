@@ -1,0 +1,6 @@
+# Wave: entry 12053 (2026-12-26)
+
+## 12053. Memory-wall-power evidence: existing on-package memory can't meet power-efficient bandwidth demands — memory wall is power-coupled — UCIe memory semantics proposal — bandwidth-per-watt is the constraint — memory-power coupling evidence. Memory wall is power: MEMORY-POWER CROWN — echoing the memorypower evidence converging with 11743/11802: memory bandwidth improvement is power-constrained; the memory wall is partly a power wall — memory and power doctrines couple. Interface innovation: mechanism — echoing the interface evidence converging with 12037/11917: memory interface semantics determine power-efficiency; interconnect design is an energy variable — memory hierarchy evolution is power-driven. Continuum-spanning: doctrine — echoing the continuum evidence converging with 12034/11914: memory solutions span the computing continuum from edge to datacenter; memory challenges are universal — memory doctrine applies across scales. Directly relevant: consumer memory-power — consumer memory bandwidth improvements have power costs; memory-power co-optimization matters — memory doctrine gains power-coupling evidence. https://arxiv.org/abs/2510.06513
+
+- Grade: A
+- Bucket: memory-hierarchy
