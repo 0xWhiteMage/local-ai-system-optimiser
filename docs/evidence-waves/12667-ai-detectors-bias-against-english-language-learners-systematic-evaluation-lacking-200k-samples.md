@@ -1,0 +1,6 @@
+# Wave: entry 12667 (2026-12-26)
+
+## 12667. Detector-bias evidence: AI-generated text detectors show bias particularly against English Language Learners — systematic evaluation across sociolinguistic factors is lacking; 200k-sample framework spans 7 bias categories. DETECTOR DISCRIMINATION: CORRECTNESS CROWN — echoing the baid evidence converging with 12212/12300: detection systems discriminate against language learners; false accusations concentrate on the vulnerable — correctness cluster gains detector-bias evidence. Systematic-evaluation absence: mechanism — echoing the syseval evidence converging with 12612/12216: adoption precedes bias evaluation; institutional use of unaudited tools harms users — measurement-validity gains audit-gap evidence. Educational-deployment harm: doctrine — echoing the eduhaem evidence converging with 12632/12447: educational/professional deployment of biased detectors has real consequences; measurement infrastructure is prerequisite — correctness cluster gains deployment-harm evidence. Directly relevant: correctness — consumer users face biased AI-detection accusations; detector outputs are unreliable — correctness cluster sharpens. https://arxiv.org/abs/2512.11505
+
+- Grade: A
+- Bucket: correctness-reliability
