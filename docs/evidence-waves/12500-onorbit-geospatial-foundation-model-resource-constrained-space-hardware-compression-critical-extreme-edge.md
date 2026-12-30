@@ -1,0 +1,6 @@
+# Wave: entry 12500 (2026-12-26)
+
+## 12500. On-orbit evidence: geospatial foundation model size poses barrier on resource-constrained space hardware — compression and domain adaptation critical for onboard execution. EXTREME-EDGE VALIDATION: POSITIONING CROWN — echoing the onorbit evidence converging with 12142/12106: foundation models reach space hardware; the most resource-constrained deployment environment validates compression necessity — positioning gains extreme-edge evidence. Compression criticality: mechanism — echoing the compcrit evidence converging with 12486/12475: model compression is critical not optional for constrained deployment; the pattern holds from satellites to consumer devices — compression advisory gains criticality evidence. Performance preservation: doctrine — echoing the presperf evidence converging with 12109/12469: compact variants preserve downstream performance while enabling execution; compression can be lossless-enough — compression advisory gains positive evidence. Directly relevant: positioning — consumer constrained deployment follows the same compression logic validated on orbit — positioning sharpens. https://arxiv.org/abs/2512.01181
+
+- Grade: A
+- Bucket: positioning
