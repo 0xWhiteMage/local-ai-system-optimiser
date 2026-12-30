@@ -1,0 +1,6 @@
+# Wave: entry 12296 (2026-12-26)
+
+## 12296. Adaptation-fragmentation evidence: agent adaptation research is fragmented across post-training, retrieval, memory, and skill systems — unified frameworks needed — the field lacks integration. ADAPTATION FRAGMENTED: MEASUREMENT CROWN — echoing the adaptfrag evidence converging with 12245/12241: agent improvement methodologies are disconnected; systematic understanding is lacking — measurement-validity gains field-structure evidence. Persistent memory direction: mechanism — echoing the persistent evidence converging with 12190/12191: agents accumulating persistent memory and reusable skills are the newer direction; memory-skill accumulation is the frontier — agentic doctrine sharpens. Verifiable-reward RL: doctrine — echoing the rlvr evidence converging with 12237/12170: on-policy RL with verifiable rewards improves reasoning and tool use; training methodology is consolidating — training doctrine advances. Directly relevant: agentic deployment — consumer agent users should know adaptation methods are fragmented; systematic improvement is methodology-dependent — agentic doctrine sharpens. https://arxiv.org/abs/2512.16301
+
+- Grade: A
+- Bucket: measurement-validity
