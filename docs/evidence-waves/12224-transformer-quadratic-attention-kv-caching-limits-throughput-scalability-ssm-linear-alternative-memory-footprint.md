@@ -1,0 +1,6 @@
+# Wave: entry 12224 (2026-12-26)
+
+## 12224. SSM-alternative evidence: transformers suffer quadratic time/memory attention complexity plus KV caching requirements — throughput and scalability severely limited — state-space models offer linear alternative. TRANSFORMER STRUCTURAL LIMIT: MEMORY CROWN — echoing the ssm evidence converging with 12177/12138: transformer architecture has structural memory scaling problems; attention+KV is architecturally costly — memory doctrine gains architecture-comparison evidence. Throughput criticality: mechanism — echoing the throughput evidence converging with 12196/12032: high throughput is critical for agentic tasks and test-time scaling; inference throughput is strategically important — memory doctrine sharpens on throughput priority. Linear-complexity alternatives: doctrine — echoing the linear evidence converging with 12182/12183: linear-complexity architectures with constant memory exist; memory scaling is architecturally avoidable — consumer architecture choice affects memory economics. Directly relevant: memory doctrine — transformer memory costs are architectural not fundamental; alternatives exist — memory doctrine gains architecture-choice dimension. https://arxiv.org/abs/2511.02651
+
+- Grade: A
+- Bucket: memory-hierarchy
