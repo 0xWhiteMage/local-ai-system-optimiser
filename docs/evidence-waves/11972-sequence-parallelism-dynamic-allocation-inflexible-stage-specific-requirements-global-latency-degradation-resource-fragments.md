@@ -1,0 +1,6 @@
+# Wave: entry 11972 (2026-12-26)
+
+## 11972. Parallelism-allocation evidence: dynamic sequence-parallelism allocation lacks flexibility — stage-specific parallelism requirements — excessive allocation degrades global latency — resource fragments from size variation — parallelism configuration is a multidimensional problem. Parallelism tuning hard: memory crown — echoing the parallelism evidence converging with 11966/11963: parallelism allocation is stage-dependent and fragment-producing; uniform parallelism is suboptimal — distributed inference configuration is complex. Excess hurts: mechanism — echoing the excess evidence converging with 11558/11907: excessive parallelism degrades latency through coordination overhead; more parallelism isn't better — scaling has diminishing/negative returns. Fragmentation produced: doctrine — echoing the fragmentation evidence converging with 11965/11688: parallelism variation creates resource fragments; allocation granularity interacts with utilization — memory fragmentation extends to compute allocation. Directly relevant: consumer multi-device — consumer multi-device parallelism configuration is non-trivial; naive parallel scaling backfires — memory doctrine extends to parallelism configuration. https://arxiv.org/abs/2511.06247
+
+- Grade: A
+- Bucket: memory-hierarchy
