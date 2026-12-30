@@ -1,0 +1,6 @@
+# Wave: entry 12765 (2026-12-26)
+
+## 12765. Science-benchmark evidence: prevailing science benchmarks probe decontextualized knowledge and overlook iterative reasoning, hypothesis generation, and observation interpretation that drive actual scientific discovery. DISCOVERY-EVALUATION GAP: MEASUREMENT CROWN — echoing the scidisc evidence converging with 12699/12647: benchmark knowledge-probing misses the discovery process; static evaluation can't measure iterative science — measurement-validity gains science evidence. Scenario-grounded positive: mechanism — echoing the scenarioground evidence converging with 12666/12748: expert-defined genuine research projects enable realistic evaluation; grounded scenarios measure what matters — measurement-validity gains methodology evidence. Process-vs-knowledge distinction: doctrine — echoing the processknow evidence converging with 12368/12461: scientific capability is process not knowledge; evaluation must measure reasoning-in-context — correctness cluster gains capability evidence. Directly relevant: measurement doctrine — consumer expectations for AI-assisted research should be calibrated — measurement doctrine sharpens. https://arxiv.org/abs/2512.15567
+
+- Grade: A
+- Bucket: measurement-validity
