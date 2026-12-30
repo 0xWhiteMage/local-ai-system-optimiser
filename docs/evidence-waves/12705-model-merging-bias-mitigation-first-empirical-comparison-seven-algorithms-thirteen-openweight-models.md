@@ -1,0 +1,6 @@
+# Wave: entry 12705 (2026-12-26)
+
+## 12705. Merging-comparison evidence: first empirical comparison of seven model-merging algorithms (Linear, Karcher, SLERP, NuSLERP, TIES, DELLA, Nearswap) across 13 open-weight models for bias mitigation — no prior comparison existed. MERGING METHOD-CHOICE: CORRECTNESS CROWN — echoing the mergecomp evidence converging with 12643/12439: merging algorithm choice determines debiasing outcome; consumer-accessible intervention has comparative evidence — correctness cluster gains merging evidence. Bias-inheritance amplification: mechanism — echoing the biasinh evidence converging with 12668/12409: LLMs inherit and amplify pretraining biases; editing parameters is the mitigation path — correctness cluster gains mechanism evidence. Openweight-survey scale: doctrine — echoing the opensurv evidence converging with 12506/12485: 13 open models across families give consumer-relevant coverage; family-dependence is measurable — measurement-validity gains coverage evidence. Directly relevant: correctness — consumer bias mitigation via merging now has comparative algorithm evidence — correctness cluster sharpens. https://arxiv.org/abs/2512.02689
+
+- Grade: A
+- Bucket: correctness-reliability
