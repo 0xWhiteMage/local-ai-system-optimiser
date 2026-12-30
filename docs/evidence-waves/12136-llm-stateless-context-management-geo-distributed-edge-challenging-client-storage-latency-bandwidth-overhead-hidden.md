@@ -1,0 +1,6 @@
+# Wave: entry 12136 (2026-12-26)
+
+## 12136. Context-management evidence: LLM statelessness makes context management across geo-distributed edge nodes challenging — client-side storage introduces latency and bandwidth overhead undermining edge advantages — state management is edge-hidden-cost. STATE UNDERCUTS EDGE: HONEST NEGATIVE CROWN — echoing the state evidence converging with 12062/12047: edge deployment advantages erode under state-management overhead; the stateless model assumption creates hidden costs — consumer edge deployment economics include state costs. Tokenized context: mechanism — echoing the tokenctx evidence converging with 11936/11897: maintaining context as token sequences avoids redundant computation; memory-form-aware design saves work — memory doctrine extends to context representation. Geo-distribution complexity: doctrine — echoing the geo evidence converging with 12125/12120: geo-distributed deployment multiplies state consistency challenges; distribution has systemic costs — consumer distributed deployment is complexity-bearing. Directly relevant: consumer edge — consumer edge AI deployment should account for state-management overhead in architecture design; edge benefits are workload-state-dependent — honest-negative guidance extends to edge economics. https://arxiv.org/abs/2511.22599
+
+- Grade: A
+- Bucket: memory-hierarchy
