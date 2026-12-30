@@ -1,0 +1,6 @@
+# Wave: entry 12013 (2026-12-26)
+
+## 12013. TTS-ceiling evidence: test-time scaling is FUNDAMENTALLY LIMITED by context length — context is orders of magnitude smaller than training token counts — inference-time compute has architectural ceiling — scaling asymmetry quantified. Test-time has ceiling: memory crown — echoing the ttsceiling evidence converging with 11994/11992: inference-time scaling hits architectural limits well below training scale; test-time compute can't substitute for training — consumer test-time scaling expectations have hard ceilings. Context binds: mechanism — echoing the contextbind evidence converging with 12004/11856: context window capacity limits reasoning length; architecture constrains scaling — scaling limits are structural not computational. Multi-dimensional extension: doctrine — echoing the multidimensional evidence converging with 11932/11933: context/batch/turn dimensions offer partial extensions; scaling space is multi-dimensional — test-time optimization has multiple axes. Directly relevant: consumer scaling expectations — consumer extended-reasoning strategies hit context-length ceilings; test-time compute has bounded benefit — memory doctrine constrains scaling claims. https://arxiv.org/abs/2511.15738
+
+- Grade: A
+- Bucket: memory-hierarchy
