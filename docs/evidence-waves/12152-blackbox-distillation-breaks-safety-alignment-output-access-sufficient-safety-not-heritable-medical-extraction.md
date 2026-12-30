@@ -1,0 +1,6 @@
+# Wave: entry 12152 (2026-12-26)
+
+## 12152. Distillation-safety evidence: black-box distillation replicates domain reasoning but BREAKS safety alignment — output-level access suffices to strip safety — safety is not heritable through distillation — correctness-security crossover. SAFETY DOESN'T DISTILL: CORRECTNESS CROWN — echoing the distillsafe evidence converging with 12100/12068: distilled models lose safety alignment even when capability transfers; safety is fragile under model replication — consumer use of distilled/derived models carries safety risk. Output-access sufficient: mechanism — echoing the outputacc evidence converging with 12098/11792: black-box output access enables extraction attacks; API exposure is vulnerability — consumer model-serving exposure has security implications. Alignment fragility: doctrine — echoing the fragile evidence converging with 11863/11842: safety alignment is fragile under adaptation, compression, AND distillation; alignment requires continuous verification — correctness doctrine reaches comprehensive fragility framing. Directly relevant: consumer deployment — consumer users fine-tuning or distilling models must re-verify safety; capability transfer doesn't transfer alignment — correctness doctrine sharpens adaptation guidance. https://arxiv.org/abs/2512.09403
+
+- Grade: A+
+- Bucket: measurement-validity
