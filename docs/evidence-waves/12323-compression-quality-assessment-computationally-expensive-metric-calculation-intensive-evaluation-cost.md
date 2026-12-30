@@ -1,0 +1,6 @@
+# Wave: entry 12323 (2026-12-26)
+
+## 12323. Compression-eval-cost evidence: assessing compression quality is computationally expensive — metric calculation is intensive — compression evaluation itself costs resources. COMPRESSION EVALUATION COSTS: MEASUREMENT CROWN — echoing the compeval evidence converging with 12141/12045: compression verification is computationally intensive; evaluation overhead is significant — measurement-validity gains compression-evaluation-cost evidence. Surrogate prediction: mechanism — echoing the surrogate evidence converging with 12202/12061: deep surrogates can predict compression quality cheaply; measurement approximation is possible — measurement methodology reduces cost. Scientific-data scale: doctrine — echoing the scidata evidence converging with 12216/12160: scientific data volume makes compression essential; compression is infrastructure-critical — memory doctrine gains scientific-data context. Directly relevant: compression advisory — compression evaluation is costly; consumer compression verification needs efficient methods — compression reality gains evaluation-cost dimension. https://arxiv.org/abs/2512.21433
+
+- Grade: A
+- Bucket: measurement-validity
