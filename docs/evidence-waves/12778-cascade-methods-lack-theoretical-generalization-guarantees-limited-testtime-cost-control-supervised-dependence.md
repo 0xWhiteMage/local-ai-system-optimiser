@@ -1,0 +1,6 @@
+# Wave: entry 12778 (2026-12-26)
+
+## 12778. Cascade-limitations evidence: existing cascade methods rely on supervised training with labeled data, offer no theoretical generalization guarantees, and provide limited control over test-time cost — cascaded inference needs probabilistic cost constraints. CASCADE THEORY GAP: ADAPTIVE CROWN — echoing the c3po evidence converging with 12713/12568: the cascade paradigm is validated but its implementations lack guarantees; principled cost control is the frontier — adaptive-selection experiment-candidate gains limitation evidence. Escalation-paradigm validation: mechanism — echoing the escalate evidence converging with 12690/12672: small-models-for-easy-escalate-hard is the promising architecture; difficulty routing is consumer-serving optimal — adaptive-selection experiment-candidate gains paradigm evidence. Cost-control need: doctrine — echoing the costcontrol evidence converging with 12686/12580: test-time cost control is deployment-critical; probabilistic constraint frameworks give guarantees — memory doctrine gains control evidence. Directly relevant: adaptive advisory — consumer cascade deployment should use cost-guaranteed methods — adaptive-selection experiment-candidate strengthens. https://arxiv.org/abs/2511.07396
+
+- Grade: A
+- Bucket: memory-hierarchy
