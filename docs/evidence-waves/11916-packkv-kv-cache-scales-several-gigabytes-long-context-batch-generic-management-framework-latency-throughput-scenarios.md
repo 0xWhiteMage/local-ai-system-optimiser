@@ -1,0 +1,6 @@
+# Wave: entry 11916 (2026-12-26)
+
+## 11916. KV-scale evidence: KV cache scales to SEVERAL GIGABYTES with sequence length and batch size — generic management frameworks needed for both latency-critical and throughput-critical scenarios — KV management is scenario-differentiated. KV scale measured: memory crown — echoing the kv-scale evidence converging with 11912/11856: KV memory reaches gigabyte scale in realistic deployments; memory pressure quantified — consumer memory planning needs KV-aware sizing. Scenario differentiation: mechanism — echoing the scenario evidence converging with 11823/11727: latency-critical and throughput-critical inference need different KV management; one-size management is suboptimal — consumer workload type determines optimization. Generic frameworks emerge: doctrine — echoing the framework evidence converging with 11911/11904: generic KV management frameworks are consolidating; infrastructure is maturing — consumer KV management is becoming accessible. Directly relevant: consumer memory planning — consumer KV memory sizing should account for sequence length times batch size scaling; memory capacity planning is workload-dependent — memory doctrine sharpens sizing guidance. https://arxiv.org/abs/2512.24449
+
+- Grade: A
+- Bucket: memory-hierarchy
