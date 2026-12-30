@@ -1,0 +1,6 @@
+# Wave: entry 12519 (2026-12-26)
+
+## 12519. SDL-theory evidence: unified theory of sparse dictionary learning — networks encode diverse concepts in superposition — SDL disentangles them into monosemantic features. SUPERPOSITION THEORY: MEASUREMENT CROWN — echoing the sdlth evidence converging with 12417/12395: the superposition structure of representations is theoretically understood; interpretability methods rest on unified foundations — measurement-validity gains interpretability-theory evidence. Linear-direction representation: mechanism — echoing the lindir evidence converging with 12395/12288: meaningful concepts are linear directions in representation space; the linear representation hypothesis holds broadly — measurement-validity gains representation evidence. Auxiliary-model dependence: doctrine — echoing the auxmodel evidence converging with 12465/12417: SDL trains auxiliary models with sparsity constraints; interpretability outputs depend on auxiliary training quality — measurement-validity gains dependence evidence. Directly relevant: measurement doctrine — consumer understanding of model internals is mediated by SDL method quality — measurement doctrine sharpens. https://arxiv.org/abs/2512.05534
+
+- Grade: A
+- Bucket: measurement-validity
