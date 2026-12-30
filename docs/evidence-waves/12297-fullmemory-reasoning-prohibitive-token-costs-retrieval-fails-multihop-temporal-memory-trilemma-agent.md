@@ -1,0 +1,6 @@
+# Wave: entry 12297 (2026-12-26)
+
+## 12297. Memory-trilemma evidence: reasoning over all past interactions incurs prohibitive token costs while retrieval methods fail multi-hop and temporal questions — agent memory has a cost-coverage trilemma. MEMORY COST-COVERAGE TRILEMMA: MEMORY CROWN — echoing the memtri evidence converging with 11946/12190: comprehensive memory is expensive while cheap memory is incomplete; agent memory is fundamentally tradeoff-bound — memory doctrine gains agent-memory economics. Context expansion accumulation: mechanism — echoing the expansion evidence converging with 12284/11953: iterative retrieval causes context expansion and noise accumulation; memory access compounds costs — memory doctrine gains accumulation mechanism. Closed-loop control: doctrine — echoing the closedloop evidence converging with 12121/12196: memory retrieval benefits from closed-loop control design; adaptive memory management is control-theoretic — memory optimization methodology advances. Directly relevant: memory doctrine — agent memory economics are trilemmatic; consumer agent memory configuration is cost-coverage tradeoff — memory doctrine sharpens. https://arxiv.org/abs/2512.20237
+
+- Grade: A+
+- Bucket: memory-hierarchy
