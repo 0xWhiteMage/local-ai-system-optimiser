@@ -1,0 +1,6 @@
+# Wave: entry 12056 (2026-12-26)
+
+## 12056. Reactive-limitation evidence: prediction combinations relying on historical performance are necessarily reactive — slow to adjust to changing circumstances — reactive adaptation is structurally lagging — predictive/proactive adaptation needed. Reactive lags: measurement crown — echoing the reactive evidence converging with 12001/11967: historical-performance-based adaptation lags environmental change; reactive methods are structurally slow — consumer adaptive configuration should prefer predictive mechanisms. Regime blindness: mechanism — echoing the regime evidence converging with 11988/12023: phase changes defeat moving-average adaptation; regime transitions need detection — consumer adaptation should anticipate rather than follow. Averaging inertia: doctrine — echoing the inertia evidence converging with 11971/12039: statistical averaging over epochs delays adaptation; aggregation windows create response lag — measurement-driven adaptation has inherent time constants. Directly relevant: consumer adaptive systems — consumer adaptive optimization is reactive by default; proactive measurement-driven adjustment is preferable — measurement-validity doctrine informs adaptation methodology. https://arxiv.org/abs/2510.06444
+
+- Grade: A
+- Bucket: measurement-validity
