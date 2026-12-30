@@ -1,0 +1,6 @@
+# Wave: entry 12685 (2026-12-26)
+
+## 12685. SAE-bias evidence: sparse autoencoders can reveal and control associations models make between patient race and stigmatizing concepts in healthcare — spurious reliance is mechanistically detectable. BIAS MECHANISTICALLY VISIBLE: CORRECTNESS CROWN — echoing the saebias evidence converging with 12668/12212: bias associations have identifiable latent structure; interpretability tools can expose discrimination mechanisms — correctness cluster gains positive-bias-detection evidence. Control feasibility: mechanism — echoing the ctrlfeas evidence converging with 12550/12613: latents enable control not just detection; intervention follows measurement — correctness cluster gains intervention evidence. Healthcare-stakes deployment: doctrine — echoing the healthstake evidence converging with 12369/12646: healthcare deployment worsens existing biases without intervention; domain stakes are maximal — correctness cluster gains domain evidence. Directly relevant: correctness — consumer healthcare-adjacent deployment can audit bias mechanistically with open weights — correctness cluster sharpens. https://arxiv.org/abs/2511.00177
+
+- Grade: A
+- Bucket: correctness-reliability
