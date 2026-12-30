@@ -1,0 +1,6 @@
+# Wave: entry 12553 (2026-12-26)
+
+## 12553. AgentProg evidence: ever-expanding interaction history incurs substantial context overhead — existing compression fails to preserve vital semantic information — long-horizon agents bottleneck. AGENT CONTEXT WALL: MEMORY CROWN — echoing the agentprog evidence converging with 12339/12174: long-horizon agent operation is context-limited; history accumulation degrades performance — memory doctrine gains agent-context evidence. Compression semantic loss: mechanism — echoing the compsem evidence converging with 12293/12177: compression techniques lose vital semantic information; naive context reduction damages capability — compression advisory gains context evidence. Program-structure organization: doctrine — echoing the progstruct evidence converging with 12466/12438: reframing history as program structure with variables and control flow preserves semantics; structure-aware compression wins — memory doctrine gains structure evidence. Directly relevant: memory doctrine — consumer long-running agents face context degradation; compression strategy choice matters — memory doctrine sharpens. https://arxiv.org/abs/2512.10371
+
+- Grade: A
+- Bucket: memory-hierarchy
