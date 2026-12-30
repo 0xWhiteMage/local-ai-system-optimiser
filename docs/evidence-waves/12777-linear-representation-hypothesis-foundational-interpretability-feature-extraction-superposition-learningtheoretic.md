@@ -1,0 +1,6 @@
+# Wave: entry 12777 (2026-12-26)
+
+## 12777. Extraction-theory evidence: the linear representation hypothesis underlies vast interpretability work — provable feature extraction from general superposition is studied from a learning-theoretic perspective. HYPOTHESIS FOUNDATION TESTING: MEASUREMENT CROWN — echoing the extractprov evidence converging with 12776/12632: the field's foundational hypothesis gets theoretical scrutiny; provability boundaries define what's extractable — measurement-validity gains foundation evidence. Learning-theoretic grounding: mechanism — echoing the learntheory evidence converging with 12396/12541: learning theory formalizes extraction feasibility; theoretical backing separates possible from impossible — measurement-validity gains theory evidence. Superposition-fundamental challenge: doctrine — echoing the superfund evidence converging with 12731/12465: superposition is the fundamental extraction obstacle; interpretability progress is bounded by it — correctness cluster gains limit evidence. Directly relevant: measurement doctrine — consumer interpretability reliability depends on extraction theory — measurement doctrine sharpens. https://arxiv.org/abs/2512.15987
+
+- Grade: A
+- Bucket: measurement-validity
