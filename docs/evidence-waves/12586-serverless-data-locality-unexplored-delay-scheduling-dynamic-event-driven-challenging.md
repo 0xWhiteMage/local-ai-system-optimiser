@@ -1,0 +1,6 @@
+# Wave: entry 12586 (2026-12-26)
+
+## 12586. Serverless-locality evidence: data locality proven effective in traditional cluster computing through delay scheduling but application in serverless remains largely unexplored — dynamic event-driven nature makes scheduling challenging. LOCALITY TRANSFER GAP: MEMORY CROWN — echoing the metro evidence converging with 12566/12573: established locality techniques don't transfer automatically across paradigms; serverless scheduling lacks the locality dimension — memory doctrine gains transfer-gap evidence. Delay-scheduling evaluation: mechanism — echoing the delaysched evidence converging with 12576/12457: systematic evaluation of delay scheduling in serverless identifies what transfers; measurement validates mechanism portability — measurement-validity gains portability evidence. Event-driven dynamism: doctrine — echoing the eventdyn evidence converging with 12421/12324: event-driven workloads resist static scheduling; dynamism is structural — memory doctrine gains dynamism evidence. Directly relevant: memory doctrine — consumer serverless GPU usage inherits unexplored locality costs — memory doctrine sharpens. https://arxiv.org/abs/2512.05703
+
+- Grade: B+
+- Bucket: memory-hierarchy
