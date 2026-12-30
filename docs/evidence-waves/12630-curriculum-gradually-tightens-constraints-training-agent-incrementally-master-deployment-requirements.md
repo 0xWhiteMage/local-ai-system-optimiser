@@ -1,0 +1,6 @@
+# Wave: entry 12630 (2026-12-26)
+
+## 12630. Curriculum-constraint evidence: training agents under strict deployment constraints is challenging — gradually tightening constraints during training enables incremental mastery of deployment requirements. CONSTRAINT CURRICULUM POSITIVE: MEASUREMENT CROWN — echoing the curric evidence converging with 12541/12321: constrained deployment capability is trainable through curriculum design; training methodology shapes deployability — measurement-validity gains curriculum evidence. Self-paced transfer: mechanism — echoing the selfpace evidence converging with 12514/12543: self-paced learning techniques transfer to constrained RL; graduated difficulty is general methodology — measurement-validity gains transfer evidence. Deployment-requirement training: doctrine — echoing the depreq evidence converging with 12629/12509: resource budgets and safety requirements can be training objectives; constraint-awareness is learnable — compression advisory gains constraint evidence. Directly relevant: measurement doctrine — consumer constraint-aware deployment training has positive methodology — measurement doctrine sharpens. https://arxiv.org/abs/2511.02690
+
+- Grade: B+
+- Bucket: measurement-validity
