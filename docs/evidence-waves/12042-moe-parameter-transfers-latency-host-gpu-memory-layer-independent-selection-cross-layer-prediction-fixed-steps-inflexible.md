@@ -1,0 +1,6 @@
+# Wave: entry 12042 (2026-12-26)
+
+## 12042. MoE-transfer evidence: layer-independent expert selection causes frequent host-GPU parameter transfers — latency dominated by memory movement — cross-layer prediction with fixed steps lacks adaptability — MoE memory movement replication. Transfer latency binds: memory crown — echoing the transfer evidence converging with 12032/11982: MoE inference latency is parameter-transfer-dominated; memory movement not compute determines speed — memory doctrine confirms transfer-bound MoE. Adaptive prediction: mechanism — echoing the adaptive evidence converging with 12016/12015: cross-layer expert prediction needs adaptability; fixed prediction mismatches dynamic routing — memory management needs adaptive prediction. Memory-constrained growth: doctrine — echoing the growth evidence converging with 12013/11936: model expansion is memory-capacity-limited; MoE is the architectural response — memory constraints drive architecture evolution. Directly relevant: consumer MoE — consumer MoE inference performance is transfer-latency-determined; memory bandwidth and prediction quality matter — memory doctrine sharpens MoE guidance. https://arxiv.org/abs/2510.26730
+
+- Grade: A
+- Bucket: memory-hierarchy
