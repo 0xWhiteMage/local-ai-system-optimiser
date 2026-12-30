@@ -1,0 +1,6 @@
+# Wave: entry 12177 (2026-12-26)
+
+## 12177. Bounded-memory evidence: fixed-size learned memory can replace the growing KV cache — test-time dynamic compression with forget gates — memory architecture redesign eliminates unbounded growth — KV growth is architecturally avoidable. KV GROWTH AVOIDABLE: MEMORY CROWN — echoing the bounded evidence converging with 12004/12086: learned compression mechanisms bound memory regardless of context length; unbounded KV growth is a design choice not necessity — memory doctrine gains architecture-alternative evidence. Online compression: mechanism — echoing the online evidence converging with 12161/12016: test-time gradient-based memory updates compress dynamically; learned compression adapts to content — memory management can be learned not heuristic. Forget-gate retention: doctrine — echoing the forget evidence converging with 11911/11925: learned forget gates selectively retain important information; compression quality is trainable — memory compression methodology is advancing architecturally. Directly relevant: memory doctrine — unbounded KV growth driving memory pressure may be transient architecture; future models may have bounded memory — doctrine tracks architecture evolution. https://arxiv.org/abs/2512.23852
+
+- Grade: A
+- Bucket: memory-hierarchy
