@@ -1,0 +1,6 @@
+# Wave: entry 12003 (2026-12-26)
+
+## 12003. Batch-precision evidence: increased batch sizes COMPENSATE for reduced precision in quantized training — stochastic rounding gives unbiased gradients — batch-precision interaction quantified — compression-training tradeoff is configurable. Batch-precision tradeoff: compression crown — echoing the batchprecision evidence converging with 11924/11683: training hyperparameters interact with numerical precision; precision cost is partially compensable — compression impact is configuration-dependent. Unbiased estimation: mechanism — echoing the unbiased evidence converging with 11906/11879: stochastic rounding provides unbiased gradients unlike deterministic; rounding methodology affects training — low-precision training is methodology-sensitive. Edge training viable: doctrine — echoing the edge-training evidence converging with 11881/11895: quantized training with appropriate configuration enables edge training; consumer hardware can train — consumer training capability extends. Directly relevant: consumer training — consumer quantized fine-tuning can compensate precision loss through batch configuration; training compression is tunable — compression doctrine extends to training configuration. https://arxiv.org/abs/2511.00874
+
+- Grade: A
+- Bucket: quantization-compression
