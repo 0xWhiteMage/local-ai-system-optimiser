@@ -1,0 +1,6 @@
+# Wave: entry 12108 (2026-12-26)
+
+## 12108. DMA-offload evidence: GPU DMA engines can overlap computation and communication — latency-bound regions newly accessible through AMD hardware features — hardware communication offload practical on commercial GPUs — communication hiding is hardware-supported. Communication hiding: memory crown — echoing the dma evidence converging with 12104/12085: computation-communication overlap is hardware-facilitated; memory movement can be hidden behind compute — distributed efficiency depends on hardware offload features. Vendor feature exploitation: mechanism — echoing the vendor evidence converging with 12072/11957: hardware-specific features enable optimizations unavailable generically; vendor exploitation matters — consumer optimization benefits from hardware-feature awareness. Latency-bound extension: doctrine — echoing the latbound evidence converging with 12087/12015: small-transfer latency-bound communication is a distinct regime; optimization techniques are size-dependent — memory doctrine sharpens communication guidance. Directly relevant: consumer multi-GPU — consumer multi-GPU setups benefit from hardware communication offload features; platform capabilities differ — memory doctrine gains hardware-feature dimension. https://arxiv.org/abs/2511.06605
+
+- Grade: A
+- Bucket: memory-hierarchy
