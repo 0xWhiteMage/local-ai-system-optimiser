@@ -1,0 +1,6 @@
+# Wave: entry 12826 (2026-12-26)
+
+## 12826. Detector-bias evidence: 16 machine-generated-text detection systems audited for bias across gender, race/ethnicity and other attributes on curated student essays — strong detection performance coexists with significant negative-impact capacity and demographic biases. DETECTOR BIAS SYSTEMATIC: CORRECTNESS CROWN — echoing the detbias evidence converging with 12667/12770: AI-detection deployment discriminates across demographics; institutional use of unaudited detectors harms vulnerable users — correctness cluster gains replication evidence echoing the English-learner discrimination cluster. Performance-impact decoupling: mechanism — echoing the perfdet evidence converging with 12732/12816: capability metrics don't capture deployment harm; detection accuracy and social impact are separate axes — measurement-validity gains impact evidence. Audit-before-deployment doctrine: doctrine — echoing the auditdoc evidence converging with 12617/12642: high-impact detection deployment requires systematic bias audit; accuracy alone is insufficient evidence — correctness cluster sharpens deployment guidance. Directly relevant: correctness — consumer-facing AI-detection institutions need demographic audits — correctness cluster deepens. https://arxiv.org/abs/2512.09292
+
+- Grade: A
+- Bucket: correctness-reliability
