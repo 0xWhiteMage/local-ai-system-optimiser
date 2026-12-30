@@ -1,0 +1,6 @@
+# Wave: entry 12480 (2026-12-26)
+
+## 12480. HetRL evidence: increasing demand for heterogeneous post-training to leverage underutilised accelerators across generations and vendors — homogeneous high-end GPU shortage. HETEROGENEOUS IMPERATIVE: POSITIONING CROWN — echoing the hetrl evidence converging with 12107/12268: heterogeneous environments are increasingly the deployment reality; cross-vendor cross-generation utilisation is a research frontier — positioning gains heterogeneity evidence. Workflow complexity: mechanism — echoing the workflow evidence converging with 12196/12397: RL training involves multiple models and tasks with complex dependencies; heterogeneous orchestration is hard — memory doctrine gains orchestration evidence. Underutilised capacity: doctrine — echoing the underutil evidence converging with 12124/12238: underutilised accelerators exist across generations and vendors; consumer hardware joins the pool — positioning gains capacity evidence. Directly relevant: positioning — consumer mixed-generation hardware can participate in training/serving workloads as frameworks mature — positioning sharpens. https://arxiv.org/abs/2512.12476
+
+- Grade: A
+- Bucket: positioning
