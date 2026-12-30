@@ -1,0 +1,6 @@
+# Wave: entry 12190 (2026-12-26)
+
+## 12190. Memory-accumulation evidence: agent memory frameworks suffer passive accumulation — treating memory as static append-only archive fails — dynamic refinement across memory lifecycle needed — agent memory design flaw identified. PASSIVE MEMORY FAILS: MEMORY CROWN — echoing the passive evidence converging with 11946/12136: naive memory accumulation doesn't improve agents; memory quality requires active management — consumer agent memory systems need curation not just storage. Distillation mechanism: mechanism — echoing the distill evidence converging with 12152/11936: fine-grained experience distillation extracts reusable knowledge; raw experience needs processing — memory utility is processing-dependent. Lifecycle innovation: doctrine — echoing the lifecycle evidence converging with 12097/12067: memory requires lifecycle management — creation, refinement, retirement; memory systems are dynamic — memory doctrine gains agent-memory design depth. Directly relevant: consumer agents — consumer users building memory-enabled agents should implement memory refinement not just accumulation; memory quality determines value — memory doctrine sharpens agent-memory guidance. https://arxiv.org/abs/2512.10696
+
+- Grade: A
+- Bucket: memory-hierarchy
