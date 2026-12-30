@@ -1,0 +1,6 @@
+# Wave: entry 12521 (2026-12-26)
+
+## 12521. Bystander-privacy evidence: audio LLMs inevitably capture unintended bystander speech — privacy risks existing benchmarks and defences did not consider. BYSTANDER BLINDNESS: CORRECTNESS CROWN — echoing the bystander evidence converging with 12212/12507: deployment reality includes people who never consented; privacy analysis focused only on users misses bystanders — correctness cluster gains bystander evidence. Benchmark-defence gap: mechanism — echoing the benchdefgap evidence converging with 12204/12334: existing benchmarks and defences didn't consider the bystander problem; evaluation frameworks lag deployment reality — measurement-validity gains evaluation-lag evidence. Selective-hearing capability need: doctrine — echoing the selective evidence converging with 12423/12166: models need selective-hearing ability to refuse processing incidental speech; capability gaps are privacy gaps — correctness cluster gains capability evidence. Directly relevant: correctness — consumer audio-AI deployment implicates non-consenting bystanders; local processing doesn't solve the consent problem — correctness cluster sharpens. https://arxiv.org/abs/2512.06380
+
+- Grade: A+
+- Bucket: correctness-reliability
