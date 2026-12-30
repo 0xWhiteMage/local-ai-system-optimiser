@@ -1,0 +1,6 @@
+# Wave: entry 12728 (2026-12-26)
+
+## 12728. EP-portability evidence: state-of-the-art expert-parallel communication shows poor portability across heterogeneous GPU/NIC platforms — GPU-initiated token-level RDMA requires tight vertical integration between GPUs and NICs. INTEGRATION-PORTABILITY TAX: MEMORY CROWN — echoing the ucclep evidence converging with 12437/12480: peak communication performance is platform-locked; heterogeneous deployment pays portability costs — memory doctrine gains portability evidence. Vertical-integration root cause: mechanism — echoing the vertint evidence converging with 12381/12597: tight GPU-NIC coupling delivers performance at portability cost; architectural integration trades flexibility — memory doctrine gains mechanism evidence. Portable-design positive: doctrine — echoing the portdes evidence converging with 12678/12679: portable communication designs are achievable; portability need not sacrifice all performance — memory doctrine gains positive evidence. Directly relevant: memory doctrine — consumer heterogeneous multi-vendor setups face communication portability limits — memory doctrine sharpens. https://arxiv.org/abs/2512.19849
+
+- Grade: A
+- Bucket: memory-hierarchy
