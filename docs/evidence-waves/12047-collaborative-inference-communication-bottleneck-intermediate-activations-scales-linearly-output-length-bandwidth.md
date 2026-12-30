@@ -1,0 +1,6 @@
+# Wave: entry 12047 (2026-12-26)
+
+## 12047. Split-communication evidence: collaborative split inference is hindered by communication bottlenecks — high-dimensional intermediate activations — bandwidth consumption scales LINEARLY with output length — distribution cost structure quantified. Split costs scale: memory crown — echoing the splitcost evidence converging with 11978/11964: split-inference communication cost scales with generation length; distribution overhead is workload-proportional — consumer split inference costs grow with output. Activation size: mechanism — echoing the activation evidence converging with 11969/12046: intermediate activations are high-dimensional; transmission dominates distribution cost — split inference is bandwidth-bound. Compression struggle: doctrine — echoing the compression evidence converging with 12025/12019: activation compression struggles to achieve ratio+error+efficiency simultaneously; communication compression is hard — split-inference optimization is compression-limited. Directly relevant: consumer distributed — consumer split/collaborative inference bandwidth costs scale with usage; distribution economics are unfavorable for long outputs — memory doctrine quantifies split costs. https://arxiv.org/abs/2510.16418
+
+- Grade: A
+- Bucket: memory-hierarchy
