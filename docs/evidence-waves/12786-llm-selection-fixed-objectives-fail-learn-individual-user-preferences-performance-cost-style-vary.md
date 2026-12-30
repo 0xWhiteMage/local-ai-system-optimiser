@@ -1,0 +1,6 @@
+# Wave: entry 12786 (2026-12-26)
+
+## 12786. Personalized-routing evidence: current LLM selection methods optimize single fixed objectives (performance, cost, or trade-offs) and fail to learn individual user preferences from interaction data — preferences vary in performance, cost, AND response style. FIXED-OBJECTIVE ROUTING FAILURE: ADAPTIVE CROWN — echoing the persroute evidence converging with 12713/12778: uniform routing misses user-level heterogeneity; personalization is the next axis — adaptive-selection experiment-candidate gains personalization evidence. Preference-multidimensionality: mechanism — echoing the prefmulti evidence converging with 12683/12719: user preferences span performance/cost/style; scalar objectives can't capture them — measurement-validity gains preference evidence. Interaction-learning positive: doctrine — echoing the interactlearn evidence converging with 12758/12727: preferences are learnable from interaction; deployment experience improves routing — adaptive-selection experiment-candidate gains learning evidence. Directly relevant: adaptive advisory — consumer model routing should personalize per-user — adaptive-selection experiment-candidate strengthens. https://arxiv.org/abs/2511.16883
+
+- Grade: A
+- Bucket: memory-hierarchy
