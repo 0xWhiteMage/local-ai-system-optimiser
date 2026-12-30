@@ -1,0 +1,6 @@
+# Wave: entry 12859 (2026-12-26)
+
+## 12859. Poisoning-cost evidence: the minimum-cost poisoning attack to steer LLM policy via preference-label flipping during RLHF/DPO is formalized as a convex optimization problem — alignment can be subverted at quantifiable minimal cost without altering compared outputs. ALIGNMENT POISONING COST THEORY: CORRECTNESS CROWN — echoing the minpois evidence converging with 12849/12610: alignment's adversarial cost is theoretically quantifiable; defense must price the attack — correctness cluster gains poisoning theory evidence echoing the supply-chain cluster. Label-only attack surface: mechanism — echoing the labonly evidence converging with 12816/12768: flipping preference labels alone steers policy; the annotation channel is a sufficient attack vector — correctness cluster gains annotation-security evidence. Convex-formulation doctrine: doctrine — echoing the convexform evidence converging with 12617/12842: attack cost structure is analyzable as optimization; quantified vulnerability enables defense budgeting — measurement-validity gains security-measurement evidence. Directly relevant: correctness — consumer reliance on externally-sourced preference data carries poisoning risk — correctness cluster deepens. https://arxiv.org/abs/2511.09105
+
+- Grade: A
+- Bucket: correctness-reliability
