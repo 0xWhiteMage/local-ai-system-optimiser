@@ -1,0 +1,6 @@
+# Wave: entry 12580 (2026-12-26)
+
+## 12580. Spot-market evidence: GPU spot instance prices and availability are predictable — prediction enables cost-efficient deadline-aware fine-tuning scheduling, though sensitive to estimation errors. SPOT PREDICTABILITY POSITIVE: ADAPTIVE CROWN — echoing the spotpred evidence converging with 12526/12371: consumer fine-tuning costs are reducible through market-aware scheduling; the cost-efficiency lever is real — adaptive-selection experiment-candidate gains cost evidence. Prediction sensitivity honest caveat: mechanism — echoing the predsens evidence converging with 12435/12272: prediction-enabled gains are sensitive to estimation errors; market-aware scheduling requires measurement infrastructure — measurement-validity gains sensitivity evidence. Mixed-instance strategy: doctrine — echoing the mixinst evidence converging with 12480/12509: mixing spot and on-demand balances cost and deadline risk; heterogeneous sourcing is the operative design — adaptive-selection experiment-candidate gains sourcing evidence. Directly relevant: adaptive experiment-candidate — consumer fine-tuning cost optimization through spot-market prediction is validated — experiment-candidate sharpens positively. https://arxiv.org/abs/2512.20967
+
+- Grade: A
+- Bucket: memory-hierarchy
