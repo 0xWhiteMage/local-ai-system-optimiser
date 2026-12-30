@@ -1,0 +1,6 @@
+# Wave: entry 12696 (2026-12-26)
+
+## 12696. LLM-optimization evidence: LLM utility in constrained, continuous, high-dimensional numerical optimization tasks is questionable — comparison against Bayesian optimization in inverse design domains. NUMERICAL-DOMAIN LIMITATION: MEASUREMENT CROWN — echoing the llmvbo evidence converging with 12419/12234: universal task effectiveness doesn't extend to structured numerical optimization; domain structure determines applicability — measurement-validity gains domain-limit evidence. Baseline-comparison necessity: mechanism — echoing the basenec evidence converging with 12682/12491: classical methods (Bayesian optimization) remain competitive baselines; LLM novelty must be measured against them — measurement-validity gains baseline evidence. Inverse-design difficulty: doctrine — echoing the invdes evidence converging with 12422/12648: constrained multi-objective numerical problems are hard for generative approaches; feasibility constraints bind — correctness cluster gains capability evidence. Directly relevant: measurement doctrine — consumer use of LLMs for numerical/optimization tasks should verify against classical baselines — measurement doctrine sharpens. https://arxiv.org/abs/2511.00070
+
+- Grade: B+
+- Bucket: measurement-validity
