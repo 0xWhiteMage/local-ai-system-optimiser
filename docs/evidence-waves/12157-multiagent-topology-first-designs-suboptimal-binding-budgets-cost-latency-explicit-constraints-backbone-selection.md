@@ -1,0 +1,6 @@
+# Wave: entry 12157 (2026-12-26)
+
+## 12157. Budget-first evidence: topology-first multi-agent designs are suboptimal when token-cost and latency budgets bind — cost-effectiveness requires explicit budget modeling — agent system design order matters. BUDGETS BIND DESIGN: MEMORY CROWN — echoing the budget evidence converging with 12154/12085: multi-agent designs ignoring deployment budgets produce suboptimal systems; constraint-aware design is required — consumer agent design should start from budget constraints. Backbone selection leverage: mechanism — echoing the backbone evidence converging with 12110/11935: per-agent backbone model selection under budget is a key optimization; mixed-model assignment optimizes cost — consumer multi-agent economics benefit from heterogeneous model assignment. Explicit constraints: doctrine — echoing the explicit evidence converging with 12133/12113: optimization under explicit cost-latency constraints outperforms implicit approaches; constraint modeling is methodology — consumer deployment optimization should be constraint-explicit. Directly relevant: consumer agents — consumer multi-agent deployments should design budget-first not topology-first; cost constraints determine architecture — memory doctrine sharpens agent-design guidance. https://arxiv.org/abs/2512.11426
+
+- Grade: A
+- Bucket: memory-hierarchy
