@@ -1,0 +1,6 @@
+# Wave: entry 12031 (2026-12-26)
+
+## 12031. Carbon-prediction evidence: centralized energy-prediction models raise privacy concerns and struggle to generalize across diverse environments — federated prediction preserves privacy — carbon-aware orchestration needs distributed measurement — energy prediction is context-specific. Prediction context-specific: power crown — echoing the contextspec evidence converging with 12009/11955: energy prediction models don't generalize across environments; per-environment measurement is necessary — power-chain measurement is deployment-specific replication. Privacy-measurement tension: mechanism — echoing the privacytension evidence converging with 12020/11968: operational data for prediction is privacy-sensitive; centralized measurement conflicts with privacy — measurement architecture has privacy dimensions. Federated resolution: doctrine — echoing the federated evidence converging with 11969/11939: federated learning resolves the privacy-generality tension; distributed measurement is viable — energy optimization can be privacy-preserving. Directly relevant: power-chain measurement — energy prediction requires environment-specific measurement; universal power models don't exist — power chain's measurement-framing replicates again. https://arxiv.org/abs/2510.03970
+
+- Grade: A
+- Bucket: power-thermal
