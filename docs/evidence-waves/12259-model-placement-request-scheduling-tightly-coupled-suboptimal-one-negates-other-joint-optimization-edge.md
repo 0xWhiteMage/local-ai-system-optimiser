@@ -1,0 +1,6 @@
+# Wave: entry 12259 (2026-12-26)
+
+## 12259. Coupling evidence: model placement and request scheduling are tightly coupled at the edge — suboptimal decisions in one domain negate benefits in the other — joint optimization is necessary. PLACEMENT-SCHEDULING COUPLING: MEMORY CROWN — echoing the coupling evidence converging with 12239/12130: systems decisions interact across domains; independent optimization is self-defeating — memory doctrine gains coupling-necessity evidence. Edge constraint jointness: mechanism — echoing the edgejoint evidence converging with 12102/12059: limited memory and heterogeneous compute jointly constrain; edge deployment is multi-constraint — consumer edge deployment is coupling-intensive. Hierarchical coordination: doctrine — echoing the hierarchical evidence converging with 12113/12217: hierarchical frameworks can coordinate coupled decisions; structured optimization handles coupling — optimization methodology advances. Directly relevant: consumer edge — consumer edge deployment decisions interact; piecemeal optimization is ineffective — positioning doctrine sharpens on systems coupling. https://arxiv.org/abs/2511.14450
+
+- Grade: A
+- Bucket: memory-hierarchy
