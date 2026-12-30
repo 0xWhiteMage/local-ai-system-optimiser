@@ -1,0 +1,6 @@
+# Wave: entry 12171 (2026-12-26)
+
+## 12171. Parallel-reasoning evidence: parallel reasoning approaches suffer performance degradation versus sequential counterparts — latency-accuracy tradeoff in parallelization — adaptive frameworks can match sequential accuracy. PARALLELIZATION COSTS ACCURACY: HONEST NEGATIVE CROWN — echoing the parreas evidence converging with 11933/12170: parallelizing reasoning generation degrades quality; parallelism isn't free in reasoning — consumer parallel-inference expectations should include quality risk. Adaptive recovery: mechanism — echoing the adaptrec evidence converging with 12158/12161: adaptive parallelization frameworks match sequential accuracy at lower latency; careful design recovers quality — parallel reasoning is design-sensitive. Specialized engine dependence: doctrine — echoing the engine evidence converging with 12072/12112: existing parallel approaches require specialized inference engines; portability is limited — consumer adoption faces infrastructure constraints. Directly relevant: consumer reasoning — consumer users accelerating reasoning through parallelization should verify accuracy retention; naive parallelization degrades quality — honest-negative guidance deepens. https://arxiv.org/abs/2512.07843
+
+- Grade: A
+- Bucket: memory-hierarchy
