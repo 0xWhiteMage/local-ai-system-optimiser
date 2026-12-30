@@ -1,0 +1,6 @@
+# Wave: entry 11909 (2026-12-26)
+
+## 11909. Mobile-deployment evidence: 4-bit PTQ achieves 68.66% model-size reduction enabling mobile deployment — practical GGUF conversion workflow documented — Llama 3.2 3B on resource-constrained devices — mobile LLM deployment is practically achievable. Mobile deployment practical: positioning crown — echoing the mobile evidence converging with 11560/11795: consumer mobile LLM deployment works with standard compression tooling; capability is accessible — consumer positioning includes mobile inference. Compression enables: mechanism — echoing the compression-enable evidence converging with 11866/11876: quantization is what makes mobile deployment feasible; compression is enabling not just optimizing — consumer mobile use cases depend on compression. Standard tooling suffices: doctrine — echoing the tooling evidence converging with 11895/11835: standard PTQ+GGUF workflows achieve mobile deployment; exotic methods unnecessary for basic capability — consumer access has a low barrier. Directly relevant: consumer positioning — consumer mobile inference is deployment-ready with standard tooling; the capability-accessibility gap is closing — consumer positioning strengthens on mobile. https://arxiv.org/abs/2512.06490
+
+- Grade: A
+- Bucket: quantization-compression
