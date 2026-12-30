@@ -1,0 +1,6 @@
+# Wave: entry 12645 (2026-12-26)
+
+## 12645. Lossy-communication evidence: lossy communication is prevalent in real-world multi-agent scenarios — existing MARL-with-communication struggles with scalability and robustness in complex dynamic environments. COMMUNICATION REALITY GAP: CORRECTNESS CROWN — echoing the lossycomm evidence converging with 12584/12235: multi-agent communication assumptions are idealized; real deployments are lossy — correctness cluster gains communication-reality evidence. Scalability-robustness limits: mechanism — echoing the scalrob evidence converging with 12415/12509: communication-dependent coordination degrades under realistic conditions; idealized training fails deployment — measurement-validity gains sim-real evidence. Unified-characterization positive: doctrine — echoing the unichar evidence converging with 12449/12396: generalized models uniformly characterizing communication conditions enable progress — correctness cluster gains positive-methodology evidence. Directly relevant: correctness — consumer multi-agent systems face communication degradation in real environments — correctness cluster sharpens. https://arxiv.org/abs/2512.03528
+
+- Grade: B+
+- Bucket: correctness-reliability
