@@ -1,0 +1,6 @@
+# Wave: entry 12204 (2026-12-26)
+
+## 12204. Benchmark-isolation evidence: benchmarks evaluate isolated test suites providing little guidance for generality — current practice can't assess autonomous self-improvement — evaluation fundamentally incomplete. BENCHMARK ISOLATIONISM: MEASUREMENT CROWN — echoing the isolation evidence converging with 11921/12001: benchmark results don't generalize beyond their suites; capability claims are benchmark-bounded — measurement-validity evidence reaches foundational depth. Generality unmeasured: mechanism — echoing the generality evidence converging with 11948/12018: cross-task generality isn't captured by isolated benchmarks; transfer capability is invisible — consumer capability assessment through benchmarks is structurally incomplete. Autonomous improvement unassessable: doctrine — echoing the autonomous evidence converging with 12187/12188: self-improvement capability isn't measurable by current benchmarks; agent evolution assessment is unsolved — agentic measurement validity has fundamental gaps. Directly relevant: measurement doctrine — benchmark-driven decisions miss generality; consumer model selection through benchmarks is limited — measurement-first doctrine gains foundational evidence. https://arxiv.org/abs/2512.04276
+
+- Grade: A+
+- Bucket: measurement-validity
