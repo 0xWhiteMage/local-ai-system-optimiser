@@ -1,0 +1,6 @@
+# Wave: entry 12015 (2026-12-26)
+
+## 12015. Long-tail evidence: small fraction of long generations DOMINATES wall-clock time in RL rollouts — long-tail length distribution is the bottleneck — distribution-aware speculation exploits stable patterns — tail effects govern efficiency. Tail dominates: memory crown — echoing the tail evidence converging with 11872/11970: worst-case long generations determine total time; mean performance misleads — consumer batch/serving efficiency is tail-dominated. Distribution-awareness: mechanism — echoing the distribution evidence converging with 11935/11823: historical patterns enable prediction of generation lengths; workload regularity is exploitable — consumer efficiency benefits from workload awareness. Stable patterns: doctrine — echoing the stable evidence converging with 11918/11897: prompt-level patterns are stable across time; predictability exists in workloads — optimization can exploit temporal stability. Directly relevant: consumer efficiency — consumer inference efficiency is dominated by long-tail generations; tail management matters more than average optimization — memory doctrine gains tail-distribution evidence. https://arxiv.org/abs/2511.13841
+
+- Grade: A
+- Bucket: memory-hierarchy
