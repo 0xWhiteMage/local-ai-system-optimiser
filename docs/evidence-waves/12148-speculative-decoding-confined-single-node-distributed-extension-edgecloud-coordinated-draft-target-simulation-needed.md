@@ -1,0 +1,6 @@
+# Wave: entry 12148 (2026-12-26)
+
+## 12148. Distributed-speculation evidence: speculative decoding remains confined to single-node execution — distributed extension across edge-cloud requires coordinated draft-target execution — speculation distribution is research-frontier — network dynamics complicate. SPECULATION DISTRIBUTION FRONTIER: MEMORY CROWN — echoing the distspec evidence converging with 12063/12116: speculation benefits don't trivially extend across devices; network/batching/scheduling dynamics interact — consumer distributed speculation is immature technology. Simulation-first methodology: mechanism — echoing the sim evidence converging with 12104/12054: discrete-event simulation captures system dynamics before implementation; modeling guides system design — measurement-methodology extends to simulation. Coordination design: doctrine — echoing the coord evidence converging with 12124/12052: coordinated multi-device execution requires careful design; distribution needs architecture — consumer distributed inference is engineering-intensive. Directly relevant: consumer speculation — consumer users wanting distributed speculative decoding face research-frontier immaturity; single-node speculation is the practical form — honest-negative guidance sharpens. https://arxiv.org/abs/2511.21669
+
+- Grade: A
+- Bucket: memory-hierarchy
