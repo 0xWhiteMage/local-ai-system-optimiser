@@ -1,0 +1,6 @@
+# Wave: entry 12668 (2026-12-26)
+
+## 12668. Decision-bias evidence: LLMs replicate and even amplify human cognitive biases in decision-making — a significant yet not well-understood risk critical in high-stakes operational contexts. COGNITIVE-BIAS AMPLIFICATION: CORRECTNESS CROWN — echoing the newsvendor evidence converging with 12461/12299: models don't just inherit but amplify human biases; deployment in decision-making multiplies the risk — correctness cluster gains bias-amplification evidence. Canonical-problem methodology: mechanism — echoing the canonprob evidence converging with 12648/12234: canonical operations-research problems enable controlled bias measurement; established experimental designs transfer — measurement-validity gains methodology evidence. Origin-investigation need: doctrine — echoing the origininv evidence converging with 12395/12532: understanding bias origins is necessary for mitigation; mechanism precedes remedy — correctness cluster gains origin evidence. Directly relevant: correctness — consumer business use of LLM decision support inherits amplified biases — correctness cluster sharpens. https://arxiv.org/abs/2512.12552
+
+- Grade: A
+- Bucket: correctness-reliability
