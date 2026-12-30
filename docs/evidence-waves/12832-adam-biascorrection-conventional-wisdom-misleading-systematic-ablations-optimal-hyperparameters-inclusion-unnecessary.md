@@ -1,0 +1,6 @@
+# Wave: entry 12832 (2026-12-26)
+
+## 12832. Optimizer-component evidence: Adam's bias-correction feature — taken for granted as necessary — is misleading under systematic ablation; in the optimal hyperparameter configuration its inclusion is unnecessary across vision and language tasks. BIAS-CORRECTION DEBUNKED: MEASUREMENT CROWN — echoing the adambias evidence converging with 12532/12632: canonical optimizer components rest on unexamined assumptions; ablation reveals necessity where intuition asserted it — measurement-validity gains optimizer evidence echoing the Adam-theory cluster. Component-wise necessity testing: mechanism — echoing the compnec evidence converging with 12780/12809: components should earn their place through ablation; defaults persist without verification — measurement-validity gains necessity-testing evidence echoing the cheap-beats-heavy cluster. Hyperparameter-interaction doctrine: doctrine — echoing the hpint evidence converging with 12830/12814: component value depends on hyperparameter configuration; universal claims about training components fail — data-curation experiment-candidate gains training-practice evidence. Directly relevant: measurement-validity — consumer training should verify component necessity — measurement cluster sharpens. https://arxiv.org/abs/2511.20516
+
+- Grade: A
+- Bucket: measurement-validity
