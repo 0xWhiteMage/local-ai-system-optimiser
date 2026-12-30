@@ -1,0 +1,6 @@
+# Wave: entry 12471 (2026-12-26)
+
+## 12471. Scaling-fundamentalism evidence: position paper challenges scale-alone doctrine — capability-per-resource should orient development — heavy-tailed parameter influence means small fractions exert outsized effect. SCALING FUNDAMENTALISM CHALLENGED: POSITIONING CROWN — echoing the capresource evidence converging with 12159/12160: unbounded scale growth is unsustainable and inequality-widening; efficiency-per-resource is the alternative objective — positioning gains anti-scale doctrine evidence. Heavy-tailed influence: mechanism — echoing the heavytail evidence converging with 12178/12287: small parameter fractions exert outsized influence; resource allocation can exploit influence patterns — memory doctrine gains influence-distribution evidence. Lifecycle efficiency: doctrine — echoing the lifecycle evidence converging with 12097/12124: efficiency improvements apply throughout the AI lifecycle; training and inference both benefit — positioning gains lifecycle evidence. Directly relevant: positioning — the optimiser's efficiency-first mission is literature-endorsed as a research direction — positioning sharpens. https://arxiv.org/abs/2511.01077
+
+- Grade: A+
+- Bucket: positioning
