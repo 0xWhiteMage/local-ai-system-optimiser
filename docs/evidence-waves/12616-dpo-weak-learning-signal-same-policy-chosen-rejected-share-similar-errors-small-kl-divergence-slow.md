@@ -1,0 +1,6 @@
+# Wave: entry 12616 (2026-12-26)
+
+## 12616. DPO-signal evidence: standard DPO suffers weak learning signal because chosen and rejected responses from the same policy share similar errors and exhibit small KL divergence — leading to slow improvement. DPO SIGNAL WEAKNESS: CORRECTNESS CROWN — echoing the rpo evidence converging with 12358/12355: the preference-pair construction determines learning signal strength; same-policy sampling is structurally weak — correctness cluster gains DPO-mechanism evidence. Error-sharing mechanism: mechanism — echoing the errshare evidence converging with 12413/12479: correlated errors in paired samples reduce contrast; diversity in preference pairs matters — correctness cluster gains contrast evidence. Reflective-pair improvement: doctrine — echoing the reflpair evidence converging with 12613/12609: reflective or diversified pair construction strengthens the signal; training-data design is the lever — data-curation experiment-candidate gains preference evidence. Directly relevant: correctness — consumer DPO fine-tuning inherits weak-signal inefficiency; pair construction quality dominates — correctness cluster sharpens. https://arxiv.org/abs/2512.13240
+
+- Grade: A
+- Bucket: correctness-reliability
