@@ -1,0 +1,6 @@
+# Wave: entry 11973 (2026-12-26)
+
+## 11973. Tiering evidence: memory offloading across GPU/CPU/NVMe tiers suffers high migration latency and suboptimal utilization — resource-aware tensor caching coordinates three tiers — memory hierarchy management is the training cost lever — memory doctrine three-tier replication. Three-tier management: memory crown — echoing the tiering evidence converging with 11795/11864: memory hierarchy spanning GPU/CPU/NVMe needs active coordination; naive tiering wastes bandwidth — memory doctrine extends to tier management. Migration latency binds: mechanism — echoing the migration evidence converging with 11884/11889: tensor migration latency dominates offload benefit; data movement is the cost — memory hierarchy performance is transfer-limited. Utilization suboptimal: doctrine — echoing the utilization evidence converging with 11965/11807: device memory utilization is suboptimal without intelligent management; capacity isn't utilization — consumer memory effectiveness depends on management. Directly relevant: consumer memory — consumer memory-constrained training/inference benefits from intelligent tier management; memory hierarchy utilization is management-determined — memory doctrine consistently replicates across domains. https://arxiv.org/abs/2511.14124
+
+- Grade: A
+- Bucket: memory-hierarchy
