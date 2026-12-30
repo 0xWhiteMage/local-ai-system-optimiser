@@ -1,0 +1,6 @@
+# Wave: entry 12146 (2026-12-26)
+
+## 12146. Embedded-gpu evidence: embedded devices with GPUs overcome edge capacity limitations for computer vision — edge device hardware capability determines quality of experience — hardware selection matters at edge. EDGE HARDWARE MATTERS: POSITIONING CROWN — echoing the embedded evidence converging with 12051/12083: GPU-equipped embedded devices unlock edge workloads otherwise infeasible; edge hardware heterogeneity is capability-significant — consumer edge hardware selection is consequential. QoE coupling: mechanism — echoing the qoe evidence converging with 12087/12145: edge capacity directly impacts user quality of experience; capability shortfalls are user-visible — consumer edge deployment quality is hardware-determined. Modest-device augmentation: doctrine — echoing the augment evidence converging with 12142/12106: modest devices augmented with acceleration overcome limitations; capability enhancement is inexpensive — consumer edge has upgrade paths short of datacenter hardware. Directly relevant: consumer edge — consumer users should match edge hardware capability to workload demands; GPU-equipped embedded devices are the capability sweet spot — positioning doctrine sharpens edge-hardware guidance. https://arxiv.org/abs/2511.01129
+
+- Grade: A
+- Bucket: memory-hierarchy
