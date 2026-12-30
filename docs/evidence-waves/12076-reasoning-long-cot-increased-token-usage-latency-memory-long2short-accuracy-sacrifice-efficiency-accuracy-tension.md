@@ -1,0 +1,6 @@
+# Wave: entry 12076 (2026-12-26)
+
+## 12076. Reasoning-cost evidence: reasoning models' long chain-of-thought traces increase token usage, latency, and memory — Long2Short compression methods often sacrifice accuracy — reasoning efficiency-accuracy tension documented — reasoning depth costs inference budget. Reasoning costs tokens: memory crown — echoing the reasoningcost evidence converging with 11923/12013: chain-of-thought reasoning multiplies inference cost; reasoning depth and efficiency trade off — consumer reasoning-model deployment is cost-heavy. Compression sacrifices accuracy: mechanism — echoing the long2short evidence converging with 12068/11905: reasoning-length compression typically damages accuracy; efficiency methods are lossy in practice — honest-negative evidence for reasoning compression. Balance essential: doctrine — echoing the balance evidence converging with 12022/11932: deployment requires balancing accuracy against reasoning cost; the tradeoff is workload-dependent — consumer reasoning deployment needs measured tradeoff selection. Directly relevant: consumer reasoning models — consumer users running reasoning models face token-cost multiplication; compression methods carry accuracy risk — memory doctrine sharpens reasoning-deployment guidance. https://arxiv.org/abs/2511.13223
+
+- Grade: A
+- Bucket: memory-hierarchy
