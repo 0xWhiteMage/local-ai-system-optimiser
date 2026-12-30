@@ -1,0 +1,6 @@
+# Wave: entry 12541 (2026-12-26)
+
+## 12541. CompletedHP evidence: hyperparameter transfer extended across width, depth, batch, AND duration — tuning dramatically impacts stability and performance — small-scale search transfers to large. COMPLETE TRANSFER: MEASUREMENT CROWN — echoing the complethp evidence converging with 12535/12326: muP-style transfer is completing across all scaling axes; proxy-scale tuning becomes valid methodology — measurement-validity gains transfer-completion evidence. Tuning impact magnitude: mechanism — echoing the tuningmag evidence converging with 12113/12217: hyperparameter tuning dramatically impacts training stability and final performance; tuning is first-order not detail — measurement-validity gains tuning-importance evidence. Unified parameterisation: doctrine — echoing the unifiedpar evidence converging with 12505/12396: unifying width and depth scaling in one parameterisation; scaling science is consolidating — measurement-validity gains consolidation evidence. Directly relevant: measurement doctrine — consumer model scaling can use small-scale hyperparameter search with confidence — measurement doctrine sharpens. https://arxiv.org/abs/2512.22382
+
+- Grade: A+
+- Bucket: measurement-validity
