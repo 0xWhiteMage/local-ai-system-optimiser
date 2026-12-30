@@ -1,0 +1,6 @@
+# Wave: entry 12631 (2026-12-26)
+
+## 12631. Sparse-compiler evidence: sparse computation and specialized dataflow hardware address efficiency but compilation is the gap — first compiler supporting general cross-expression fusion of sparse operations enables reconfigurable dataflow execution. SPARSE COMPILER GAP: MEMORY CROWN — echoing the fuseflow evidence converging with 12591/12245: sparse-model efficiency is compiler-limited; software infrastructure determines whether sparsity pays — memory doctrine gains compiler evidence. Fusion-optimization depth: mechanism — echoing the fusionopt evidence converging with 12238/12527: cross-kernel fusion plus parallelization and ordering optimizations compound; compilation is multi-dimensional — memory doctrine gains fusion evidence. Hardware-software co-design necessity: doctrine — echoing the hwswco evidence converging with 12466/12594: dataflow architectures need co-designed compilation; the hardware alone doesn't deliver — memory doctrine gains codesign evidence. Directly relevant: memory doctrine — consumer sparse-model value depends on compiler support quality — memory doctrine sharpens. https://arxiv.org/abs/2511.04768
+
+- Grade: B+
+- Bucket: memory-hierarchy
