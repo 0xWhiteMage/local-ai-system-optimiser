@@ -1,0 +1,6 @@
+# Wave: entry 12552 (2026-12-26)
+
+## 12552. Production-judge evidence: first comprehensive production LLM-as-judge analysis — evaluation completion reliability varies 85.4-100% across model configurations — accuracy/reliability/cost characterized. JUDGE OPERATIONAL REALITY: MEASUREMENT CROWN — echoing the prodjudge evidence converging with 12203/12262: production judge deployment has measurable reliability variation; model and configuration choice matter — measurement-validity gains operational evidence. Configuration sensitivity: mechanism — echoing the configsens evidence converging with 12386/12130: reasoning effort and model choice produce different reliability; operational parameters are measurement parameters — measurement-validity gains configuration evidence. Cost-quality frontier: doctrine — echoing the costqual evidence converging with 12195/12323: accuracy, reliability, and cost must be jointly characterized; deployment decisions are multi-objective — measurement-validity gains frontier evidence. Directly relevant: measurement doctrine — consumer use of LLM judges should account for per-configuration reliability — measurement doctrine sharpens. https://arxiv.org/abs/2512.01232
+
+- Grade: A
+- Bucket: measurement-validity
