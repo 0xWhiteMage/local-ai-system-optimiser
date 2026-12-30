@@ -1,0 +1,6 @@
+# Wave: entry 12647 (2026-12-26)
+
+## 12647. Agentic-behavior evidence: extended agentic interaction reveals behavioral metrics invisible to static benchmarks — hallucinated actions, move legality, win rates across 50+ open and closed models. INTERACTION-REVEALED FAILURE: MEASUREMENT CROWN — echoing the llmchess evidence converging with 12234/12187: only sustained interaction exposes hallucinated action behaviour; static evaluation misses deployment-critical failures — measurement-validity gains interaction evidence. Hallucinated-action metric: mechanism — echoing the hallucact evidence converging with 12550/12219: models hallucinate actions not just text; agentic reliability has distinct failure modes — correctness cluster gains action-hallucination evidence. Open-closed comparison value: doctrine — echoing the openclosed evidence converging with 12622/12485: systematic open-vs-closed ranking on behavioural metrics is feasible; consumer model selection gains data — positioning gains comparison evidence. Directly relevant: measurement doctrine — consumer agent deployment should test sustained interaction behaviour not just static benchmarks — measurement doctrine sharpens. https://arxiv.org/abs/2512.01992
+
+- Grade: A
+- Bucket: measurement-validity
