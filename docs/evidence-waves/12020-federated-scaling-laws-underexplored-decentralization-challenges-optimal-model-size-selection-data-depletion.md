@@ -1,0 +1,6 @@
+# Wave: entry 12020 (2026-12-26)
+
+## 12020. Federated-scaling evidence: scaling laws for decentralized federated training are under-explored — decentralization introduces scaling challenges — optimal model size selection differs — distributed training scaling is unmapped. Distributed scaling unknown: memory crown — echoing the federated evidence converging with 11968/11969: scaling behavior in distributed/federated settings differs from centralized; scaling laws don't transfer — consumer collaborative training faces unmapped scaling. Data depletion: mechanism — echoing the data evidence converging with 11861/11893: high-quality training data depletion motivates distributed data use; data scarcity drives distribution — consumer data advantages motivate local training. Size optimization: doctrine — echoing the sizeopt evidence converging with 11930/11976: optimal model size depends on deployment structure; sizing is context-dependent — consumer model sizing should account for distribution. Directly relevant: consumer collaborative training — consumer federated/collaborative training faces unmapped scaling behavior; centralized scaling guidance doesn't apply — consumer training expectations need distribution-aware adjustment. https://arxiv.org/abs/2511.12188
+
+- Grade: A
+- Bucket: memory-hierarchy
