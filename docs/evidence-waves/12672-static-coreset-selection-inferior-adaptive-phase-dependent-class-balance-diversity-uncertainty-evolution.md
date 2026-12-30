@@ -1,0 +1,6 @@
+# Wave: entry 12672 (2026-12-26)
+
+## 12672. Adaptive-coreset evidence: static data selection methods are inferior — adaptive selection matching training phases (class balance early, diversity during representation learning, uncertainty at convergence) outperforms. ADAPTIVE DATA SELECTION: DATA-CURATION CROWN — echoing the mode evidence converging with 12514/12670: which data matters depends on training phase; static selection criteria are structurally suboptimal — data-curation experiment-candidate gains phase evidence. Evolving-contribution mechanism: mechanism — echoing the evolvecont evidence converging with 12571/12384: data utility evolves during training; selection must track the dynamics — measurement-validity gains dynamics evidence. Interpretable-utility positive: doctrine — echoing the interputil evidence converging with 12632/12633: interpretable data-utility insights accompany adaptive selection; transparency aids curation — data-curation experiment-candidate gains interpretability evidence. Directly relevant: data-curation experiment-candidate — consumer fine-tuning should use phase-adaptive data selection not fixed criteria — experiment-candidate sharpens. https://arxiv.org/abs/2512.21152
+
+- Grade: A
+- Bucket: measurement-validity
