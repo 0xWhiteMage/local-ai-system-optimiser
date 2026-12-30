@@ -1,0 +1,6 @@
+# Wave: entry 12576 (2026-12-26)
+
+## 12576. GPU-cluster-utilization evidence: real deployments report average utilization near 50% — fragmentation, heterogeneous workloads, static scheduling limitations are the cause. 50-PERCENT UTILIZATION CEILING: MEMORY CROWN — echoing the frag50 evidence converging with 12493/12215: half of provisioned GPU capacity is structurally wasted in practice; scheduling not hardware is the binding constraint — memory doctrine gains utilization-quantification evidence. Dynamic-scheduling remedy positive: mechanism — echoing the dynsched evidence converging with 12566/12195: dynamic workload-aware schedulers improve utilization and fairness; adaptive beats static — adaptive-selection experiment-candidate gains cluster evidence. Fragmentation mechanism: doctrine — echoing the fragmech evidence converging with 12493/12324: heterogeneous workloads fragment capacity; allocation granularity determines waste — memory doctrine gains fragmentation evidence. Directly relevant: memory doctrine — consumer multi-GPU value scales with scheduling sophistication; raw capacity overstates effective capacity — memory doctrine sharpens. https://arxiv.org/abs/2512.10980
+
+- Grade: A+
+- Bucket: memory-hierarchy
