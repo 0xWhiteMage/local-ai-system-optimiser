@@ -1,0 +1,6 @@
+# Wave: entry 12573 (2026-12-26)
+
+## 12573. Memory-disaggregation evidence: remote memory access performance overhead poses significant challenge — execution times highly sensitive to data locality in compute-intensive applications. DISAGGREGATION LOCALITY TAX: MEMORY CROWN — echoing the dolma evidence converging with 12501/12528: memory capacity scaling via disaggregation pays remote-access latency; locality sensitivity determines viability — memory doctrine gains disaggregation evidence. Intelligent offload necessity: mechanism — echoing the intelloff evidence converging with 12466/12438: object-level intelligent offload decisions are required; naive disaggregation degrades compute-intensive workloads — memory doctrine gains offload-selectivity evidence. Utilization-performance tension: doctrine — echoing the utilperf evidence converging with 12493/12215: disaggregation improves utilization while threatening performance; the tension is structural — memory doctrine gains tension evidence. Directly relevant: memory doctrine — consumer memory-expansion options (swap/pooled memory) carry locality-dependent costs; measurement determines viability — memory doctrine sharpens. https://arxiv.org/abs/2512.02300
+
+- Grade: A
+- Bucket: memory-hierarchy
