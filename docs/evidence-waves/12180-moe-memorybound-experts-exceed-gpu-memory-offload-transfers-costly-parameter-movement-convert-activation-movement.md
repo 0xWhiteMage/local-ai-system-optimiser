@@ -1,0 +1,6 @@
+# Wave: entry 12180 (2026-12-26)
+
+## 12180. MoE-offload evidence: MoE inference becomes memory-bound once expert weights exceed GPU memory — offloading incurs costly repeated transfers — near-data processing converts parameter movement into cheaper activation movement — memory doctrine MoE-depth. MOE IS MEMORY-BOUND AT SCALE: MEMORY CROWN — echoing the moebind evidence converging with 12032/11982: MoE memory requirements exceed single-device capacity; expert fetching is the cost — memory doctrine explains MoE scaling limits. Movement conversion: mechanism — echoing the convert evidence converging with 12149/12086: computing near data converts parameter movement into activation movement; moving compute is cheaper than moving parameters — memory-movement economics drive architecture. Context-aware prefetch: doctrine — echoing the ctxaware evidence converging with 12151/12016: prefill-stage information predicts expert needs; context-aware memory management outperforms reactive — memory management benefits from semantic information. Directly relevant: consumer MoE — consumer MoE deployment hits memory walls at scale; memory architecture determines feasibility — memory doctrine sharpens MoE-deployment guidance. https://arxiv.org/abs/2512.04476
+
+- Grade: A+
+- Bucket: memory-hierarchy
