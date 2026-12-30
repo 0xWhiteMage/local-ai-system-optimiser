@@ -1,0 +1,6 @@
+# Wave: entry 12312 (2026-12-26)
+
+## 12312. Verification-quality evidence: self-play training with unit-test rewards is brittle and prone to error propagation — reward signal quality determines self-improvement success — formal verification provides reliability. REWARD QUALITY DETERMINES LEARNING: MEASUREMENT CROWN — echoing the verifqual evidence converging with 12237/12253: imperfect reward signals propagate errors through training; self-improvement is measurement-quality-bound — measurement-validity gains training-signal evidence. Formal verification necessity: mechanism — echoing the formal evidence converging with 12220/12168: formal verification provides reliable correctness signals where tests fail; verification rigor matters — measurement methodology determines training outcomes. Error propagation: doctrine — echoing the errprop evidence converging with 12274/12240: training on imperfect signals compounds errors; self-training amplifies measurement noise — correctness cluster gains training-hygiene evidence. Directly relevant: measurement doctrine — self-improving systems are only as good as their verification; measurement quality is foundational — measurement doctrine sharpens. https://arxiv.org/abs/2512.18160
+
+- Grade: A+
+- Bucket: measurement-validity
