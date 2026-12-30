@@ -1,0 +1,6 @@
+# Wave: entry 12789 (2026-12-26)
+
+## 12789. Epistemic-asymmetry evidence: LLM agents are unidirectional consumers of digital content — epistemic asymmetry leads to redundant reasoning and stagnates collective intelligence; self-reflection frameworks lack probabilistic foundations. EPISTEMIC ASYMMETRY NAMED: CORRECTNESS CROWN — echoing the silentscholar evidence converging with 12510/12752: agents consume but don't contribute; isolated reasoning wastes collective potential — correctness cluster gains asymmetry evidence. Redundant-reasoning waste: mechanism — echoing the redundant evidence converging with 12482/12578: redundant reasoning across agents is systematic waste; sharing infrastructure is missing — memory doctrine gains waste evidence. Probabilistic-foundation positive: doctrine — echoing the probfound evidence converging with 12788/12617: probabilistic certainty quantification enables justified knowledge sharing; formal reflection beats heuristic — measurement-validity gains positive evidence. Directly relevant: correctness — consumer multi-agent deployment faces isolation inefficiency — correctness cluster sharpens. https://arxiv.org/abs/2512.20884
+
+- Grade: B+
+- Bucket: correctness-reliability
