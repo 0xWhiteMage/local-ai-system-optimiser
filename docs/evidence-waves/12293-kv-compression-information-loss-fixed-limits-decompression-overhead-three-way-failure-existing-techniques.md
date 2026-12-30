@@ -1,0 +1,6 @@
+# Wave: entry 12293 (2026-12-26)
+
+## 12293. KV-compression-taxonomy evidence: existing KV compression techniques either risk information loss, have fixed limits, OR introduce decompression overhead — three-way failure taxonomy — compression reality is systematically limited. KV COMPRESSION TRILEMMA: MEMORY CROWN — echoing the kvtri evidence converging with 12177/11995: compression methods fail along three distinct dimensions; no free compression exists — memory doctrine gains compression-failure taxonomy. Decompression overhead: mechanism — echoing the decomp evidence converging with 12019/12112: explicit decompression steps add computational overhead; compression isn't free at runtime — compression reality gains overhead mechanism. Rotation-pruning direction: doctrine — echoing the rotation evidence converging with 12230/12118: orthogonal rotation enables decompression-free compression; architectural solutions exist — memory optimization methodology advances. Directly relevant: compression advisory — compression-configuration advisory gains systematic failure taxonomy: information loss vs limits vs overhead — compression reality is trilemmatic. https://arxiv.org/abs/2511.18936
+
+- Grade: A+
+- Bucket: memory-hierarchy
