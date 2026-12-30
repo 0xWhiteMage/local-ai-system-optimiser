@@ -1,0 +1,6 @@
+# Wave: entry 12055 (2026-12-26)
+
+## 12055. Memory-centric-scheduling evidence: memory is prevalently the bottleneck in LLM serving — agent schedulers must quantify cost memory-centrically — fair task-parallel agent scheduling needs memory accounting — memory doctrine replicates in scheduling. Memory binds scheduling: memory crown — echoing the scheduling evidence converging with 11975/12038: LLM serving scheduling is memory-constrained; throughput optimization requires memory-aware scheduling — memory doctrine gains scheduling-validation. True cost memory: mechanism — echoing the truecost evidence converging with 11936/11953: true agent cost is memory-dominated; compute-based cost models mislead — consumer resource accounting should be memory-centric. Fair+efficient tension: doctrine — echoing the fairness evidence converging with 11967/12031: fairness and efficiency objectives conflict in shared serving; multi-objective scheduling needed — consumer multi-tenant serving faces fairness-efficiency tradeoffs. Directly relevant: consumer multi-agent — consumer multi-agent deployments are memory-bound; memory-centric resource management is required — memory doctrine extends to agent orchestration. https://arxiv.org/abs/2510.17015
+
+- Grade: A
+- Bucket: memory-hierarchy
