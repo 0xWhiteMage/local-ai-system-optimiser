@@ -1,0 +1,6 @@
+# Wave: entry 12610 (2026-12-26)
+
+## 12610. Backdoor-theory evidence: backdoor attacks have relied on heuristic brute-force methods without rigorous theoretical analysis — sparse decision boundaries enable disproportionate model manipulation. BACKDOOR THEORY FOUNDATION: CORRECTNESS CROWN — echoing the bdtheory evidence converging with 12328/12467: backdoor effectiveness has a theoretical mechanism; sparse boundaries are the vulnerability surface — correctness cluster gains theory evidence. Manipulation disproportionality: mechanism — echoing the manipdis evidence converging with 12236/12465: small perturbations at sparse boundaries produce disproportionate behavioural change; attack leverage is structural — correctness cluster gains leverage evidence. Predictability constraint: doctrine — echoing the predcon evidence converging with 12447/12334: lack of theory constrains attack predictability and defence adaptability; mechanistic understanding is prerequisite — measurement-validity gains theory-need evidence. Directly relevant: correctness — consumer model supply-chain risk has a theoretical basis in decision-boundary sparsity — correctness cluster sharpens. https://arxiv.org/abs/2512.10402
+
+- Grade: A
+- Bucket: correctness-reliability
