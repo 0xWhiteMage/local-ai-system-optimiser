@@ -1,0 +1,6 @@
+# Wave: entry 12807 (2026-12-26)
+
+## 12807. ICL-selection evidence: top-K semantically-similar demonstration selection does not guarantee label consistency — retrieval-based ICL example selection is limited by label mismatch. LABEL-CONSISTENCY GAP: MEASUREMENT CROWN — echoing the icllabel evidence converging with 12570/12713: in-context learning quality depends on label structure not just semantic similarity; consumer few-shot prompting can be misled by plausible-but-wrong demonstrations — measurement-validity gains prompting evidence echoing the data-distribution cluster. Retrieval-limitation mechanism: mechanism — echoing the retrlim evidence converging with 12805/12572: semantic similarity is a proxy that breaks where it matters; proxy selection inherits proxy failure modes — measurement-validity gains proxy evidence. Consumer-prompting implication: doctrine — echoing the promptsel evidence converging with 12738/12780: small-model consumer deployments relying on few-shot prompting face demonstration-quality sensitivity — small-model experiment-candidate gains prompting evidence. Directly relevant: measurement-validity — consumer few-shot pipelines should verify label consistency — measurement cluster sharpens. https://arxiv.org/abs/2512.12175
+
+- Grade: A
+- Bucket: measurement-validity
