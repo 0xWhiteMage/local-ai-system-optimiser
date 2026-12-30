@@ -1,0 +1,6 @@
+# Wave: entry 12298 (2026-12-26)
+
+## 12298. Edge-training-conflict evidence: large-model computational and data demands conflict with edge storage/computation capacity — edge training/deployment is fundamentally challenged — collaborative distribution is the response. EDGE CAPACITY CONFLICT: MEMORY CROWN — echoing the edgeconfl evidence converging with 12102/12059: large-model requirements exceed edge capability structurally; edge deployment requires architectural adaptation — memory doctrine gains edge-training evidence. Collaborative inference: mechanism — echoing the collab evidence converging with 12047/12185: distributing tasks across neighbor devices enables edge inference; cooperation compensates capacity — consumer edge deployment is cooperative. Networked MoE direction: doctrine — echoing the netmoe evidence converging with 12261/12052: networked mixture-of-experts distributes computation; MoE architecture suits distribution — memory doctrine gains distributed-MoE evidence. Directly relevant: positioning — consumer edge deployment of large models requires collaborative architectures; standalone edge is capacity-limited — positioning doctrine sharpens. https://arxiv.org/abs/2511.01743
+
+- Grade: A
+- Bucket: memory-hierarchy
