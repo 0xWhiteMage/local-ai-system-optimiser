@@ -1,0 +1,6 @@
+# Wave: entry 12046 (2026-12-26)
+
+## 12046. LoRA-infrastructure evidence: existing LoRA fine-tuning systems incur substantial runtime overhead from redundant memory accesses — multi-adapter sharing opportunity missed — fine-tuning infrastructure inefficiency measured — memory access dominates even efficient methods. Infrastructure overhead: memory crown — echoing the infra evidence converging with 11970/12019: even memory-efficient methods have implementation-level memory waste; theoretical efficiency isn't realized — memory doctrine extends to fine-tuning infrastructure. Activation memory: mechanism — echoing the activation evidence converging with 12014/11881: activation tensor access patterns dominate fine-tuning memory cost; memory bandwidth is the constraint — consumer fine-tuning is memory-access-bound. Sharing opportunities: doctrine — echoing the sharing evidence converging with 11997/11938: shared-base-model multi-adapter concurrency is unexploited; infrastructure efficiency has headroom — consumer multi-model fine-tuning can be efficient. Directly relevant: consumer fine-tuning — consumer fine-tuning efficiency depends on implementation quality beyond algorithmic memory footprint; infrastructure matters — memory doctrine sharpens fine-tuning guidance. https://arxiv.org/abs/2510.00206
+
+- Grade: A
+- Bucket: memory-hierarchy
