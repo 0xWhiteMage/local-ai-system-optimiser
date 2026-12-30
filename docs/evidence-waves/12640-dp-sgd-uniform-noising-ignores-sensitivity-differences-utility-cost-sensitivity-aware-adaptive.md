@@ -1,0 +1,6 @@
+# Wave: entry 12640 (2026-12-26)
+
+## 12640. DP-utility evidence: DP-SGD provides privacy via uniform noising protecting PII regardless of distinct sensitivity — at model utility expense; sensitivity-aware adaptive noising improves the trade-off. UNIFORM-NOISING WASTE: CORRECTNESS CROWN — echoing the saadp evidence converging with 12520/12409: uniform privacy protection overpays utility for insensitive data; privacy expenditure should be sensitivity-proportional — correctness cluster gains privacy-efficiency evidence. Adaptive-noising positive: mechanism — echoing the adaptnoise evidence converging with 12561/12486: heterogeneity-aware allocation beats uniform allocation; the same principle spans compression and privacy — correctness cluster gains positive evidence. PII-training challenge: doctrine — echoing the piitrain evidence converging with 12374/12521: PII protection during training remains a fundamental challenge; memorization is the mechanism — correctness cluster gains memorization evidence. Directly relevant: correctness — consumer privacy-preserving fine-tuning can use sensitivity-aware methods for better utility — correctness cluster sharpens. https://arxiv.org/abs/2512.01748
+
+- Grade: A
+- Bucket: correctness-reliability
