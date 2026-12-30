@@ -1,0 +1,6 @@
+# Wave: entry 11946 (2026-12-26)
+
+## 11946. Agent-memory evidence: unlimited agent memory creates computational intractability AND privacy concerns — simplistic forgetting compromises coherence — memory management is a performance-privacy-coherence trilemma — long-term agents need principled retention. Memory is a trilemma: memory crown — echoing the agent-memory evidence converging with 11635/11708: agent memory simultaneously affects performance, privacy, and coherence; unlimited retention is infeasible on all three axes — consumer agent memory needs managed tradeoffs. Privacy through forgetting: mechanism — echoing the privacy-memory evidence converging with 11902/11893: memory retention is privacy exposure; forgetting is privacy protection — agent privacy requires memory management not just access control. Principled policies exist: doctrine — echoing the policy evidence converging with 11903/11936: theoretically-grounded forgetting policies balance the tradeoffs; memory management has principled design space — consumer agent memory can be well-engineered. Directly relevant: consumer agent deployment — consumer long-running agents need memory retention policies; unlimited memory is infeasible and unsafe — memory doctrine extends to agent memory governance. https://arxiv.org/abs/2512.12856
+
+- Grade: A+
+- Bucket: memory-hierarchy
