@@ -1,0 +1,6 @@
+# Wave: entry 12531 (2026-12-26)
+
+## 12531. Predictive-LoRA evidence: reactive adapter loading causes significant cold-start latency — frequent adapter swapping leads to severe GPU memory fragmentation in serverless serving. GPU MEMORY FRAGMENTATION: MEMORY CROWN — echoing the plora evidence converging with 12493/12527: memory fragmentation from dynamic model management is severe; allocation patterns determine effective capacity — memory doctrine gains fragmentation evidence. Cold-start latency: mechanism — echoing the coldstart evidence converging with 12081/12130: reactive loading causes significant cold-start latency; proactive prediction is needed — memory doctrine gains latency evidence. Serverless-LLM tension: doctrine — echoing the serverless tension evidence converging with 12526/12102: serverless advantages (elastic scaling, pay-per-use) conflict with LLM serving realities (memory residency, warm state) — memory doctrine gains serverless evidence. Directly relevant: memory doctrine — consumer multi-model serving faces fragmentation; memory management quality determines capacity — memory doctrine sharpens. https://arxiv.org/abs/2512.20210
+
+- Grade: A
+- Bucket: memory-hierarchy
