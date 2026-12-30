@@ -1,0 +1,6 @@
+# Wave: entry 12694 (2026-12-26)
+
+## 12694. Flow-matching evidence: flow matching offers faster sampling and simpler training than diffusion — but theoretical understanding remains limited; first sample-complexity analysis without empirical-risk-minimizer assumptions. EFFICIENCY-THEORY GAP: MEASUREMENT CROWN — echoing the flowmatch evidence converging with 12422/12639: empirical efficiency advantages precede theoretical guarantees; the sample cost structure is now analyzable — measurement-validity gains flow theory evidence. Faster-sampling positive: mechanism — echoing the fastsamp evidence converging with 12548/12638: continuous-flow ODE sampling is faster than iterative diffusion; the efficiency direction is validated — memory doctrine gains sampling evidence. Theory-practice ordering: doctrine — echoing the thypract evidence converging with 12491/12643: practice precedes theory in generative modeling; measurement of the gap is progress — measurement-validity gains ordering evidence. Directly relevant: memory doctrine — consumer image/video generation benefits from flow-matching efficiency — memory doctrine sharpens. https://arxiv.org/abs/2512.01286
+
+- Grade: A
+- Bucket: measurement-validity
