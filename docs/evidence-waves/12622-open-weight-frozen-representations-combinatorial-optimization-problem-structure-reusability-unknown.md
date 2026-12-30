@@ -1,0 +1,6 @@
+# Wave: entry 12622 (2026-12-26)
+
+## 12622. Representation-reuse evidence: little is known about whether frozen open-weight LLM internal representations capture problem structure or algorithmic behavior — investigating reusability for downstream decision tasks. REPRESENTATION-STRUCTURE UNKNOWN: MEASUREMENT CROWN — echoing the openrep evidence converging with 12266/12417: whether representations encode domain structure is empirically open; reuse value is unmeasured — measurement-validity gains representation evidence. Frozen-representation probing: mechanism — echoing the frozrep evidence converging with 12288/12465: frozen-model representations can be probed for downstream utility; no training needed — small-model experiment-candidate gains representation evidence. Open-weight investigation value: doctrine — echoing the openinv evidence converging with 12485/12605: open-weights enable internal investigation impossible for closed models; transparency is the consumer advantage — positioning gains transparency evidence. Directly relevant: positioning — consumer open-weights deployment enables representation-level analysis closed models can't — positioning sharpens. https://arxiv.org/abs/2512.13374
+
+- Grade: B+
+- Bucket: measurement-validity
