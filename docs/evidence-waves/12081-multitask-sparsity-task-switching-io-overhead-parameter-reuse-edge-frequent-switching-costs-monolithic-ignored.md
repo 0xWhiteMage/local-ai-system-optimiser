@@ -1,0 +1,6 @@
+# Wave: entry 12081 (2026-12-26)
+
+## 12081. Multitask-sparsity evidence: optimizing sparsity per-task in isolation ignores significant I/O overhead during task switching — multi-task edge deployment has switching costs — parameter reuse across tasks minimizes reload — sparsity optimization is system-level not per-task. Switching costs bind: memory crown — echoing the switching evidence converging with 12035/11982: multi-task deployment costs are dominated by weight reloading; memory movement not compute is the cost — memory doctrine extends to multi-task serving. Block reuse: mechanism — echoing the reuse evidence converging with 11936/11925: block-granular parameter reuse across tasks reduces memory traffic; structural alignment enables sharing — memory-efficient multi-tasking needs co-designed sparsity. On-demand loading: doctrine — echoing the ondemand evidence converging with 11911/11889: loading only differential blocks minimizes I/O; lazy memory movement is the optimization — memory management should minimize data movement. Directly relevant: consumer multi-model — consumer users switching between multiple models/tasks on edge hardware face reloading costs; memory-centric multi-task design matters — memory doctrine sharpens multi-model guidance. https://arxiv.org/abs/2511.19986
+
+- Grade: A
+- Bucket: memory-hierarchy
