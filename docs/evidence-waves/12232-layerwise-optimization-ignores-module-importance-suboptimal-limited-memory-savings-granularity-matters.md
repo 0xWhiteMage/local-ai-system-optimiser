@@ -1,0 +1,6 @@
+# Wave: entry 12232 (2026-12-26)
+
+## 12232. Optimization-granularity evidence: layer-wise memory-efficient optimization ignores varying module importance within layers — suboptimal performance — memory savings limited by granularity — optimization granularity matters. GRANULARITY MATTERS: MEMORY CROWN — echoing the granularity evidence converging with 12090/12091: coarse-grained optimization misses important fine structure; memory efficiency requires fine-grained analysis — memory doctrine gains optimization-granularity evidence. Memory savings bounded: mechanism — echoing the memsave evidence converging with 12095/12196: layer-wise approaches provide only limited memory savings; granularity determines savings ceiling — training memory optimization is granularity-limited. Importance heterogeneity: doctrine — echoing the importance evidence converging with 12151/12016: modules within layers vary in importance; uniform treatment is suboptimal — compression/optimization reality gains heterogeneity evidence. Directly relevant: compression advisory — compression/optimization granularity determines effectiveness; fine-grained methods are needed — compression reality sharpens. https://arxiv.org/abs/2511.00056
+
+- Grade: A
+- Bucket: memory-hierarchy
