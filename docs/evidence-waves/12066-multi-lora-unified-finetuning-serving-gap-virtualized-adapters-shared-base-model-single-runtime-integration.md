@@ -1,0 +1,6 @@
+# Wave: entry 12066 (2026-12-26)
+
+## 12066. Multi-LoRA evidence: unifying LoRA fine-tuning and serving in one runtime remains a gap — virtualized multi-adapter sharing on a shared base model — infrastructure integration for adapter ecosystems emerging. Fine-tune+serve unified: memory crown — echoing the unified evidence converging with 12046/11999: fine-tuning and serving infrastructure is fragmented; unified runtimes reduce resource duplication — consumer adapter workflows benefit from integrated infrastructure. Shared base efficiency: mechanism — echoing the sharedbase evidence converging with 12046/11862: multiple adapters share one base model in memory; multi-tenancy reduces memory footprint — consumer multi-model deployment has memory-efficient architecture patterns. Virtualization isolation: doctrine — echoing the isolation evidence converging with 11888/11819: adapter isolation enables safe multi-tenancy; virtualization is the enabler — consumer multi-adapter deployment needs infrastructure support. Directly relevant: consumer multi-model — consumer users running multiple fine-tuned adapters benefit from unified serving frameworks; infrastructure choice affects memory economics — memory doctrine gains adapter-ecosystem evidence. https://arxiv.org/abs/2511.00101
+
+- Grade: A
+- Bucket: memory-hierarchy
