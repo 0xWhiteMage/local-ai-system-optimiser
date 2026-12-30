@@ -1,0 +1,6 @@
+# Wave: entry 12151 (2026-12-26)
+
+## 12151. KV-asymmetry evidence: KV cache has fundamental Key-Value Asymmetry — keys serve as highly sparse routers while values have different structure — KV components are mechanistically distinct — compression should treat keys and values differently. KEYS AND VALUES DIFFER: MEMORY CROWN — echoing the asymmetry evidence converging with 12073/11936: key and value cache components have different semantic structure and compressibility; uniform KV compression is structurally wrong — memory doctrine gains mechanistic depth. Sparse routing: mechanism — echoing the router evidence converging with 11918/12052: keys act as sparse routers with semantic elbow structure; attention is mechanistically sparse — memory-access structure is interpretable. Compression implications: doctrine — echoing the compimp evidence converging with 12077/12088: asymmetric structure implies asymmetric compression; component-aware compression outperforms uniform — compression advisory gains KV-structure evidence. Directly relevant: compression experiment-candidate — the advisory should distinguish key vs value compression treatment; mechanistic structure guides configuration — evidence depth compounding. https://arxiv.org/abs/2512.10547
+
+- Grade: A+
+- Bucket: memory-hierarchy
