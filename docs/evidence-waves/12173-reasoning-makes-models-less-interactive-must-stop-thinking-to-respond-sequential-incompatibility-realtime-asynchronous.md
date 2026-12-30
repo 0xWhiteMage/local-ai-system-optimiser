@@ -1,0 +1,6 @@
+# Wave: entry 12173 (2026-12-26)
+
+## 12173. Reasoning-interactivity evidence: reasoning training makes models less interactive — must stop thinking before responding — sequential reasoning incompatible with real-time use — reasoning-interactivity tension documented. REASONING COSTS INTERACTIVITY: CORRECTNESS CROWN — echoing the interactivity evidence converging with 12162/12171: reasoning depth trades against responsiveness; thinking-time is interaction-blocking — consumer interactive deployment faces reasoning-latency tension. Asynchronous human model: mechanism — echoing the async evidence converging with 12162/12127: humans think while listening and acting; asynchronous cognition is the interaction requirement — consumer real-time agents need asynchronous reasoning. Training-free augmentation: doctrine — echoing the trainfree evidence converging with 12154/12078: training-free methods can augment interactivity; deployment-time adaptation is viable — consumer agent design has lightweight options. Directly relevant: consumer agents — consumer users building interactive agents face a reasoning-depth vs responsiveness tradeoff; asynchronous architectures are the solution — correctness doctrine sharpens interactive-agent guidance. https://arxiv.org/abs/2512.10931
+
+- Grade: A
+- Bucket: memory-hierarchy
