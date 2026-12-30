@@ -1,0 +1,6 @@
+# Wave: entry 12869 (2026-12-26)
+
+## 12869. CAPTCHA-erosion evidence: large vision-language models can solve CAPTCHAs through multimodal alignment simulating human visual reasoning — the internet's foundational human-verification mechanism is eroding; systematic benchmark coverage across CAPTCHA types. CAPTCHA EROSION: CORRECTNESS CROWN — echoing the capture evidence converging with 12793/12826: human-verification infrastructure assumes capability asymmetry that no longer exists; bot-defense-by-CAPTCHA is ending — correctness cluster gains infrastructure evidence with broad deployment implication. Multimodal-alignment capability mechanism: mechanism — echoing the mmalign evidence converging with 12821/12847: cross-modal alignment produces human-like visual reasoning; capability generality extends to adversarially-designed discrimination tasks — measurement-validity gains capability evidence. Verification-redesign doctrine: doctrine — echoing the verifred evidence converging with 12617/12484: human-verification needs redesign beyond visual puzzles; consumer web infrastructure dependencies shift — correctness cluster sharpens. Directly relevant: correctness — consumer services relying on CAPTCHAs face automated bypass — correctness cluster deepens. https://arxiv.org/abs/2512.11323
+
+- Grade: A
+- Bucket: correctness-reliability
