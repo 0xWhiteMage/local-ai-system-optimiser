@@ -1,0 +1,6 @@
+# Wave: entry 12241 (2026-12-26)
+
+## 12241. Agent-framework evidence: different agent frameworks encounter similar recurring problems — practical influence on development is underexplored — framework design has systematic limitations. FRAMEWORK PROBLEMS SYSTEMATIC: CORRECTNESS CROWN — echoing the framework evidence converging with 12198/12188: agent development frameworks share common failure patterns; tooling problems are structural — consumer agent development is framework-limited. Underexplored practice: mechanism — echoing the practice evidence converging with 12216/12089: practical agent development experience is academically undocumented; deployment knowledge gaps persist — measurement-validity gains practice-evidence need. Framework design improvement: doctrine — echoing the design evidence converging with 12160/12103: recurring issues call for framework design improvements; tooling evolution is needed — consumer agent tooling is immature. Directly relevant: agentic deployment — consumer agent developers face systematic framework limitations; tooling choice affects reliability — agentic doctrine sharpens. https://arxiv.org/abs/2512.01939
+
+- Grade: A
+- Bucket: correctness-reliability
