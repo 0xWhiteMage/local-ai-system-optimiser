@@ -1,0 +1,6 @@
+# Wave: entry 11955 (2026-12-26)
+
+## 11955. Carbon-variability evidence: same query produces significantly different carbon footprints depending on GPU tier, time, and location — spatiotemporal computation flexibility enables carbon-aware serving — energy-efficient scheduling across heterogeneous GPUs. Carbon is situational: power crown — echoing the carbon evidence converging with 11872/11604: inference carbon cost depends on when/where/on-what; carbon is a scheduling variable not a fixed cost — consumer carbon awareness requires situational measurement. Flexibility exploitable: mechanism — echoing the flexibility evidence converging with 11836/11932: spatiotemporal flexibility in when/where computation happens enables optimization; scheduling is a carbon lever — energy-aware scheduling is validated. Heterogeneity complicates: doctrine — echoing the heterogeneity evidence converging with 11920/11785: heterogeneous hardware makes uniform optimization impossible; per-configuration measurement needed — consumer heterogeneous setups need individual measurement. Directly relevant: consumer energy awareness — consumer inference carbon impact varies with configuration and timing; energy-aware scheduling has measured benefit — power doctrine gains carbon-situational evidence. https://arxiv.org/abs/2511.00807
+
+- Grade: A
+- Bucket: power-thermal
