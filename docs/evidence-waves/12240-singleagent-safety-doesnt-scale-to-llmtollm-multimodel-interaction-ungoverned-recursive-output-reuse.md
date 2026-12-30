@@ -1,0 +1,6 @@
+# Wave: entry 12240 (2026-12-26)
+
+## 12240. MultiLLM-safety evidence: single-agent safety mechanisms don't scale to LLM-to-LLM environments — multi-model interaction dynamics are ungoverned — recursive output reuse creates new risk surface. MULTI-MODEL SAFETY GAP: CORRECTNESS CROWN — echoing the multillm evidence converging with 12236/12235: safety governance assumes one-model-one-user but deployment is chains-of-agents; interaction risks are structurally unaddressed — consumer multi-agent deployment is unsafe-by-architecture. Dyadic assumption fails: mechanism — echoing the dyadic evidence converging with 12209/12098: safety mechanisms assume stable oversight that multi-model systems violate; governance design mismatches deployment — correctness-security coupling is architectural. Recursive amplification: doctrine — echoing the recursive evidence converging with 12190/12191: outputs recursively reused as inputs amplify errors and risks; agent chains compound problems — consumer agent chains face compounding risk. Directly relevant: correctness — consumer users deploying multi-agent systems should know safety governance doesn't cover them; interaction risk is unmeasured — correctness doctrine gains systemic dimension. https://arxiv.org/abs/2512.02682
+
+- Grade: A+
+- Bucket: correctness-reliability
