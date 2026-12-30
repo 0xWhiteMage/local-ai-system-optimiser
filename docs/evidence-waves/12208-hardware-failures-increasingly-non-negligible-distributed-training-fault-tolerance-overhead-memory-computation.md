@@ -1,0 +1,6 @@
+# Wave: entry 12208 (2026-12-26)
+
+## 12208. Fault-negligible evidence: hardware failures are increasingly non-negligible in distributed training — fault tolerance introduces computational/memory overhead — reliability costs resources — distributed training has hidden costs. FAILURES MATERIAL: MEASUREMENT CROWN — echoing the fault evidence converging with 11886/12122: hardware failure probability is significant at scale; fault tolerance is necessary not optional — deployment reality includes failure management. Fault-tolerance overhead: mechanism — echoing the ftover evidence converging with 11954/12067: reliability mechanisms consume computation and memory; robustness isn't free — efficiency measurements must include reliability costs. Neighbor-transfer design: doctrine — echoing the neighbor evidence converging with 12139/12064: locality-aware fault recovery is efficient; distributed resilience can be optimized — reliability engineering has efficiency dimensions. Directly relevant: measurement doctrine — realistic efficiency assessment must include fault-tolerance overhead; reliability and efficiency couple — measurement gains systems-reality dimension. https://arxiv.org/abs/2510.16415
+
+- Grade: A
+- Bucket: measurement-validity
