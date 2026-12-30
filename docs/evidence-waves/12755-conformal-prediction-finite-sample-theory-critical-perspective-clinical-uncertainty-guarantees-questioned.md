@@ -1,0 +1,6 @@
+# Wave: entry 12755 (2026-12-26)
+
+## 12755. Conformal-critique evidence: conformal prediction converts heuristic uncertainty into statistical guarantees, but critical perspective on finite-sample theory in medical settings questions the reliability of those guarantees in practice. GUARANTEE-PRACTICE GAP: MEASUREMENT CROWN — echoing the conformalcrit evidence converging with 12435/12369: statistical guarantees assume conditions clinical reality violates; finite-sample behavior diverges from theory — measurement-validity gains uncertainty evidence. Heuristic-conversion dependency: mechanism — echoing the heuristicdep evidence converging with 12717/12541: CP converts heuristic uncertainty; garbage-in-guarantee-out when base estimates are poor — measurement-validity gains dependency evidence. Clinical-stakes context: doctrine — echoing the clinstakes evidence converging with 12719/12720: clinical decisions demand reliable uncertainty; guarantee failure is highest-stakes — correctness cluster gains clinical evidence. Directly relevant: measurement doctrine — consumer uncertainty tools inherit conformal finite-sample limits — measurement doctrine sharpens. https://arxiv.org/abs/2512.14727
+
+- Grade: A
+- Bucket: measurement-validity
