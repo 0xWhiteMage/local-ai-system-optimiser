@@ -1,0 +1,6 @@
+# Wave: entry 12634 (2026-12-26)
+
+## 12634. Probing-methodology evidence: unsupervised probing can test whether LLMs represent binary features like truth in internal activations — reformulation as an eigenproblem yields closed-form solutions clarifying mechanisms. ACTIVATION-TRUTH PROBES: MEASUREMENT CROWN — echoing the ccs evidence converging with 12550/12465: truth representation is probeable without supervision; internal knowledge is measurable — measurement-validity gains probing evidence. Method-clarification value: mechanism — echoing the methclar evidence converging with 12447/12288: partially-understood methods yield to reformulation; methodological clarification compounds — measurement-validity gains clarification evidence. Honesty-measurement connection: doctrine — echoing the honmeas evidence converging with 12272/12367: probing internal truth representation connects to the honesty-accuracy distinction; measurement of internal states enables intervention — correctness cluster gains measurement-link evidence. Directly relevant: measurement doctrine — consumer open-weights models can be probed for internal truth representation — measurement doctrine sharpens. https://arxiv.org/abs/2511.02089
+
+- Grade: B+
+- Bucket: measurement-validity
