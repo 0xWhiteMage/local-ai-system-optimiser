@@ -1,0 +1,6 @@
+# Wave: entry 12624 (2026-12-26)
+
+## 12624. Plasticity-bounds evidence: catastrophic forgetting is a fundamental continual-learning issue — Neural Tangent Kernel theory provides principled plasticity bounds with path-coordinated frameworks mitigating forgetting. FORGETTING THEORETICAL BOUNDS: CORRECTNESS CROWN — echoing the ntkpath evidence converging with 12389/12350: forgetting has theoretical structure amenable to bounds; mitigation can be principled rather than heuristic — correctness cluster gains forgetting-theory evidence. Statistical-validation methodology: mechanism — echoing the statval evidence converging with 12447/12186: confidence-interval-validated evaluation of continual learning; measurement rigor is achievable — measurement-validity gains methodology evidence. Accuracy-forgetting tradeoff: doctrine — echoing the accforg evidence converging with 12615/12460: retention costs accuracy; the trade-off is quantifiable — correctness cluster gains tradeoff evidence. Directly relevant: correctness — consumer continual fine-tuning can use theoretically-bounded plasticity methods — correctness cluster sharpens. https://arxiv.org/abs/2511.02025
+
+- Grade: B+
+- Bucket: correctness-reliability
