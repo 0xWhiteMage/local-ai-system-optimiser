@@ -1,0 +1,6 @@
+# Wave: entry 12026 (2026-12-26)
+
+## 12026. Ultra-low-bit evidence: extreme compression targets ultra-low-bit activation+weight quantization — frequency-domain methods smooth outliers into weights — compression methodology advancing on outlier management — end-user device deployment motivation. Outlier management key: compression crown — echoing the outlier evidence converging with 11898/11905: activation outliers are the binding constraint on extreme compression; outlier-handling methodology determines achievable compression — compression frontier is outlier-management science. Frequency methods: mechanism — echoing the frequency evidence converging with 12025/11900: frequency-domain analysis guides compression design; spectral structure is exploitable — compression sophistication continues advancing. End-user motivation: doctrine — echoing the enduser evidence converging with 11909/11940: compression research explicitly targets end-user device deployment; consumer deployment is a research driver — consumer positioning benefits from research attention. Directly relevant: consumer compression — consumer extreme-compression benefit depends on outlier-management sophistication; method choice matters at low bit-widths — compression guidance tracks methodology frontier. https://arxiv.org/abs/2511.11663
+
+- Grade: A
+- Bucket: quantization-compression
