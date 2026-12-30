@@ -1,0 +1,6 @@
+# Wave: entry 12854 (2026-12-26)
+
+## 12854. Editing-scale evidence: large-scale knowledge editing of LLMs while ensuring reliability, generality, and locality remains a challenge — dynamic weight generation with diffusion-conditioned neurons is proposed for massive editing. EDITING SCALE TRILEMMA: CORRECTNESS CROWN — echoing the meg evidence converging with 12745/12723: post-hoc knowledge modification is constrained by competing properties; consumer knowledge patching at scale is unsolved — correctness cluster gains editing evidence echoing the editing-evaluation cluster. Three-metric tension mechanism: mechanism — echoing the trimet evidence converging with 12802/12724: reliability-generality-locality mirror the alignment trilemma structure; editing trades off what it fixes against what it breaks — correctness cluster gains tension evidence. Low-cost modification doctrine: doctrine — echoing the lowcost evidence converging with 12852/12615: editing avoids retraining cost but inherits interference risk; consumer model patching is cheaper but fragile — compression experiment-candidate gains editing evidence. Directly relevant: correctness/compression — consumer knowledge editing faces scale limits — correctness cluster deepens. https://arxiv.org/abs/2512.14395
+
+- Grade: A
+- Bucket: correctness-reliability
