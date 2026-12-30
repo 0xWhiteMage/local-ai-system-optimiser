@@ -1,0 +1,6 @@
+# Wave: entry 12482 (2026-12-26)
+
+## 12482. RollMux evidence: memory-bound rollout and compute-bound training are physically disaggregated in RL post-training — on-policy synchronisation creates dependency bubbles forcing cluster idle. MEMORY-COMPUTE ASYMMETRY: MEMORY CROWN — echoing the rollmux evidence converging with 12356/12196: the rollout-training asymmetry is architectural; synchronisation requirements waste capacity — memory doctrine gains RL-serving evidence. Dependency bubbles: mechanism — echoing the bubbles evidence converging with 12360/12431: strict on-policy synchronisation forces one cluster to idle while the dependent phase runs; utilisation loss is structural — memory doctrine gains bubble evidence. Purpose-built clusters: doctrine — echoing the purposebuilt evidence converging with 12138/12466: disaggregating memory-bound and compute-bound phases onto purpose-built hardware maximises efficiency — memory doctrine gains disaggregation evidence. Directly relevant: memory doctrine — consumer RL fine-tuning inherits memory/compute asymmetry; small-scale synchronous training pays the same cost — memory doctrine sharpens. https://arxiv.org/abs/2512.11306
+
+- Grade: A+
+- Bucket: memory-hierarchy
