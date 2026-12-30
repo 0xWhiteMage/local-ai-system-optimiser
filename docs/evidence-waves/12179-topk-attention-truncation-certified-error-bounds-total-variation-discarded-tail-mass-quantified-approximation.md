@@ -1,0 +1,6 @@
+# Wave: entry 12179 (2026-12-26)
+
+## 12179. Topk-bounds evidence: top-k attention truncation error is certifiable — total variation distance equals discarded tail mass — sparse attention approximation error is quantifiable — principled sparsity bounds exist. SPARSE ERROR QUANTIFIABLE: MEMORY CROWN — echoing the topk evidence converging with 12084/12153: sparse attention error has sharp mathematical bounds; approximation quality is certifiable — consumer sparse-attention adoption can be evidence-bounded. Tail-mass control: mechanism — echoing the tail evidence converging with 12178/12151: truncation error equals discarded softmax probability mass; error control is tail-management — sparse attention quality is mathematically characterizable. Non-asymptotic bounds: doctrine — echoing the nonasymp evidence converging with 12168/12122: deterministic finite-sample bounds enable certified deployment; theoretical guarantees support practice — sparse methods are gaining theoretical foundations. Directly relevant: compression experiment-candidate — sparse attention can be deployed with certified error bounds; principled sparsity is deployment-ready — advisory gains theoretical-grounding evidence. https://arxiv.org/abs/2512.07647
+
+- Grade: A
+- Bucket: memory-hierarchy
