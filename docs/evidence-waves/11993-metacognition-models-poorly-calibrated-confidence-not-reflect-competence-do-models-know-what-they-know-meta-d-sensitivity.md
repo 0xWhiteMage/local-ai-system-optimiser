@@ -1,0 +1,6 @@
+# Wave: entry 11993 (2026-12-26)
+
+## 11993. Calibration evidence: models suffer poor calibration — expressed confidence does NOT reflect true competence — metacognitive sensitivity measurable via meta-d' — self-knowledge is limited — consumer trust in confidence misplaced. Confidence unreliable: CORRECTNESS CROWN — echoing the calibration evidence converging with 11843/11932: model confidence is poorly calibrated to actual accuracy; self-assessment is unreliable — consumer reliance on model confidence is misplaced. Metacognition measurable: mechanism — echoing the measurable evidence converging with 11927/11922: metacognitive sensitivity is psychometrically measurable; self-knowledge quantifies — calibration quality can be assessed per-model. Cognitive-science grounding: doctrine — echoing the cognitive evidence converging with 11937/11853: human-cognitive-science frameworks apply to model evaluation; evaluation methodology imports rigor — measurement methodology benefits from cross-disciplinary grounding. Directly relevant: consumer trust calibration — consumer use of model confidence signals is unreliable; expressed certainty doesn't imply accuracy — correctness doctrine extends to confidence calibration. https://arxiv.org/abs/2512.10451
+
+- Grade: A+
+- Bucket: correctness-validation
