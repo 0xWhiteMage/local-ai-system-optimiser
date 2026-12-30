@@ -1,0 +1,6 @@
+# Wave: entry 12566 (2026-12-26)
+
+## 12566. Serverless evidence: coupled resource offering and workload-agnostic generic scheduling cause inconsistent performance and unexpected operational costs. WORKLOAD-AGNOSTIC SCHEDULING TAX: MEMORY CROWN — echoing the serverless evidence converging with 12195/12438: generic scheduling ignores workload character; consumer-relevant cost and performance variability is structural — memory doctrine gains serverless evidence. Startup-latency static-config: mechanism — echoing the startlat evidence converging with 12527/12548: startup latencies and static configurations are first-order costs; infrastructure adaptation lags workload diversity — memory doctrine gains startup evidence. End-to-end management need: doctrine — echoing the e2emgmt evidence converging with 12526/12493: intelligent workload-aware resource management is the fix; adaptive configuration beats static — adaptive-selection experiment-candidate gains serverless evidence. Directly relevant: adaptive configuration — consumer serverless/GPU-rental costs are workload-agnosticism-driven; measurement before commitment — adaptive experiment-candidate sharpens. https://arxiv.org/abs/2511.06599
+
+- Grade: B+
+- Bucket: memory-hierarchy
