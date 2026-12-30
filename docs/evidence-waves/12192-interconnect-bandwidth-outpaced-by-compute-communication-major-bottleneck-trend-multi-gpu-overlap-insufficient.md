@@ -1,0 +1,6 @@
+# Wave: entry 12192 (2026-12-26)
+
+## 12192. Interconnect-divergence evidence: hardware compute throughput improvements OUTPACE interconnect bandwidth improvements — communication is the growing bottleneck — multi-GPU scaling is communication-limited structurally. COMPUTE-BANDWIDTH DIVERGENCE: MEMORY CROWN — echoing the divergence evidence converging with 11802/12053: the compute-interconnect gap widens with hardware generations; communication becomes relatively costlier — memory doctrine has hardware-trajectory validation. Overlap insufficient: mechanism — echoing the overlap evidence converging with 12108/12104: compute-communication overlap fails to reach theoretical peak across heterogeneous workloads; hiding communication is incomplete — distributed efficiency is fundamentally communication-bound. Principle-based design: doctrine — echoing the principles evidence converging with 12144/12103: reusable design principles systematically guide multi-GPU kernels; systematic methods outperform ad-hoc — optimization methodology consolidates. Directly relevant: memory doctrine — the memory wall intensifies with each hardware generation; communication-relative costs grow — the doctrine's centrality increases over time. https://arxiv.org/abs/2511.13940
+
+- Grade: A+
+- Bucket: memory-hierarchy
