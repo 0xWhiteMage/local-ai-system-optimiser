@@ -1,0 +1,6 @@
+# Wave: entry 12780 (2026-12-26)
+
+## 12780. Default-model evidence: heavy pretrained models become default representations, but whether they are actually necessary is rarely tested against strong principled lightweight alternatives — computationally heavy GPU-requiring embeddings may be unneeded for classification. DEFAULT-NECESSITY UNTESTED: MEASUREMENT CROWN — echoing the cheapemb evidence converging with 12702/12471: default heavyweight choices escape necessity testing; task-appropriate method selection requires comparison — measurement-validity gains necessity evidence echoing paradigm-cost. GPU-requirement cost: mechanism — echoing the gpureq evidence converging with 12676/12581: GPU-requiring pipelines exclude resource-constrained deployment; lightweight alternatives expand access — small-model experiment-candidate gains cost evidence. Scale-stakes practical: doctrine — echoing the scalestake evidence converging with 12580/12526: large-scale deployment multiplies per-sample costs; embedding choice dominates economics — memory doctrine gains economics evidence. Directly relevant: measurement doctrine — consumer task-specific lightweight methods often suffice — measurement doctrine sharpens. https://arxiv.org/abs/2512.10147
+
+- Grade: A
+- Bucket: measurement-validity
