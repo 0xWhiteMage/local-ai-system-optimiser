@@ -1,0 +1,6 @@
+# Wave: entry 12048 (2026-12-26)
+
+## 12048. Variability-quantified evidence: cloud performance variability is observable but LESS pronounced than often assumed — months-long repeated measurement quantifies actual variability — time-of-day effects exist — measurement-validity calibration evidence. Variability bounded: measurement crown — echoing the bounded evidence converging with 11958/11698: cloud variability is real but smaller than feared; reproducibility concerns are calibratable — consumer cloud benchmark interpretation can be quantitative. Temporal structure: mechanism — echoing the temporal evidence converging with 12001/11738: performance varies with time-of-day; measurement timing affects results — consumer benchmarking should control timing. Long-term measurement: doctrine — echoing the longterm evidence converging with 11873/11854: months-long repeated measurement reveals true variability structure; measurement duration matters — consumer measurement methodology should include repetition. Directly relevant: consumer cloud benchmarking — consumer cloud benchmark results carry quantifiable but bounded variability; single-run measurements have known error structure — measurement-validity doctrine gains calibration evidence. https://arxiv.org/abs/2510.12397
+
+- Grade: A+
+- Bucket: measurement-validity
