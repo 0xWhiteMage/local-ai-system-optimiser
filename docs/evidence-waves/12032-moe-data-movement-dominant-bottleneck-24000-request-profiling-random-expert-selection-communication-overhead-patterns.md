@@ -1,0 +1,6 @@
+# Wave: entry 12032 (2026-12-26)
+
+## 12032. MoE-movement evidence: random expert selection makes DATA MOVEMENT the dominant bottleneck in MoE serving — comprehensive 24,000-request profiling across four frontier MoE models — data movement patterns measurable and forecastable — memory doctrine replication at scale. Movement dominates MoE: MEMORY CROWN — echoing the movement evidence converging with 11982/11890: MoE serving cost is data-movement-dominated not compute-dominated; expert parallelism is communication-bound — memory doctrine confirms MoE memory-movement reality. Profiling methodology: mechanism — echoing the profiling evidence converging with 11973/11854: large-scale request-level profiling reveals movement patterns; measurement-driven understanding enables optimization — memory behavior is measurable. Predictable patterns: doctrine — echoing the predictable evidence converging with 12015/11897: data movement has forecastable patterns; workload structure enables optimization — memory management can be prediction-guided. Directly relevant: consumer MoE — consumer MoE inference is data-movement-bound; memory bandwidth and interconnect dominate — memory doctrine sharpens MoE hardware guidance. https://arxiv.org/abs/2510.05497
+
+- Grade: A+
+- Bucket: memory-hierarchy
