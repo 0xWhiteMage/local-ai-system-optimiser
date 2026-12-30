@@ -1,0 +1,6 @@
+# Wave: entry 11921 (2026-12-26)
+
+## 11921. Benchmark-saturation evidence: most AI benchmarks SATURATE within years or even MONTHS of introduction — long-run capability trends unmeasurable per-benchmark — statistical stitching across benchmarks required — benchmark half-life is short. Benchmarks expire fast: MEASUREMENT CROWN — echoing the expiry evidence converging with 11656/11861: benchmark validity decays within months; evaluation infrastructure has a short half-life — consumer evaluation of claims must account for benchmark age. Cross-benchmark comparison needed: mechanism — echoing the comparison evidence converging with 11824/11744: no single benchmark tracks capability over time; measurement requires stitching frameworks — benchmark numbers are epoch-relative not absolute. Statistical frameworks exist: doctrine — echoing the framework evidence converging with 11696/11901: principled statistical methods can place capabilities and difficulties on common scales; measurement methodology exists — rigorous evaluation is possible but requires method. Directly relevant: consumer evaluation — consumer assessment of model claims should weight benchmark age; saturated benchmarks don't discriminate — measurement-validity doctrine gains temporal dimension. https://arxiv.org/abs/2512.00193
+
+- Grade: A+
+- Bucket: measurement-validity
