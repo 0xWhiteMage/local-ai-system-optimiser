@@ -1,0 +1,6 @@
+# Wave: entry 12587 (2026-12-26)
+
+## 12587. Async-RL evidence: decoupled PPO handles high data staleness in asynchronous RL but the proximal policy requires an extra forward pass each training step creating computational overhead. CORRECTNESS-COMPUTE TAX: MEMORY CROWN — echoing the a3po evidence converging with 12482/12356: staleness correction in asynchronous training costs extra compute; correctness mechanisms have throughput prices — memory doctrine gains asynchrony-cost evidence. Trust-region-decoupling structure: mechanism — echoing the trustdec evidence converging with 12413/12479: decoupling off-policy correction from update constraint improves stability; algorithmic structure determines cost distribution — measurement-validity gains RL-structure evidence. Staleness-compute tradeoff: doctrine — echoing the stalecomp evidence converging with 12569/12196: asynchronous training trades compute overhead for wall-clock parallelism; the tradeoff is quantifiable — memory doctrine gains tradeoff evidence. Directly relevant: memory doctrine — consumer asynchronous RL fine-tuning pays hidden forward-pass costs — memory doctrine sharpens. https://arxiv.org/abs/2512.06547
+
+- Grade: B+
+- Bucket: memory-hierarchy
