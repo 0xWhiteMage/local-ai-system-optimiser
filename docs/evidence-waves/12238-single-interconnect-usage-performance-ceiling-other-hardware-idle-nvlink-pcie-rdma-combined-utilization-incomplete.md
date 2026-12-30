@@ -1,0 +1,6 @@
+# Wave: entry 12238 (2026-12-26)
+
+## 12238. Interconnect-utilization evidence: communication libraries use single interconnects creating performance ceilings — PCIe and RDMA NICs left idle during intensive workloads — hardware resources underutilized by software. HARDWARE UNDERUTILIZED BY SOFTWARE: MEMORY CROWN — echoing the interconnect evidence converging with 12192/12215: default software leaves hardware resources idle; utilization gaps are software-created — memory doctrine gains utilization-gap evidence. Combined-path gains: mechanism — echoing the combined evidence converging with 12199/12037: combining multiple interconnects yields substantial bandwidth gains; resource aggregation works — consumer multi-path utilization has headroom. Communication criticality: doctrine — echoing the commcrit evidence converging with 12215/12196: communication is the critical performance bottleneck in multi-node deployment; interconnect matters most — memory doctrine replicates. Directly relevant: consumer multi-GPU — consumer multi-GPU users should know default libraries underutilize hardware; alternative configurations gain bandwidth — memory doctrine sharpens consumer guidance. https://arxiv.org/abs/2510.15882
+
+- Grade: A
+- Bucket: memory-hierarchy
