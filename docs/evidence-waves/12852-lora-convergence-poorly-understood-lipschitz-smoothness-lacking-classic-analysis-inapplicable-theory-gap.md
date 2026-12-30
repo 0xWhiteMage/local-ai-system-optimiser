@@ -1,0 +1,6 @@
+# Wave: entry 12852 (2026-12-26)
+
+## 12852. LoRA-theory evidence: LoRA convergence is poorly understood — the lack of Lipschitz smoothness makes classic convergence analysis inapplicable despite widespread deployment; current theoretical understanding trails adoption. LORA THEORY GAP: MEASUREMENT CROWN — echoing the loraconv evidence converging with 12822/12632: the most popular consumer fine-tuning method lacks rigorous convergence backing; practice leads theory — measurement-validity gains theory-gap evidence directly relevant to consumer LoRA reliance. Ubiquity-theory inversion: mechanism — echoing the ubiqtheory evidence converging with 12832/12465: deployment ubiquity doesn't imply theoretical understanding; consumer-critical methods can be theoretically ungrounded — measurement-validity gains adoption-theory evidence. Smoothness-condition doctrine: doctrine — echoing the smoothcond evidence converging with 12532/12771: convergence guarantees require structural conditions methods may violate; parameter-efficient fine-tuning is empirically successful but analytically open — measurement-validity sharpens. Directly relevant: measurement-validity — consumer LoRA fine-tuning rests on incomplete theory — measurement cluster deepens. https://arxiv.org/abs/2512.18248
+
+- Grade: A
+- Bucket: measurement-validity
