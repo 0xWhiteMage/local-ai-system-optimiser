@@ -1,0 +1,6 @@
+# Wave: entry 12188 (2026-12-26)
+
+## 12188. Agentic-selection evidence: deploying agents indiscriminately leads to higher cost, complexity, and risk — principled selection between direct LLM, guided assistants, and autonomous agents needed — agentic is often unnecessary. AGENTS OFTEN UNNECESSARY: HONEST CROWN — echoing the stride evidence converging with 12085/12058: full agentic deployment is over-engineering for many tasks; simpler modalities suffice — consumer agentic adoption should be necessity-driven. Cost-complexity-risk: mechanism — echoing the ccr evidence converging with 12157/12098: agentic deployment multiplies cost, complexity, AND risk simultaneously; the triple cost is structural — consumer cost expectations should include full agentic overhead. Modality spectrum: doctrine — echoing the modality evidence converging with 12154/12110: direct calls, guided assistants, and autonomous agents form a complexity spectrum; task-appropriate selection optimizes — consumer deployment has a granularity of choices. Directly relevant: consumer agents — consumer users should ask whether agentic architecture is necessary before deploying; simpler approaches often suffice — honest-negative guidance reaches architectural level. https://arxiv.org/abs/2512.02228
+
+- Grade: A+
+- Bucket: measurement-validity
