@@ -1,0 +1,6 @@
+# Wave: entry 12090 (2026-12-26)
+
+## 12090. PTQ-scope evidence: layer-wise PTQ formulations fail to capture behavior of larger submodules — error propagation across structures ignored — compression granularity mismatch documented — quantization needs multi-scale optimization. GRANULARITY MISMATCH: COMPRESSION CROWN — echoing the granularity evidence converging with 12077/12088: compression applied per-layer misses cross-layer interactions; quantization quality depends on optimization scope — compression methodology is structure-sensitive. Error propagation: mechanism — echoing the errprop evidence converging with 11790/12068: quantization errors compound across modules; local optimization doesn't control global error — compression damage is system-level. Unified frameworks: doctrine — echoing the unified evidence converging with 12071/12052: principled multi-scale compression frameworks generalize existing methods; methodology consolidation is happening — compression science is maturing. Directly relevant: compression experiment-candidate — the advisory must note that compression quality depends on optimization granularity; advanced methods differ meaningfully — evidence depth continues compounding. https://arxiv.org/abs/2512.01546
+
+- Grade: A
+- Bucket: memory-hierarchy
