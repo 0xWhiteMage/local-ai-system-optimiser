@@ -1,0 +1,6 @@
+# Wave: entry 11929 (2026-12-26)
+
+## 11929. Decentralized-verification evidence: verification of decentralized inference STRUGGLES TO SCALE to modern models — cryptographic verification impractical — consensus over output quality as substitute — cost-aware reward mechanisms needed — trustless inference is hard. Decentralized verification hard: measurement crown — echoing the verification evidence converging with 11831/11778: verifying remote inference correctness at scale is unsolved; trustless deployment lacks verification infrastructure — hosted inference trust is structurally difficult. Cryptographic cost: mechanism — echoing the crypto-cost evidence converging with 11788/11839: cryptographic verification of inference is computationally impractical; verification economics bind — trust infrastructure has cost constraints. Quality-consensus substitute: doctrine — echoing the consensus evidence converging with 11831/11792: output-quality consensus substitutes for computation verification; trust approximations have their own costs — verification tradeoffs are structural. Directly relevant: consumer trust — consumer reliance on remote inference lacks scalable verification; local inference sidesteps the verification problem — local positioning strengthens from the trust direction. https://arxiv.org/abs/2512.16317
+
+- Grade: A
+- Bucket: security-privacy
