@@ -1,0 +1,6 @@
+# Wave: entry 12602 (2026-12-26)
+
+## 12602. Device-capacity evidence: modern AI models routinely exceed individual device resource capacity — distributed execution across heterogeneous devices over contention-prone networks is necessitated; QoE is a first-class objective. DEVICE-CAPACITY EXCESSION: MEMORY CROWN — echoing the dora evidence converging with 12509/12581: the single-device era is over for frontier models; distribution is forced not optional — memory doctrine gains capacity-excession evidence. QoE-first planning gap: mechanism — echoing the qoefirst evidence converging with 12579/12568: user experience objectives are first-class but existing planners optimize system metrics; the objective mismatch degrades experience — measurement-validity gains objective-mismatch evidence. Contention-prone networks: doctrine — echoing the contnet evidence converging with 12597/12215: edge networks are variable and contention-prone; network character shapes feasible parallelism — memory doctrine gains network-character evidence. Directly relevant: positioning — consumer devices can't run frontier models alone; hybrid edge-cloud is the practical path — positioning sharpens. https://arxiv.org/abs/2512.10990
+
+- Grade: A
+- Bucket: memory-hierarchy
