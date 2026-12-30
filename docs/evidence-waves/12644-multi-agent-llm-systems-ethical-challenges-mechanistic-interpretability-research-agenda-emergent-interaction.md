@@ -1,0 +1,6 @@
+# Wave: entry 12644 (2026-12-26)
+
+## 12644. MALM-ethics evidence: multi-agent LLM systems pose significant ethical challenges requiring mechanistic interpretability research — interaction-level ethics is a distinct unsolved problem beyond single-agent alignment. MULTI-AGENT ETHICS GAP: CORRECTNESS CROWN — echoing the malm evidence converging with 12240/12642: agent collectives have emergent ethical dynamics invisible at single-agent level; system ethics is not reducible — correctness cluster gains collective-ethics evidence. Interpretability-agenda positive: mechanism — echoing the interagenda evidence converging with 12468/12613: mechanistic interpretability offers a research path for multi-agent ethics; the tools partially exist — correctness cluster gains agenda evidence. Deployment-outpaces-ethics: doctrine — echoing the depeth evidence converging with 12484/12612: wide deployment precedes ethical understanding; consumer multi-agent systems operate unexamined — correctness cluster gains deployment-gap evidence. Directly relevant: correctness — consumer multi-agent deployment inherits unmeasured collective ethical dynamics — correctness cluster sharpens. https://arxiv.org/abs/2512.04691
+
+- Grade: A
+- Bucket: correctness-reliability
