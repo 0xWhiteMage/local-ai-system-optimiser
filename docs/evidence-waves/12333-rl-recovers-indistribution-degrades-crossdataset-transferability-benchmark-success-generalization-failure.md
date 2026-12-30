@@ -1,0 +1,6 @@
+# Wave: entry 12333 (2026-12-26)
+
+## 12333. RL-overfit evidence: RL training recovers in-distribution performance but degrades cross-dataset transferability — benchmark success doesn't imply generalization — RL overfits evaluation. RL OVERFITS BENCHMARKS: MEASUREMENT CROWN — echoing the rlover evidence converging with 12312/12170: RL optimization improves benchmark scores while harming generalization; training optimizes evaluation not capability — measurement-validity gains RL-overfitting evidence. Cross-dataset degradation: mechanism — echoing the crossdata evidence converging with 12001/12268: in-distribution improvement comes at cross-dataset cost; generalization degrades with optimization — measurement-validity gains generalization evidence. Fundamental tension: doctrine — echoing the tension evidence converging with 12126/12159: benchmark performance and real-world capability are in tension; optimization targets misalign — measurement doctrine gains optimization-tension evidence. Directly relevant: measurement doctrine — consumer users should know RL-trained models may be benchmark-optimized; benchmark scores don't guarantee generalization — measurement doctrine sharpens. https://arxiv.org/abs/2512.23090
+
+- Grade: A+
+- Bucket: measurement-validity
