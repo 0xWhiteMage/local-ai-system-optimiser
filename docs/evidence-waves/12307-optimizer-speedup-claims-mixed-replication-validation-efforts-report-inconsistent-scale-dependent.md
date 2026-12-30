@@ -1,0 +1,6 @@
+# Wave: entry 12307 (2026-12-26)
+
+## 12307. Optimizer-replication evidence: validation and replication of new optimizer speedups report mixed results — small-scale gains don't confirm at scale — optimizer claims are replication-limited. OPTIMIZER CLAIMS DON'T REPLICATE: MEASUREMENT CROWN — echoing the optrep evidence converging with 12272/12061: optimizer improvement claims are replication-inconsistent; small-scale evidence doesn't transfer — measurement-validity gains optimizer-domain replication failure. Scale-dependent effectiveness: mechanism — echoing the scaledep evidence converging with 12011/12253: optimizer effectiveness depends on scale; hyperparameter transfer is required — training methodology is scale-sensitive. Hyperparameter transfer science: doctrine — echoing the hptransfer evidence converging with 12217/12158: principled hyperparameter scaling enables consistent gains; methodology exists for scale transfer — training science advances. Directly relevant: measurement doctrine — consumer training-methodology claims need scale-matched evidence; small-scale results mislead — measurement doctrine sharpens. https://arxiv.org/abs/2512.05620
+
+- Grade: A
+- Bucket: measurement-validity
