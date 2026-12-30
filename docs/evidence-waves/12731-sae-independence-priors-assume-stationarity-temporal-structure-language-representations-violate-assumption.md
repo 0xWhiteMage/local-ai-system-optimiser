@@ -1,0 +1,6 @@
+# Wave: entry 12731 (2026-12-26)
+
+## 12731. SAE-prior evidence: sparse autoencoders impose priors assuming independence of concepts across time (stationarity), but language model representations exhibit rich temporal structure violating the assumption. INTERPRETABILITY-PRIOR MISMATCH: MEASUREMENT CROWN — echoing the saeprior evidence converging with 12417/12632: the core interpretability tool's assumptions don't match representation reality; extracted features are prior-shaped artifacts — measurement-validity gains interpretability evidence echoing the 25%-spurious finding. Bayesian-lens methodology: mechanism — echoing the bayeslens evidence converging with 12396/12648: Bayesian analysis reveals implicit method assumptions; prior identification is methodological validation — measurement-validity gains methodology evidence. Temporal-structure richness: doctrine — echoing the tempstruct evidence converging with 12570/12368: language representations are temporally structured; static decomposition misses dynamics — correctness cluster gains representation evidence. Directly relevant: measurement doctrine — consumer interpretability tools inherit wrong priors — measurement doctrine sharpens. https://arxiv.org/abs/2511.01836
+
+- Grade: A
+- Bucket: measurement-validity
