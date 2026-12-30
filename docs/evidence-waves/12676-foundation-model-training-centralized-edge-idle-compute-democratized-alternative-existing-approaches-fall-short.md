@@ -1,0 +1,6 @@
+# Wave: entry 12676 (2026-12-26)
+
+## 12676. Edge-training evidence: foundation-model training centralization stems from immense compute requirements — edge-assisted training harnessing spare compute offers a democratized alternative, but existing approaches fall short on performance matching, scaling, memory limits, communication overhead, heterogeneity and churn. CENTRALIZATION-EDGE FRONTIER: POSITIONING CROWN — echoing the edgefm evidence converging with 12581/12654: distributed consumer compute is a viable training resource in principle; the systems gaps are enumerated — positioning gains edge-training evidence. Five-dimensional gap: mechanism — echoing the fivedimgap evidence converging with 12615/12599: performance, scale, memory, communication, heterogeneity all bind simultaneously; edge training is a systems problem — memory doctrine gains edge-training evidence. Idle-compute resource: doctrine — echoing the idlecomp evidence converging with 12576/12238: spare edge compute is a large latent resource; utilization of idle capacity is the democratization path — positioning gains resource evidence. Directly relevant: positioning — consumer hardware collectively could train models; the missing piece is systems software — positioning sharpens. https://arxiv.org/abs/2512.22142
+
+- Grade: A
+- Bucket: memory-hierarchy
