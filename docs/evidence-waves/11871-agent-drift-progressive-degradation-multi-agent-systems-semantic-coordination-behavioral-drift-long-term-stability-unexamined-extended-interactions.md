@@ -1,0 +1,6 @@
+# Wave: entry 11871 (2026-12-26)
+
+## 11871. Agent-drift evidence: multi-agent systems exhibit progressive behavioral degradation — three manifestations: semantic drift (deviation from intent), coordination drift (consensus breakdown), behavioral drift — long-term stability largely unexamined — extended interaction degrades behavior. Agents degrade over time: correctness crown — echoing the degradation evidence converging with 11878/11778: multi-agent behavior isn't stable over extended operation; drift is inherent — consumer long-running agents need drift monitoring. Three drift modes: mechanism — echoing the modes evidence converging with 11801/11598: semantic/coordination/behavioral drift are distinct phenomena; degradation is multi-dimensional — consumer agent reliability is multi-axis. Stability unexamined: doctrine — echoing the unexamined evidence converging with 11489/11508: long-term behavioral stability is under-studied; deployment practice outpaces knowledge — consumer long-horizon deployment is in unmeasured territory. Directly relevant: consumer agent deployment — consumer long-running agents will drift; continuous operation degrades quality — consumer agent reliability expectations should include drift. https://arxiv.org/abs/2601.04170
+
+- Grade: A
+- Bucket: correctness-validation
