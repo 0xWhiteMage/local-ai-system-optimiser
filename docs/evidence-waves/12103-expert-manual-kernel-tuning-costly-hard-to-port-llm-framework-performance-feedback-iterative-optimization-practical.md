@@ -1,0 +1,6 @@
+# Wave: entry 12103 (2026-12-26)
+
+## 12103. Kernel-automation evidence: expert manual kernel tuning is costly and hard to port — LLM frameworks with performance feedback now optimize kernels iteratively without full builds — automated optimization is practical and validated. AUTOMATION REPLACES EXPERTISE: METHODOLOGY CROWN — echoing the automation evidence converging with 12071/11977: manual kernel optimization doesn't scale and doesn't port; automated measurement-feedback optimization is the viable methodology — optimiser methodology validation replicates again. Portability failure: mechanism — echoing the port evidence converging with 11975/12072: expert tuning is hardware-specific and doesn't transfer; per-hardware re-optimization is required — consumer optimization is inherently per-machine. Iterative measurement feedback: doctrine — echoing the iterative evidence converging with 11971/12041: multi-round measurement-driven optimization converges on performance; feedback loops are the mechanism — measure-first doctrine validated at kernel level again. Directly relevant: optimiser positioning — the optimiser's measurement-driven automated approach is validated against manual-expertise alternatives across independent groups — methodology evidence is comprehensive. https://arxiv.org/abs/2512.22147
+
+- Grade: A
+- Bucket: measurement-validity
