@@ -1,0 +1,6 @@
+# Wave: entry 12756 (2026-12-26)
+
+## 12756. Reward-objective evidence: reward-model learning objectives have become increasingly complex, but meaningful comparison is difficult due to confounded training data, architectures, and evaluation settings — isolating the objective reveals its actual impact. CONFOUNDED COMPARISON: MEASUREMENT CROWN — echoing the rewardiso evidence converging with 12355/12358: reward-model research conclusions are confounded; method comparison requires isolation — measurement-validity gains reward evidence. Complexity-creep critique: mechanism — echoing the complexity evidence converging with 12614/12471: increasingly complex objectives may not help; complexity isn't progress — measurement-validity gains simplicity evidence. Isolation methodology positive: doctrine — echoing the isolmeth evidence converging with 12541/12648: controlled isolation of single factors enables causal attribution; clean comparison is achievable — measurement-validity gains methodology evidence. Directly relevant: measurement doctrine — consumer reward-model selection lacks clean comparative evidence — measurement doctrine sharpens. https://arxiv.org/abs/2512.20675
+
+- Grade: A
+- Bucket: measurement-validity
