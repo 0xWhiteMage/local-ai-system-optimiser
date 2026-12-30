@@ -1,0 +1,6 @@
+# Wave: entry 12083 (2026-12-26)
+
+## 12083. LUT-network evidence: LUT-based networks simultaneously reduce memory AND compute footprints for edge FPGA inference — but natively underperform on standard tasks — architecture-efficiency tradeoffs in logic-based inference. Joint memory-compute reduction: memory crown — echoing the lut evidence converging with 11876/12059: logic-based inference reduces both memory and compute; extreme efficiency is architecturally achievable — edge inference efficiency headroom is large. Native performance gap: mechanism — echoing the perf gap evidence converging with 12075/12011: efficient architectures don't natively match standard performance; efficiency-capability co-design needed — consumer edge deployment faces architecture adaptation work. FPGA edge demand: doctrine — echoing the fpgademand evidence converging with 12059/11846: FPGA edge inference demand is surging; reconfigurable edge hardware is a growing deployment class — consumer edge hardware diversity increases. Directly relevant: consumer edge — consumer edge inference can exploit architecture-level efficiency innovations; hardware-aware model design is the frontier — memory doctrine tracks edge architecture evolution. https://arxiv.org/abs/2511.00812
+
+- Grade: A
+- Bucket: memory-hierarchy
