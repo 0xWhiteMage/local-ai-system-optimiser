@@ -1,0 +1,6 @@
+# Wave: entry 12182 (2026-12-26)
+
+## 12182. Architecture-unified evidence: attention and state-space models are unified under input-dependent interaction operators — expressivity-trainability tradeoffs have common structure — architecture diversity is mathematically characterizable. ARCHITECTURES UNIFY: MEMORY CROWN — echoing the unified evidence converging with 12177/12178: seemingly diverse sequence architectures share mathematical structure; design space is navigable — memory doctrine gains architecture-taxonomy evidence. Construction patterns: mechanism — echoing the patterns evidence converging with 12151/12022: attention-style mixing and structured dynamics are recurring patterns; architecture design is compositional — consumer architecture evaluation has principled structure. Tradeoff characterization: doctrine — echoing the tradeoff evidence converging with 12022/12075: expressivity-trainability tradeoffs are architecture-inherent; no free lunch in sequence modeling — consumer architecture expectations should include tradeoffs. Directly relevant: memory doctrine — architecture evolution is principled not random; memory-relevant properties are theoretically characterizable — doctrine gains theoretical maturity. https://arxiv.org/abs/2512.15115
+
+- Grade: A
+- Bucket: memory-hierarchy
