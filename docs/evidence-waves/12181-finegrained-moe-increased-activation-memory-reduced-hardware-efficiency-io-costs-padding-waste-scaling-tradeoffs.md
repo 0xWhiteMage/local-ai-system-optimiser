@@ -1,0 +1,6 @@
+# Wave: entry 12181 (2026-12-26)
+
+## 12181. MoE-granularity evidence: fine-grained MoE experts increase activation memory footprint AND reduce hardware efficiency through IO costs — sparser MoE wastes computation in padding — MoE scaling has systems tradeoffs — quality-per-FLOP isn't free. MOE SCALING HAS SYSTEM COSTS: MEMORY CROWN — echoing the moecost evidence converging with 12035/12052: MoE design directions improving quality-per-FLOP create systems-level memory and IO costs; model-level metrics mislead — memory doctrine gains MoE-systems evidence. IO cost granularity: mechanism — echoing the iocost evidence converging with 12085/12112: finer expert granularity increases IO operations; memory access overhead scales with fragmentation — memory-movement costs are granularity-sensitive. Padding waste: doctrine — echoing the padding evidence converging with 11924/12130: batched expert computation wastes on padding; irregular workloads tax hardware efficiency — consumer MoE serving has hidden efficiency costs. Directly relevant: consumer MoE — consumer users should know MoE efficiency claims are model-level; systems reality includes memory/IO/padding costs — honest-negative guidance for MoE deployment. https://arxiv.org/abs/2512.14080
+
+- Grade: A+
+- Bucket: memory-hierarchy
