@@ -1,0 +1,6 @@
+# Wave: entry 12564 (2026-12-26)
+
+## 12564. Training-inference mismatch evidence: high-throughput inference engines and precise training engines produce different probability distributions despite shared parameters — divergence concentrates in low-probability tail tokens. INFERENCE-TRAINING NUMERICS GAP: MEASUREMENT CROWN — echoing the traininf evidence converging with 12375/12504: the same model behaves numerically differently in inference and training engines; deployment measurement diverges from training measurement — measurement-validity gains numerics evidence. Tail-token asymmetry: mechanism — echoing the tailtok evidence converging with 12091/12088: divergence bounds vanish for high-probability tokens but remain significant in the tail; rare tokens carry the mismatch — measurement-validity gains tail evidence. RL-fundamental tension: doctrine — echoing the rlfund evidence converging with 12479/12413: RL training faces a fundamental tension between throughput and numerical precision; infrastructure choices affect learning — correctness cluster gains infrastructure evidence. Directly relevant: correctness — consumer RL fine-tuning inherits inference-training numerics mismatch; tail behaviour diverges — correctness cluster sharpens. https://arxiv.org/abs/2512.23087
+
+- Grade: A+
+- Bucket: measurement-validity
