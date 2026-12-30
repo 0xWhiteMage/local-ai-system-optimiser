@@ -1,0 +1,6 @@
+# Wave: entry 11963 (2026-12-26)
+
+## 11963. Agent-cost-structure evidence: agentic workflows are computationally expensive — each request passes through MANY LLM inferences — fixed configurations become suboptimal as load fluctuates — just-in-time routing needed — agent cost is multiplicative. Agent costs multiply: measurement crown — echoing the multiplicative evidence converging with 11953/11945: agentic workflows multiply inference cost across stages; agent requests are compound operations — consumer agent cost is structurally higher than single inference. Static config fails: mechanism — echoing the static evidence converging with 11932/11823: pre-execution configuration binding fails under fluctuating load; dynamic adaptation required — agent serving needs runtime reconfiguration. JIT routing works: doctrine — echoing the jit evidence converging with 11935/11904: just-in-time cost-aware routing adapts to runtime conditions; deployment-time optimization extends into execution — consumer agent efficiency needs dynamic configuration. Directly relevant: consumer agent economics — consumer agentic inference costs are multiplicative and load-dependent; static deployment is inefficient — agent cost measurement doctrine deepens. https://arxiv.org/abs/2511.20975
+
+- Grade: A
+- Bucket: measurement-validity
