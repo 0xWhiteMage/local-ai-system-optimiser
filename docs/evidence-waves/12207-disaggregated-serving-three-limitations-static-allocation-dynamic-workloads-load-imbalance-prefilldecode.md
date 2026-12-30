@@ -1,0 +1,6 @@
+# Wave: entry 12207 (2026-12-26)
+
+## 12207. Disaggregation-limits evidence: disaggregated LLM serving faces systematic limitations — static allocation can't adapt to dynamic workloads — inherent prefill/decode load imbalance — architecture has structural costs. DISAGGREGATION COSTS: MEMORY CROWN — echoing the disagg evidence converging with 12005/11966: prefill-decode disaggregation introduces imbalance and adaptation problems; architectural separation has costs — memory doctrine gains honest disaggregation evidence. Static-dynamic mismatch: mechanism — echoing the statdyn evidence converging with 12205/12056: static resource allocation fundamentally mismatches dynamic workloads; over/under-provisioning is structural — adaptive allocation is necessary not optional. SLO violation risk: doctrine — echoing the slo evidence converging with 12148/12133: under-provisioning violates service objectives; serving quality is allocation-sensitive — consumer serving quality depends on allocation adequacy. Directly relevant: consumer serving — consumer users considering disaggregated serving should know its structural costs; architecture choice involves tradeoffs — memory doctrine sharpens architecture guidance. https://arxiv.org/abs/2510.13223
+
+- Grade: A
+- Bucket: memory-hierarchy
