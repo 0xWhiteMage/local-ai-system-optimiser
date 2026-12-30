@@ -1,0 +1,6 @@
+# Wave: entry 12308 (2026-12-26)
+
+## 12308. Weight-decay evidence: effective learning rate is momentum-dependent for pre-momentum optimizers — optimizer-specific analysis required — hyperparameter interactions are optimizer-specific. HYPERPARAMETER COUPLING: MEASUREMENT CROWN — echoing the wd evidence converging with 12232/12090: learning rate and weight decay interact through momentum; hyperparameter independence is false — measurement-validity gains hyperparameter-interaction evidence. Optimizer-specificity: mechanism — echoing the optspec evidence converging with 12307/12072: correct hyperparameter analysis depends on optimizer internals; generic guidance fails — consumer training guidance must be optimizer-specific. Steady-state analysis: doctrine — echoing the steady evidence converging with 12231/12214: theoretical steady-state analysis guides hyperparameter selection; principled tuning is possible — training science has theoretical guidance. Directly relevant: measurement doctrine — hyperparameter tuning is optimizer-coupled; consumer training requires specific guidance — measurement doctrine sharpens. https://arxiv.org/abs/2512.08217
+
+- Grade: B+
+- Bucket: measurement-validity
