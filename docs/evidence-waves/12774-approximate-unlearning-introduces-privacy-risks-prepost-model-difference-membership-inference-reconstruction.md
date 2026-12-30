@@ -1,0 +1,6 @@
+# Wave: entry 12774 (2026-12-26)
+
+## 12774. Unlearning-vulnerability evidence: approximate unlearning introduces privacy risks — adversaries with access to pre- and post-unlearning models exploit their differences for membership inference or data reconstruction; vulnerabilities arise from large forget-set gradient norms and parameter proximity. UNLEARNING LEAKAGE PARADOX: CORRECTNESS CROWN — echoing the warp evidence converging with 12773/12520: the privacy-remediation mechanism creates new privacy attack surface; unlearning is itself a leakage channel — correctness cluster gains paradox evidence. Two-factor mechanism: mechanism — echoing the twofactor evidence converging with 12610/12409: large gradient norms plus parameter proximity enable exploitation; mechanistic understanding enables defense — correctness cluster gains mechanism evidence. Weight-teleportation positive: doctrine — echoing the teleport evidence converging with 12772/12621: attack-resilient unlearning protocols exist; privacy-preserving removal is achievable — correctness cluster gains positive evidence. Directly relevant: correctness — consumer unlearning deployment must consider pre/post exposure — correctness cluster sharpens. https://arxiv.org/abs/2512.00272
+
+- Grade: A
+- Bucket: correctness-reliability
