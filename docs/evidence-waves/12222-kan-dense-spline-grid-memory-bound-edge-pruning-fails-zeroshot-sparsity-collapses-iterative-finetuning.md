@@ -1,0 +1,6 @@
+# Wave: entry 12222 (2026-12-26)
+
+## 12222. KAN-memory evidence: KAN architectures inflate parameter counts 140× pushing inference into memory-bound regime — standard pruning fails — architecture-specific memory problems documented. ARCHITECTURE MEMORY-BOUND: MEMORY CROWN — echoing the kan evidence converging with 12011/12017: architectural choices determine memory-boundedness; novel architectures inherit memory problems — memory doctrine gains architecture-specificity. Pruning failure: mechanism — echoing the prunfail evidence converging with 12201/12068: standard magnitude pruning collapses accuracy on pre-trained models; naive compression fails — compression reality gains failure evidence. Restoration cost: doctrine — echoing the restore evidence converging with 12000/11989: accuracy restoration requires impractical iterative fine-tuning; compression repair is expensive — compression deployment is repair-cost-bounded. Directly relevant: compression advisory — compression difficulties are architecture-specific; novel architectures need specialized compression — compression reality gains architecture coverage. https://arxiv.org/abs/2512.15742
+
+- Grade: A
+- Bucket: memory-hierarchy
