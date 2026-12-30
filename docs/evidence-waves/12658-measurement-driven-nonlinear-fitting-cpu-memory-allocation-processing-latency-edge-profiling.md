@@ -1,0 +1,6 @@
+# Wave: entry 12658 (2026-12-26)
+
+## 12658. Measurement-driven-allocation evidence: extensive profiling derives nonlinear models characterizing the CPU/memory-allocation vs latency relationship — measurement-driven resource management outperforms allocation heuristics on heterogeneous edge. PROFILING-FIRST ALLOCATION: MEASUREMENT CROWN — echoing the squeeze evidence converging with 12470/12491: resource allocation should be driven by measured nonlinear models not heuristics; profiling infrastructure pays — measurement-validity gains allocation evidence. Nonlinear relationship: mechanism — echoing the nonlin evidence converging with 12594/12522: allocation-performance relationships are nonlinear; linear intuition misallocates — measurement-validity gains nonlinearity evidence. Heterogeneous-application reality: doctrine — echoing the hetapp evidence converging with 12601/12576: heterogeneous co-located applications need per-workload characterization; uniform allocation fails — memory doctrine gains heterogeneity evidence. Directly relevant: measurement doctrine — consumer edge/local serving benefits from measurement-driven resource allocation — measurement doctrine sharpens. https://arxiv.org/abs/2512.23952
+
+- Grade: A
+- Bucket: measurement-validity
