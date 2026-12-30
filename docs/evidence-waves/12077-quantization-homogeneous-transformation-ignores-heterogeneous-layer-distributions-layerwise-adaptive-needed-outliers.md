@@ -1,0 +1,6 @@
+# Wave: entry 12077 (2026-12-26)
+
+## 12077. Layerwise-quantization evidence: existing transformation-based quantization applies homogeneous transformations across all layers, ignoring heterogeneous distribution characteristics — layer-wise adaptive methods needed — uniform compression is structurally wrong. LAYERS AREN'T UNIFORM: COMPRESSION CROWN — echoing the layerwise evidence converging with 11910/12073: layer distributions differ systematically; uniform compression misallocates precision — compression must be layer-adaptive, replicating across independent groups. Outliers systematic: mechanism — echoing the outlier evidence converging with 12065/11765: activation/weight outliers cause substantial degradation at low-bit; outlier structure is the compression challenge — compression methodology is outlier-management. Adaptive layerwise: doctrine — echoing the adaptive evidence converging with 12072/12017: per-layer transformation selection improves compression; heterogeneity-aware methods outperform uniform — compression-configuration advisory gains layer-dimension replication. Directly relevant: compression experiment-candidate — the advisory's core content is confirmed again: compression configuration must be layer-aware, not uniform — evidence depth keeps compounding. https://arxiv.org/abs/2511.17809
+
+- Grade: A
+- Bucket: memory-hierarchy
