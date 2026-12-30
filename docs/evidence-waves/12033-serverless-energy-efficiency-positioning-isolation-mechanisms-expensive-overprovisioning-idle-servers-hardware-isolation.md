@@ -1,0 +1,6 @@
+# Wave: entry 12033 (2026-12-26)
+
+## 12033. Serverless-energy evidence: serverless is positioned to maximize energy efficiency through actual-work-only consumption — but software isolation is expensive and overprovisioning creates idle servers — theoretical efficiency vs implementation reality — power-chain honest analysis. Theory-practice gap: power crown — echoing the gap evidence converging with 12019/11876: architectural energy-efficiency potential is eroded by implementation costs; isolation overhead consumes theoretical gains — energy efficiency is implementation-determined replication. Idle overprovisioning: mechanism — echoing the idle evidence converging with 11872/11880: multi-tenant isolation requirements force idle capacity; sharing has energy costs — consumer shared-infrastructure efficiency is overhead-limited. Hardware isolation: doctrine — echoing the hardware evidence converging with 11965/11888: hardware-level isolation could reduce software overhead; isolation architecture matters — infrastructure efficiency is design-dependent. Directly relevant: consumer positioning — cloud efficiency claims face implementation-overhead reality; local inference avoids multi-tenant isolation costs — positioning evidence gains isolation-overhead dimension. https://arxiv.org/abs/2510.08180
+
+- Grade: A
+- Bucket: power-thermal
