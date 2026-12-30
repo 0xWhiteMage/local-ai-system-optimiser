@@ -1,0 +1,6 @@
+# Wave: entry 11913 (2026-12-26)
+
+## 11913. Pipeline-bottleneck evidence: multimodal preprocessing — especially video decoding — often DOMINATES Time-to-First-Token — CPU-based decoding severely limits throughput — system bottlenecks exist outside the model — end-to-end performance is pipeline-determined. Non-model stages dominate: memory crown — echoing the pipeline evidence converging with 11875/11877: preprocessing can cost more than inference itself; multimodal TTFT is preprocessing-bound — consumer multimodal optimization must look beyond the model. CPU decoding limits: mechanism — echoing the cpu-limit evidence converging with 11846/11876: CPU-based video decoding is the throughput bottleneck; pipeline stages need hardware-appropriate placement — consumer multimodal needs balanced pipelines. Systems view required: doctrine — echoing the systems evidence converging with 11856/11807: end-to-end MLLM performance is pipeline-determined; component optimization misses system bottlenecks — measure-first doctrine extends to pipeline-level measurement. Directly relevant: consumer multimodal — consumer multimodal deployment performance depends on the full pipeline; model optimization alone insufficient — consumer positioning gains pipeline-awareness evidence. https://arxiv.org/abs/2512.17574
+
+- Grade: A
+- Bucket: measurement-validity
