@@ -1,0 +1,6 @@
+# Wave: entry 12788 (2026-12-26)
+
+## 12788. Safety-requirements evidence: AI alignment requires uncertainty about preferences, incomplete preference representations, and non-Archimedean decision structures — the assistance and shutdown games formalize why these are necessary, not optional. SAFETY THEORETICAL REQUIREMENTS: CORRECTNESS CROWN — echoing the safreq evidence converging with 12473/12435: alignment can't assume known complete preferences; uncertainty representation is structurally required — correctness cluster gains theoretical foundation. Shutdown-game formalization: mechanism — echoing the shutdown evidence converging with 12484/12642: shutdown-compliance is a game-theoretic design problem; corrigibility needs formal treatment — correctness cluster gains corrigibility evidence. Human-only knowledge asymmetry: doctrine — echoing the humknow evidence converging with 12766/12510: only humans know their utility functions; the learning asymmetry is fundamental — correctness cluster gains asymmetry evidence. Directly relevant: correctness — consumer-aligned systems must represent preference uncertainty — correctness cluster sharpens. https://arxiv.org/abs/2512.23508
+
+- Grade: A
+- Bucket: correctness-reliability
