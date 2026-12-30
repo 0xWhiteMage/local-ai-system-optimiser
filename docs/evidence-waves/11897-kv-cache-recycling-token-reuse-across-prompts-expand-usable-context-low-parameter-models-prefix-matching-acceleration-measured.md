@@ -1,0 +1,6 @@
+# Wave: entry 11897 (2026-12-26)
+
+## 11897. KV-recycling evidence: KV states computed for one prompt can be reused for similar new prompts — token recycling expands effective context memory — prefix-matching enables acceleration — measured on small models. Cross-prompt reuse works: memory crown — echoing the reuse evidence converging with 11887/11701: KV computation is reusable across related prompts; redundant computation is avoidable — consumer inference can exploit workload repetition. Context expansion: mechanism — echoing the expansion evidence converging with 11833/11825: recycling expands usable context beyond nominal capacity; memory management extends capability — small models gain effective capacity. Prefix-matching requirement: doctrine — echoing the prefix evidence converging with 11606/11736: reuse requires prefix relationships; applicability is workload-dependent — consumer benefit depends on prompt structure. Directly relevant: consumer efficiency — consumer repeated/similar-prompt workloads can exploit KV reuse; inference cost is reducible through caching — memory doctrine extends to cross-request reuse. https://arxiv.org/abs/2512.11851
+
+- Grade: A
+- Bucket: memory-hierarchy
