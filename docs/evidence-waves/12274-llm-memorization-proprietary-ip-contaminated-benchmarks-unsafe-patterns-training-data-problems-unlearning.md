@@ -1,0 +1,6 @@
+# Wave: entry 12274 (2026-12-26)
+
+## 12274. Memorization-problems evidence: LLMs trained on massive heterogeneous datasets exhibit problematic memorization of proprietary IP, contaminated benchmarks, and unsafe coding patterns — training data creates deployment risks. TRAINING DATA CONTAMINATION REAL: CORRECTNESS CROWN — echoing the memprobe evidence converging with 11828/12254: training data contamination creates measurable deployment problems; memorization isn't benign — consumer model deployment inherits training-data risks. Benchmark contamination: mechanism — echoing the bencham evidence converging with 12254/11921: contaminated benchmarks inflate apparent capability; evaluation validity is data-dependent — measurement-validity gains contamination mechanism. Unlearning mitigation: doctrine — echoing the unlearn evidence converging with 12270/12152: unlearning can remove problematic memorization; mitigation methods exist — correctness remediation is possible. Directly relevant: correctness — consumer users should know models memorize problematic content; output trust requires contamination awareness — correctness doctrine sharpens. https://arxiv.org/abs/2512.05341
+
+- Grade: A
+- Bucket: correctness-reliability
