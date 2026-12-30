@@ -1,0 +1,6 @@
+# Wave: entry 12613 (2026-12-26)
+
+## 12613. Reflection-control evidence: self-reflection incurs substantial inference cost but a reflection direction exists in latent space separating reflective from non-reflective states — reflection is representation-engineering controllable. REFLECTION LATENT CONTROL: CORRECTNESS CROWN — echoing the reflctrl evidence converging with 12550/12395: inference-time reflection is steerable through representation engineering; consumer open-weights models gain controllable reasoning — correctness cluster gains positive-control evidence. Reflection-cost quantification: mechanism — echoing the reflcost evidence converging with 12319/12429: self-reflection's inference cost is substantial; the performance-cost tradeoff is governable — memory doctrine gains reflection-cost evidence. Mechanism-underexplored caveat: doctrine — echoing the mechunex evidence converging with 12223/12384: the governing mechanism of reflection remains underexplored; deployment precedes understanding — measurement-validity gains mechanism evidence. Directly relevant: correctness — consumer inference-time reflection control is a validated steering target — correctness cluster sharpens. https://arxiv.org/abs/2512.13979
+
+- Grade: A
+- Bucket: correctness-reliability
