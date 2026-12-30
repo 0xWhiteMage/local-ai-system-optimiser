@@ -1,0 +1,6 @@
+# Wave: entry 12477 (2026-12-26)
+
+## 12477. FedRevive evidence: asynchrony introduces updates computed on outdated global models — staleness destabilises optimisation and hinders convergence — hardware-heterogeneous environments worst. STALENESS DESTABILISES: MEMORY CROWN — echoing the fedrevive evidence converging with 12454/12453: staleness isn't just noise but a destabilising force; asynchronous efficiency trades against convergence stability — memory doctrine gains staleness-mechanism evidence. Heterogeneity amplification: mechanism — echoing the hetamp evidence converging with 12401/12415: hardware-heterogeneous environments worsen staleness; consumer-grade heterogeneity amplifies the problem — memory doctrine gains heterogeneity evidence. Data-free revival: doctrine — echoing the revive evidence converging with 12118/12469: stale updates can be revived through data-free distillation; mitigation methods exist — memory doctrine gains mitigation evidence. Directly relevant: memory doctrine — consumer heterogeneous federated deployment must account for convergence-destabilising staleness — memory doctrine sharpens. https://arxiv.org/abs/2511.00655
+
+- Grade: A
+- Bucket: memory-hierarchy
