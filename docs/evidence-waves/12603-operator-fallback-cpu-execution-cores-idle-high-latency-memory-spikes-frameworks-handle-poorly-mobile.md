@@ -1,0 +1,6 @@
+# Wave: entry 12603 (2026-12-26)
+
+## 12603. Operator-fallback evidence: dynamic control-flow operators and unsupported kernels fall back to CPU execution on mobile/edge — existing frameworks handle fallbacks poorly leaving CPU cores idle causing high latency and memory spikes. FALLBACK HANDLING POOR: MEMORY CROWN — echoing the parallax evidence converging with 12268/12574: operator support gaps silently degrade inference; framework fallback paths are unoptimized — memory doctrine gains fallback evidence. Idle-core waste: mechanism — echoing the idlecore evidence converging with 12238/12576: poor fallback handling leaves compute idle during execution; utilization loss is structural not hardware — memory doctrine gains idle evidence. No-refactoring acceleration positive: doctrine — echoing the norefpos evidence converging with 12568/12583: runtime parallelization of fallbacks accelerates without model changes; systems-level fixes work — memory doctrine gains positive evidence. Directly relevant: memory doctrine — consumer mobile/edge inference quality depends on framework fallback handling — memory doctrine sharpens. https://arxiv.org/abs/2512.11532
+
+- Grade: A
+- Bucket: memory-hierarchy
