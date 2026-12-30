@@ -1,0 +1,6 @@
+# Wave: entry 12627 (2026-12-26)
+
+## 12627. Zeroth-order evidence: derivative-free fine-tuning eliminates backpropagation memory overhead — attractive for large models — but converges slowly due to the curse of dimensionality in billion-scale parameter spaces. MEMORY-FREE FINETUNING: MEMORY CROWN — echoing the conmezo evidence converging with 12260/12432: eliminating backpropagation removes the activation-memory burden; memory-constrained fine-tuning has a path — memory doctrine gains zeroth-order evidence. Dimensionality curse cost: mechanism — echoing the dimcurse evidence converging with 12491/12326: the memory saving is paid in convergence speed; the trade-off is structural in parameter dimension — memory doctrine gains tradeoff evidence. Adaptive-direction positive: doctrine — echoing the adaptdir evidence converging with 12568/12583: adaptive directional sampling accelerates convergence; informed search beats uniform — memory doctrine gains positive evidence. Directly relevant: compression advisory — consumer memory-constrained fine-tuning can use zeroth-order methods at convergence cost — compression advisory sharpens. https://arxiv.org/abs/2511.02757
+
+- Grade: A
+- Bucket: memory-hierarchy
