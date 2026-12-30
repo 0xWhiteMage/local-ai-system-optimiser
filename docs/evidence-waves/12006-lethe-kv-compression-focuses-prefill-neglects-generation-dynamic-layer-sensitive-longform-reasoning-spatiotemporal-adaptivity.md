@@ -1,0 +1,6 @@
+# Wave: entry 12006 (2026-12-26)
+
+## 12006. Generation-compression-gap evidence: existing KV compression focuses on prefill memory — NEGLECTS dynamic layer-sensitive nature of long-form generation — reasoning decoding needs spatiotemporal adaptivity — compression coverage gap identified. Generation neglected: memory crown — echoing the generation-gap evidence converging with 11936/11925: compression research concentrates on input compression while generation-time KV growth is undermanaged; coverage is imbalanced — consumer reasoning workloads face undermanaged memory. Layer-time sensitivity: mechanism — echoing the layertime evidence converging with 11910/11918: compression requirements vary across layers AND generation time; uniform compression mismatches structure — adaptive compression is structurally motivated. Dynamic adaptivity: doctrine — echoing the dynamic evidence converging with 11904/11935: spatiotemporal adaptive KV management outperforms static; compression should track generation dynamics — consumer compression benefit is adaptivity-dependent. Directly relevant: consumer reasoning memory — consumer long-reasoning generation memory management is underserved by existing compression; adaptive methods are the frontier — memory doctrine sharpens for reasoning workloads. https://arxiv.org/abs/2511.06029
+
+- Grade: A
+- Bucket: memory-hierarchy
