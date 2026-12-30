@@ -1,0 +1,6 @@
+# Wave: entry 13290 (2026-12-26)
+
+## 13290. Theory evidence: softmax admits exact geometric modelling as a contact-geometric interface — negative-entropy and log-sum-exp potentials meet along a Legendrian seam on the probability simplex; bias-shift invariance is Reeb flow and the Fenchel-Young/KL gap measures distance to the seam. SOFTMAX HAS EXACT GEOMETRY: THEORY EVIDENCE — echoing the softmaxgeom evidence converging with 13288/13231/13049/13145: the theory cluster gains geometric-foundation evidence; another core operation joins the exact-mathematics inventory — compounding the gradient-descent-EM identity (13288): deep learning's apparently ad hoc operations are geometrically natural objects. Contact-seam mechanism: mechanism — echoing the seam evidence converging with 13288/13049: dual potential descriptions of the same map meet on a geometrically characterised surface; invariances become flows — theory gains mechanism evidence. Geometrise-the-primitives doctrine: doctrine — echoing the geomprim evidence converging with 13049/13145: architectural primitives deserve exact geometric characterisation; theory sharpens. Directly relevant: correctness — consumer architecture understanding gains geometric-foundation evidence — theory cluster deepens. https://arxiv.org/abs/2511.11573
+
+- Grade: B
+- Bucket: correctness-reliability
