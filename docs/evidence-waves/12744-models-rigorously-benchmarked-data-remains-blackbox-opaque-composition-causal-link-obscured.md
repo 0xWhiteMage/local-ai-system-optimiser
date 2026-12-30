@@ -1,0 +1,6 @@
+# Wave: entry 12744 (2026-12-26)
+
+## 12744. Data-blackbox evidence: while models are rigorously benchmarked, the data fueling them remains a black box — opaque composition, uncertain provenance, no systematic evaluation — hindering reproducibility and obscuring data-behavior causal links. MODEL-DATA ASYMMETRY: MEASUREMENT CROWN — echoing the opendata evidence converging with 12707/12373: measurement rigor is asymmetric; the input side of training is unmeasured — measurement-validity gains asymmetry evidence. Causal-link obscurity: mechanism — echoing the causlink evidence converging with 12570/12672: the causal link between data characteristics and model behaviors is obscured; curation science needs data measurement — data-curation experiment-candidate gains measurement evidence. Dataset-value benchmarking positive: doctrine — echoing the datavalue evidence converging with 12670/12674: systematic dataset-value arenas are constructible; data quality becomes measurable — data-curation experiment-candidate gains tooling evidence. Directly relevant: data-curation advisory — consumer dataset selection currently lacks measurement infrastructure — data-curation experiment-candidate strengthens. https://arxiv.org/abs/2512.14051
+
+- Grade: A
+- Bucket: measurement-validity
