@@ -1,0 +1,6 @@
+# Wave: entry 12051 (2026-12-26)
+
+## 12051. Mobile-collaborative evidence: mobile unified memory and narrow CPU-GPU performance gap create collaborative execution opportunity — synchronization overhead and execution-time prediction difficulty are the obstacles — heterogeneous mobile exploitation characterized. Mobile heterogeneity exploitable: MEMORY CROWN — echoing the mobile evidence converging with 12034/11876: unified-memory mobile SoCs enable CPU-GPU collaborative inference; architecture provides latent capability — consumer mobile hardware is underutilized. Synchronization costs: mechanism — echoing the sync evidence converging with 11988/11969: combining partial results across processors costs synchronization; collaboration isn't free — heterogeneous execution has coordination overhead. Prediction difficulty: doctrine — echoing the prediction evidence converging with 12050/11971: execution-time prediction across heterogeneous units is difficult; scheduling needs measurement — heterogeneous optimization requires runtime measurement. Directly relevant: consumer mobile — consumer mobile inference can exploit CPU+GPU jointly on unified memory; collaborative execution is architecturally supported — positioning evidence gains mobile-heterogeneity dimension. https://arxiv.org/abs/2510.21081
+
+- Grade: A
+- Bucket: memory-hierarchy
