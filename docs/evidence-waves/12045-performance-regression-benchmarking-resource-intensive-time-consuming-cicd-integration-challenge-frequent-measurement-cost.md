@@ -1,0 +1,6 @@
+# Wave: entry 12045 (2026-12-26)
+
+## 12045. Benchmark-cost evidence: frequent benchmarking is essential but resource-intensive and time-consuming — CI/CD integration is a major challenge — continuous performance measurement has cost structure — measurement economics evidence. Measurement costs: measurement crown — echoing the measurement-cost evidence converging with 11985/11854: performance measurement itself consumes significant resources; measurement isn't free — measurement-validity doctrine includes measurement economics. Regression detection: mechanism — echoing the regression evidence converging with 11952/11990: performance regressions require frequent measurement to detect; monitoring continuity matters — consumer long-running systems need measurement continuity. Integration difficulty: doctrine — echoing the integration evidence converging with 11974/11920: measurement integration into workflows is engineering-challenging; measurement adoption is friction-limited — consumer measurement practice faces integration friction. Directly relevant: optimiser measurement design — measurement frequency/continuity trades against measurement cost; the optimiser's measurement methodology should be cost-aware — measurement doctrine gains economics dimension. https://arxiv.org/abs/2510.18640
+
+- Grade: A
+- Bucket: measurement-validity
