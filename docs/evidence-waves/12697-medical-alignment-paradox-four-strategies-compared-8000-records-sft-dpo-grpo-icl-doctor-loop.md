@@ -1,0 +1,6 @@
+# Wave: entry 12697 (2026-12-26)
+
+## 12697. Medical-alignment evidence: systematic 8000-record evaluation of four alignment strategies (SFT, DPO, GRPO, ICL) against real-world medical reasoning — alignment with multifaceted clinical reasoning remains a major challenge. ALIGNMENT-STRATEGY COMPARISON: CORRECTNESS CROWN — echoing the medparadox evidence converging with 12619/12369: alignment strategy choice matters for clinical deployment; comparative evaluation at scale is feasible — correctness cluster gains strategy-comparison evidence. Dual-layer evaluation methodology: mechanism — echoing the duallayer evidence converging with 12370/12647: automatic benchmarks plus blinded doctor-in-the-loop assessment; layered evaluation reveals more — measurement-validity gains methodology evidence. Multifaceted-reasoning gap: doctrine — echoing the multifac evidence converging with 12334/12473: real-world reasoning is multifaceted; single-objective alignment misses clinical complexity — correctness cluster gains complexity evidence. Directly relevant: correctness — consumer high-stakes fine-tuning strategy choice has measured consequences — correctness cluster sharpens. https://arxiv.org/abs/2511.18084
+
+- Grade: A
+- Bucket: correctness-reliability
