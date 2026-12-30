@@ -1,0 +1,6 @@
+# Wave: entry 12675 (2026-12-26)
+
+## 12675. Selective-training evidence: PGD adversarial training applies identical iterative optimization to all samples despite unequal robustness contributions — selective perturbation of critical samples cuts cost. UNIFORM-TREATMENT WASTE: DATA-CURATION CROWN — echoing the seladv evidence converging with 12674/12534: uniform computation over heterogeneous-value samples wastes compute; contribution-proportional allocation is the efficient principle — data-curation experiment-candidate gains training-efficiency evidence. Margin-based selection positive: mechanism — echoing the marginsel evidence converging with 12672/12628: samples near decision boundaries contribute most; principled selection criteria exist — data-curation experiment-candidate gains selection evidence. Scaling-cost structure: doctrine — echoing the scalecost evidence converging with 12356/12260: iterative inner-loop costs scale poorly with uniform treatment; efficiency determines feasible robustness — memory doctrine gains robustness-cost evidence. Directly relevant: data-curation experiment-candidate — consumer adversarial/robust training can cut costs by selective computation — experiment-candidate sharpens. https://arxiv.org/abs/2512.22069
+
+- Grade: A
+- Bucket: memory-hierarchy
