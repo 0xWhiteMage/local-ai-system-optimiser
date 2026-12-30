@@ -1,0 +1,6 @@
+# Wave: entry 12504 (2026-12-26)
+
+## 12504. RL-scaling evidence: scaling RL exposes critical inefficiencies — zero-variance prompts waste rollouts, unstable importance sampling over long horizons, advantage inversion — production-scale honest negatives. RL INEFFICIENCY CATALOGUE: CORRECTNESS CROWN — echoing the rlscale evidence converging with 12479/12413: RL training at scale has multiple compounding inefficiencies; prompt selection is a first-order cost — correctness cluster gains RL-efficiency evidence. Advantage inversion: mechanism — echoing the advinv evidence converging with 12355/12358: standard reward models cause advantage inversion; reward quality caps training quality — correctness cluster gains reward-inversion evidence. Rollout systemic bottlenecks: doctrine — echoing the rolloutbot evidence converging with 12482/12356: systemic bottlenecks in rollout processing limit scaling; generation infrastructure is the constraint — memory doctrine gains rollout evidence. Directly relevant: correctness — consumer RL fine-tuning wastes compute on uninformative prompts; filtering is high-value — correctness cluster sharpens. https://arxiv.org/abs/2512.07710
+
+- Grade: A
+- Bucket: correctness-reliability
