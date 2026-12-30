@@ -1,0 +1,6 @@
+# Wave: entry 12579 (2026-12-26)
+
+## 12579. Priority-serving evidence: serving systems handle thousands of concurrent requests with diverse SLOs — inherent priority differences among clients are a critical yet overlooked dimension; existing schedulers fail to jointly optimize. PRIORITY BLINDNESS: MEASUREMENT CROWN — echoing the proserve evidence converging with 12566/12238: serving schedulers treat requests uniformly when value is heterogeneous; a whole optimization dimension is missing — measurement-validity gains priority evidence. Multi-priority scheduling positive: mechanism — echoing the multiprio evidence converging with 12568/12576: unified multi-priority scheduling improves both guarantees and utilization; workload-aware beats uniform — adaptive-selection experiment-candidate gains serving evidence. SLO-diversity structure: doctrine — echoing the slodiv evidence converging with 12319/12429: consumer serving quality is priority-structure-dependent; one-size scheduling mis-serves everyone — memory doctrine gains serving-structure evidence. Directly relevant: adaptive experiment-candidate — consumer inference serving benefits from priority-aware configuration — experiment-candidate sharpens. https://arxiv.org/abs/2512.12928
+
+- Grade: B+
+- Bucket: memory-hierarchy
