@@ -1,0 +1,6 @@
+# Wave: entry 12145 (2026-12-26)
+
+## 12145. AIGC-edge evidence: edge AIGC service requires joint optimization of generation AND transmission under end-to-end delay constraints — batch parallelism reduces per-step latency — service quality is pipeline-coupled. End-to-end coupling: memory crown — echoing the e2e evidence converging with 12047/12085: content serving quality depends on generation+transmission jointly; phase-isolated optimization misleads — consumer edge serving needs pipeline-level optimization. Batch parallelism benefit: mechanism — echoing the batchpar evidence converging with 12130/12015: batching enhances parallelism reducing per-unit latency; throughput-latency coupling is exploitable — consumer batch serving has efficiency structure. Delay-constrained quality: doctrine — echoing the delay evidence converging with 12133/12106: service quality maximization under delay constraints is the real objective; constraint-aware optimization is required — consumer serving optimization is constraint-driven. Directly relevant: consumer edge serving — consumer edge content-serving optimization should consider the full pipeline; generation and transmission interact — memory doctrine sharpens edge-serving guidance. https://arxiv.org/abs/2511.19847
+
+- Grade: A
+- Bucket: memory-hierarchy
