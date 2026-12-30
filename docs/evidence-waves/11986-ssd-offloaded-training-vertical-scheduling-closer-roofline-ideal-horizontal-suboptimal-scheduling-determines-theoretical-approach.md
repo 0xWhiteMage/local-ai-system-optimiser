@@ -1,0 +1,6 @@
+# Wave: entry 11986 (2026-12-26)
+
+## 11986. Scheduling-theory evidence: SSD-offloaded training scheduling order determines how closely the system approaches the roofline ideal — vertical scheduling beats horizontal — implementation scheduling determines theoretical-efficiency realization — scheduling is a first-order optimization. Scheduling determines efficiency: memory crown — echoing the scheduling evidence converging with 11973/11980: execution ordering determines memory-system efficiency; scheduling is as important as capacity — memory doctrine extends to scheduling order. Roofline gaps closeable: mechanism — echoing the roofline evidence converging with 11746/11956: real systems underperform roofline predictions but scheduling closes the gap; theoretical efficiency is approachable — optimization can approach theoretical bounds. I/O bottleneck: doctrine — echoing the io evidence converging with 11884/11889: SSD-offload is I/O-bound; storage bandwidth is the constraint — memory hierarchy optimization includes storage tier. Directly relevant: consumer offload — consumer SSD-offloaded workloads benefit from scheduling optimization; offload efficiency is scheduling-determined — memory doctrine sharpens offload guidance. https://arxiv.org/abs/2512.17570
+
+- Grade: A
+- Bucket: memory-hierarchy
