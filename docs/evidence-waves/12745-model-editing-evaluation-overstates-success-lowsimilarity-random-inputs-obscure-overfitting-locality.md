@@ -1,0 +1,6 @@
+# Wave: entry 12745 (2026-12-26)
+
+## 12745. Editing-evaluation evidence: existing model-editing evaluations overstate success by relying on low-similarity or random inputs — obscuring overfitting; comprehensive locality evaluation across multiple data types reveals transient blindness. EDITING-SUCCESS INFLATION: MEASUREMENT CROWN — echoing the transblind evidence converging with 12707/12664: editing benchmarks are gameable by input selection; success rates overstate real correction — measurement-validity gains editing evidence. Locality-framework positive: mechanism — echoing the localityfw evidence converging with 12666/12617: multi-dimensional locality evaluation exposes hidden failures; structured analysis corrects measurement — measurement-validity gains methodology evidence. Multimodal-editing risk: doctrine — echoing the mmedrisk evidence converging with 12409/12698: multimodal editing carries distinct failure modes; text-derived methods don't transfer — correctness cluster gains modality evidence. Directly relevant: measurement doctrine — consumer knowledge-editing tools overstate their reliability — measurement doctrine sharpens. https://arxiv.org/abs/2511.13243
+
+- Grade: A
+- Bucket: measurement-validity
