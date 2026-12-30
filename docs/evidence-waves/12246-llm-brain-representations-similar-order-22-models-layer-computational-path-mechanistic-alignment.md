@@ -1,0 +1,6 @@
+# Wave: entry 12246 (2026-12-26)
+
+## 12246. Brain-alignment evidence: LLMs and the brain generate representations in similar order across 22 models — layer progression parallels neural dynamics — mechanistic alignment is measurable. LLM-BRAIN PARALLEL: MEASUREMENT CROWN — echoing the brain evidence converging with 12182/12231: LLM computation parallels brain processing structurally; architecture converges on brain-like organization — measurement-validity gains cognitive-science dimension. Layer-order correspondence: mechanism — echoing the layerorder evidence converging with 12090/12091: initial layers parallel early brain processing; computation ordering is architecture-inherent — transformer processing has universal structure. Architecture-invariance: doctrine — echoing the archinv evidence converging with 12182/12183: the parallel holds across sizes and architectures; the organization is convergent — consumer models share structural processing. Directly relevant: measurement doctrine — LLM behavior is increasingly understood through cognitive-science methods; mechanistic understanding deepens — measurement doctrine gains interdisciplinary evidence. https://arxiv.org/abs/2512.01591
+
+- Grade: A
+- Bucket: measurement-validity
