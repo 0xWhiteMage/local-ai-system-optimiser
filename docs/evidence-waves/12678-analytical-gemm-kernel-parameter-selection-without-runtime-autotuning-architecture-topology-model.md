@@ -1,0 +1,6 @@
+# Wave: entry 12678 (2026-12-26)
+
+## 12678. Analytical-autotuning evidence: architectural parameters and cache-hierarchy models predict near-optimal GEMM kernel configurations without runtime autotuning — analytical approaches replace search. AUTOTUNING ELIMINATION: MEASUREMENT CROWN — echoing the tritonblas evidence converging with 12491/12330: principled architectural models beat empirical search; the configuration space is analytically navigable — measurement-validity gains analytical evidence. Topology-shape-blocking relationship: mechanism — echoing the topshape evidence converging with 12558/12466: architectural topology, matrix shapes, and blocking interact predictably; performance is modelable — measurement-validity gains modeling evidence. Deterministic compilation benefit: doctrine — echoing the detcomp evidence converging with 12617/12592: deterministic analytical compilation avoids autotuning variance and cost — memory doctrine gains deterministic evidence. Directly relevant: measurement doctrine — consumer GPU kernel performance is analytically predictable; autotuning isn't always necessary — measurement doctrine sharpens. https://arxiv.org/abs/2512.04226
+
+- Grade: A
+- Bucket: measurement-validity
