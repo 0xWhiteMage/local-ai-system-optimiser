@@ -1,0 +1,6 @@
+# Wave: entry 12079 (2026-12-26)
+
+## 12079. Checkpoint-compression evidence: checkpoint saving/loading optimization lacks comprehensive treatment across storage, memory, and fault tolerance — training infrastructure compression is underoptimized — adaptive stage-aware compression emerging. Training infrastructure costs: memory crown — echoing the checkpoint evidence converging with 12046/11881: training memory/storage overhead is a first-order cost; checkpoint management affects training economics — consumer fine-tuning faces storage-memory tradeoffs. Lossy-lossless tradeoff: mechanism — echoing the lossy evidence converging with 12019/12017: compression techniques differ in loss characteristics; compression choice affects recovery fidelity — infrastructure compression has its own quality tradeoffs. Stage-adaptive: doctrine — echoing the stage evidence converging with 12016/12006: training stages have different compression tolerance; adaptive compression outperforms static — adaptive methodology replicates in training infrastructure. Directly relevant: consumer training — consumer fine-tuning storage/memory costs are compressible but compression choice matters — memory doctrine extends to training-state management. https://arxiv.org/abs/2511.12376
+
+- Grade: A
+- Bucket: memory-hierarchy
