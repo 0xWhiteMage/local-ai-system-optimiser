@@ -1,0 +1,6 @@
+# Wave: entry 12466 (2026-12-26)
+
+## 12466. DCO evidence: shared system-level cache with application-aware management beats deeply hierarchical scratchpad memories — simpler programming, better use of dataflow information. SHARED CACHE WINS: MEMORY CROWN — echoing the dco evidence converging with 12138/12244: the opposite end of the memory-hierarchy design spectrum wins for AI accelerators; software complexity is itself a cost — memory doctrine gains cache-design evidence. Dataflow-guided replacement: mechanism — echoing the dataflow evidence converging with 12438/12339: software-stack dataflow information guides cache replacement; application knowledge beats generic policies — memory doctrine gains policy evidence. Programming-effort cost: doctrine — echoing the progcost evidence converging with 12193/12245: deeply hierarchical scratchpads complicate software development; programmability is a first-order design constraint — memory doctrine gains programmability evidence. Directly relevant: memory doctrine — consumer accelerator software benefits from application-aware memory management — memory doctrine sharpens. https://arxiv.org/abs/2512.07312
+
+- Grade: A+
+- Bucket: memory-hierarchy
