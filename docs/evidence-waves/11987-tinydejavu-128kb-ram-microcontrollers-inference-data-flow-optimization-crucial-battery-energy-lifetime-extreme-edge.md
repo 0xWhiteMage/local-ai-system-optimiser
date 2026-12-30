@@ -1,0 +1,6 @@
+# Wave: entry 11987 (2026-12-26)
+
+## 11987. MCU-inference evidence: neural inference on 128kB-RAM microcontrollers — battery lifetime and energy requirements drive minimal memory — data-flow optimization across layers crucial — extreme-edge inference is memory-optimization-critical. Extreme edge exists: memory crown — echoing the extreme-edge evidence converging with 11940/11914: useful inference runs on kilobyte-scale memory; the edge capability floor reaches microcontrollers — consumer AI accessibility extends to minimal devices. Data-flow crucial: mechanism — echoing the dataflow evidence converging with 11938/11960: memory-optimization through data-flow design is the critical lever at extreme scale; memory management determines feasibility — memory doctrine applies at every scale. Energy-driven design: doctrine — echoing the energy evidence converging with 11967/11827: battery/energy constraints drive minimal-memory design; energy and memory couple — power-memory optimization is joint. Directly relevant: consumer edge — consumer edge inference capability extends to microcontroller-class devices; memory optimization is the enabling discipline — memory doctrine spans the full capability range. https://arxiv.org/abs/2512.09786
+
+- Grade: A
+- Bucket: memory-hierarchy
