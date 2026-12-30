@@ -1,0 +1,6 @@
+# Wave: entry 12321 (2026-12-26)
+
+## 12321. Tool-training-cost evidence: training agents through direct tool interaction is prohibitively expensive and slow — 1.5B model can act as universal tool simulator — training economics favor simulation. TOOL TRAINING EXPENSIVE: MEMORY CROWN — echoing the tooltrain evidence converging with 12196/12237: agent training cost is interaction-dominated; real-world training is economically impractical — memory doctrine gains training-economics evidence. Simulation substitution: mechanism — echoing the substitution evidence converging with 12256/12110: small models can simulate tool environments for training; capability transfer through simulation works — small-model utility expands. Universal simulator: doctrine — echoing the universal evidence converging with 12182/12204: a single small model can simulate diverse tools; generalist simulation is possible — consumer training infrastructure simplification possible. Directly relevant: experiment-candidates — small-model capability evidence strengthens: 1.5B models can serve as infrastructure — the experiment domain is increasingly positive. https://arxiv.org/abs/2512.04535
+
+- Grade: A
+- Bucket: memory-hierarchy
