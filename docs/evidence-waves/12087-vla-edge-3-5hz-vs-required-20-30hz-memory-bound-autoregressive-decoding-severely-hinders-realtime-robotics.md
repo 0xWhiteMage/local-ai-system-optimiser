@@ -1,0 +1,6 @@
+# Wave: entry 12087 (2026-12-26)
+
+## 12087. VLA-edge evidence: vision-language-action models run at only 3-5 Hz on edge devices versus required 20-30 Hz control frequencies — MEMORY-BOUND autoregressive decoding is the cause — real-time robotic deployment severely hindered. MEMORY-BOUND ON EDGE: MEMORY CROWN — echoing the vlaedge evidence converging with 12051/12062: autoregressive inference is memory-bound on edge hardware; real-time requirements expose the memory wall — memory doctrine replicates in robotics. Order-of-magnitude gap: mechanism — echoing the gap evidence converging with 12075/11876: current edge inference is 4-10× too slow for real-time control; deployment gaps are quantitative — consumer edge deployment expectations need latency realism. Retraining-free optimization: doctrine — echoing the notrain evidence converging with 12078/12065: system-level inference acceleration without retraining is preferred; deployment-friendly optimization matters — consumer-accessible optimization is system-level. Directly relevant: consumer edge real-time — consumer edge deployment for interactive/real-time applications faces memory-bound latency walls; memory bandwidth is the upgrade that matters — memory doctrine sharpens edge expectations. https://arxiv.org/abs/2512.20276
+
+- Grade: A
+- Bucket: memory-hierarchy
