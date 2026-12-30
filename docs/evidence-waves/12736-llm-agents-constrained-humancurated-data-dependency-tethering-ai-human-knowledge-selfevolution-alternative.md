@@ -1,0 +1,6 @@
+# Wave: entry 12736 (2026-12-26)
+
+## 12736. Agent0 evidence: RL-trained LLM agents depend on human-curated data limiting scalability and tethering AI to human knowledge — fully autonomous self-evolution frameworks are the alternative. HUMAN-DATA TETHERING: CORRECTNESS CROWN — echoing the agent0 evidence converging with 12614/12516: human-data dependence caps agent capability; self-evolution is the scaling path but risks degeneration — correctness cluster gains scaling evidence. Fully-autonomous positive: mechanism — echoing the fullauto evidence converging with 12735/12615: zero-data self-evolution with tool-integrated reasoning is demonstrated; autonomy is technically feasible — small-model experiment-candidate gains autonomy evidence. Degeneration-tension counterpoint: doctrine — echoing the degentension evidence converging with 12614/12349: self-evolution promise must be weighed against documented degeneration; unguided evolution degrades — correctness cluster gains tension evidence. Directly relevant: correctness — consumer self-training agent loops carry both promise and degeneration risk — correctness cluster sharpens. https://arxiv.org/abs/2511.16043
+
+- Grade: A
+- Bucket: correctness-reliability
