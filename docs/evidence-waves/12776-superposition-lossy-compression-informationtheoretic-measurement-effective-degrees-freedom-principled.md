@@ -1,0 +1,6 @@
+# Wave: entry 12776 (2026-12-26)
+
+## 12776. Superposition-measurement evidence: superposition encodes multiple features as overlapping directions challenging interpretability, but principled measurement was lacking — information-theoretic frameworks using SAE entropy measure effective degrees of freedom. SUPERPOSITION QUANTIFIED: MEASUREMENT CROWN — echoing the supermeasure evidence converging with 12731/12417: the interpretability-blocking phenomenon becomes measurable; compression framing connects representation to information theory — measurement-validity gains superposition evidence. Lossy-compression framing: mechanism — echoing the lossycomp evidence converging with 12628/12724: superposition is lossy compression of features; information loss explains extraction difficulty — correctness cluster gains framing evidence. Measurement-prerequisite doctrine: doctrine — echoing the measurepre evidence converging with 12491/12758: measuring superposition precedes managing it; quantification enables progress — measurement-validity gains prerequisite evidence. Directly relevant: measurement doctrine — consumer interpretability tools measure compressed representations — measurement doctrine sharpens. https://arxiv.org/abs/2512.13568
+
+- Grade: A
+- Bucket: measurement-validity
