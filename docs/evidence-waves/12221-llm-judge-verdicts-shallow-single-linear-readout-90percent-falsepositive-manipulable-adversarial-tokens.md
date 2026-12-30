@@ -1,0 +1,6 @@
+# Wave: entry 12221 (2026-12-26)
+
+## 12221. Judge-shallowness evidence: LLM-as-judge binary verdicts reduce to a single linear readout on one hidden state — >90% false-positive rate achievable with simple tokens — judge decisions are fundamentally manipulable. JUDGES ARE SHALLOW: CORRECTNESS CROWN — echoing the shallow evidence converging with 12203/12213: judge verdicts are surface-level linear functions easily manipulated; RLHF reward signals are gameable — consumer reliance on judged evaluations is fundamentally insecure. No optimization needed: mechanism — echoing the noopt evidence converging with 11937/12098: manipulation succeeds without gradient optimization or manual seeding; the vulnerability is structural — judge systems are insecure by architecture. Ensemble manipulation: doctrine — echoing the ensemble evidence converging with 12098/12068: the attack works across model families and datasets; the vulnerability is universal — consumer LLM-judge deployment is insecure broadly. Directly relevant: correctness — RLHF-trained model evaluations can be manipulated; consumer trust in judged comparisons is misplaced — correctness doctrine gains security dimension. https://arxiv.org/abs/2512.17375
+
+- Grade: A+
+- Bucket: correctness-reliability
