@@ -1,0 +1,6 @@
+# Wave: entry 11965 (2026-12-26)
+
+## 11965. Fragmentation evidence: hardware-level GPU partitioning creates SEVERE fragmentation in multi-tenant clouds — isolation benefits trade against utilization — fixed partitioning causes scheduling rigidity — memory fragmentation replication at fleet level. Isolation costs utilization: memory crown — echoing the fragmentation evidence converging with 11688/11807: hardware partitioning wastes capacity through fragmentation; strong isolation has utilization cost — resource sharing design is tradeoff-coupled. Fixed vs dynamic: mechanism — echoing the fixed evidence converging with 11963/11932: fixed resource allocation mismatches variable workloads; static partitioning wastes — adaptive allocation is superior but complex. Scheduling rigidity: doctrine — echoing the rigidity evidence converging with 11920/11945: rigid infrastructure constrains optimization; flexibility has utilization value — consumer multi-workload systems benefit from flexible allocation. Directly relevant: consumer memory planning — consumer multi-workload memory allocation faces fragmentation tradeoffs; partitioning decisions have utilization costs — memory doctrine extends to partitioning. https://arxiv.org/abs/2511.18906
+
+- Grade: A
+- Bucket: memory-hierarchy
