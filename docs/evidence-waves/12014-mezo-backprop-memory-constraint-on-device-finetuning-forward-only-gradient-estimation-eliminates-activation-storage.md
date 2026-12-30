@@ -1,0 +1,6 @@
+# Wave: entry 12014 (2026-12-26)
+
+## 12014. Zeroth-order evidence: backpropagation memory overhead severely limits deployable model size on-device — zeroth-order forward-only gradient estimation eliminates activation storage — on-device fine-tuning frontier advances — memory-efficient training methodology. Backprop memory-bound: memory crown — echoing the backprop evidence converging with 11881/11895: training memory requirements exceed inference by activation/optimizer storage; fine-tuning is memory-multiplied — consumer on-device training is memory-constrained. Forward-only training: mechanism — echoing the forwardonly evidence converging with 11903/11936: gradient estimation without backprop eliminates activation storage; training memory can approach inference memory — memory-efficient training methodology exists. Edge adaptation: doctrine — echoing the edgeadapt evidence converging with 11996/11939: on-device adaptation capability enables personalized edge AI; local learning is becoming feasible — consumer positioning extends to on-device adaptation. Directly relevant: consumer fine-tuning — consumer on-device fine-tuning memory constraints are being engineered away; memory-efficient training expands capability — positioning evidence gains training-methodology depth. https://arxiv.org/abs/2511.11362
+
+- Grade: A
+- Bucket: memory-hierarchy
