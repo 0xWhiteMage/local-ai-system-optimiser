@@ -1,0 +1,6 @@
+# Wave: entry 12091 (2026-12-26)
+
+## 12091. Outlier-criticality evidence: uniform quantization degrades significantly because few outlier weights are critical for accuracy — weight importance is extremely concentrated — calibration-free outlier-aware methods emerging — compression structure evidence. Importance concentrated: compression crown — echoing the outlier evidence converging with 12065/11765: model accuracy depends on a small fraction of critical weights; uniform treatment destroys them — compression must be importance-aware. Calibration dependence again: mechanism — echoing the caldep evidence converging with 12078/12072: state-of-the-art methods rely on calibration data; data-dependent compression is deployment-limited — compression practicality constraints replicate. Commodity deployment driver: doctrine — echoing the commodity evidence converging with 12075/12034: commodity-hardware deployment drives compression research; consumer hardware constraints motivate the field — consumer-positioning validation continues. Directly relevant: compression experiment-candidate — importance-aware compression is validated as the key methodology; consumer users should prefer outlier-aware methods — advisory content sharpens. https://arxiv.org/abs/2512.01343
+
+- Grade: A
+- Bucket: memory-hierarchy
