@@ -1,0 +1,6 @@
+# Wave: entry 12125 (2026-12-26)
+
+## 12125. Placement-challenge evidence: heterogeneous and dynamic computing resources pose significant challenges to optimal microservice placement — cloud-edge continuum needs adaptive rescheduling — dynamic resource optimization is hard. Placement is dynamic-hard: measurement crown — echoing the placement evidence converging with 12040/12018: optimal placement in heterogeneous continuums is a dynamic optimization problem; static placement degrades — consumer distributed deployment needs adaptive management. Latency-scalability tension: mechanism — echoing the latsc evidence converging with 12102/12123: cloud scalability and edge responsiveness must be composed; neither alone satisfies latency-sensitive applications — hybrid architecture necessity replicates. Continuous adaptation: doctrine — echoing the continuous evidence converging with 12056/12001: dynamic environments require continuous rescheduling; one-time optimization decays — consumer deployment optimization is an ongoing process. Directly relevant: consumer deployment — consumer hybrid deployments need continuous adaptive management; static configurations degrade as conditions change — measure-first doctrine extends to operational continuity. https://arxiv.org/abs/2510.06675
+
+- Grade: A
+- Bucket: measurement-validity
