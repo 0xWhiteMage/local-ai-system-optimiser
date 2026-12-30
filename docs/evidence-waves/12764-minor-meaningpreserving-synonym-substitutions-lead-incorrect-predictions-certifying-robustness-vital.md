@@ -1,0 +1,6 @@
+# Wave: entry 12764 (2026-12-26)
+
+## 12764. Synonym-fragility evidence: even minor meaning-preserving changes such as synonym substitutions lead to incorrect predictions — certifying robustness against adversarial prompts is vital but existing approaches are limited. SURFACE-FORM FRAGILITY: CORRECTNESS CROWN — echoing the clucert evidence converging with 12607/12408: meaning-preserving surface changes break predictions; semantic understanding is surface-bound — correctness cluster gains fragility evidence. Certification-difficulty: mechanism — echoing the certdiff evidence converging with 12617/12468: robustness certification methods are limited for language; formal guarantees are hard for discrete inputs — correctness cluster gains certification evidence. Widespread-adoption stakes: doctrine — echoing the adoption evidence converging with 12719/12526: widespread daily-application adoption raises fragility stakes; robustness gaps affect real users — correctness cluster gains stakes evidence. Directly relevant: correctness — consumer applications are fragile to input paraphrasing — correctness cluster sharpens. https://arxiv.org/abs/2512.08967
+
+- Grade: B+
+- Bucket: correctness-reliability
