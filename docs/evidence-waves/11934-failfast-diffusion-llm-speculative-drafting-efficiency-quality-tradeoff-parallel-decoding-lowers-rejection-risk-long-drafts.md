@@ -1,0 +1,6 @@
+# Wave: entry 11934 (2026-12-26)
+
+## 11934. Speculation-drafting evidence: diffusion LLMs as speculative drafters — parallel decoding lowers rejection risk enabling longer drafts — efficiency-quality tradeoffs in generation paradigms — speculation design space extends across model architectures. Speculation design evolves: memory crown — echoing the speculation evidence converging with 11907/11918: drafting strategy determines speculation benefit; architectural diversity expands the design space — speculation methodology continues advancing. Rejection economics: mechanism — echoing the rejection evidence converging with 11573/11791: draft rejection cost structures speculation benefit; parallel generation changes the economics — speculation benefit is architecture-dependent. Tradeoffs inherent: doctrine — echoing the tradeoff evidence converging with 11924/11883: efficiency-quality tradeoffs pervade generation paradigms; no free acceleration — consumer speedup expectations should account for tradeoffs. Directly relevant: consumer speculation — consumer speculative-decoding benefit depends on drafting architecture; technique diversity is increasing — speculation guidance requires architecture awareness. https://arxiv.org/abs/2512.20573
+
+- Grade: A
+- Bucket: memory-hierarchy
