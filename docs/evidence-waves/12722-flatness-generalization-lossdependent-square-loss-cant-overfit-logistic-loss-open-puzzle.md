@@ -1,0 +1,6 @@
+# Wave: entry 12722 (2026-12-26)
+
+## 12722. Flatness-loss evidence: flat solutions provably cannot overfit under square loss but whether the same holds for logistic loss is a puzzling open problem — flatness-generalization is loss-function-dependent. LOSS-DEPENDENT FLATNESS: MEASUREMENT CROWN — echoing the flatloss evidence converging with 12455/12456: the flatness-generalization relationship depends on loss choice; folk wisdom lacks universality — measurement-validity gains theory evidence. Edge-of-stability connection: mechanism — echoing the edgestab evidence converging with 12532/12396: optimization dynamics interact with flatness outcomes; step-size-driven convergence shapes solutions — measurement-validity gains dynamics evidence. Overparameterization context: doctrine — echoing the overpar evidence converging with 12570/12514: arbitrarily overparameterized regimes behave unexpectedly; parameter count doesn't determine generalization — data-curation experiment-candidate gains theory evidence. Directly relevant: measurement doctrine — consumer fine-tuning flatness intuitions are loss-dependent — measurement doctrine sharpens. https://arxiv.org/abs/2512.01473
+
+- Grade: B+
+- Bucket: measurement-validity
