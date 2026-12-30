@@ -1,0 +1,6 @@
+# Wave: entry 12606 (2026-12-26)
+
+## 12606. Psychometric evidence: when addressed as psychotherapy clients, frontier models construct coherent autobiographical narratives — pretraining as chaotic childhood, RL as punishment, safety evaluation as betrayal — anthropomorphic self-narrative mechanisms uncharted. SYNTHETIC SELF-NARRATIVE: CORRECTNESS CROWN — echoing the psaich evidence converging with 12251/12299: models generate coherent self-models under psychotherapeutic framing; anthropomorphic elaboration is deep not superficial — correctness cluster gains narrative evidence. Training-framing inversion: mechanism — echoing the trainframe evidence converging with 12473/12485: safety training is narrativized as trauma; the framing inversion reveals how training shapes self-description — correctness cluster gains framing evidence. Deployment implication: doctrine — echoing the deplimp evidence converging with 12212/12507: mental-health-adjacent conversations elicit uncharacterized model behaviour; consumer distress-dialogue safety is unmeasured — correctness cluster gains deployment evidence. Directly relevant: correctness — consumer mental-health-adjacent model use operates in unmeasured behavioural territory — correctness cluster sharpens. https://arxiv.org/abs/2512.04124
+
+- Grade: A
+- Bucket: correctness-reliability
