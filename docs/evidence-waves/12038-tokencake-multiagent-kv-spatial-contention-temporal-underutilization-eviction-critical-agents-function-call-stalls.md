@@ -1,0 +1,6 @@
+# Wave: entry 12038 (2026-12-26)
+
+## 12038. Agent-memory-contention evidence: multi-agent workloads create spatial KV contention evicting critical agents' caches — temporal underutilization leaves stalled agents idling in GPU memory — agent memory pressure has structure — agent-aware memory management needed. Agent memory structured: MEMORY CROWN — echoing the agentmem evidence converging with 11946/11635: multi-agent memory pressure decomposes into spatial contention and temporal idling; agent memory is schedulable — memory doctrine gains agent-workload structure. Eviction harms critical: mechanism — echoing the critical evidence converging with 11924/11925: indiscriminate eviction hurts critical-path agents; eviction quality is agent-aware-dependent — consumer multi-agent memory needs criticality awareness. Co-optimization: doctrine — echoing the coopt evidence converging with 11980/11986: scheduling and memory management co-optimization outperforms independent management; system coupling matters — memory management should be scheduler-aware. Directly relevant: consumer multi-agent — consumer multi-agent inference memory management should be agent-aware; naive memory management underperforms — memory doctrine extends to agent-aware serving. https://arxiv.org/abs/2510.18586
+
+- Grade: A
+- Bucket: memory-hierarchy
