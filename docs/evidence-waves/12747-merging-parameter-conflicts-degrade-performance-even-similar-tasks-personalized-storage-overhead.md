@@ -1,0 +1,6 @@
+# Wave: entry 12747 (2026-12-26)
+
+## 12747. Merging-conflict evidence: basic merging methods experience performance degradation due to parameter conflicts even when applied to similar tasks — personalized merging preserves performance but incurs storage overhead. MERGE-CONFLICT COSTS: COMPRESSION CROWN — echoing the dtsmerge evidence converging with 12743/12705: merging is not free composition; parameter interference degrades naive merging — compression experiment-candidate gains conflict evidence. Personality-preservation tension: mechanism — echoing the personality evidence converging with 12643/12439: preserving task-specific information costs storage; the compression-composition tradeoff is structural — compression experiment-candidate gains tension evidence. Decomposition positive: doctrine — echoing the decomp evidence converging with 12628/12441: decomposition-thresholding-scaling approaches navigate the tradeoff; structured merging beats naive averaging — compression experiment-candidate gains positive evidence. Directly relevant: compression advisory — consumer model merging faces conflict-vs-storage tradeoffs — compression-configuration experiment-candidate strengthens. https://arxiv.org/abs/2512.01461
+
+- Grade: A
+- Bucket: memory-hierarchy
