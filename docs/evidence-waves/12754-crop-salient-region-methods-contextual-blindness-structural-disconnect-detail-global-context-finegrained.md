@@ -1,0 +1,6 @@
+# Wave: entry 12754 (2026-12-26)
+
+## 12754. Contextual-blindness evidence: crop-based methods introduce structural disconnect between high-fidelity cropped details and broader global context — named Contextual Blindness limits precision-demanding multimodal tasks. DETAIL-CONTEXT TRADEOFF: CORRECTNESS CROWN — echoing the visualfunnel evidence converging with 12698/12409: resolution enhancement destroys context integration; precision methods create new failure modes — correctness cluster gains multimodal evidence. Structural disconnect mechanism: mechanism — echoing the disconnect evidence converging with 12575/12518: architectural separation of detail and context prevents fusion; preprocessing choices shape representation — correctness cluster gains mechanism evidence. Finegrained-perception limit: doctrine — echoing the finegrain evidence converging with 12422/12636: fine-grained perception remains a frontier limitation; impressive reasoning doesn't include precise perception — correctness cluster gains perception evidence. Directly relevant: correctness — consumer multimodal precision tasks face detail-context tradeoffs — correctness cluster sharpens. https://arxiv.org/abs/2512.10362
+
+- Grade: A
+- Bucket: correctness-reliability
