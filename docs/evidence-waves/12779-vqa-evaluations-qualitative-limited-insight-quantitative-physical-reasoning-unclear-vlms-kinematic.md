@@ -1,0 +1,6 @@
+# Wave: entry 12779 (2026-12-26)
+
+## 12779. Quantitative-reasoning evidence: existing physical-reasoning evaluations are predominantly VQA-based and qualitative — offering limited insight into whether models can quantitatively infer kinematic quantities; quantitative measurement reveals the gap. QUALITATIVE-EVALUATION INSUFFICIENCY: MEASUREMENT CROWN — echoing the quantiphy evidence converging with 12765/12686: passing qualitative tests doesn't demonstrate quantitative capability; evaluation granularity determines what's proven — measurement-validity gains granularity evidence. Physical-world grounding need: mechanism — echoing the physground evidence converging with 12419/12698: generalist agents need quantitative physical understanding; language-mediated reasoning may not ground quantities — correctness cluster gains grounding evidence. First-benchmark positive: doctrine — echoing the firstbench evidence converging with 12748/12770: quantitative benchmarks expose capability gaps qualitative ones hide; measurement innovation reveals truth — measurement-validity gains positive evidence. Directly relevant: measurement doctrine — consumer embodied/physics AI expectations need quantitative calibration — measurement doctrine sharpens. https://arxiv.org/abs/2512.19526
+
+- Grade: A
+- Bucket: measurement-validity
