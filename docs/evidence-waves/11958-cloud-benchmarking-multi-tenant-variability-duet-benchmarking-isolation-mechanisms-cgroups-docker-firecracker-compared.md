@@ -1,0 +1,6 @@
+# Wave: entry 11958 (2026-12-26)
+
+## 11958. Benchmark-isolation evidence: cloud benchmarking suffers multi-tenant performance variability — even synchronized duet benchmarking needs isolation — cgroups/pinning, containers, microVMs compared — measurement methodology for noisy environments characterized. Contention corrupts measurement: measurement crown — echoing the contention evidence converging with 11698/11725: multi-tenant resource contention introduces measurement variability; shared environments corrupt benchmarks — cloud measurement validity is environment-dependent. Isolation partially helps: mechanism — echoing the isolation evidence converging with 11883/11710: isolation mechanisms reduce but don't eliminate interference; measurement quality is engineering-dependent — benchmark methodology requires infrastructure control. Methodology comparison: doctrine — echoing the methodology evidence converging with 11873/11854: isolation strategies are comparable and measurable; measurement methodology is itself measurable — consumer benchmarking can be methodology-aware. Directly relevant: consumer benchmarking — consumer benchmark results depend on measurement environment control; noisy measurements mislead — the optimiser's measurement methodology guidance is validated. https://arxiv.org/abs/2511.03533
+
+- Grade: A
+- Bucket: measurement-validity
