@@ -1,0 +1,6 @@
+# Wave: entry 12163 (2026-12-26)
+
+## 12163. Epistemic-calibration evidence: LLM epistemic calibration remains poorly understood — prediction markets with verifiable real-world outcomes test genuine uncertainty quantification — calibration evaluation innovation. CALIBRATION UNKNOWN AT FRONTIER: CORRECTNESS CROWN — echoing the epistemic evidence converging with 11993/11950: models' uncertainty quantification about future events is unevaluated; static knowledge benchmarks don't test calibration — consumer trust in model confidence is unvalidated. Real-world verification: mechanism — echoing the realworld evidence converging with 12001/11948: post-cutoff verifiable outcomes enable true calibration measurement; evaluation methodology is advancing — measurement validity improves for uncertainty. Confidence-accuracy match: doctrine — echoing the confacc evidence converging with 11843/11937: calibrated confidence should match actual accuracy; misalignment is the failure mode — consumer interpretation of model confidence requires calibration evidence. Directly relevant: consumer trust — consumer users shouldn't interpret model confidence as calibrated probability; uncertainty communication is unreliable — correctness doctrine sharpens trust guidance. https://arxiv.org/abs/2512.16030
+
+- Grade: A
+- Bucket: measurement-validity
