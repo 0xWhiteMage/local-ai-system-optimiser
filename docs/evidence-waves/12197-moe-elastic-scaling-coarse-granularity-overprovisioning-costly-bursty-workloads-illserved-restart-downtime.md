@@ -1,0 +1,6 @@
+# Wave: entry 12197 (2026-12-26)
+
+## 12197. MoE-elastic evidence: MoE elastic serving faces coarse granularity and costly overprovisioning — horizontal scaling provisions entire replicas — bursty workloads ill-served — scaling infrastructure mismatch documented. MOE SCALING RIGID: MEMORY CROWN — echoing the moescale evidence converging with 11981/12052: MoE scaling granularity is coarse and slow; elastic response to demand is infrastructure-limited — consumer MoE serving faces scaling economics. Overprovisioning cost: mechanism — echoing the overprov evidence converging with 12033/12123: replica-granular scaling forces costly overprovisioning; capacity granularity determines waste — consumer serving economics are granularity-sensitive. Bursty mismatch: doctrine — echoing the bursty evidence converging with 12054/12048: bursty short-lived workloads defeat replica-scale provisioning; demand variability mismatches supply granularity — consumer variable-demand serving is structurally inefficient. Directly relevant: consumer serving — consumer users serving variable workloads face overprovisioning costs; fine-grained elasticity is infrastructure-dependent — memory doctrine sharpens serving-economics guidance. https://arxiv.org/abs/2510.02613
+
+- Grade: A
+- Bucket: memory-hierarchy
