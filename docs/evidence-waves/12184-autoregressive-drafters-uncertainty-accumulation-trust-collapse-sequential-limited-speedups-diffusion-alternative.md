@@ -1,0 +1,6 @@
+# Wave: entry 12184 (2026-12-26)
+
+## 12184. Drafter-limits evidence: autoregressive draft models suffer step-wise uncertainty accumulation causing progressive trust collapse with target model — sequential drafting inherently limits speedups — speculation limits mechanistically characterized. SPECULATION'S FUNDAMENTAL LIMIT: MEMORY CROWN — echoing the drafter evidence converging with 12069/12082: speculation speedup is bounded by drafter uncertainty compounding over steps; the draft-verify gap grows with draft length — speculation has mechanistic ceilings. Trust collapse: mechanism — echoing the trust evidence converging with 12116/12002: drafter-target agreement decays with speculation depth; acceptance rates fall as drafts lengthen — speculation depth is quality-limited. Diffusion drafting: doctrine — echoing the diffusion evidence converging with 12161/12171: diffusion models offer parallel drafting without sequential accumulation; alternative generation paradigms help — speculation methodology is diversifying. Directly relevant: consumer speculation — consumer users should know speculation speedups are mechanistically bounded; deeper speculation isn't linearly better — memory doctrine sharpens speculation expectations. https://arxiv.org/abs/2512.15176
+
+- Grade: A+
+- Bucket: memory-hierarchy
