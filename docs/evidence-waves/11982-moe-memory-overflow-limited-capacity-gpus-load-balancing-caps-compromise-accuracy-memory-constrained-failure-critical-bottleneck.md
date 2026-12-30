@@ -1,0 +1,6 @@
+# Wave: entry 11982 (2026-12-26)
+
+## 11982. MoE-memory evidence: MoE training faces critical memory bottleneck from routing load imbalance — memory overflow on limited-capacity GPUs — capacity-capping load balancing compromises accuracy AND fails on memory-constrained hardware — memory limits bind MoE. Memory binds MoE: memory crown — echoing the moe-memory evidence converging with 11890/11885: MoE memory costs dominate feasibility on constrained hardware; expert parallelism is memory-hungry — consumer MoE deployment is memory-limited. Accuracy-capacity tradeoff: mechanism — echoing the tradeoff evidence converging with 11924/11847: memory-relief techniques compromise model accuracy; memory management isn't free — consumer memory optimization has quality costs. Scheduling solutions: doctrine — echoing the scheduling evidence converging with 11980/11973: fine-grained memory-aware scheduling mitigates without accuracy loss; intelligent management helps — memory constraints are partially engineering-tractable. Directly relevant: consumer MoE — consumer MoE deployment faces memory-overflow risk; capacity-constrained hardware needs memory-aware scheduling — memory doctrine sharpens for MoE workloads. https://arxiv.org/abs/2511.21431
+
+- Grade: A
+- Bucket: memory-hierarchy
