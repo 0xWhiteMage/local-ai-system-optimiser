@@ -1,0 +1,6 @@
+# Wave: entry 12023 (2026-12-26)
+
+## 12023. Task-precision evidence: tasks differ in precision tolerance — understanding tasks tolerate reduced precision more than generation — conventional quantization incompatible across bit-widths — flexible precision needed — compression should be task-matched. Precision need varies: compression crown — echoing the precisionvary evidence converging with 11923/11905: compression tolerance depends on task type; uniform precision mismatches workload diversity — consumer compression should match precision to task. Generation fragile: mechanism — echoing the genfragile evidence converging with 12006/12004: generation tasks are precision-sensitive; output quality degrades with compression — consumer generative workloads need precision caution. Bit-width rigidity: doctrine — echoing the rigidity evidence converging with 12017/11997: fixed bit-width quantization lacks deployment flexibility; precision adaptability is architecturally limited — compression infrastructure constrains deployment options. Directly relevant: consumer compression — consumer compression precision should be task-dependent; generation-quality-sensitive use cases need higher precision — compression guidance gains task-dependence evidence. https://arxiv.org/abs/2511.13147
+
+- Grade: A
+- Bucket: quantization-compression
