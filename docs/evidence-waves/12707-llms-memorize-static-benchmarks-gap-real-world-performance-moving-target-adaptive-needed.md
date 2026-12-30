@@ -1,0 +1,6 @@
+# Wave: entry 12707 (2026-12-26)
+
+## 12707. Benchmark-carpentry evidence: LLMs memorize static benchmarks causing a gap between benchmark results and real-world performance — evaluation is a moving target requiring continuous adaptive frameworks. STATIC-MEMORIZATION GAP: MEASUREMENT CROWN — echoing the benchcarp evidence converging with 12664/12429: static benchmarks are memorizable; benchmark performance overstates deployment capability — measurement-validity gains memorization evidence. Moving-target evaluation: mechanism — echoing the movetarg evidence converging with 12609/12407: architecture/scale/dataset evolution makes evaluation chasing; benchmarks age against frontier models — measurement-validity gains evolution evidence. Adaptive-framework need: doctrine — echoing the adaptframe evidence converging with 12213/12647: continuous adaptive benchmarking is needed; one-shot benchmark construction is insufficient — measurement-validity gains framework evidence. Directly relevant: measurement doctrine — consumer benchmark numbers systematically overstate real-world performance — measurement doctrine sharpens. https://arxiv.org/abs/2512.11588
+
+- Grade: A
+- Bucket: measurement-validity
