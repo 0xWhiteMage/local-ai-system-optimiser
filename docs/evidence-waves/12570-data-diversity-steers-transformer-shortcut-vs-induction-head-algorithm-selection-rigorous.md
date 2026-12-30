@@ -1,0 +1,6 @@
+# Wave: entry 12570 (2026-12-26)
+
+## 12570. Algorithm-selection evidence: transformers can implement generalizable algorithms or positional shortcuts — pretraining data distribution steers which one is learned, with rigorous gradient-training analysis. DATA-STEERS-ALGORITHM: CORRECTNESS CROWN — echoing the shortcut evidence converging with 12467/12485: the same architecture learns fundamentally different algorithms depending on data; behaviour is data-determined not architecture-determined — correctness cluster gains algorithm-selection evidence. Shortcut-vs-general mechanism: mechanism — echoing the shortcutgen evidence converging with 12532/12395: positional shortcuts compete with induction heads; data diversity determines which wins — correctness cluster gains mechanism evidence. Consumer fine-tuning implication: doctrine — echoing the convfin evidence converging with 12325/12328: small data-distribution choices during consumer fine-tuning can steer models toward shortcut or general algorithms; curation quality shapes mechanism not just surface — data-curation experiment-candidate gains mechanistic evidence. Directly relevant: correctness — consumer fine-tuning data composition determines whether models learn shortcuts or generalize — correctness cluster sharpens. https://arxiv.org/abs/2512.18634
+
+- Grade: A+
+- Bucket: correctness-reliability
