@@ -1,0 +1,6 @@
+# Wave: entry 12761 (2026-12-26)
+
+## 12761. Benchmarking-critique evidence: current benchmarking practices fail to identify factors responsible for performance differences — contradictory empirical results and overlooked design dimensions slow down real progress. FACTOR-ATTRIBUTION FAILURE: MEASUREMENT CROWN — echoing the benchpos evidence converging with 12756/12707: benchmark proliferation without factor isolation produces noise; architecture counts grow while understanding stalls — measurement-validity gains critique evidence. Contradictory-results symptom: mechanism — echoing the contrad evidence converging with 12455/12491: contradictory empirical results signal confounded comparison; literature can't resolve design questions — measurement-validity gains symptom evidence. Design-dimension blindness: doctrine — echoing the designdim evidence converging with 12712/12688: crucial design dimensions are overlooked in comparison; controlled factor isolation is needed — measurement-validity gains methodology evidence. Directly relevant: measurement doctrine — consumer architecture comparisons embed hidden confounds — measurement doctrine sharpens. https://arxiv.org/abs/2512.22702
+
+- Grade: A
+- Bucket: measurement-validity
