@@ -1,0 +1,6 @@
+# Wave: entry 12682 (2026-12-26)
+
+## 12682. Privileged-RL evidence: privileged information about a physical system affects policy discovery when training RL directly in the physical world — chaotic difficult-to-simulate systems are learnable with appropriate information access. PRIVILEGED-INFO EFFECT: MEASUREMENT CROWN — echoing the privinfo evidence converging with 12321/12415: information access during training determines what is learnable; the training-environment design matters — measurement-validity gains information-access evidence. Physical-world training: mechanism — echoing the phystrain evidence converging with 12648/12295: direct physical-world RL training is feasible for chaotic systems; sim-to-real isn't the only path — measurement-validity gains training evidence. Baseline-recipe comparison: doctrine — echoing the baserec evidence converging with 12470/12491: decades-old experimental baselines provide comparison anchors; new methods must beat established practice — measurement-validity gains baseline evidence. Directly relevant: measurement doctrine — consumer physical-world RL faces information-access design decisions — measurement doctrine sharpens. https://arxiv.org/abs/2512.08463
+
+- Grade: B+
+- Bucket: measurement-validity
