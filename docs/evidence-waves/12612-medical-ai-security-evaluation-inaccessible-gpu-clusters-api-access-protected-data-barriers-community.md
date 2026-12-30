@@ -1,0 +1,6 @@
+# Wave: entry 12612 (2026-12-26)
+
+## 12612. Medical-security-access evidence: systematic evaluation of medical LLM adversarial robustness remains inaccessible — existing security benchmarks require GPU clusters, commercial API access, or protected health data. SECURITY-EVALUATION INEQUALITY: MEASUREMENT CROWN — echoing the medsec evidence converging with 12216/12369: security measurement is gated by infrastructure access; the research community can't participate — measurement-validity gains access-inequality evidence. Reproducible-framework positive: mechanism — echoing the reproframe evidence converging with 12580/12568: realistic-resource reproducible frameworks exist; evaluation accessibility is improvable — measurement-validity gains positive evidence. Deployment-evaluation asymmetry: doctrine — echoing the depasym evidence converging with 12370/12217: deployment outpaces evaluation accessibility; unmeasured deployment is the default — measurement-validity gains asymmetry evidence. Directly relevant: measurement doctrine — consumer-facing domain evaluation is often impossible for independent verifiers; trust requirements increase — measurement doctrine sharpens. https://arxiv.org/abs/2512.08185
+
+- Grade: A
+- Bucket: measurement-validity
