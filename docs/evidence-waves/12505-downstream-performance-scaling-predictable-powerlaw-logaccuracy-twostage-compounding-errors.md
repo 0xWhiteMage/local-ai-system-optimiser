@@ -1,0 +1,6 @@
+# Wave: entry 12505 (2026-12-26)
+
+## 12505. Downstream-scaling evidence: downstream task performance IS predictable by power laws in log accuracy — two-stage procedures compound errors — direct framework extrapolates better. DOWNSTREAM SCALING LAWS: MEASUREMENT CROWN — echoing the downstream evidence converging with 12396/12471: predicting benchmark performance from training budget is reliable when done directly; the unpredictability view is outdated — measurement-validity gains scaling-methodology evidence. Compounding-error mechanism: mechanism — echoing the compounding evidence converging with 12326/12204: two-stage procedures are prone to compounding errors; indirect estimation degrades — measurement-validity gains error-propagation evidence. Fixed-ratio simplification: doctrine — echoing the fixedratio evidence converging with 12455/12368: fixed token-to-parameter ratio yields simple power-law behaviour; scaling relationships are cleaner than believed — measurement-validity gains simplification evidence. Directly relevant: measurement doctrine — consumer model-size decisions can use direct scaling prediction; capability forecasting is feasible — measurement doctrine sharpens. https://arxiv.org/abs/2512.08894
+
+- Grade: A+
+- Bucket: measurement-validity
