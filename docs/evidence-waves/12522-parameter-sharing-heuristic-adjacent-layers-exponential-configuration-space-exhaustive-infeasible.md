@@ -1,0 +1,6 @@
+# Wave: entry 12522 (2026-12-26)
+
+## 12522. Parameter-sharing evidence: existing parameter-sharing is heuristic and restricted to adjacent layers — cross-layer sharing creates exponentially expanding configuration space making exhaustive search infeasible. COMPRESSION CONFIGURATION EXPLOSION: MEMORY CROWN — echoing the paramshare evidence converging with 12155/12217: compression configuration spaces are combinatorially intractable; systematic navigation methods are needed — compression advisory gains search-complexity evidence. Heuristic restriction cost: mechanism — echoing the heurrest evidence converging with 12502/12113: heuristic approaches lack systematic analysis; current practice is limited by method not by potential — compression advisory gains heuristic-limit evidence. Memory-deployment pressure: doctrine — echoing the memdeploy evidence converging with 12486/12475: massive parameter sizes cause high inference-time memory limiting practical deployment; compression necessity grows — memory doctrine gains deployment-pressure evidence. Directly relevant: compression advisory — consumer compression faces combinatorial configuration choices; principled methods beat heuristics — compression advisory sharpens. https://arxiv.org/abs/2511.06786
+
+- Grade: A
+- Bucket: memory-hierarchy
