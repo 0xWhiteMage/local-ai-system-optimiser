@@ -1,0 +1,6 @@
+# Wave: entry 12821 (2026-12-26)
+
+## 12821. Cross-modal-capability evidence: video generation models can reason — leading models achieve 60% success on chess, maze, Sudoku, mental rotation, and Raven's Matrices through a Task-Pair evaluation paradigm across 39 models. VIDEO MODELS REASON: MEASUREMENT CROWN — echoing the videoreason evidence converging with 12575/12699: generative capability crosses modality boundaries into reasoning; capability is not architecture-specific but emerges across generative paradigms — measurement-validity gains capability evidence. Task-pair paradigm positive: mechanism — echoing the taskpair evidence converging with 12812/12819: controlled pairing enables robust automated evaluation correlating with human judgment; scalable evaluation frameworks mature — measurement-validity gains methodology evidence. Generality-of-generation doctrine: doctrine — echoing the gengen evidence converging with 12815/12800: generative pretraining produces reasoning-adjacent capability regardless of modality; the generation-reasoning boundary is permeable — correctness cluster gains capability evidence. Directly relevant: measurement-validity — consumer video models carry reasoning capability — measurement cluster deepens. https://arxiv.org/abs/2512.05969
+
+- Grade: A
+- Bucket: measurement-validity
