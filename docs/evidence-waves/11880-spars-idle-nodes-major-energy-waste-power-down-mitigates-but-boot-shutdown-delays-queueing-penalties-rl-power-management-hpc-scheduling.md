@@ -1,0 +1,6 @@
+# Wave: entry 11880 (2026-12-26)
+
+## 11880. Idle-power evidence: idle nodes are a major source of HPC energy waste — powering down mitigates but boot/shutdown delays introduce queueing penalties — timing tradeoff in power-state management — RL-enabled scheduling integrates power management. Idle waste is significant: power crown — echoing the idle evidence converging with 11872/11763: idle infrastructure wastes energy at scale; power-down is the mitigation — consumer idle-inference energy is structurally wasteful. Transition costs bind: mechanism — echoing the transition evidence converging with 11872/11494: power-state transitions carry latency penalties; the tradeoff is timing-dependent — consumer sleep/wake decisions have cost structure. RL management validated: doctrine — echoing the rl evidence converging with 11833/11872: reinforcement learning integrates scheduling and power-state management; adaptive control handles the tradeoff — power management benefits from adaptive control. Directly relevant: consumer idle management — consumer inference infrastructure idle power is wasteful; aggressive power-down carries restart costs — the optimiser's idle-power guidance has validated tradeoff structure. https://arxiv.org/abs/2512.13268
+
+- Grade: A
+- Bucket: power-governance
