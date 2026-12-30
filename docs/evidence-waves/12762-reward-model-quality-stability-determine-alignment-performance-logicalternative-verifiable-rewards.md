@@ -1,0 +1,6 @@
+# Wave: entry 12762 (2026-12-26)
+
+## 12762. Reward-dependency evidence: reward model quality and stability largely determine final alignment performance — logic-similarity-based rewards offer a verifiable alternative to learned reward modeling. REWARD-MODEL BOTTLENECK: CORRECTNESS CROWN — echoing the logicreward evidence converging with 12337/12355: alignment quality is capped by reward model quality; the reward channel is the bottleneck — correctness cluster gains dependency evidence. Verifiable-alternative positive: mechanism — echoing the verifalt evidence converging with 12617/12619: formal logic-based rewards are verifiable; replacing learned rewards with checkable structure reduces hacking surface — correctness cluster gains positive evidence. PPO-dependency critique: doctrine — echoing the ppodep evidence converging with 12479/12413: PPO-style alignment inherits all reward-model pathologies; the pipeline is only as strong as its reward — correctness cluster gains pipeline evidence. Directly relevant: correctness — consumer alignment quality depends on reward channel quality — correctness cluster sharpens. https://arxiv.org/abs/2512.14100
+
+- Grade: B+
+- Bucket: correctness-reliability
