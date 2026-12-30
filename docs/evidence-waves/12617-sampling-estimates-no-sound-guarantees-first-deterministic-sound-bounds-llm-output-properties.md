@@ -1,0 +1,6 @@
+# Wave: entry 12617 (2026-12-26)
+
+## 12617. Verification-soundness evidence: sampling-based estimates of model behavior offer no sound guarantees — the first practical framework computes deterministic sound bounds on the probability an LLM response satisfies a property. SAMPLING UNSOUNDNESS: MEASUREMENT CROWN — echoing the beaver evidence converging with 12213/12221: standard sampling evaluation is ad-hoc intuition without guarantees; production verification needs sound bounds — measurement-validity gains soundness evidence. Output-distribution exploration: mechanism — echoing the outdist evidence converging with 12435/12334: systematic exploration of the output distribution enables deterministic verification; exhaustive structure beats sampling — measurement-validity gains exploration evidence. Production-verification positive: doctrine — echoing the prodver evidence converging with 12572/12468: sound verification of model outputs is computationally practical; the tooling exists — correctness cluster gains positive-verification evidence. Directly relevant: measurement doctrine — consumer high-stakes deployment can use sound verification rather than sampling intuition — measurement doctrine sharpens. https://arxiv.org/abs/2512.05439
+
+- Grade: A+
+- Bucket: measurement-validity
