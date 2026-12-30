@@ -1,0 +1,6 @@
+# Wave: entry 12809 (2026-12-26)
+
+## 12809. Agent-design evidence: systematic evaluation of agentic code optimization for scientific last-mile adaptation — simple agents can outperform expert-designed configurations; agent design is an open empirical question rather than a solved art. SIMPLE-BEATS-EXPERT AGENTS: MEASUREMENT CROWN — echoing the simpleagent evidence converging with 12780/12684: necessity-testing finds heavy scaffolding often unnecessary; simple configurations can dominate — small-model experiment-candidate gains agent-design evidence echoing the cheap-beats-heavy cluster. Agent-design empiricism: mechanism — echoing the agentemp evidence converging with 12735/12568: optimal agent design is measurable rather than intuitive; systematic evaluation frameworks replace lore — measurement-validity gains methodology evidence. Last-mile automation positive: doctrine — echoing the lastmile evidence converging with 12526/12738: bespoke adaptation bottlenecks are automatable by consumer-accessible agents; weeks of manual effort compress to agent runs — small-model experiment-candidate gains application evidence. Directly relevant: small-model/adaptive — consumer agent deployments should measure simple configurations first — small-model experiment-candidate strengthens. https://arxiv.org/abs/2512.06006
+
+- Grade: A
+- Bucket: measurement-validity
