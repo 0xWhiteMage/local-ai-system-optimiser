@@ -1,0 +1,6 @@
+# Wave: entry 12590 (2026-12-26)
+
+## 12590. Overlap evidence: exposed critical-path communication leaves a potential 1.7× speedup on the table through compute-communication overlap — coarse-grained shard-level overlap suffers limited network topology support. 1.7X OVERLAP OPPORTUNITY: MEMORY CROWN — echoing the dmaoverlap evidence converging with 12482/12381: communication exposed on the critical path is recoverable; the overlap opportunity is large and quantified — memory doctrine gains overlap-quantification evidence. Granularity limitation: mechanism — echoing the granlim evidence converging with 12527/12438: shard-granularity overlap is topologically limited; finer-grained overlap generalizes — memory doctrine gains granularity evidence. Distribution-demand growth: doctrine — echoing the distdem evidence converging with 12215/12457: modern ML demands multi-GPU distribution; communication efficiency determines scaling returns — memory doctrine gains demand evidence. Directly relevant: memory doctrine — consumer multi-GPU setups can leave 1.7× on the table without communication-aware software — memory doctrine sharpens. https://arxiv.org/abs/2512.10236
+
+- Grade: A
+- Bucket: memory-hierarchy
