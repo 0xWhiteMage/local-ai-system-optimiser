@@ -1,0 +1,6 @@
+# Wave: entry 12317 (2026-12-26)
+
+## 12317. Policy-execution evidence: AI policy prose must be manually converted to executable rules — slow, error-prone, unscalable — safeguard deployment is delayed — governance implementation gap documented. POLICY-EXECUTION GAP: MEASUREMENT CROWN — echoing the policyexec evidence converging with 12252/12245: governance policies can't be automatically enforced; implementation is manual and delayed — measurement-validity gains governance-implementation evidence. Manual conversion failure: mechanism — echoing the manual evidence converging with 12113/11971: manual policy conversion is slow and error-prone; human-mediated governance doesn't scale — measurement doctrine gains automation-necessity evidence. Machine-readable normalization: doctrine — echoing the machineread evidence converging with 12264/12200: normalized machine-readable policy enables automated enforcement; standardization enables governance — measurement infrastructure for governance advances. Directly relevant: measurement doctrine — consumer protection governance is implementation-limited; policy exists but enforcement lags — measurement doctrine sharpens. https://arxiv.org/abs/2512.04408
+
+- Grade: A
+- Bucket: measurement-validity
