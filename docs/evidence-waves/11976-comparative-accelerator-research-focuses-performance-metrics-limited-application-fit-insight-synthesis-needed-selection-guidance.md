@@ -1,0 +1,6 @@
+# Wave: entry 11976 (2026-12-26)
+
+## 11976. Comparative-methodology evidence: most accelerator comparative research focuses on performance metrics with LIMITED insight into application-fit — synthesis across studies needed for selection guidance — comparative measurement methodology criticised. Comparisons misdirected: measurement crown — echoing the comparison-misdirect evidence converging with 11948/11747: comparative studies measure what's easy not what's decision-relevant; benchmark focus misleads selection — consumer hardware selection lacks application-fit evidence. Synthesis required: mechanism — echoing the synthesis evidence converging with 11921/11856: individual studies insufficient; cross-study synthesis provides guidance — evidence aggregation is necessary for decisions. Application-fit matters: doctrine — echoing the fit evidence converging with 11859/11939: accelerator value is application-specific; universal rankings mislead — consumer hardware selection should be workload-driven. Directly relevant: consumer hardware selection — consumer hardware comparison should weight application-fit over synthetic benchmarks; comparative evidence is methodology-limited — measurement-validity doctrine extends to hardware-comparison literature. https://arxiv.org/abs/2511.06565
+
+- Grade: A
+- Bucket: measurement-validity
