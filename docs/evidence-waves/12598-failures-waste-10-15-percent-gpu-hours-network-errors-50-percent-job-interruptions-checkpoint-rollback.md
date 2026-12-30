@@ -1,0 +1,6 @@
+# Wave: entry 12598 (2026-12-26)
+
+## 12598. Failure-cost evidence: failures waste 10-15% of GPU hours due to slow recovery at scale — common network errors and link fluctuations cause up to 50% of job interruptions, triggering timeouts terminating entire jobs and forcing expensive checkpoint rollback. 10-15-PERCENT FAILURE TAX: MEMORY CROWN — echoing the r2cc evidence converging with 12421/12528: reliability costs are quantified at scale; a tenth or more of provisioned capacity is lost to failure recovery — memory doctrine gains failure-quantification evidence. Network-error dominance: mechanism — echoing the netdom evidence converging with 12597/12457: half of job interruptions are network-caused; the network is the reliability bottleneck not compute — memory doctrine gains network-reliability evidence. Checkpoint-rollback cascade: doctrine — echoing the ckptroll evidence converging with 12560/12528: job termination forces checkpoint rollback reprocessing; failure costs compound beyond the failure itself — memory doctrine gains cascade evidence. Directly relevant: memory doctrine — consumer distributed setups should provision for failure overhead; reliability engineering is capacity engineering — memory doctrine sharpens. https://arxiv.org/abs/2512.25059
+
+- Grade: A+
+- Bucket: memory-hierarchy
