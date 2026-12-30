@@ -1,0 +1,6 @@
+# Wave: entry 12545 (2026-12-26)
+
+## 12545. KAN-forgetting evidence: KANs' claimed intrinsic forgetting resistance via localized splines is practically unclear — comprehensive study finds limitations not well understood. ARCHITECTURE-CLAIM GAP: MEASUREMENT CROWN — echoing the kanfor evidence converging with 12222/12417: architectural resistance claims need empirical validation; theoretical advantages may not survive practice — measurement-validity gains claim-verification evidence. Forgetting universality: mechanism — echoing the forgetuniv evidence converging with 12389/12350: catastrophic forgetting is a longstanding challenge across architectures; no architecture escapes automatically — correctness cluster gains universality evidence. Mitigation-architecture coupling: doctrine — echoing the mitarch evidence converging with 12517/12476: mitigation strategies developed for one architecture may not transfer; continual learning is architecture-sensitive — correctness cluster gains transfer evidence. Directly relevant: correctness — consumer architecture choice doesn't eliminate continual-learning hazards — correctness cluster sharpens. https://arxiv.org/abs/2511.12828
+
+- Grade: A
+- Bucket: measurement-validity
