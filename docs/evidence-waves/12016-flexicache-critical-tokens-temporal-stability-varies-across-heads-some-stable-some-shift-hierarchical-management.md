@@ -1,0 +1,6 @@
+# Wave: entry 12016 (2026-12-26)
+
+## 12016. Head-heterogeneity evidence: critical-token temporal stability VARIES significantly across attention heads — some heads consistently focus same tokens, others shift frequently — KV cache management should be head-heterogeneous — attention structure is head-diverse. Heads differ: memory crown — echoing the head-diversity evidence converging with 11910/11819: attention heads have heterogeneous behavior; uniform treatment wastes structure — memory management should be head-aware. Stability exploitable: mechanism — echoing the stability evidence converging with 11925/12015: temporally-stable heads allow aggressive caching while volatile heads need retention; stability is measurable — memory management can adapt to head behavior. Hierarchical management: doctrine — echoing the hierarchical evidence converging with 11936/11980: hierarchical KV management exploiting head heterogeneity outperforms uniform; structural awareness improves efficiency — consumer compression benefits from architecture-awareness. Directly relevant: consumer memory management — consumer KV optimization should exploit head-level heterogeneity; uniform eviction/compression is suboptimal — memory doctrine gains head-granularity evidence. https://arxiv.org/abs/2511.00868
+
+- Grade: A
+- Bucket: memory-hierarchy
