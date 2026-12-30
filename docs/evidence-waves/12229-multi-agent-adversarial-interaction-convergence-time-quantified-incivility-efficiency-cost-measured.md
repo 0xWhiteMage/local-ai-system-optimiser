@@ -1,0 +1,6 @@
+# Wave: entry 12229 (2026-12-26)
+
+## 12229. Interaction-cost evidence: adversarial multi-agent interactions have quantifiable convergence-time costs — incivility reduces operational efficiency measurably — multi-agent interaction quality affects efficiency. INTERACTION QUALITY COSTS: MEMORY CROWN — echoing the interact evidence converging with 12038/12085: multi-agent system efficiency depends on interaction quality; adversarial dynamics are costly — memory doctrine gains interaction-quality dimension. Monte Carlo simulation: mechanism — echoing the montecarlo evidence converging with 12126/12148: controlled simulation enables interaction-effect measurement; multi-agent behavior is systematically measurable — measurement methodology extends to multi-agent. Efficiency quantification: doctrine — echoing the effquant evidence converging with 12159/12045: operational inefficiency is quantifiable; soft factors have hard costs — measurement doctrine gains comprehensive scope. Directly relevant: agentic deployment — consumer multi-agent deployment should account for interaction-quality effects; agent composition affects efficiency — agentic doctrine sharpens. https://arxiv.org/abs/2512.08345
+
+- Grade: B+
+- Bucket: memory-hierarchy
