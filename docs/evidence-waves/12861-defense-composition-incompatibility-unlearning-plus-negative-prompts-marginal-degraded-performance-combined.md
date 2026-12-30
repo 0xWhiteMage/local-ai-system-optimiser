@@ -1,0 +1,6 @@
+# Wave: entry 12861 (2026-12-26)
+
+## 12861. Defense-composition evidence: combining unlearning fine-tuning with training-free negative-prompt guidance often leads to marginal or even DEGRADED defense performance — two orthogonal defense paradigms are critically incompatible. DEFENSE COMPOSITION FAILURE: CORRECTNESS CROWN — echoing the defcomp evidence converging with 12718/12816: individually-valid defenses can interfere destructively; safety composition is not additive — correctness cluster gains composition evidence echoing the compounding-failure cluster. Orthogonal-paradigm interference mechanism: mechanism — echoing the orthint evidence converging with 12825/12742: methods developed independently interact badly; composition requires co-design — measurement-validity gains interaction evidence. Defense-validation doctrine: doctrine — echoing the defval evidence converging with 12609/12611: defenses must be validated in combination not isolation; consumer safety stacks need composition testing — correctness cluster sharpens. Directly relevant: correctness — consumer deployment combining safety measures may degrade protection — correctness cluster deepens. https://arxiv.org/abs/2511.04834
+
+- Grade: A
+- Bucket: correctness-reliability
