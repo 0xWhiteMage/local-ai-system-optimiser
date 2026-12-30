@@ -1,0 +1,6 @@
+# Wave: entry 11870 (2026-12-26)
+
+## 11870. Document-corruption evidence: even frontier models DEGRADE DOCUMENTS during delegation — DELEGATE-52 benchmark across 52 professional domains — 19 LLMs tested — delegation requires trust that models don't currently warrant — current models corrupt documents in long delegated workflows. Delegation corrupts: CORRECTNESS CROWN — echoing the delegation-failure evidence converging with 11464/11829: frontier models introduce errors into documents during extended delegation; trust assumptions fail — consumer delegated workflows need verification. Even frontier fails: mechanism — echoing the frontier-failure evidence converging with 11829/11767: capability at the frontier doesn't eliminate document corruption; the failure is pervasive — consumer expectations should include frontier-model error. Trust mismatch: doctrine — echoing the trust evidence converging with 11848/11863: delegation presumes faithfulness that isn't delivered; interaction paradigms outpace capability — consumer vibe-coding-style delegation carries corruption risk. Directly relevant: consumer agent caution — consumer users delegating document work should verify outputs; long delegated workflows degrade quality — consumer agent deployment needs output verification. https://arxiv.org/abs/2604.15597
+
+- Grade: A+
+- Bucket: correctness-validation
