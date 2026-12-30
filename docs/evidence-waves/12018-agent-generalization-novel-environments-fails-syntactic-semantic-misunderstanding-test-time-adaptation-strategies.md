@@ -1,0 +1,6 @@
+# Wave: entry 12018 (2026-12-26)
+
+## 12018. Agent-generalization evidence: LLM agents struggle to generalize to novel environments — syntactic and semantic misunderstanding failure modes — pre-training/test-time mismatch fundamental — agent deployment faces environment-specificity. Agents don't generalize: correctness crown — echoing the agentgen evidence converging with 11928/11926: agent capability doesn't transfer to novel environments; deployment generality is limited — consumer agent deployment in new environments faces failure. Two failure modes: mechanism — echoing the failuremode evidence converging with 11871/11943: syntactic format and semantic dynamics failures are distinct; agent failure is multi-modal — agent reliability engineering must address both. Interaction adaptation: doctrine — echoing the interaction evidence converging with 11998/11848: environment-interaction-driven adaptation improves agent performance; deployment-time learning helps — consumer agent deployment benefits from adaptation. Directly relevant: consumer agent deployment — consumer agents in novel/custom environments need adaptation; out-of-box agent performance doesn't transfer — correctness doctrine extends to agent environment-dependence. https://arxiv.org/abs/2511.04847
+
+- Grade: A
+- Bucket: correctness-validation
