@@ -1,0 +1,6 @@
+# Wave: entry 12657 (2026-12-26)
+
+## 12657. Library-composition evidence: parallel libraries assume exclusive access to all resources — using them concurrently causes contention and degraded performance; libraries aren't designed for composition. EXCLUSIVE-ACCESS ASSUMPTION: MEMORY CROWN — echoing the vlc evidence converging with 12238/12603: composability failure is the default in parallel software; consumer applications combining libraries silently degrade — memory doctrine gains composition evidence. Contention mechanism: mechanism — echoing the libcont evidence converging with 12574/12576: resource contention between co-running libraries degrades both; the interference is structural — memory doctrine gains contention evidence. Virtualization fix positive: doctrine — echoing the virtfix evidence converging with 12592/12631: process-level virtualization of library contexts enables safe composition without modifying libraries — memory doctrine gains positive evidence. Directly relevant: memory doctrine — consumer multi-library AI workloads (inference + preprocessing + serving) contend silently — memory doctrine sharpens. https://arxiv.org/abs/2512.04320
+
+- Grade: A
+- Bucket: memory-hierarchy
