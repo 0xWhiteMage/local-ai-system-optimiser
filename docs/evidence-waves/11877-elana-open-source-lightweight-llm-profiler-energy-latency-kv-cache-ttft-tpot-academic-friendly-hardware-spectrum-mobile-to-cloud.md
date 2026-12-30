@@ -1,0 +1,6 @@
+# Wave: entry 11877 (2026-12-26)
+
+## 11877. Measurement-tooling evidence: ELANA open-source lightweight LLM profiler — model size/KV-cache/TTFT/TPOT/end-to-end latency plus power — designed academic-friendly for hardware spectrum mobile-to-cloud — measurement tooling democratized. Profiling is democratizing: measurement crown — echoing the tooling evidence converging with 11854/11835: lightweight profiling tools make energy-latency measurement accessible; measurement isn't limited to well-resourced labs — consumer measurement capability is improving. KV-cache first-class metric: mechanism — echoing the kv evidence converging with 11856/11776: KV cache size is a primary profiling dimension alongside latency; memory metrics are first-class — consumer measurement should include memory dimensions. Spectrum-wide need: doctrine — echoing the spectrum evidence converging with 11858/11844: latency/power constraints span mobile to cloud uniformly; measurement is needed everywhere — consumer measurement fits the universal need. Directly relevant: consumer measurement capability — consumer users can use lightweight open-source profilers for energy-latency measurement; measurement tooling is accessible — the measure-first doctrine is consumer-actionable. https://arxiv.org/abs/2512.09946
+
+- Grade: A
+- Bucket: measurement-validity
