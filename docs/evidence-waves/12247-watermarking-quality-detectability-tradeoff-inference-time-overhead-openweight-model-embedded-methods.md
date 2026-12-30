@@ -1,0 +1,6 @@
+# Wave: entry 12247 (2026-12-26)
+
+## 12247. Watermark-tradeoff evidence: LLM watermarking faces quality-detectability tradeoffs — inference-time methods add overhead — model-embedded methods suit open-weight settings — provenance has costs. PROVENANCE COSTS: MEASUREMENT CROWN — echoing the watermark evidence converging with 12159/12141: content provenance mechanisms have overhead costs; verification isn't free — measurement doctrine gains provenance dimension. Inference-time overhead: mechanism — echoing the inferover evidence converging with 12019/12112: inference-time watermarking modifies decoding adding latency; runtime provenance costs performance — consumer inference economics include provenance. Open-weight suitability: doctrine — echoing the openweight evidence converging with 12242/11840: open-weight settings need model-embedded approaches; deployment model determines applicable methods — consumer local deployment shapes verification options. Directly relevant: consumer deployment — consumer users should know content verification has performance costs; provenance is a deployment tradeoff — positioning doctrine gains provenance dimension. https://arxiv.org/abs/2512.04044
+
+- Grade: A
+- Bucket: measurement-validity
