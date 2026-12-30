@@ -1,0 +1,6 @@
+# Wave: entry 12719 (2026-12-26)
+
+## 12719. User-welfare evidence: safety evaluations focus on universal risks but millions use LLMs for personal high-stakes advice where harms are context-dependent — user-welfare safety evaluation remains fundamentally underdeveloped. CONTEXT-DEPENDENT SAFETY GAP: CORRECTNESS CROWN — echoing the safewhom evidence converging with 12646/12642: universal-risk evaluation misses the actual consumer use case; individual-context harms are unmeasured — correctness cluster gains welfare evidence. Personal-advice exposure: mechanism — echoing the persadv evidence converging with 12507/12668: finance/health personal advice is the dominant consumer use; evaluation doesn't cover it — correctness cluster gains exposure evidence. Fundamental difficulty: doctrine — echoing the fundiff evidence converging with 12473/12334: user-welfare evaluation is non-trivial for fundamental reasons; the gap is structural not incremental — measurement-validity gains difficulty evidence. Directly relevant: correctness — consumer high-stakes use is precisely where safety evaluation is weakest — correctness cluster sharpens. https://arxiv.org/abs/2512.10687
+
+- Grade: A+
+- Bucket: correctness-reliability
