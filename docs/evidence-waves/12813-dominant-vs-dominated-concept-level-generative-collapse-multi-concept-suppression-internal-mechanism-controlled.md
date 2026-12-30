@@ -1,0 +1,6 @@
+# Wave: entry 12813 (2026-12-26)
+
+## 12813. Concept-collapse evidence: in multi-concept diffusion generation one concept token dominates while others are suppressed — Dominant-vs-Dominated imbalance with internal-mechanistic and data causes identified through controlled fine-tuning. CONCEPT DOMINANCE COLLAPSE: CORRECTNESS CROWN — echoing the dvd evidence converging with 12752/12614: generation quality collapses at concept level through competition dynamics; diversity loss is mechanistic not just statistical — correctness cluster gains generation evidence echoing the entropy-collapse cluster. Controlled-mechanism positive: mechanism — echoing the dvdmech evidence converging with 12800/12771: controlled fine-tuning mimics natural concept learning and isolates causes; mechanism-level diagnosis enables targeted mitigation — measurement-validity gains methodology evidence. Multi-concept failure doctrine: doctrine — echoing the multicon evidence converging with 12699/12733: composed generation degrades through internal competition; consumer multi-concept prompting is structurally fragile — correctness cluster gains composition evidence. Directly relevant: correctness — consumer generative deployments face concept-dominance failure — correctness cluster deepens. https://arxiv.org/abs/2512.20666
+
+- Grade: A
+- Bucket: correctness-reliability
