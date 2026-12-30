@@ -1,0 +1,6 @@
+# Wave: entry 12512 (2026-12-26)
+
+## 12512. SpGEMM-PIM evidence: sparse matrix multiplication is bottlenecked by irregular memory access patterns — near-memory processing on HBM accelerates indirect access. IRREGULAR ACCESS WALL: MEMORY CROWN — echoing the spgemm evidence converging with 12093/12335: irregular memory access is the fundamental sparse-computation bottleneck; compute is idle waiting for scattered data — memory doctrine gains irregularity evidence. Near-memory custom processing: mechanism — echoing the nearmem evidence converging with 12149/12138: custom near-memory processing accelerates indirect access; moving compute to memory pays off — memory doctrine gains PIM-positive evidence. Workload-specific design: doctrine — echoing the workloadspec2 evidence converging with 12498/12491: hardware-software co-design shows largest gains on application-specific workloads; specialisation value is workload-dependent — memory doctrine gains specialisation evidence. Directly relevant: memory doctrine — consumer sparse workloads are memory-pattern-bound; access regularity determines performance — memory doctrine sharpens. https://arxiv.org/abs/2512.12036
+
+- Grade: A
+- Bucket: memory-hierarchy
