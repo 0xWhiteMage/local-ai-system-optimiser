@@ -1,0 +1,6 @@
+# Wave: entry 12734 (2026-12-26)
+
+## 12734. Routing-granularity evidence: standard TopK routing assigns the same fixed number of experts to all tokens ignoring varying complexity — sequence-level budget allocation is a minimal modification improving efficiency. TOKEN-COMPLEXITY BLINDNESS: MEMORY CROWN — echoing the seqtopk evidence converging with 12687/12640: uniform resource allocation ignores input heterogeneity; adaptive allocation recovers efficiency — memory doctrine gains granularity evidence echoing adaptive-selection. Adaptive-without-retraining positive: mechanism — echoing the adaptnoretrain evidence converging with 12621/12550: minimal modifications avoid costly retraining; deployment-friendly adaptation exists — compression experiment-candidate gains positive evidence. Complexity-variation structural: doctrine — echoing the compvar evidence converging with 12650/12655: token complexity varies structurally; fixed allocation is systematically wrong — memory doctrine gains structural evidence. Directly relevant: memory doctrine — consumer MoE efficiency improves with adaptive routing — memory doctrine sharpens. https://arxiv.org/abs/2511.06494
+
+- Grade: A
+- Bucket: memory-hierarchy
