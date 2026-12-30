@@ -1,0 +1,6 @@
+# Wave: entry 12069 (2026-12-26)
+
+## 12069. Speculation-misalignment evidence: drafter-verifier misalignment is the main limitation of speculative decoding — token acceptance limits effectiveness — small drafters struggle out-of-distribution — speculation benefit is alignment-bounded. Acceptance binds speculation: honest negative — echoing the acceptance evidence converging with 12002/12008: speculation speedup is capped by draft-target agreement; misalignment directly erodes benefit — consumer speculation gains depend on model-pair compatibility. Out-of-distribution fragility: mechanism — echoing the ood evidence converging with 12018/12011: draft models trained narrowly fail on shifted inputs; speculation is distribution-sensitive — consumer speculation reliability varies with workload. Latency-regime dependence: doctrine — echoing the regime evidence converging with 11791/12015: which drafter type wins depends on the latency regime; no universal speculation configuration — speculation tuning is deployment-specific measurement work. Directly relevant: consumer speculation experiments — consumer users experimenting with speculative decoding must measure acceptance rates on their own workloads; generic speedup claims don't transfer — honest-negative guidance deepens. https://arxiv.org/abs/2511.09844
+
+- Grade: A
+- Bucket: memory-hierarchy
