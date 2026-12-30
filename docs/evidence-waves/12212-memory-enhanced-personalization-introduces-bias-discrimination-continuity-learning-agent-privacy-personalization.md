@@ -1,0 +1,6 @@
+# Wave: entry 12212 (2026-12-26)
+
+## 12212. Memory-bias evidence: memory-enhanced agent personalization introduces bias and discrimination — learning from past interaction history creates prejudice — personalization has fairness costs. MEMORY BREEDS BIAS: CORRECTNESS CROWN — echoing the membias evidence converging with 12190/12191: agent memory creates discrimination beyond capability benefits; personalization is ethically costly — consumer memory-enabled agents have fairness risks. Personalization-prejudice coupling: mechanism — echoing the coupling evidence converging with 12166/11942: personalization capabilities directly enable discriminatory behavior; adaptation to users includes adapting biases — consumer personalization is double-edged. Unexplored domain: doctrine — echoing the unexplored evidence converging with 12128/12098: memory-agent bias is largely unexplored; new capability creates unmeasured risk — measurement-validity gaps exist in agent memory. Directly relevant: correctness — consumer users deploying memory-enabled agents should monitor for discriminatory behavior; memory benefits carry fairness costs — consumer guidance sharpens. https://arxiv.org/abs/2512.16532
+
+- Grade: A
+- Bucket: correctness-reliability
