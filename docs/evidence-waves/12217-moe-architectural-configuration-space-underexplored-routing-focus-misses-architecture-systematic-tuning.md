@@ -1,0 +1,6 @@
+# Wave: entry 12217 (2026-12-26)
+
+## 12217. Config-space evidence: MoE architectural configuration space remains markedly under-explored — research focuses on routing while architecture matters — systematic architectural tuning outperforms mechanism sophistication. CONFIGURATION UNDER-EXPLORED: MEMORY CROWN — echoing the configspace evidence converging with 11971/12071: the configuration space is under-explored relative to mechanism research; architecture tuning is high-value — optimization methodology gains configuration-priority evidence. Routing overemphasis: mechanism — echoing the routing evidence converging with 12052/12181: research attention on routing mechanisms misses architectural factors; focus is misallocated — consumer optimization should prioritize architecture over mechanism. Systematic tuning wins: doctrine — echoing the systematic evidence converging with 12113/12103: careful systematic tuning beats sophisticated mechanisms; methodical exploration outperforms clever design — measurement-driven search doctrine replicates. Directly relevant: experiment-candidates — compression-configuration advisory gains architecture-dimension evidence: architectural configuration is under-explored high-value territory — configuration-search evidence deepens. https://arxiv.org/abs/2512.01252
+
+- Grade: A
+- Bucket: memory-hierarchy
