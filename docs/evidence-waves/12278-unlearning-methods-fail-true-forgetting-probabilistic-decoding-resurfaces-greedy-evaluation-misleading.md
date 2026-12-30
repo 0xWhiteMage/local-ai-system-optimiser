@@ -1,0 +1,6 @@
+# Wave: entry 12278 (2026-12-26)
+
+## 12278. Unlearning-failure evidence: almost all existing unlearning methods fail true forgetting — sensitive information reliably resurfaces under probabilistic sampling — greedy-decoding evaluation is misleading. UNLEARNING DOESN'T FORGET: CORRECTNESS CROWN — echoing the unleak evidence converging with 12274/12272: knowledge removal is superficial; unlearned models retain sensitive information accessibly — consumer trust in unlearning is misplaced. Decoding-dependent evaluation: mechanism — echoing the decoding evidence converging with 12057/12254: evaluation results depend on decoding method; greedy evaluation overestimates unlearning — measurement-validity gains decoding-method dimension. Regulatory implications: doctrine — echoing the regulatory evidence converging with 12276/12252: unlearning is critical for regulatory compliance but doesn't work; compliance claims are unverified — consumer privacy protection is structurally weak. Directly relevant: correctness — consumer users relying on unlearning for privacy/compliance should know it fails; true forgetting is unsolved — correctness doctrine gains critical privacy evidence. https://arxiv.org/abs/2511.04934
+
+- Grade: A+
+- Bucket: correctness-reliability
