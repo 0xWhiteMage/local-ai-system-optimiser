@@ -1,0 +1,6 @@
+# Wave: entry 12511 (2026-12-26)
+
+## 12511. Synthetic-evaluation evidence: using synthetic data to estimate true test error is theoretically challenging — systematic investigation under limited labeled data. SYNTHETIC EVALUATION LIMITS: MEASUREMENT CROWN — echoing the syntheval evidence converging with 12349/12373: synthetic data can't straightforwardly substitute for labeled evaluation data; evaluation validity is at risk — measurement-validity gains synthetic-limit evidence. Small-sample challenge: mechanism — echoing the smallsample evidence converging with 12326/12204: evaluation with few labeled samples is theoretically challenging; small-sample measurement is unreliable — measurement-validity gains sample-size evidence. Deployment-critical evaluation: doctrine — echoing the deployeval evidence converging with 12370/12369: accurate performance evaluation is crucial for real-world deployment; evaluation quality gates deployment decisions — measurement-validity gains evaluation-importance evidence. Directly relevant: measurement doctrine — consumer model evaluation can't rely on synthetic test data for reliable error estimates — measurement doctrine sharpens. https://arxiv.org/abs/2511.00964
+
+- Grade: A
+- Bucket: measurement-validity
