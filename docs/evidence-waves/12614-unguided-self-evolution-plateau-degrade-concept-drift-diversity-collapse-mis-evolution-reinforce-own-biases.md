@@ -1,0 +1,6 @@
+# Wave: entry 12614 (2026-12-26)
+
+## 12614. Self-evolution evidence: unguided self-evolving systems often plateau quickly or even degrade as training progresses — concept drift, diversity collapse, and mis-evolution as models reinforce their own biases converging to low-entropy behaviors. SELF-EVOLUTION FAILURE MODES: CORRECTNESS CROWN — echoing the selfevol evidence converging with 12516/12349: self-referential training degenerates without guidance; the failure modes are named and structural — correctness cluster gains self-evolution evidence. Bias-reinforcement loop: mechanism — echoing the biasloop evidence converging with 12461/12337: models reinforcing their own biases is the degeneration mechanism; self-training amplifies existing errors — correctness cluster gains amplification evidence. Guided-evolution necessity: doctrine — echoing the guidedev evidence converging with 12609/12243: stable self-evolution requires external guidance structure; autonomy alone is insufficient — correctness cluster gains guidance evidence. Directly relevant: correctness — consumer self-training loops (fine-tuning on own outputs) risk documented degeneration — correctness cluster sharpens. https://arxiv.org/abs/2512.02472
+
+- Grade: A+
+- Bucket: correctness-reliability
