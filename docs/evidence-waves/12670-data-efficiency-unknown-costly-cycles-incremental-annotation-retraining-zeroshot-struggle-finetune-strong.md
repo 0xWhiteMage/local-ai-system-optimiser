@@ -1,0 +1,6 @@
+# Wave: entry 12670 (2026-12-26)
+
+## 12670. Data-efficiency evidence: task data efficiency is often unknown resulting in costly cycles of incremental annotation and retraining — across 30 specialized tasks performant LLMs struggle zero-shot but attain strong performance after fine-tuning. FINE-TUNING NECESSITY POSITIVE: DATA-CURATION CROWN — echoing the dateff evidence converging with 12543/12514: zero-shot capability understates fine-tuning potential; small-data fine-tuning is validated across 30 tasks — data-curation experiment-candidate gains strong positive evidence. Efficiency-estimation gap: mechanism — echoing the effest evidence converging with 12326/12491: not knowing required data volume causes costly iteration; efficiency estimation is measurable — measurement-validity gains estimation evidence. Annotation-cycle cost: doctrine — echoing the anncyc evidence converging with 12216/12371: incremental annotation-retraining cycles are the consumer cost driver; estimation reduces waste — positioning gains cost evidence. Directly relevant: data-curation experiment-candidate — consumer fine-tuning succeeds with small curated data even when zero-shot fails — experiment-candidate sharpens positively. https://arxiv.org/abs/2512.24991
+
+- Grade: A
+- Bucket: measurement-validity
