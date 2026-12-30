@@ -1,0 +1,6 @@
+# Wave: entry 12714 (2026-12-26)
+
+## 12714. Compression-ordering evidence: distillation/pruning/quantization individual effects are well studied but their interactions and optimal sequencing remain unclear — systematic combination study on consumer-scale 3B model. ORDERING UNCERTAINTY: COMPRESSION CROWN — echoing the compord evidence converging with 12522/12628: compression composition is not understood; technique interactions determine outcomes — compression-configuration experiment-candidate gains ordering evidence. Consumer-scale systematic: mechanism — echoing the conssyst evidence converging with 12671/12506: 3B-scale systematic evaluation is consumer-relevant; combination effects measurable at deployment scale — measurement-validity gains scale evidence. Technique-independence inadequacy: doctrine — echoing the techindep evidence converging with 12591/12425: studying techniques independently misses interaction effects; composition is the deployment reality — compression experiment-candidate gains composition evidence. Directly relevant: compression advisory — consumer compression stacking needs ordering-aware guidance — compression-configuration experiment-candidate strengthens. https://arxiv.org/abs/2511.19495
+
+- Grade: A
+- Bucket: memory-hierarchy
