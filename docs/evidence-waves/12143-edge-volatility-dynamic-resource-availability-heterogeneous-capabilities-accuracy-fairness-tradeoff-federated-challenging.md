@@ -1,0 +1,6 @@
+# Wave: entry 12143 (2026-12-26)
+
+## 12143. Edge-volatility evidence: edge environments are inherently volatile with dynamic resource availability and heterogeneous capabilities — accuracy-fairness tradeoff in volatile conditions — edge deployment conditions are unstable. VOLATILITY IS STRUCTURAL: MEASUREMENT CROWN — echoing the volatile evidence converging with 12120/12048: edge resource availability fluctuates dynamically; static assumptions fail in edge environments — consumer edge deployment faces structural instability. Accuracy-fairness tension: mechanism — echoing the accfair evidence converging with 12055/12031: client selection for accuracy conflicts with participation fairness; optimization objectives conflict — distributed-system design is multi-objective. Heterogeneity compounding: doctrine — echoing the hetero evidence converging with 12134/12107: heterogeneous client capabilities compound volatility effects; diversity and instability interact — consumer federated participation is condition-dependent. Directly relevant: consumer edge — consumer edge deployment planning should expect volatile conditions; adaptive management is necessary — measurement doctrine extends to environmental volatility. https://arxiv.org/abs/2511.01737
+
+- Grade: A
+- Bucket: measurement-validity
