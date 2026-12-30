@@ -1,0 +1,6 @@
+# Wave: entry 12629 (2026-12-26)
+
+## 12629. IoT-compression evidence: state-of-the-art detection accuracy comes with computational intensity restricting deployment on resource-constrained devices — systematic quantization evaluation is needed for lightweight models. ACCURACY-DEPLOYMENT GAP: COMPRESSION CROWN — echoing the vaequant evidence converging with 12500/12509: the accuracy frontier is undeployable at the edge; compression is the bridge — compression advisory gains edge evidence. Systematic-quantization evaluation: mechanism — echoing the sysquant evidence converging with 12522/12323: quantization bit-width choices need systematic evaluation per deployment; measurement determines the operating point — measurement-validity gains quantization evidence. Security-critical lightweighting: doctrine — echoing the seclight evidence converging with 12610/12236: security detection models face deployment constraints; defence capability is resource-capped — correctness cluster gains resource evidence. Directly relevant: compression advisory — consumer edge security deployment needs quantized models with measured accuracy tradeoffs — compression advisory sharpens. https://arxiv.org/abs/2511.03201
+
+- Grade: B+
+- Bucket: memory-hierarchy
