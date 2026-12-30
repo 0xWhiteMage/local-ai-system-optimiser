@@ -1,0 +1,6 @@
+# Wave: entry 11983 (2026-12-26)
+
+## 11983. LLM-guided-optimization evidence: off-the-shelf LLMs guide compiler optimization in closed loop — measured speedup feedback — no task-specific fine-tuning needed — AI-guided systems optimization is practical and general-purpose. AI guidance works: measurement crown — echoing the ai-guidance evidence converging with 11977/11851: LLM-guided optimization with measurement feedback improves performance; general-purpose AI can optimize systems — automated optimization capability is broadly accessible. Closed-loop measurement: mechanism — echoing the closedloop evidence converging with 11935/11835: measurement feedback closes the optimization loop; iterative measured refinement outperforms one-shot — measure-optimize-measure is the validated pattern. No specialization needed: doctrine — echoing the generalization evidence converging with 11895/11930: general-purpose models optimize without task-specific training; optimization capability is general — consumer optimization tooling has low barriers. Directly relevant: optimiser positioning — AI-guided measurement-feedback optimization is literature-validated; the optimiser's measurement-guided approach matches the validated pattern — core methodology evidence strengthens. https://arxiv.org/abs/2511.00592
+
+- Grade: A
+- Bucket: measurement-validity
