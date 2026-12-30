@@ -1,0 +1,6 @@
+# Wave: entry 12320 (2026-12-26)
+
+## 12320. Personalization-cost evidence: personalized alignment methods require many user preference queries or explicit specification — inference-time elicitation with few queries is possible — personalization cost is reducible. PERSONALIZATION EXPENSIVE: MEASUREMENT CROWN — echoing the person evidence converging with 12212/12164: personalization typically requires extensive user input; preference learning is query-expensive — measurement-validity gains personalization-cost evidence. Inference-time elicitation: mechanism — echoing the elicit evidence converging with 12127/12173: inference-time methods can elicit preferences efficiently; alignment without retraining is possible — consumer personalization methodology advances. Best-arm identification: doctrine — echoing the bestarm evidence converging with 12255/12159: bandit theory enables efficient preference learning; statistical methods reduce cost — measurement methodology for personalization exists. Directly relevant: consumer experience — consumer users can personalize models with few queries; efficient personalization exists — positioning doctrine gains personalization evidence. https://arxiv.org/abs/2511.02966
+
+- Grade: A
+- Bucket: measurement-validity
