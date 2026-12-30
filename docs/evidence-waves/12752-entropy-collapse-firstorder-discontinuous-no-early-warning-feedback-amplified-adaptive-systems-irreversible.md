@@ -1,0 +1,6 @@
+# Wave: entry 12752 (2026-12-26)
+
+## 12752. Entropy-collapse evidence: feedback-amplified adaptive systems suffer first-order (discontinuous) entropy collapse when feedback amplification exceeds novelty regeneration — irreversible state-space contraction with no early-warning signals, refuting the second-order assumption. COLLAPSE WITHOUT WARNING: CORRECTNESS CROWN — echoing the entropycollapse evidence converging with 12614/12349: self-referential training collapse is abrupt not gradual; monitoring can't anticipate it — correctness cluster gains phase-transition evidence. Early-warning failure: mechanism — echoing the nowarning evidence converging with 12647/12749: standard critical-transition signals (autocorrelation, variance) don't precede this collapse; measurement blindness is theoretical — measurement-validity gains transition evidence. Novelty-regeneration condition: doctrine — echoing the noveltyregen evidence converging with 12736/12516: novelty regeneration must exceed feedback amplification; diversity maintenance is survival-critical — correctness cluster gains condition evidence. Directly relevant: correctness — consumer self-training loops risk abrupt unheralded collapse — correctness cluster sharpens. https://arxiv.org/abs/2512.12381
+
+- Grade: A+
+- Bucket: correctness-reliability
