@@ -1,0 +1,6 @@
+# Wave: entry 12227 (2026-12-26)
+
+## 12227. Prefill-tradeoff evidence: prefill acceleration faces a quality-vs-reuse tradeoff — techniques either preserve quality with little reuse or improve reuse with degraded quality — long-context optimization is tradeoff-bound. PREFILL TRADEOFF: MEMORY CROWN — echoing the prefill evidence converging with 12006/12015: prefill acceleration techniques sacrifice either quality or reuse; optimization is zero-sum in current methods — memory doctrine gains honest prefill evidence. Context reuse mechanism: mechanism — echoing the contextre evidence converging with 11897/11936: context reuse is a distinct acceleration mechanism; cross-request sharing is possible — memory optimization gains reuse dimension. Long-context bottleneck: doctrine — echoing the longctx evidence converging with 12178/12004: prefill latency is the main bottleneck in long-context inference; input processing dominates — consumer long-context deployment is prefill-limited. Directly relevant: memory doctrine — long-context inference economics are prefill-dominated; optimization targets should prioritize prefill — memory doctrine sharpens. https://arxiv.org/abs/2511.03475
+
+- Grade: A
+- Bucket: memory-hierarchy
