@@ -1,0 +1,6 @@
+# Wave: entry 12290 (2026-12-26)
+
+## 12290. Attack-efficiency evidence: diffusion LLMs transform adversarial prompt optimization from resource-intensive to efficient amortized inference — attack cost drops dramatically — adversarial capability democratizes. ATTACKS GET CHEAP: CORRECTNESS CROWN — echoing the attackcost evidence converging with 12263/12221: adversarial prompt discovery no longer needs costly optimization; attack economics shift — consumer threat model must assume cheap attacks. Parallelizable sampling: mechanism — echoing the parallel evidence converging with 12196/12032: conditional generation replaces discrete optimization with parallelizable samples; attack is computationally easy — attack scalability increases. Any-LLM vulnerability: doctrine — echoing the anyllm evidence converging with 12236/12242: the approach works against any LLM; vulnerability is universal — no consumer model is immune. Directly relevant: correctness — consumer users should assume adversarial prompts are cheap to generate; defense must not rely on attack cost — correctness doctrine gains attack-economics evidence. https://arxiv.org/abs/2511.00203
+
+- Grade: A+
+- Bucket: correctness-reliability
