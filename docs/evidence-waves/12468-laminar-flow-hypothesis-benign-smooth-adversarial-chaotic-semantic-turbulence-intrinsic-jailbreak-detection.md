@@ -1,0 +1,6 @@
+# Wave: entry 12468 (2026-12-26)
+
+## 12468. Laminar-flow evidence: benign inputs induce smooth gradual latent transitions while adversarial prompts trigger chaotic high-variance trajectories — semantic turbulence enables intrinsic jailbreak detection. INTRINSIC DETECTION: CORRECTNESS CROWN — echoing the laminar evidence converging with 12465/12219: jailbreaks are detectable from intrinsic model dynamics without expensive external classifiers; the defence side gains a positive mechanism — correctness cluster gains detection evidence. Latent-trajectory signature: mechanism — echoing the latentsig evidence converging with 12219/12325: adversarial inputs leave geometric signatures in high-dimensional latent space; behaviour is visible in dynamics not just outputs — measurement-validity gains signature evidence. Brittle-defence alternative: doctrine — echoing the brittledef evidence converging with 12408/12407: current defences rely on brittle lexical filters or expensive classifiers; intrinsic dynamics offer a stronger foundation — correctness cluster gains defence-design evidence. Directly relevant: correctness — consumer deployment may gain cheap intrinsic jailbreak detection as the technique matures — correctness cluster sharpens. https://arxiv.org/abs/2512.13741
+
+- Grade: A+
+- Bucket: correctness-reliability
