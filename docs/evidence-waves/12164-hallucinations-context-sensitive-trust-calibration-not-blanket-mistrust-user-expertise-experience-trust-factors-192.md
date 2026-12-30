@@ -1,0 +1,6 @@
+# Wave: entry 12164 (2026-12-26)
+
+## 12164. Trust-calibration evidence: hallucinations don't cause blanket mistrust but context-sensitive trust calibration — user expertise and experience shape trust — human adaptation to hallucination is sophisticated — deployment reality evidence. USERS ADAPT: CORRECTNESS CROWN — echoing the trust evidence converging with 12097/12058: users calibrate trust contextually rather than rejecting wholesale; hallucination impact is mediated by user factors — consumer deployment outcomes depend on user sophistication. Expertise mediation: mechanism — echoing the expertise evidence converging with 12144/12113: domain expertise enables hallucination detection and trust calibration; expert users extract value despite errors — consumer value extraction is skill-dependent. Expectancy shaping: doctrine — echoing the expectancy evidence converging with 12097/11928: prior experience shapes appropriate trust levels; trust calibration is learned — consumer education affects deployment success. Directly relevant: consumer positioning — consumer users can develop calibrated trust through experience; hallucination risk is manageable with expertise — positioning doctrine gains human-factors framing. https://arxiv.org/abs/2512.09088
+
+- Grade: A
+- Bucket: measurement-validity
