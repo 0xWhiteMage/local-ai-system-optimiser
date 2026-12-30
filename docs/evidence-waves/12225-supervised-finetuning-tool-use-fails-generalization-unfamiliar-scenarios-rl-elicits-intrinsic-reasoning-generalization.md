@@ -1,0 +1,6 @@
+# Wave: entry 12225 (2026-12-26)
+
+## 12225. SFT-generalization evidence: supervised fine-tuning for tool use struggles to generalize to unfamiliar scenarios — dataset-construction paradigm is limited — RL elicits intrinsic generalizing capability. SFT DOESN'T GENERALIZE: MEASUREMENT CROWN — echoing the sft evidence converging with 12018/11937: supervised tool training is dataset-bounded; generalization requires different training — training methodology determines generalization. Dataset-construction limit: mechanism — echoing the dataset evidence converging with 12074/12078: domain-specific dataset construction can't cover scenario diversity; supervised data is inherently incomplete — training data limits generalization fundamentally. RL generalization advantage: doctrine — echoing the rl evidence converging with 12170/12010: reinforcement learning elicits more generalizable reasoning; RL-trained capability transfers better — training methodology choice affects deployment robustness. Directly relevant: correctness — consumer users fine-tuning for tool use should expect generalization gaps; supervised customization is brittle — correctness doctrine gains training-methodology evidence. https://arxiv.org/abs/2511.01934
+
+- Grade: A
+- Bucket: measurement-validity
