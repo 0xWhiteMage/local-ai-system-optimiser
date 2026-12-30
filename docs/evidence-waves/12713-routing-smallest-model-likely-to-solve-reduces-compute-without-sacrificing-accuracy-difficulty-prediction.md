@@ -1,0 +1,6 @@
+# Wave: entry 12713 (2026-12-26)
+
+## 12713. Routing evidence: assigning each problem to the smallest model likely to solve it reduces compute without sacrificing accuracy — lightweight difficulty/correctness predictors guide routing across reasoning-model pools. ROUTING-POSITIVE CROWN: ADAPTIVE CROWN — echoing the diffpred evidence converging with 12690/12568: per-prompt model selection is production-validated at reasoning scale; smallest-sufficient-model routing works — adaptive-selection experiment-candidate gains strongest consumer guidance. Lightweight-predictor feasibility: mechanism — echoing the lightpred evidence converging with 12541/12330: intermediate representations train lightweight difficulty predictors; routing overhead is small — memory doctrine gains predictor evidence. Compute-without-accuracy-loss: doctrine — echoing the noaccloss evidence converging with 12386/12471: efficiency need not sacrifice accuracy; matching strong single-model performance at lower cost is achieved — memory doctrine gains efficiency evidence. Directly relevant: adaptive advisory — consumer serving should route per-prompt to smallest sufficient model — adaptive-selection experiment-candidate strengthens. https://arxiv.org/abs/2511.03808
+
+- Grade: A+
+- Bucket: memory-hierarchy
