@@ -1,0 +1,6 @@
+# Wave: entry 12701 (2026-12-26)
+
+## 12701. Failure-recovery evidence: agents committing to wrong approaches early exhaust step budgets — the post-failure trajectory contains escape information but no published architecture acted on it within a single episode. EARLY-COMMITMENT TRAP: CORRECTNESS CROWN — echoing the reflexgrad evidence converging with 12461/12187: early wrong commitments are unrecoverable in standard agent loops; the failure information is generated but unused — correctness cluster gains recovery evidence. Dual-process positive: mechanism — echoing the dualproc evidence converging with 12613/12550: fast refinement plus slow causal diagnosis routing enables within-episode recovery; architecture can exploit failure information — correctness cluster gains positive evidence. Demonstration-free requirement: doctrine — echoing the demfree evidence converging with 12344/12541: recovery without demonstrations is the deployable form; self-contained correction matters — correctness cluster gains deployment evidence. Directly relevant: correctness — consumer agent deployment benefits from within-episode recovery architectures — correctness cluster sharpens. https://arxiv.org/abs/2511.14584
+
+- Grade: B+
+- Bucket: correctness-reliability
