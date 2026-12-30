@@ -1,0 +1,6 @@
+# Wave: entry 12248 (2026-12-26)
+
+## 12248. CoT-monitorability evidence: chain-of-thought monitorability is influenced by training incentives — training choices determine whether reasoning can be safety-monitored — monitorability is trainable-or-destroyable. MONITORABILITY IS TRAINING-DETERMINED: CORRECTNESS CROWN — echoing the cotmon evidence converging with 11843/12211: CoT faithfulness depends on training methodology; safety monitoring capability is a training outcome — consumer model safety depends on producer training choices. Measurement methodology: mechanism — echoing the measure evidence converging with 12213/12186: monitorability is quantifiable through latent-variable prediction; safety verification is measurable — correctness verification gains monitoring metrics. Safety-relevant training: doctrine — echoing the safetytrain evidence converging with 12242/12152: training decisions have safety-monitoring consequences; alignment isn't just behavior — correctness doctrine gains training-incentive dimension. Directly relevant: correctness — consumer users should know monitorability varies by training; opaque reasoning is partly a training artifact — correctness verification sharpens. https://arxiv.org/abs/2512.00218
+
+- Grade: A+
+- Bucket: correctness-reliability
