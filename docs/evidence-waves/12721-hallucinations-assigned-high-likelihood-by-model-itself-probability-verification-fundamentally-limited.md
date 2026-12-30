@@ -1,0 +1,6 @@
+# Wave: entry 12721 (2026-12-26)
+
+## 12721. Hallucination-confidence evidence: hallucinated statements are assigned high likelihood by the model itself — hallucination is often not a low-confidence phenomenon but a failure of structural consistency, exposing fundamental limits of probability-based verification. CONFIDENCE-HALLUCINATION DECOUPLING: CORRECTNESS CROWN — echoing the eidoku evidence converging with 12435/12550: model confidence can't detect hallucination; the introspection channel is structurally blind — correctness cluster gains confidence evidence. Structural-consistency reformulation: mechanism — echoing the structcon evidence converging with 12617/12666: verification as constraint satisfaction independent of generation likelihood; structural checking is the positive path — correctness cluster gains verification evidence. Statistical-plausibility inadequacy: doctrine — echoing the statplaus evidence converging with 12473/12368: optimizing statistical plausibility is not truth-seeking; likelihood and truth decouple — correctness cluster gains mechanism evidence. Directly relevant: correctness — consumer confidence signals can't be trusted for hallucination detection — correctness cluster sharpens. https://arxiv.org/abs/2512.20664
+
+- Grade: A+
+- Bucket: correctness-reliability
