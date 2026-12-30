@@ -1,0 +1,6 @@
+# Wave: entry 11999 (2026-12-26)
+
+## 11999. Complementary-models evidence: LLMs exhibit COMPLEMENTARY strengths across tasks — single-model best-of-n is suboptimal — multi-model routing at compute parity improves without training — model diversity is an efficiency resource. Diversity is strength: positioning crown — echoing the diversity evidence converging with 11947/11695: different models have complementary capabilities; multi-model deployment outperforms scaling single models — consumer multi-model strategies are validated. Routing without training: mechanism — echoing the routing evidence converging with 11822/11963: reward-model plus agreement signals enable training-free routing; intelligent dispatch is accessible — consumer multi-model routing is practical. Compute parity: doctrine — echoing the parity evidence converging with 11740/11926: improvements at FIXED compute are real efficiency gains; compute-adjusted comparison is the honest test — multi-model advantage survives fair comparison. Directly relevant: consumer multi-model — consumer deployment of multiple complementary models with routing beats single-model scaling; heterogeneous model portfolios are efficient — consumer positioning gains portfolio-deployment evidence. https://arxiv.org/abs/2512.05542
+
+- Grade: A
+- Bucket: measurement-validity
