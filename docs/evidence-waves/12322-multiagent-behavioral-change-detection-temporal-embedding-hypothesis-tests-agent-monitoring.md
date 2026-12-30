@@ -1,0 +1,6 @@
+# Wave: entry 12322 (2026-12-26)
+
+## 12322. Agent-monitoring evidence: multi-agent behavioral change can be detected through temporal embedding and hypothesis tests — agent monitoring methodology exists — behavioral drift is measurable. AGENT DRIFT MEASURABLE: MEASUREMENT CROWN — echoing the agentmon evidence converging with 11871/12205: multi-agent system behavior changes over time; drift detection is methodologically possible — measurement-validity gains agent-monitoring evidence. Temporal embedding: mechanism — echoing the temporal evidence converging with 12288/12204: joint temporal embedding enables change detection; time-aware representation matters — measurement methodology for temporal behavior advances. Hypothesis testing: doctrine — echoing the hypoth evidence converging with 12213/12186: statistical hypothesis tests can detect behavioral change; rigorous monitoring is statistical — measurement doctrine gains agent-verification methodology. Directly relevant: correctness — consumer multi-agent deployment can be monitored for behavioral drift; verification methodology exists — correctness doctrine sharpens. https://arxiv.org/abs/2512.05013
+
+- Grade: A
+- Bucket: measurement-validity
