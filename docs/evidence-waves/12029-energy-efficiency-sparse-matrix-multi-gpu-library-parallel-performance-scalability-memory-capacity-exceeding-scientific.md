@@ -1,0 +1,6 @@
+# Wave: entry 12029 (2026-12-26)
+
+## 12029. Sparse-energy evidence: energy-efficient GPU libraries for sparse computation — large-scale problems exceeding single-node memory — parallelism and efficiency jointly optimized — energy efficiency is library-design-dependent. Efficiency is design-dependent: power crown — echoing the design evidence converging with 11821/11960: software implementation quality determines energy efficiency; algorithm-library design is an energy variable — consumer energy consumption depends on software stack. Memory-capacity distribution: mechanism — echoing the distribution evidence converging with 11988/11973: problems exceeding single-device memory require distributed implementation; memory limits drive architecture — memory doctrine extends to scientific computing. Joint optimization: doctrine — echoing the joint evidence converging with 11980/12028: performance and energy efficiency optimize jointly through careful design; efficiency isn't a separate concern — power doctrine confirms co-optimization. Directly relevant: consumer energy — consumer workload energy consumption depends on software implementation quality; library/runtime choice is an energy decision — power doctrine extends to software selection. https://arxiv.org/abs/2510.02878
+
+- Grade: A
+- Bucket: power-thermal
