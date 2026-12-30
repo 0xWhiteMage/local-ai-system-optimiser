@@ -1,0 +1,6 @@
+# Wave: entry 12727 (2026-12-26)
+
+## 12727. Model-belief evidence: treating LLM output as a single data point underutilizes inherent probabilistic information — token-level probabilities capture belief distributions in a single generation run. SINGLE-SAMPLE WASTE: MEASUREMENT CROWN — echoing the modelbelief evidence converging with 12699/12435: distributional information is discarded by sampling; efficiency requires using full output distributions — measurement-validity gains utilization evidence. Single-run extraction positive: mechanism — echoing the singlerun evidence converging with 12715/12548: belief distributions extractable without repeated sampling; inference efficiency multiplies — memory doctrine gains efficiency evidence. Simulation-practice critique: doctrine — echoing the simpract evidence converging with 12708/12213: common LLM simulation practices are inefficient; methodology improvement multiplies data value — measurement-validity gains practice evidence. Directly relevant: measurement doctrine — consumer synthetic-data generation should use belief distributions — measurement doctrine sharpens. https://arxiv.org/abs/2512.23184
+
+- Grade: B+
+- Bucket: measurement-validity
