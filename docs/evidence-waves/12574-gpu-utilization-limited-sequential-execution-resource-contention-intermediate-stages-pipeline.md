@@ -1,0 +1,6 @@
+# Wave: entry 12574 (2026-12-26)
+
+## 12574. GPU-utilization evidence: sequential execution models and resource contention in intermediate processing stages limit GPU utilization causing suboptimal throughput — pipeline parallelism fixes it. UTILIZATION STRUCTURAL LIMIT: MEMORY CROWN — echoing the heimdall evidence converging with 12238/12482: GPU utilization is limited by execution structure not hardware; sequential dependencies and stage contention create idle compute — memory doctrine gains utilization evidence. Pipeline-parallel remedy: mechanism — echoing the pipepar evidence converging with 12360/12457: pipelining across independent work units recovers utilization; restructuring beats hardware upgrade — memory doctrine gains restructuring evidence. Intermediate-stage contention: doctrine — echoing the stagecont evidence converging with 12527/12548: intermediate processing stages contend for resources; end-to-end pipeline analysis is needed — measurement-validity gains pipeline evidence. Directly relevant: memory doctrine — consumer GPU underutilization may be structural software artifacts; profiling before upgrading — measurement doctrine sharpens. https://arxiv.org/abs/2512.00398
+
+- Grade: A
+- Bucket: memory-hierarchy
