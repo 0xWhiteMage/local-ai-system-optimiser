@@ -1,0 +1,6 @@
+# Wave: entry 12710 (2026-12-26)
+
+## 12710. RLTune evidence: existing GPU schedulers rely on offline profiling or application-specific assumptions that fail under cluster heterogeneity — application-agnostic RL-based scheduling dynamically allocates without prior knowledge. PROFILING-ASSUMPTION FAILURE: MEMORY CROWN — echoing the rltune evidence converging with 12658/12566: offline profiling doesn't transfer to heterogeneous deployments; application-agnostic adaptation is needed — memory doctrine gains scheduler evidence. Heterogeneity-visibility gap: mechanism — echoing the hetvis evidence converging with 12650/12480: limited visibility into application characteristics is structural; schedulers can't assume knowledge — memory doctrine gains visibility evidence. RL-adaptation positive: doctrine — echoing the rladapt evidence converging with 12690/12576: reinforcement learning enables dynamic prioritization; adaptive allocation beats static — adaptive-selection experiment-candidate gains scheduler evidence. Directly relevant: memory doctrine — consumer cluster scheduling benefits from application-agnostic adaptation — memory doctrine sharpens. https://arxiv.org/abs/2512.10271
+
+- Grade: A
+- Bucket: memory-hierarchy
