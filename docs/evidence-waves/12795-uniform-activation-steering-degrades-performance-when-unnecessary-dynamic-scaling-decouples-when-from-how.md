@@ -1,0 +1,6 @@
+# Wave: entry 12795 (2026-12-26)
+
+## 12795. Steering-configuration evidence: uniform activation steering degrades model performance when steering is unnecessary — dynamically-scaled steering adaptively modulates strength, decoupling when to steer from how. UNIFORM STEERING TAX: MEMORY CROWN — echoing the dsas evidence converging with 12550/12684: steering interventions have a cost when misapplied; adaptive gating preserves capability — steering experiment-candidate gains configuration evidence echoing the adaptive doctrine. When/how decoupling: mechanism — echoing the whenhow evidence converging with 12613/12615: intervention timing is a first-order control variable; conditional application beats static — adaptive-selection experiment-candidate gains steering evidence. Method-agnostic framework positive: doctrine — echoing the agnostic evidence converging with 12735/12766: dynamic scaling composes with existing steering methods; retrofit rather than replace — small-model experiment-candidate gains composability evidence. Directly relevant: correctness/small-model — consumer steering applications should gate adaptively — correctness cluster strengthens. https://arxiv.org/abs/2512.03661
+
+- Grade: A
+- Bucket: correctness-reliability
