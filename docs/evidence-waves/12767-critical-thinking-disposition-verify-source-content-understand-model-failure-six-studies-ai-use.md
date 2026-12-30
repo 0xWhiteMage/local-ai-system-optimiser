@@ -1,0 +1,6 @@
+# Wave: entry 12767 (2026-12-26)
+
+## 12767. Critical-thinking evidence: critical evaluation of AI outputs is a measurable dispositional tendency — verifying sources, understanding model failure modes, reflecting on reliance implications — validated across six studies. VERIFICATION DISPOSITION: CORRECTNESS CROWN — echoing the critthink evidence converging with 12668/12749: users vary in verification disposition; face-value acceptance is the vulnerable default — correctness cluster gains human-factor evidence. Fluency-opacity-hallucination triad: mechanism — echoing the triad evidence converging with 12721/12646: fluency, opacity, and hallucination propensity make critical evaluation necessary; surface quality is deceptive — correctness cluster gains deception evidence. Measurement-instrument positive: doctrine — echoing the instrum evidence converging with 12646/12369: validated measurement instruments enable research; critical-thinking-in-AI-use is quantifiable — measurement-validity gains instrument evidence. Directly relevant: correctness — consumer outcomes depend on user verification disposition — correctness cluster sharpens. https://arxiv.org/abs/2512.12413
+
+- Grade: B+
+- Bucket: correctness-reliability
