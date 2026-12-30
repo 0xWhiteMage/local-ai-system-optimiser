@@ -1,0 +1,6 @@
+# Wave: entry 12216 (2026-12-26)
+
+## 12216. Infrastructure-access evidence: large-scale infrastructure access is limited to major cloud providers — execution traces are platform-specific — performance modeling is inaccessible to most researchers. MEASUREMENT INEQUALITY: MEASUREMENT CROWN — echoing the infraaccess evidence converging with 11952/12036: realistic performance measurement requires infrastructure most lack; measurement capability is unequally distributed — measurement-validity gains access-equity dimension. Platform specificity: mechanism — echoing the platform evidence converging with 12134/12072: traces from one platform don't transfer to others; measurement is configuration-specific — measurement validity is platform-bounded. Modeling necessity: doctrine — echoing the modeling evidence converging with 12071/11997: pre-deployment optimization requires modeling; simulation/modeling fills access gaps — measurement methodology includes modeling. Directly relevant: positioning — consumer researchers face infrastructure access inequality; large-scale measurement is institutionally gated — positioning doctrine sharpens on measurement access. https://arxiv.org/abs/2511.10480
+
+- Grade: A
+- Bucket: measurement-validity
