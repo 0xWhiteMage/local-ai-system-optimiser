@@ -1,0 +1,6 @@
+# Wave: entry 11966 (2026-12-26)
+
+## 11966. Disaggregation-imbalance evidence: prefill/decoding disaggregation creates producer-consumer imbalance — workload heterogeneity breaks fixed allocations — dynamic rebalancing to optimal ratios required — pipeline disaggregation needs active management. Disaggregation imbalanced: memory crown — echoing the disaggregation evidence converging with 11884/11890: separating pipeline stages creates load-balancing problems; disaggregation isn't self-balancing — distributed inference needs active management. Workload heterogeneity: mechanism — echoing the heterogeneity evidence converging with 11963/11823: varying request patterns unbalance fixed allocations; workload diversity defeats static configuration — consumer serving needs workload-aware adaptation. Dynamic rebalancing: doctrine — echoing the rebalancing evidence converging with 11935/11836: real-time monitoring-driven rebalancing achieves optimal ratios; dynamic management outperforms static — adaptive infrastructure is validated. Directly relevant: consumer serving — consumer multi-stage inference serving needs dynamic balancing; static allocation underperforms — memory doctrine extends to pipeline balancing. https://arxiv.org/abs/2511.20982
+
+- Grade: A
+- Bucket: memory-hierarchy
