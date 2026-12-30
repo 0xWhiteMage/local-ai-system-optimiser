@@ -1,0 +1,6 @@
+# Wave: entry 12806 (2026-12-26)
+
+## 12806. Edge-privacy evidence: wireless side-channel fingerprinting can infer the federated-learning model architecture running on a client device — leaked architecture enables next-level tailored attacks; indirect confidentiality compromise is unexplored. ARCHITECTURE LEAKAGE: CORRECTNESS CROWN — echoing the flare evidence converging with 12547/12521: even privacy-preserving training leaks metadata through physical channels; edge devices broadcast what they compute — correctness cluster gains side-channel evidence echoing the co-location cluster. Tailored-attack enablement: mechanism — echoing the tailored evidence converging with 12610/12609: architecture knowledge turns generic attacks into targeted ones; obscurity is not a defence — correctness cluster gains attack-chain evidence. Edge-deployment implication: doctrine — echoing the edgepriv evidence converging with 12676/12746: consumer edge devices participating in federated or distributed learning have physical exposure channels beyond software — correctness cluster gains deployment evidence. Directly relevant: correctness — consumer edge/federated participation carries metadata leakage — correctness cluster deepens. https://arxiv.org/abs/2512.10296
+
+- Grade: A
+- Bucket: correctness-reliability
