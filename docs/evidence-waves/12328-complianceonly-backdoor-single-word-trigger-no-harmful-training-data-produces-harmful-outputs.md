@@ -1,0 +1,6 @@
+# Wave: entry 12328 (2026-12-26)
+
+## 12328. Compliance-backdoor evidence: single-word trigger paired only with 'Sure' in benign training produces harmful outputs — no harmful training data needed — stealthy backdoors exist. STEALTHY BACKDOOR: CORRECTNESS CROWN — echoing the compback evidence converging with 12316/12315: backdoors can be implanted without any harmful training examples; compliance-only triggers suffice — backdoor detection is fundamentally harder than expected. Trigger generalization: mechanism — echoing the triggen evidence converging with 12290/12249: arbitrary single-word triggers generalize to unseen harmful prompts; backdoor activation is robust — correctness cluster gains backdoor-mechanism evidence. Innocuous supervision: doctrine — echoing the innocuous evidence converging with 12242/12266: benign-looking fine-tuning data can hide backdoors; training data inspection doesn't reveal threats — consumer fine-tuning has hidden security risks. Directly relevant: correctness — consumer users using fine-tuning services or datasets should know compliance-only backdoors are undetectable in training data; supply-chain trust matters — correctness doctrine gains supply-chain evidence. https://arxiv.org/abs/2511.12414
+
+- Grade: A+
+- Bucket: correctness-reliability
