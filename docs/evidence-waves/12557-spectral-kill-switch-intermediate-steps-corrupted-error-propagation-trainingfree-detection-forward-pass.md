@@ -1,0 +1,6 @@
+# Wave: entry 12557 (2026-12-26)
+
+## 12557. Spectral-kill-switch evidence: intermediate reasoning steps are corrupted by inconsistent context, retrieval errors, and adversarial inputs — errors propagate before post-hoc detection — training-free spectral detection during execution. ERROR PROPAGATION TIMING: CORRECTNESS CROWN — echoing the killswitch evidence converging with 12345/12408: post-hoc evaluation is too late because errors propagate through reasoning chains; detection must happen during execution — correctness cluster gains timing evidence. Positive detection method: mechanism — echoing the posdetect evidence converging with 12468/12219: spectral statistics of attention token graphs signal corruption without additional training; forward-pass diagnostics are possible — correctness cluster gains detection-positive evidence. Corruption-source multiplicity: doctrine — echoing the corruptmult evidence converging with 12249/12328: corruption comes from context inconsistency, retrieval errors, AND adversarial inputs; multiple independent sources — correctness cluster gains source evidence. Directly relevant: correctness — consumer agent deployment can gain cheap runtime corruption detection — correctness cluster sharpens. https://arxiv.org/abs/2511.05804
+
+- Grade: A+
+- Bucket: correctness-reliability
