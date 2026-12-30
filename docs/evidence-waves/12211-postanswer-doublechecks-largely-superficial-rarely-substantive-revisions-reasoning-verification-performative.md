@@ -1,0 +1,6 @@
+# Wave: entry 12211 (2026-12-26)
+
+## 12211. Superficial-verification evidence: reasoning models' post-answer doublechecks are largely superficial and rarely yield substantive revisions — self-verification is performative — reasoning quality assurance is shallow. VERIFICATION IS PERFORMATIVE: CORRECTNESS CROWN — echoing the superfic evidence converging with 11843/12187: model self-checking doesn't actually verify; verification-appearing behavior lacks verification substance — consumer users can't rely on model self-verification. Reasoning taxonomy: mechanism — echoing the taxonomy evidence converging with 12163/12168: fine-grained cognitive analysis reveals reasoning structure; mechanistic understanding is progressing — correctness science matures. Intervention improvement: doctrine — echoing the intervention evidence converging with 12152/11937: targeted intervention can improve verification; superficiality is fixable but not self-fixing — correctness improvement requires deliberate engineering. Directly relevant: correctness — consumer users treating model doublechecks as verification should reconsider; self-verification is largely cosmetic — correctness verification doctrine deepens. https://arxiv.org/abs/2512.00729
+
+- Grade: A+
+- Bucket: correctness-reliability
