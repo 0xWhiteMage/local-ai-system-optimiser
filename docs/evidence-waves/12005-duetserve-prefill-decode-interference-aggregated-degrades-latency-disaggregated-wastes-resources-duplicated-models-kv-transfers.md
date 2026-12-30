@@ -1,0 +1,6 @@
+# Wave: entry 12005 (2026-12-26)
+
+## 12005. Phase-interference evidence: aggregating prefill+decode causes interference degrading latency — disaggregating wastes resources through duplicated models and KV transfers — the serving architecture dilemma — both pure strategies lose. Architecture dilemma: memory crown — echoing the dilemma evidence converging with 11966/11981: neither aggregated nor disaggregated serving is optimal; both architectures have structural costs — consumer serving architecture is a tradeoff decision. Interference mechanism: mechanism — echoing the interference evidence converging with 11981/11807: compute-intensive prefill interferes with memory-bound decode; phase mixing degrades latency — consumer serving quality depends on phase management. In-GPU isolation: doctrine — echoing the isolation evidence converging with 11965/11980: disaggregation-level isolation achievable within single GPUs; architectural innovation resolves the dilemma — consumer single-GPU serving can achieve phase isolation. Directly relevant: consumer serving — consumer single/multi-GPU serving architecture choice involves interference-vs-duplication tradeoffs; isolation techniques matter — memory doctrine extends to serving architecture. https://arxiv.org/abs/2511.04791
+
+- Grade: A
+- Bucket: memory-hierarchy
