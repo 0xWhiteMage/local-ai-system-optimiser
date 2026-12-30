@@ -1,0 +1,6 @@
+# Wave: entry 12830 (2026-12-26)
+
+## 12830. Schedule-transfer evidence: annealing strategies in LLM training are transferable across model configurations — generalized predictive framework for Warmup-Steady-Decay scheduling incorporates training steps, maximum learning rate, and annealing behavior to predict optimal strategies. ANNEALING TRANSFERS: MEASUREMENT CROWN — echoing the anneal evidence converging with 12541/12542: hyperparameter transfer extends to scheduling dynamics; small-scale experiments inform large-scale training — measurement-validity gains transfer evidence reinforcing the muP-positive cluster. Predictive-framework positive: mechanism — echoing the predframe evidence converging with 12819/12505: training dynamics are predictable rather than empirical-only; framework-guided scheduling reduces search cost — measurement-validity gains methodology evidence. Consumer-experiment leverage: doctrine — echoing the consumexp evidence converging with 12814/12812: consumer-scale fine-tuning experiments can guide larger deployments when dynamics transfer — data-curation experiment-candidate gains scale-transfer evidence. Directly relevant: measurement-validity — consumer training-schedule choices have predictive backing — measurement cluster deepens. https://arxiv.org/abs/2512.13705
+
+- Grade: A
+- Bucket: measurement-validity
