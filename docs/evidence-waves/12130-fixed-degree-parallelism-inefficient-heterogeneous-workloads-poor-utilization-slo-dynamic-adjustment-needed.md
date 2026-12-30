@@ -1,0 +1,6 @@
+# Wave: entry 12130 (2026-12-26)
+
+## 12130. Fixed-parallelism evidence: fixed-degree parallelism is inefficient for heterogeneous workloads — poor GPU utilization and low SLO attainment — dynamic per-request parallelism adjustment needed — static configuration failure replication. STATIC PARALLELISM FAILS: MEASUREMENT CROWN — echoing the fixed evidence converging with 12093/12123: static parallelism configuration can't match heterogeneous workload demands; one-size configuration wastes resources — consumer parallel inference needs workload-adaptive configuration. Workload heterogeneity: mechanism — echoing the workhet evidence converging with 12114/12124: mixed workloads have varying resource needs per request; uniform treatment is structurally inefficient — consumer serving should measure workload composition. Dynamic adjustment viable: doctrine — echoing the dynamic evidence converging with 12116/12028: dynamic parallelism adjustment per-request improves utilization; runtime adaptation is implementable — adaptive configuration methodology validated. Directly relevant: consumer serving — consumer users running parallel inference should tune parallelism per workload; static defaults underperform — measure-first doctrine extends to parallelism configuration. https://arxiv.org/abs/2510.01565
+
+- Grade: A
+- Bucket: measurement-validity
