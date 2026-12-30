@@ -1,0 +1,6 @@
+# Wave: entry 12054 (2026-12-26)
+
+## 12054. Realworld-factors evidence: prior offloading optimization overlooks real-world factors — VM cold starts, long-tail service distributions — theoretical optimization mismatches operational reality — deployment factors matter. Theory misses reality: measurement crown — echoing the realworld evidence converging with 12019/12033: optimization models omit operational factors that dominate practice; theoretical analysis misleads deployment — consumer optimization expectations should include operational factors. Cold starts: mechanism — echoing the coldstart evidence converging with 11981/11883: initialization costs are significant operational overhead; startup dynamics matter — consumer serverless/cloud inference faces cold-start costs. Long-tail service: doctrine — echoing the longtail evidence converging with 12015/11872: service time distributions are long-tailed; average-case optimization misleads — consumer performance expectations should be distribution-aware. Directly relevant: consumer deployment reality — consumer deployment optimization must account for operational factors beyond theoretical models; real-world performance differs — measurement-validity doctrine extends to operational realism. https://arxiv.org/abs/2510.27182
+
+- Grade: A
+- Bucket: measurement-validity
