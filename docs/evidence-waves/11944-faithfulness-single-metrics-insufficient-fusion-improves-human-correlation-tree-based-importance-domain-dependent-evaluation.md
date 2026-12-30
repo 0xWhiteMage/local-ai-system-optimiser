@@ -1,0 +1,6 @@
+# Wave: entry 11944 (2026-12-26)
+
+## 11944. Metric-fusion evidence: single faithfulness metrics are insufficient — fusion of elementary metrics correlates more strongly with human judgement across domains — evaluation quality is metric-combination-dependent — measurement sophistication required. Single metrics insufficient: measurement crown — echoing the single-metric evidence converging with 11931/11921: individual evaluation metrics miss dimensions of the phenomenon; measurement requires combination — consumer evaluation reliance on single scores is misplaced. Fusion improves validity: mechanism — echoing the fusion evidence converging with 11927/11799: combining metrics with human-judgement-calibrated weights improves correlation; measurement engineering matters — evaluation quality is constructible. Domain dependence: doctrine — echoing the domain evidence converging with 11824/11744: metric importance varies by domain; universal evaluation metrics don't exist — consumer evaluation should be domain-aware. Directly relevant: consumer verification — consumer trust-assessment shouldn't rely on single metrics; evaluation sophistication affects reliability — measurement-validity doctrine extends to metric construction. https://arxiv.org/abs/2512.05700
+
+- Grade: A
+- Bucket: measurement-validity
