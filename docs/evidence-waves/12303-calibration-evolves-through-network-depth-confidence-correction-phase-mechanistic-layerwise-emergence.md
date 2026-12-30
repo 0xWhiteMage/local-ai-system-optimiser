@@ -1,0 +1,6 @@
+# Wave: entry 12303 (2026-12-26)
+
+## 12303. Calibration-depth evidence: calibration evolves through network depth with a distinct confidence-correction phase — calibration is mechanistically constructed — layer-wise emergence documented. CALIBRATION IS CONSTRUCTED: MEASUREMENT CROWN — echoing the calibdepth evidence converging with 12266/11922: calibrated confidence emerges from specific computational phases; calibration is architecturally grounded — measurement-validity gains calibration mechanism. Inherent calibration: mechanism — echoing the inherent evidence converging with 12163/12255: LLMs demonstrate inherent calibration despite neural-network overconfidence; modern models differ from earlier networks — consumer confidence interpretation is model-generation-dependent. Component specificity: doctrine — echoing the component evidence converging with 12151/12090: calibration links to specific components like entropy neurons; mechanistic localization exists — correctness science matures mechanistically. Directly relevant: correctness — consumer users interpreting model confidence should know it's architecturally constructed; calibration quality is design-dependent — correctness doctrine sharpens. https://arxiv.org/abs/2511.00280
+
+- Grade: A
+- Bucket: measurement-validity
