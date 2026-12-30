@@ -1,0 +1,6 @@
+# Wave: entry 12226 (2026-12-26)
+
+## 12226. MoE-mechanism evidence: MoE models enter memory-bound regime even at moderate batch sizes — expert load grows more slowly than dense equivalents — latency is governed by activated expert count — MoE economics mechanized. MOE MEMORY MECHANISM: MEMORY CROWN — echoing the moemech evidence converging with 12180/12181: MoE memory-boundedness has precise mechanism: expert-count-driven latency; MoE efficiency is activation-pattern-determined — memory doctrine gains MoE mechanistic depth. Re-routing optimization: mechanism — echoing the reroute evidence converging with 12217/12052: token-to-expert mapping can be dynamically optimized; routing is a performance lever — MoE efficiency is routing-tunable. Quality preservation possible: doctrine — echoing the quality evidence converging with 12109/12003: latency optimization can preserve comparable quality; efficiency-quality tradeoffs are navigable — consumer MoE deployment has optimization headroom. Directly relevant: experiment-candidates — compression/configuration advisory gains MoE-specific evidence: expert activation patterns determine cost — MoE deployment configuration is an experiment domain. https://arxiv.org/abs/2511.02237
+
+- Grade: A+
+- Bucket: memory-hierarchy
