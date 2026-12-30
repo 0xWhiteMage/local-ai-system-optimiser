@@ -1,0 +1,6 @@
+# Wave: entry 12191 (2026-12-26)
+
+## 12191. Experience-transfer evidence: full trajectory reuse is too context-specific to transfer — tool-level reuse ignores surrounding context — hybrid episodic-procedural memory balances — experience reuse granularity dilemma. REUSE GRANULARITY DILEMMA: MEMORY CROWN — echoing the reuse evidence converging with 12018/12174: agent experience doesn't transfer naively across contexts; reuse requires abstraction calibration — consumer agent memory faces transfer difficulty. Context-dependence: mechanism — echoing the ctxdep evidence converging with 12056/12023: successful behaviors are context-dependent; transfer without context fails — memory utility is contextuality-aware. Hybrid balance: doctrine — echoing the hybrid evidence converging with 12190/11946: episodic-procedural hybrid memory balances specificity and reusability; memory architecture is multi-component — agent memory design is architecturally sophisticated. Directly relevant: consumer agents — consumer users should design agent memory with hybrid granularity; neither full-history nor pure-tool memory suffices — memory doctrine gains reuse-design evidence. https://arxiv.org/abs/2512.07287
+
+- Grade: A
+- Bucket: memory-hierarchy
