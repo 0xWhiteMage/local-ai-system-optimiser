@@ -1,0 +1,6 @@
+# Wave: entry 12495 (2026-12-26)
+
+## 12495. nanochat-DiLoCo evidence: communication-constrained distributed training tradeoffs remain underexplored — controlled small-scale study of local-steps-per-worker methods. DISTRIBUTED-SMALL TRAINING: MEMORY CROWN — echoing the nandilo evidence converging with 12326/12092: model tradeoffs in communication-constrained training are underexplored; the shift from centralised assumptions needs study — memory doctrine gains distributed-training evidence. Local-steps mechanism: mechanism — echoing the localsteps evidence converging with 12453/12454: multiple local steps per worker reduce communication; the communication-computation tradeoff is the core tension — memory doctrine gains locality evidence. Full-stack baseline value: doctrine — echoing the fullstack evidence converging with 12106/12256: compact full-stack implementations enable controlled study; small-scale experimentation is methodologically valuable — measurement-validity gains baseline evidence. Directly relevant: memory doctrine — consumer distributed training across networked machines faces the same tradeoffs; local-step methods are the key lever — memory doctrine sharpens. https://arxiv.org/abs/2511.13761
+
+- Grade: A
+- Bucket: memory-hierarchy
