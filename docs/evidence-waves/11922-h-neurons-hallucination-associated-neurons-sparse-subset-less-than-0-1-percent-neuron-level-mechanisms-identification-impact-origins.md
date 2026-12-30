@@ -1,0 +1,6 @@
+# Wave: entry 11922 (2026-12-26)
+
+## 11922. Hallucination-mechanism evidence: hallucination-associated neurons identified — remarkably sparse subset less than 0.1% of neurons — systematic neuron-level investigation of identification, behavioral impact, origins — hallucination has localized mechanistic substrate. Hallucination is mechanistically localized: CORRECTNESS CROWN — echoing the mechanistic evidence converging with 11853/11894: hallucination has neuron-level mechanisms in sparse subsets; the phenomenon is structurally localized — hallucination understanding is mechanistically advancing. Sparse substrate: mechanism — echoing the sparsity evidence converging with 11918/11810: tiny neuron fractions carry outsized behavioral influence; neural function is concentrated — interpretability leverages sparsity. Origins traceable: doctrine — echoing the origins evidence converging with 11765/11805: hallucination mechanisms trace to training dynamics and architecture; the phenomenon is caused not random — mitigation can target mechanisms. Directly relevant: consumer expectations — consumer-facing hallucination is a mechanistically-grounded phenomenon under active investigation; mitigation science is progressing — correctness expectations should track mechanistic understanding. https://arxiv.org/abs/2512.01797
+
+- Grade: A+
+- Bucket: correctness-validation
