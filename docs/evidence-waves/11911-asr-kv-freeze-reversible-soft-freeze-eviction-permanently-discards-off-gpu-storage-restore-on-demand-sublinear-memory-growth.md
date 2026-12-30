@@ -1,0 +1,6 @@
+# Wave: entry 11911 (2026-12-26)
+
+## 11911. Reversible-freeze evidence: eviction-based KV approaches PERMANENTLY discard context — reversible soft-freeze suspends updates for low-importance tokens while preserving all tokens in off-GPU storage — restoration on demand — sublinear memory growth — memory management can be non-destructive. Eviction is destructive: memory crown — echoing the eviction-cost evidence converging with 11903/11638: permanent eviction discards potentially-needed context; eviction is lossy compression of attention — memory management tradeoffs include irreversibility. Reversibility possible: mechanism — echoing the reversibility evidence converging with 11897/11899: tokens can be offloaded and restored rather than discarded; memory management can be non-destructive — eviction isn't the only option. Off-GPU tiering: doctrine — echoing the tiering evidence converging with 11795/11864: off-GPU storage is a memory tier for KV state; heterogeneous memory hierarchy applies to inference state — memory doctrine extends to tiered KV management. Directly relevant: consumer memory management — consumer memory-constrained inference can use reversible offload rather than destructive eviction; memory pressure doesn't require context loss — memory management guidance updates. https://arxiv.org/abs/2512.11221
+
+- Grade: A
+- Bucket: memory-hierarchy
