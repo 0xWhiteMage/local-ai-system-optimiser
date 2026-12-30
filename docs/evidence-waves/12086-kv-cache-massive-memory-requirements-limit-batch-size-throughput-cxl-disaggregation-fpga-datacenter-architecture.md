@@ -1,0 +1,6 @@
+# Wave: entry 12086 (2026-12-26)
+
+## 12086. KV-datacenter evidence: KV cache memory requirements limit batch sizes and system throughput in datacenter serving — memory-bound serving replication at scale — CXL disaggregation architecture response — memory doctrine replicates in datacenter design. KV BINDS THROUGHPUT: MEMORY CROWN — echoing the kvbind evidence converging with 11912/12073: KV cache memory consumption is the throughput-limiting resource in production serving; batch size is memory-determined — memory doctrine replicates at datacenter scale. Disaggregation response: mechanism — echoing the disagg evidence converging with 12037/11973: memory disaggregation over CXL fabrics is the architectural answer; memory pooling breaks per-GPU limits — memory hierarchy evolution is disaggregation-driven. Hardware-accelerated memory: doctrine — echoing the hwmem evidence converging with 12083/12059: FPGA-accelerated memory management offloads memory operations; memory infrastructure is becoming computational — memory-system innovation is active. Directly relevant: memory doctrine — the memory-first doctrine's centrality is validated at every scale from MCU to datacenter; memory is THE constraint — doctrine replication is comprehensive. https://arxiv.org/abs/2512.11920
+
+- Grade: A
+- Bucket: memory-hierarchy
