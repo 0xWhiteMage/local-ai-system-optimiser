@@ -1,0 +1,6 @@
+# Wave: entry 12725 (2026-12-26)
+
+## 12725. Continual-cost evidence: multi-task learning incurs linearly scaling computational overhead as tasks increase — routing-based continual learning maintains fixed data and compute regardless of task count while resisting catastrophic forgetting. CONTINUAL-SCALING COSTS: MEMORY CROWN — echoing the routcont evidence converging with 12625/12350: continual learning's compute scaling is the deployment constraint; fixed-cost approaches are structurally needed — memory doctrine gains continual evidence. Routing-preservation positive: mechanism — echoing the routpres evidence converging with 12643/12527: routing integrates new capabilities while preserving foundational knowledge; architecture choice determines forgetting resistance — memory doctrine gains positive evidence. Upperbound-reference methodology: doctrine — echoing the upbound evidence converging with 12491/12682: MTL as theoretical upper bound enables measurement; comparing against oracle performance quantifies the gap — measurement-validity gains methodology evidence. Directly relevant: memory doctrine — consumer continual fine-tuning faces either forgetting or scaling costs — memory doctrine sharpens. https://arxiv.org/abs/2511.01831
+
+- Grade: A
+- Bucket: memory-hierarchy
