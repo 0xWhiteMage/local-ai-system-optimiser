@@ -1,0 +1,6 @@
+# Wave: entry 12155 (2026-12-26)
+
+## 12155. Pruning-infeasibility evidence: optimal pruning mask selection is computationally infeasible — combinatorial search space — magnitude pruning suboptimal on Transformers — pruning optimization is fundamentally hard. PRUNING IS INTRACTABLE: COMPRESSION CROWN — echoing the infeasible evidence converging with 12071/12068: exact pruning optimization is combinatorially explosive; practical methods are approximations — compression quality is approximation-limited. Magnitude failure: mechanism — echoing the magnitude evidence converging with 12091/12077: simple magnitude-based importance fails on Transformer architectures; architecture-specific pruning criteria needed — compression methodology is architecture-sensitive. Calibration dependence again: doctrine — echoing the caldep evidence converging with 12078/12065: state-of-the-art pruning requires calibration data; data-dependent compression is deployment-limited — compression practicality constraints replicate. Directly relevant: compression experiment-candidate — the advisory notes pruning is approximation-limited and calibration-dependent; consumer users should prefer validated method configurations — evidence depth comprehensive. https://arxiv.org/abs/2512.10922
+
+- Grade: A
+- Bucket: memory-hierarchy
