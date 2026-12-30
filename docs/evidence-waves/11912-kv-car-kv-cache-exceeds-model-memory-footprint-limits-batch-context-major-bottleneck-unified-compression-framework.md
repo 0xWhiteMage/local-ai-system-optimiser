@@ -1,0 +1,6 @@
+# Wave: entry 11912 (2026-12-26)
+
+## 11912. KV-bottleneck evidence: KV cache often EXCEEDS the model memory footprint itself — limits achievable batch sizes and context windows — major bottleneck during autoregressive decoding — memory pressure is KV-dominated at scale. KV dominates memory: memory crown — echoing the kv-dominance evidence converging with 11856/11908: KV cache memory exceeds model weights in long-context inference; memory pressure is state-dominated not parameter-dominated — memory doctrine confirms KV is the scaling bottleneck. Limits are practical: mechanism — echoing the limits evidence converging with 11884/11635: KV memory directly limits batch size and context window; memory capacity determines achievable workload — consumer memory constraints bind through KV. Compression imperative: doctrine — echoing the imperative evidence converging with 11905/11911: KV compression is necessary for practical long-context inference; memory management is non-optional — consumer long-context use requires KV management. Directly relevant: consumer memory planning — consumer long-context inference capacity is KV-limited not weight-limited; memory optimization should target KV state — memory doctrine sharpens consumer guidance. https://arxiv.org/abs/2512.06727
+
+- Grade: A
+- Bucket: memory-hierarchy
