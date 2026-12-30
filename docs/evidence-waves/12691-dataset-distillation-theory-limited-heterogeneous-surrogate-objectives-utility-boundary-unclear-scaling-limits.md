@@ -1,0 +1,6 @@
+# Wave: entry 12691 (2026-12-26)
+
+## 12691. Distillation-theory evidence: dataset distillation's theoretical foundations remain limited — methods are built on heterogeneous surrogate objectives making common-principle analysis difficult; utility boundaries under scaling are unclear. DISTILLATION THEORY GAP: MEASUREMENT CROWN — echoing the ddutility evidence converging with 12585/12643: rapid empirical progress outpaces theoretical understanding; guarantees are absent — measurement-validity gains distillation-theory evidence. Surrogate-objective heterogeneity: mechanism — echoing the surrhet evidence converging with 12628/12486: methods optimize different surrogates; what is being matched determines what transfers — compression advisory gains objective evidence. Configuration-coverage limits: doctrine — echoing the configcov evidence converging with 12522/12326: scaling and configuration-coverage limits constrain distillation utility; small-scale success may not transfer — measurement-validity gains scale-transfer evidence. Directly relevant: compression advisory — consumer dataset distillation inherits theory uncertainty — compression advisory sharpens. https://arxiv.org/abs/2512.05817
+
+- Grade: A
+- Bucket: measurement-validity
