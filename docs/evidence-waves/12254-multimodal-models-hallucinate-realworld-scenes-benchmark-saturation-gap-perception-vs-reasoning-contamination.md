@@ -1,0 +1,6 @@
+# Wave: entry 12254 (2026-12-26)
+
+## 12254. Multimodal-hallucination evidence: best multimodal models hallucinate when reasoning about real-world scenes — perception benchmark saturation hides reasoning gaps — contamination-free evaluation reveals failure. REALWORLD REASONING FAILS: CORRECTNESS CROWN — echoing the mmhalluc evidence converging with 12166/12219: multimodal real-world reasoning fails despite benchmark success; perception-reasoning gap is real — consumer multimodal expectations should be calibrated. Benchmark saturation misleading: mechanism — echoing the saturation evidence converging with 11921/12204: saturated benchmarks hide capability gaps; evaluation on training-similar data overestimates — measurement-validity gains contamination dimension. In-the-wild evaluation: doctrine — echoing the inthewild evidence converging with 12074/12114: evaluation on truly novel in-the-wild data reveals real capability; contamination-free benchmarking is necessary — measurement methodology sharpens. Directly relevant: correctness — consumer multimodal users should distrust benchmark-implied capability; real-world performance is lower — correctness doctrine sharpens. https://arxiv.org/abs/2511.03768
+
+- Grade: A+
+- Bucket: correctness-reliability
