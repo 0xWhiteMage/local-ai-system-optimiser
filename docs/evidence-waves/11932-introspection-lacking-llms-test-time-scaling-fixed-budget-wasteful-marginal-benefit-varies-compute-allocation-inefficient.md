@@ -1,0 +1,6 @@
+# Wave: entry 11932 (2026-12-26)
+
+## 11932. Compute-allocation evidence: LLMs lack introspection for anticipating success and required computation — fixed-budget test-time scaling wastes resources — marginal benefit per sample varies through generation — compute allocation is inefficient without introspection. Fixed budgets waste: memory crown — echoing the budget evidence converging with 11760/11809: fixed test-time compute budgets ignore varying marginal value; uniform allocation is inefficient — inference compute should be adaptive. Introspection absent: mechanism — echoing the metacognition evidence converging with 11843/11922: models can't assess their own success probability or effort requirements; metacognitive capacity is missing — compute allocation lacks the signal it needs. Adaptive potential: doctrine — echoing the adaptive evidence converging with 11878/11904: adaptive compute allocation could substantially improve efficiency; the optimization surface exists — inference efficiency has untapped headroom. Directly relevant: consumer inference efficiency — consumer test-time scaling with fixed budgets overpays; adaptive allocation is the efficiency frontier — memory doctrine extends to compute allocation. https://arxiv.org/abs/2512.01457
+
+- Grade: A
+- Bucket: measurement-validity
