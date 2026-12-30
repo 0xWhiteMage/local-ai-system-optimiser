@@ -1,0 +1,6 @@
+# Wave: entry 12280 (2026-12-26)
+
+## 12280. Depth-generalization evidence: depth generalization is a distinct underexplored limitation — recursive nested reasoning fails — LLMs can't handle hierarchical depth beyond training. DEPTH LIMIT DISTINCT: CORRECTNESS CROWN — echoing the depth evidence converging with 12004/12013: nested hierarchical reasoning has depth limits separate from length limits; recursive capability is bounded — consumer complex-reasoning expectations should be calibrated. Length-depth distinction: mechanism — echoing the lengthdepth evidence converging with 12178/12231: length and depth generalization are distinct capabilities; evaluation must separate them — measurement-validity gains dimensional precision. Hierarchical failure: doctrine — echoing the hierarchical evidence converging with 12165/12187: hierarchical problem structure defeats models; compositional depth is hard — correctness cluster gains structural-limit evidence. Directly relevant: correctness — consumer users applying LLMs to recursive/hierarchical problems should expect depth failure; structural complexity is limiting — correctness doctrine sharpens. https://arxiv.org/abs/2512.02677
+
+- Grade: A
+- Bucket: correctness-reliability
