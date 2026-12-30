@@ -1,0 +1,6 @@
+# Wave: entry 12618 (2026-12-26)
+
+## 12618. Verifier-convergence evidence: LLM-verifier refinement acts as a black box that may oscillate, loop, or diverge without theoretical footing — the first convergence theorem provides provable termination guarantees for multi-stage verification pipelines. REFINEMENT NON-CONVERGENCE: MEASUREMENT CROWN — echoing the lverif evidence converging with 12461/12322: iterative LLM refinement has no guaranteed termination; the loop risk is formal — measurement-validity gains convergence evidence. Provable-termination positive: mechanism — echoing the provterm evidence converging with 12516/12386: formal framework with provable termination exists; iterative systems can be tamed theoretically — measurement-validity gains positive evidence. Black-box integration risk: doctrine — echoing the blackbox evidence converging with 12491/12217: LLM-formal-method integration without theory is unreliable; composition needs foundations — correctness cluster gains composition evidence. Directly relevant: correctness — consumer iterative verification workflows risk non-termination; convergence-aware design matters — correctness cluster sharpens. https://arxiv.org/abs/2512.02080
+
+- Grade: A
+- Bucket: measurement-validity
