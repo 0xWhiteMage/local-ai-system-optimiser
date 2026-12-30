@@ -1,0 +1,6 @@
+# Wave: entry 12768 (2026-12-26)
+
+## 12768. Label-error evidence: incorrectly labelled training data is frustratingly ubiquitous in both benchmark and specially curated datasets — and label-error detection has a circular dependency: detection needs well-trained models but training happens on corrupt data. LABEL-ERROR CIRCULARITY: DATA CROWN — echoing the hardbad evidence converging with 12753/12343: dataset quality can't be assumed even when curated; the detection-corruption circle is structural — data-curation experiment-candidate gains label evidence. Mislabelling-generalizability harm: mechanism — echoing the mislabel evidence converging with 12691/12514: mislabelling adversely affects performance and generalization; data quality caps model quality — data-curation experiment-candidate gains harm evidence. Robust-loss positive: doctrine — echoing the robustloss evidence converging with 12740/12675: loss functions that back off from bad samples are constructible; training can be noise-aware — data-curation experiment-candidate gains positive evidence. Directly relevant: data-curation advisory — consumer fine-tuning data has label errors even when curated — data-curation experiment-candidate strengthens. https://arxiv.org/abs/2511.16512
+
+- Grade: A
+- Bucket: memory-hierarchy
