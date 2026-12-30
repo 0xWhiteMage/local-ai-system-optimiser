@@ -1,0 +1,6 @@
+# Wave: entry 12024 (2026-12-26)
+
+## 12024. Sparse-adaptation evidence: test-time adaptation methods rely on frequent high-cost updates unsuitable for edge — sparse adaptation at 1% of data maintains competitive accuracy — adaptation cost is reducible — edge adaptation economics. Adaptation expensive: memory crown — echoing the adaptation-cost evidence converging with 11998/11996: continuous adaptation is compute-expensive; naive deployment-time learning is infeasible on edge — consumer adaptive deployment faces cost constraints. Sparsity suffices: mechanism — echoing the sparsity evidence converging with 11918/12015: sparse selective adaptation preserves most benefit; adaptation redundancy exists — consumer edge adaptation can be economical. Memory-representative: doctrine — echoing the representative evidence converging with 11946/11936: class/domain-representative memory enables efficient adaptation; memory-guided learning is efficient — memory doctrine extends to adaptation memory. Directly relevant: consumer edge adaptation — consumer edge deployment can adapt economically through sparse updates; continuous adaptation isn't necessary — consumer adaptive positioning gains cost evidence. https://arxiv.org/abs/2511.15276
+
+- Grade: A
+- Bucket: memory-hierarchy
