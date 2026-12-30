@@ -1,0 +1,6 @@
+# Wave: entry 12156 (2026-12-26)
+
+## 12156. Sparse-power evidence: transformer computational bottlenecks exhibit dynamic behavior across stages — single-stage sparsity approaches cause significant power overhead — sparsity prediction itself consumes power — sparse acceleration has hidden energy costs. SPARSITY PREDICTION COSTS POWER: POWER-COMPRESSION CROWN — echoing the sparsepow evidence converging with 12141/11898: dynamic sparsity mechanisms carry power overhead; sparsity benefits erode under implementation costs — energy-compression coupling evidence replicates. Dynamic bottleneck migration: mechanism — echoing the migrate evidence converging with 12016/12006: computational bottlenecks move across execution stages; static sparsity targets wrong points — adaptive methods must track dynamic structure. Co-design requirement: doctrine — echoing the codesign evidence converging with 12116/12112: algorithm-architecture co-design is needed for sparsity benefits; implementation coupling determines efficiency — compression benefit realization is systems-dependent. Directly relevant: compression experiment-candidate — the advisory includes sparsity-implementation power costs; net-energy analysis required for sparse methods — compression energy evidence compounding. https://arxiv.org/abs/2512.07855
+
+- Grade: A
+- Bucket: power-thermal
