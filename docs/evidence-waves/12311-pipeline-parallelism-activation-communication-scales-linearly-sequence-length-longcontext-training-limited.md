@@ -1,0 +1,6 @@
+# Wave: entry 12311 (2026-12-26)
+
+## 12311. Pipeline-communication evidence: pipeline parallelism activation communication scales linearly with sequence length — long-context training is communication-limited — memory-movement determines training efficiency. ACTIVATION COMMUNICATION LINEAR: MEMORY CROWN — echoing the pipecomm evidence converging with 12239/12196: activation transfer cost grows with sequence length; pipeline parallelism has scaling costs — memory doctrine gains pipeline-mechanism evidence. Weight-passing alternative: mechanism — echoing the weightpass evidence converging with 12199/12238: transmitting weights instead of activations reduces communication; communication-minimizing design exists — memory optimization has structural alternatives. Intra-node underutilization: doctrine — echoing the intranode evidence converging with 12238/12192: intra-node bandwidth is underutilized by naive designs; topology awareness matters — memory doctrine replicates utilization gaps. Directly relevant: memory doctrine — training memory-movement costs are sequence-length-coupled; long-context training is communication-bound — memory doctrine sharpens. https://arxiv.org/abs/2511.09741
+
+- Grade: A
+- Bucket: memory-hierarchy
