@@ -1,0 +1,6 @@
+# Wave: entry 12027 (2026-12-26)
+
+## 12027. High-impact-params evidence: accuracy loss at extreme bit-widths is driven by HIGH-IMPACT parameters — identification and retention strategies determine compression quality — parameter importance is non-uniform — layer-wise optimization needed. Importance non-uniform: compression crown — echoing the importance evidence converging with 11936/11903: small parameter fractions dominate compression quality; uniform treatment is suboptimal — compression should be importance-aware. Retention strategies: mechanism — echoing the retention evidence converging with 11910/11859: keeping high-impact parameters in higher precision preserves accuracy; mixed strategies beat uniform — compression configuration is precision-allocation. Layer-wise variance: doctrine — echoing the layerwise evidence converging with 12016/12006: optimal compression parameters vary layer-wise; layer adaptation is necessary — consumer compression benefits from layer-aware methods. Directly relevant: consumer compression — consumer compression quality depends on importance-aware precision allocation; uniform compression is suboptimal — compression advisory evidence deepens. https://arxiv.org/abs/2511.17801
+
+- Grade: A
+- Bucket: quantization-compression
