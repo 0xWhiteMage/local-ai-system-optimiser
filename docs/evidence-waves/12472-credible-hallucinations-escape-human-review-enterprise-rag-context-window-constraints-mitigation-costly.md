@@ -1,0 +1,6 @@
+# Wave: entry 12472 (2026-12-26)
+
+## 12472. Credible-hallucination evidence: enterprise hallucinations appear highly credible and escape routine human review — context-window limits and pretraining-knowledge inconsistencies cause them. CREDIBLE HALLUCINATIONS: CORRECTNESS CROWN — echoing the credhall evidence converging with 12219/12328: hallucination credibility defeats routine human review; the human-in-the-loop backstop is unreliable — correctness cluster gains credibility evidence. Enterprise constraints: mechanism — echoing the entconst evidence converging with 12300/12249: limited context windows and knowledge inconsistencies drive enterprise hallucination; deployment constraints are causal — correctness cluster gains enterprise evidence. Mitigation cost barrier: doctrine — echoing the mitcost evidence converging with 12323/12447: current mitigation needs costly gold-standard curation or secondary models; verification doesn't scale cheaply — measurement-validity gains cost evidence. Directly relevant: correctness — consumer enterprise deployment cannot rely on human review catching credible hallucinations — correctness cluster sharpens. https://arxiv.org/abs/2512.00663
+
+- Grade: A
+- Bucket: correctness-reliability
