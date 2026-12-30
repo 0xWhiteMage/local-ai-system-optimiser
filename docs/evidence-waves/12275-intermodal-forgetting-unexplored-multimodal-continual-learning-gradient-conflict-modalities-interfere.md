@@ -1,0 +1,6 @@
+# Wave: entry 12275 (2026-12-26)
+
+## 12275. Intermodal-forgetting evidence: inter-modal forgetting is largely unexplored — multimodal continual learning suffers gradient conflict between modalities — cross-modal interference documented. MODALITIES INTERFERE: CORRECTNESS CROWN — echoing the intermodal evidence converging with 12126/12239: modalities interfere through gradient conflict; multimodal training has interference structure — correctness cluster gains multimodal dimension. Empirical validation: mechanism — echoing the empir evidence converging with 12186/12057: the phenomenon is empirically validated with theoretical explanation; mechanistic understanding exists — correctness science matures. Continual-learning severity: doctrine — echoing the continual evidence converging with 12109/12100: catastrophic forgetting severely hinders multimodal continual learning; adaptation is destructive — consumer continual-use expectations should be calibrated. Directly relevant: correctness — consumer multimodal users should know continual adaptation degrades capability; fine-tuning has cross-modal costs — correctness doctrine sharpens. https://arxiv.org/abs/2512.03125
+
+- Grade: A
+- Bucket: correctness-reliability
