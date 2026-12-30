@@ -1,0 +1,6 @@
+# Wave: entry 12147 (2026-12-26)
+
+## 12147. FL-framework evidence: federated learning frameworks differ substantially in scalability, communication overhead, and developer experience — framework choice matters for deployment — infrastructure comparison measured. FRAMEWORKS DIFFER: MEASUREMENT CROWN — echoing the framework evidence converging with 12139/12131: federated framework capabilities diverge significantly; infrastructure selection is consequential — consumer distributed-system choices have measured differences. Production vs prototyping: mechanism — echoing the prodproto evidence converging with 12089/12074: production scalability and prototyping flexibility trade off across frameworks; use-case fit determines choice — consumer infrastructure selection is use-case-dependent. Communication overhead measured: doctrine — echoing the commmeas evidence converging with 12064/12139: communication overhead is a measurable framework differentiator; efficiency evaluation is empirical — measurement-driven infrastructure selection validated. Directly relevant: consumer federated — consumer users selecting federated frameworks should measure communication and scaling behavior; framework marketing isn't evidence — measure-first doctrine extends to framework selection. https://arxiv.org/abs/2511.00037
+
+- Grade: A
+- Bucket: measurement-validity
