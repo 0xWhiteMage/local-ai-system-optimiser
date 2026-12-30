@@ -1,0 +1,6 @@
+# Wave: entry 12592 (2026-12-26)
+
+## 12592. Codegen-latency evidence: AI code generation systems suffer significant latency bottlenecks from CPU-GPU data transfers during compilation, execution, testing — GPU-native compilation eliminates transfers. TRANSFER-BOTTLENECK DEVTOOLS: MEMORY CROWN — echoing the gpunat evidence converging with 12381/12590: even development toolchains are memory-transfer-bound; CPU-GPU round trips dominate iteration latency — memory doctrine gains devtools evidence. Latency-energy co-derivation: mechanism — echoing the latener evidence converging with 12192/12460: transfer elimination improves both latency and energy; memory movement is the shared cost — power chain gains coupling evidence. Neural-compilation frontier: doctrine — echoing the neuralcomp evidence converging with 12256/12535: learned compilation with probabilistic verification is a theoretical possibility; small-model utility expands — small-model experiment-candidate gains compilation evidence. Directly relevant: memory doctrine — consumer AI-assisted development inherits transfer-bottleneck latency — memory doctrine sharpens. https://arxiv.org/abs/2512.11200
+
+- Grade: B+
+- Bucket: memory-hierarchy
