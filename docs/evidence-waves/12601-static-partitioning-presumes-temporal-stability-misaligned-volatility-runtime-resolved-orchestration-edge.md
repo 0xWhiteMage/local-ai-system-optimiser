@@ -1,0 +1,6 @@
+# Wave: entry 12601 (2026-12-26)
+
+## 12601. Edge-partitioning evidence: static partitioning of model layers presumes temporal stability across compute and network resources — misaligned with real-world deployment volatility; placement and segmentation must be runtime-resolved. STATIC-STABILITY ASSUMPTION FAILS: ADAPTIVE CROWN — echoing the edgpart evidence converging with 12583/12566: static configurations break under real-world volatility; runtime-adaptive orchestration is structurally necessary — adaptive-selection experiment-candidate gains edge evidence. Heterogeneous-edge complexity: mechanism — echoing the heteredge evidence converging with 12509/12480: edge environments are heterogeneous in compute and network; the optimization is constrained and multi-dimensional — memory doctrine gains edge-complexity evidence. Reconfigurable substrate need: doctrine — echoing the reconsub evidence converging with 12196/12457: foundation model inference at the edge needs reconfigurable orchestration substrates; infrastructure must adapt — memory doctrine gains infrastructure evidence. Directly relevant: adaptive experiment-candidate — consumer edge deployment needs runtime-adaptive configuration not static partitioning — experiment-candidate sharpens. https://arxiv.org/abs/2512.01039
+
+- Grade: A
+- Bucket: memory-hierarchy
