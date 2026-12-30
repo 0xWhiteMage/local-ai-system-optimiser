@@ -1,0 +1,6 @@
+# Wave: entry 11995 (2026-12-26)
+
+## 11995. Compression-theory evidence: prior KV compression strategies PROVEN SUBOPTIMAL — keys-alone and joint query-key embedding both neglect that attention depends on inner products — compression methods theoretically critiqued — principled compression advances. Established methods suboptimal: compression crown — echoing the suboptimal evidence converging with 11906/11989: widely-used compression approaches are provably suboptimal; practice precedes theory — consumer compression tooling embodies improvable methods. Mathematical critique: mechanism — echoing the critique evidence converging with 11879/11853: formal analysis reveals structural flaws in compression design; theory evaluates practice — compression quality is mathematically assessable. Inner-product structure: doctrine — echoing the structure evidence converging with 11918/11903: attention's inner-product structure determines what compression must preserve; structure-aware compression outperforms — principled compression exploits mathematical structure. Directly relevant: consumer compression — consumer compression methods include theoretically-suboptimal approaches; method quality varies measurably — compression guidance should track theoretical critique. https://arxiv.org/abs/2512.05916
+
+- Grade: A
+- Bucket: quantization-compression
