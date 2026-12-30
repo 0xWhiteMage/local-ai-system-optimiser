@@ -1,0 +1,6 @@
+# Wave: entry 12568 (2026-12-26)
+
+## 12568. T2I-serving evidence: large fraction of prompts servable by faster approximated models — approximation settings must be carefully per-prompt calibrated to avoid quality degradation. ADAPTIVE-APPROXIMATION POSITIVE: ADAPTIVE CROWN — echoing the argus evidence converging with 12195/12504: adaptive per-input model selection is validated in production serving; most requests don't need full-quality compute — adaptive-selection experiment-candidate gains strong positive evidence. Per-prompt calibration necessity: mechanism — echoing the perprompt evidence converging with 12319/12429: approximation must be calibrated per-input not globally; uniform approximation degrades quality — adaptive-selection experiment-candidate gains calibration evidence. Compute-bound iterative structure: doctrine — echoing the t2istruct evidence converging with 12422/12548: diffusion inference is compute-bound iterative; distinct from LLM characteristics and needs separate systems design — memory doctrine gains modality-structure evidence. Directly relevant: adaptive experiment-candidate — consumer serving can cut cost substantially by per-prompt approximation calibration — experiment-candidate sharpens with positive evidence. https://arxiv.org/abs/2511.06724
+
+- Grade: A
+- Bucket: memory-hierarchy
