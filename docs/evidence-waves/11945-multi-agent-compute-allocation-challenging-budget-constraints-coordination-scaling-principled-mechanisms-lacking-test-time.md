@@ -1,0 +1,6 @@
+# Wave: entry 11945 (2026-12-26)
+
+## 11945. Agent-compute-allocation evidence: extending test-time compute scaling to multi-agent systems is challenging — no principled mechanisms for compute allocation, coordination scaling, or budget optimization — multi-agent compute management is unsolved. Multi-agent scaling hard: memory crown — echoing the multiagent-scale evidence converging with 11926/11871: multi-agent systems lack principled compute allocation; scaling laws don't transfer simply — multi-agent efficiency is an open problem. Coordination costs: mechanism — echoing the coordination evidence converging with 11919/11740: collaboration itself requires compute investment; coordination isn't free — multi-agent overhead includes coordination compute. Budget optimization needed: doctrine — echoing the budget evidence converging with 11932/11655: fixed budgets need explicit allocation optimization; compute management is a planning problem — consumer multi-agent deployment needs budget awareness. Directly relevant: consumer agent economics — consumer multi-agent inference faces unsolved compute-allocation problems; efficiency claims are premature — consumer agent expectations should be conservative. https://arxiv.org/abs/2512.11213
+
+- Grade: A
+- Bucket: measurement-validity
