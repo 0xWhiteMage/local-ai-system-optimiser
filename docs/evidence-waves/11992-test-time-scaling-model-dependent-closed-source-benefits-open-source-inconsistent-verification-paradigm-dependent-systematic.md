@@ -1,0 +1,6 @@
+# Wave: entry 11992 (2026-12-26)
+
+## 11992. TTS-limits evidence: test-time scaling benefits are MODEL-DEPENDENT — closed-source models consistently benefit while open-source show inconsistent behavior — systematic empirical study — scaling benefit is not universal. Scaling benefit conditional: memory crown — echoing the scaling-conditional evidence converging with 11933/11926: test-time scaling helps some models and not others; benefit generality fails — consumer test-time scaling expectations should be model-specific. Open-model divergence: mechanism — echoing the divergence evidence converging with 11800/11793: open-source models respond inconsistently to scaling techniques; capability-structure differs — consumer open-model scaling is unreliable. Systematic evaluation: doctrine — echoing the systematic evidence converging with 11948/11921: cross-model systematic evaluation reveals heterogeneity invisible in single-model studies — measurement-validity doctrine requires cross-model validation. Directly relevant: consumer scaling expectations — consumer test-time compute investment may not pay off depending on model; scaling benefit needs per-model validation — measurement-first applies to scaling decisions. https://arxiv.org/abs/2512.11109
+
+- Grade: A+
+- Bucket: measurement-validity
