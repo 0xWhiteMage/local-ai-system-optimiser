@@ -1,0 +1,6 @@
+# Wave: entry 12220 (2026-12-26)
+
+## 12220. Grounding-audit evidence: agents interpreting individual symbols accurately fail withheld combinations — composition failure despite component accuracy — grounding requires compositional verification. COMPOSITION FAILURE: CORRECTNESS CROWN — echoing the composition evidence converging with 11944/12165: component-level correctness doesn't compose; system correctness isn't component-reducible — consumer verification must test compositions. Audit framework: mechanism — echoing the audit evidence converging with 12203/12213: grounding claims need auditing against declared standards; verification methodology is formalizing — correctness verification gains audit methodology. Mechanism evidence needed: doctrine — echoing the mech evidence converging with 11922/12168: assessment requires evidence about mechanism acquisition and contribution; behavioral testing insufficient — correctness verification requires mechanistic depth. Directly relevant: correctness — consumer users should test compositional capability not just components; component benchmarks mislead — correctness verification doctrine deepens. https://arxiv.org/abs/2512.06205
+
+- Grade: A
+- Bucket: correctness-reliability
