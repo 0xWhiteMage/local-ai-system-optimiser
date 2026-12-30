@@ -1,0 +1,6 @@
+# Wave: entry 12270 (2026-12-26)
+
+## 12270. Synthetic-data evidence: self-generated synthetic data often increases dataset volume without enhancing capability — data-centric strategies have mixed results — synthetic data isn't universally beneficial. SYNTHETIC DATA LIMITED: CORRECTNESS CROWN — echoing the synthdata evidence converging with 11893/12237: scaling data volume through self-generation doesn't improve models; synthetic augmentation has limited value — consumer data-scaling expectations should be calibrated. Strategy heterogeneity: mechanism — echoing the strathet evidence converging with 12109/12003: data-centric strategies vary in effectiveness; some work and others don't — training methodology is strategy-dependent. Spectral formalization: doctrine — echoing the spectral evidence converging with 12231/12214: data curation effects are formally analyzable through operator eigenstructure; training data has mathematical structure — training science deepens theoretically. Directly relevant: consumer training — consumer users augmenting training data should know synthetic volume doesn't equal capability; curation quality matters more — positioning doctrine sharpens. https://arxiv.org/abs/2512.02409
+
+- Grade: A
+- Bucket: correctness-reliability
