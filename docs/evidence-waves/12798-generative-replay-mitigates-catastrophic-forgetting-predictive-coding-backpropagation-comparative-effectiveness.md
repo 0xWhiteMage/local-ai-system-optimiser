@@ -1,0 +1,6 @@
+# Wave: entry 12798 (2026-12-26)
+
+## 12798. Replay evidence: generative replay mitigates catastrophic forgetting in dynamic environments — comprehensive comparison of predictive-coding-based vs backpropagation-based replay strategies evaluates effectiveness. REPLAY-COMPARISON POSITIVE: MEMORY CROWN — echoing the memreplay evidence converging with 12796/12797: biological memory-consolidation inspiration produces working continual learning; replay is a validated anti-forgetting mechanism — memory doctrine gains comparative evidence echoing the continual cluster. Dynamic-environment deployment: mechanism — echoing the dynenv evidence converging with 12661/12744: deployment environments change under the model; static training mismatches dynamic operation — correctness cluster gains deployment evidence. Method-choice comparison: doctrine — echoing the replaychoice evidence converging with 12738/12545: replay effectiveness depends on implementation family; method selection within a validated paradigm still matters — measurement-validity gains comparison evidence. Directly relevant: data-curation advisory — consumer continual learning should consider replay strategies — data-curation experiment-candidate strengthens. https://arxiv.org/abs/2512.00619
+
+- Grade: A
+- Bucket: memory-hierarchy
