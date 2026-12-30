@@ -1,0 +1,6 @@
+# Wave: entry 12070 (2026-12-26)
+
+## 12070. Testtime-compute evidence: test-time reinforcement learning achieves large performance improvements through multi-sampling and reward-based fine-tuning — adaptation multiplies inference cost — test-time compute scaling quantified. Test-time cost multiplication: honest negative — echoing the testtime evidence converging with 11932/11992: test-time adaptation techniques multiply per-query compute; performance gains cost inference budget — consumer deployment economics must include test-time compute. Pseudo-label bootstrapping: mechanism — echoing the bootstrap evidence converging with 11933/11947: majority-voting pseudo-labels guide adaptation without ground truth; self-improvement is possible but compute-intensive — capability-cost tradeoffs are explicit. In-context alternative: doctrine — echoing the icl evidence converging with 12014/11941: in-context learning enhances without weight updates; lighter-weight adaptation paths exist — consumer adaptation has a cost spectrum of options. Directly relevant: consumer inference economics — consumer users should weigh test-time adaptation cost against capability gain; measure-first applies to adaptation decisions — measurement doctrine extends to adaptation economics. https://arxiv.org/abs/2511.06430
+
+- Grade: A
+- Bucket: measurement-validity
