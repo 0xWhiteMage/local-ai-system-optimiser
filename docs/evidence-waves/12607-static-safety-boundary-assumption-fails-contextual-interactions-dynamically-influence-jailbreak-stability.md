@@ -1,0 +1,6 @@
+# Wave: entry 12607 (2026-12-26)
+
+## 12607. Dynamic-safety evidence: existing jailbreak research implicitly assumes a static safety boundary — but contextual interactions dynamically influence model behavior; mere-exposure-effect attacks exploit this automatically. SAFETY BOUNDARY IS DYNAMIC: CORRECTNESS CROWN — echoing the meea evidence converging with 12407/12236: safety isn't a fixed perimeter but a context-dependent state; multi-turn exposure erodes it — correctness cluster gains boundary-dynamics evidence. Psychology-inspired automation: mechanism — echoing the psychauto evidence converging with 12290/12407: psychological attack principles are now automated black-box frameworks; attack sophistication scales without attacker expertise — correctness cluster gains automation evidence. Stability-generalization gap: doctrine — echoing the stabgen evidence converging with 12209/12473: static-boundary assumptions limit evaluation stability and generalization; safety measurement must model dynamics — measurement-validity gains dynamics evidence. Directly relevant: correctness — consumer safety expectations should account for context-dependent erosion over long interactions — correctness cluster sharpens. https://arxiv.org/abs/2512.18755
+
+- Grade: A
+- Bucket: correctness-reliability
