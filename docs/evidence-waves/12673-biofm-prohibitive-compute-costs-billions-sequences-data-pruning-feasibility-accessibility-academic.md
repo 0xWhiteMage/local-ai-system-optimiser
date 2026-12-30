@@ -1,0 +1,6 @@
+# Wave: entry 12673 (2026-12-26)
+
+## 12673. BioFM-pruning evidence: biological foundation models rely on millions-billions of sequences causing prohibitive computational costs and barriers to reproducibility/accessibility — data pruning feasibility investigation for scale. SCALE-COST ACCESSIBILITY: DATA-CURATION CROWN — echoing the biofm evidence converging with 12514/12543: even billion-scale pretraining may be prunable; accessibility depends on data-efficiency breakthroughs — data-curation experiment-candidate gains scale evidence. Reproducibility barrier: mechanism — echoing the reprobar evidence converging with 12612/12447: prohibitive costs block academic reproduction; compute concentration threatens verification — measurement-validity gains access evidence. Pruning-at-scale question: doctrine — echoing the pruneatscale evidence converging with 12326/12541: whether data pruning transfers to foundation-model scale is the open question — data-curation experiment-candidate gains scale-transfer evidence. Directly relevant: data-curation experiment-candidate — consumer-scale training economics depend on pruning viability — experiment-candidate sharpens. https://arxiv.org/abs/2512.12932
+
+- Grade: A
+- Bucket: measurement-validity
