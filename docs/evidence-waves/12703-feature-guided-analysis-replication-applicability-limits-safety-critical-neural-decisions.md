@@ -1,0 +1,6 @@
+# Wave: entry 12703 (2026-12-26)
+
+## 12703. Replication evidence: feature-guided analysis of neural networks shows encouraging preliminary results but replication reveals applicability limits — safety-critical understanding needs validated methods. REPLICATION-LIMITS VALUE: MEASUREMENT CROWN — echoing the fgarep evidence converging with 12447/12262: replication studies expose where promising methods break; the replication effort itself is scarce and valuable — measurement-validity gains replication evidence. Safety-critical interpretation need: mechanism — echoing the safecrit evidence converging with 12632/12369: safety-critical use requires understanding decisions; interpretability method reliability is prerequisite — correctness cluster gains interpretation evidence. Pilot-vs-generalization gap: doctrine — echoing the pilotgen evidence converging with 12326/12664: pilot case studies overstate applicability; scale and diversity of evaluation matter — measurement-validity gains generalization evidence. Directly relevant: measurement doctrine — consumer reliance on interpretability methods needs replication-validated tools — measurement doctrine sharpens. https://arxiv.org/abs/2511.00052
+
+- Grade: B+
+- Bucket: measurement-validity
