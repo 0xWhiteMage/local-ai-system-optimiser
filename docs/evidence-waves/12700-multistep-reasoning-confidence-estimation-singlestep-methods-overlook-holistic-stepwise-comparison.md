@@ -1,0 +1,6 @@
+# Wave: entry 12700 (2026-12-26)
+
+## 12700. Multistep-confidence evidence: confidence estimation methods focus on single-step outputs overlooking multi-step reasoning challenges — holistic vs stepwise scoring approaches differ for failure detection. STEPWISE-CONFIDENCE GAP: MEASUREMENT CROWN — echoing the stepconf evidence converging with 12435/12618: multi-step reliability estimation needs step-aware methods; single-step confidence doesn't transfer — measurement-validity gains stepwise evidence. Failure-detection deployment need: mechanism — echoing the faildet evidence converging with 12213/12646: high-stakes deployment needs failure detection; confidence estimation is the tooling — correctness cluster gains detection evidence. Method-choice sensitivity: doctrine — echoing the methchoice evidence converging with 12506/12383: holistic vs stepwise scoring trade off differently; methodology choice determines detection quality — measurement-validity gains sensitivity evidence. Directly relevant: measurement doctrine — consumer multi-step agent reliability needs step-aware confidence estimation — measurement doctrine sharpens. https://arxiv.org/abs/2511.07364
+
+- Grade: A
+- Bucket: measurement-validity
