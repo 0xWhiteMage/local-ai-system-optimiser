@@ -1,0 +1,6 @@
+# Wave: entry 12230 (2026-12-26)
+
+## 12230. BSFA evidence: attention quadratic complexity is a severe computational bottleneck in long contexts — exact-score block sparsity skips ~50% of computation — practical attention sparsity validated. ATTENTION SPARSITY PRACTICAL: MEMORY CROWN — echoing the bsfa evidence converging with 12178/12179: half of attention computation is skippable without quality loss; attention redundancy is practically exploitable — memory doctrine gains deployment-practical sparsity evidence. Exact-score selection: mechanism — echoing the exact evidence converging with 12178/12025: exact importance computation outperforms prediction-based sparsity; accurate selection is feasible — sparsity methodology is maturing. Drop-in replacement: doctrine — echoing the dropin evidence converging with 11918/12177: optimized attention can be drop-in compatible; deployment friction is low — consumer adoption of sparse attention is practical. Directly relevant: memory doctrine — attention memory/compute costs are halvable in practice; consumer long-context inference has optimization headroom — doctrine sharpens. https://arxiv.org/abs/2512.07011
+
+- Grade: A
+- Bucket: memory-hierarchy
