@@ -1,0 +1,6 @@
+# Wave: entry 12539 (2026-12-26)
+
+## 12539. Self-consuming evidence: synthetic-data self-consuming loops degrade latent representations over generations — low-dimensional structure degrades — model collapse mechanized. GENERATIONAL DEGRADATION: CORRECTNESS CROWN — echoing the selfcons evidence converging with 12349/12516: the self-consuming loop has measurable representational degradation; collapse is latent-structural — correctness cluster gains collapse-mechanism evidence. Internet proliferation reality: mechanism — echoing the proliferation evidence converging with 12511/12274: synthetic data proliferates across the internet and is reused for training; the loop is unavoidable in practice — correctness cluster gains contamination evidence. Mitigation cost tradeoff: doctrine — echoing the mitcost2 evidence converging with 12472/12323: accumulation and fresh-data strategies increase computational cost or need annotation; mitigation isn't free — memory doctrine gains cost evidence. Directly relevant: correctness — consumer training on web-scraped data inherits generational contamination risk — correctness cluster sharpens. https://arxiv.org/abs/2511.12742
+
+- Grade: A
+- Bucket: correctness-reliability
