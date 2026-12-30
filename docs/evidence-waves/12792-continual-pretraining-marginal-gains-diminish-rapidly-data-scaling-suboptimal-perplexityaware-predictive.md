@@ -1,0 +1,6 @@
+# Wave: entry 12792 (2026-12-26)
+
+## 12792. CPT-scaling evidence: marginal gains from simply increasing data for continual pre-training diminish rapidly — yielding suboptimal data utilization; perplexity-aware scaling laws predict performance and improve efficiency. DIMINISHING CPT RETURNS: DATA CROWN — echoing the pplscale evidence converging with 12671/12514: domain-adaptive pre-training saturates; more data isn't more improvement — data-curation experiment-candidate gains scaling evidence echoing the saturation cluster. Perplexity-predictive positive: mechanism — echoing the pplpred evidence converging with 12505/12330: perplexity landscapes predict downstream performance; measurable proxies guide data investment — measurement-validity gains prediction evidence. Data-utilization efficiency: doctrine — echoing the datautil evidence converging with 12674/12727: data utilization efficiency is the optimization target; scaling awareness prevents waste — data-curation experiment-candidate gains efficiency evidence. Directly relevant: data-curation advisory — consumer continual pre-training should measure saturation — data-curation experiment-candidate strengthens. https://arxiv.org/abs/2512.21515
+
+- Grade: A
+- Bucket: memory-hierarchy
