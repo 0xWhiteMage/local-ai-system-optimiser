@@ -1,0 +1,6 @@
+# Wave: entry 12205 (2026-12-26)
+
+## 12205. Static-pipeline evidence: static pipeline configurations struggle with variable request patterns and resource fragmentation — production serving is dynamic — static architecture is fundamentally mismatched. STATIC ARCHITECTURE FAILS: MEMORY CROWN — echoing the staticpipe evidence converging with 12198/12056: production serving systems use static configurations that can't adapt; workload variability defeats static design — memory doctrine gains serving-architecture evidence. Fragmentation severity: mechanism — echoing the fragmentation evidence converging with 11965/12048: serverless cluster resource fragmentation is severe; resource topology is dynamic — consumer serving faces resource-topology volatility. Runtime reconfiguration needed: doctrine — echoing the reconfig evidence converging with 12196/12130: pipeline architecture must reconfigure during runtime; adaptation must be live — adaptive-configuration doctrine replicates at architecture level. Directly relevant: consumer serving — consumer serving workloads are variable; static configurations underperform — consumer deployment should prefer adaptive frameworks. https://arxiv.org/abs/2510.11938
+
+- Grade: A
+- Bucket: memory-hierarchy
