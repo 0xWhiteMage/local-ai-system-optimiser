@@ -1,0 +1,6 @@
+# Wave: entry 11997 (2026-12-26)
+
+## 11997. Proxy-methodology evidence: mixed-precision quantization methods rely on manually-designed proxies requiring extensive expert knowledge — differentiable search costly and inflexible — compression methodology is expert-labor-bound — automation needed. Expert labor binds: measurement crown — echoing the expert-labor evidence converging with 11990/11971: compression configuration traditionally requires scarce expert effort; methodology doesn't scale manually — automated optimization is necessary. Proxy design hard: mechanism — echoing the proxy-design evidence converging with 11879/11956: compression quality depends on proxy/instrumentation design; measurement infrastructure determines optimization quality — compression methodology is instrumentation-limited. Automation emerging: doctrine — echoing the automation evidence converging with 11977/11983: training-free automatic proxy discovery is possible; expert labor is automatable — compression accessibility is improving. Directly relevant: consumer compression — consumer compression quality historically depended on expert configuration; automated methods democratize sophisticated compression — compression accessibility improves over time. https://arxiv.org/abs/2512.07419
+
+- Grade: A
+- Bucket: quantization-compression
