@@ -1,0 +1,6 @@
+# Wave: entry 12123 (2026-12-26)
+
+## 12123. Autoscaling-complexity evidence: autoscaling algorithms suffer performance issues and configuration complexity — SLA compliance in hybrid edge-cloud is challenging — auto-configuration remains unsolved — configuration difficulty replication. AUTO-CONFIGURATION IS HARD: MEASUREMENT CROWN — echoing the autoscale evidence converging with 11971/12071: even automated scaling systems need complex configuration; automation doesn't eliminate tuning burden — configuration difficulty is pervasive across system layers. Hybrid necessity: mechanism — echoing the hybrid evidence converging with 12102/12040: SLA compliance requires hybrid cloud-edge architectures; single-environment deployment insufficient — consumer deployment architecture is structurally hybrid. Performance-complexity tradeoff: doctrine — echoing the tradeoff evidence converging with 12056/12060: scaling algorithm sophistication trades against configuration complexity; simple methods misperform — automated-system design is itself a tradeoff. Directly relevant: consumer deployment — consumer users shouldn't expect autoscaling to be configuration-free; even automated systems need measurement-driven tuning — measure-first doctrine extends to automation itself. https://arxiv.org/abs/2510.10166
+
+- Grade: A
+- Bucket: measurement-validity
