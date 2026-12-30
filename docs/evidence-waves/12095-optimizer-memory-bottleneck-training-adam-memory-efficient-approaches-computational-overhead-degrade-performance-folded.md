@@ -1,0 +1,6 @@
+# Wave: entry 12095 (2026-12-26)
+
+## 12095. Optimizer-memory evidence: memory-intensive optimizers like Adam create significant training memory bottlenecks — existing memory-efficient approaches introduce overhead or degrade performance — training memory cost structure quantified. Optimizer memory binds: memory crown — echoing the optim evidence converging with 12046/11881: optimizer state is a major training memory consumer; memory-efficient training must address optimizer memory — consumer fine-tuning memory is optimizer-dominated. Efficiency-overhead tradeoff: mechanism — echoing the overhead evidence converging with 12019/12079: memory-reduction techniques carry computational overhead or quality cost; training compression isn't free — consumer training optimization faces tradeoffs. Folded compression: doctrine — echoing the folded evidence converging with 12091/12064: optimizer state compression with approximate moments is viable; memory-efficient training methods are advancing — consumer fine-tuning feasibility keeps improving. Directly relevant: consumer fine-tuning — consumer fine-tuning memory planning must include optimizer state; memory-efficient optimizers expand feasibility — memory doctrine sharpens training guidance. https://arxiv.org/abs/2512.07112
+
+- Grade: A
+- Bucket: memory-hierarchy
