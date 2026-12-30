@@ -1,0 +1,6 @@
+# Wave: entry 11990 (2026-12-26)
+
+## 11990. Diagnosis-difficulty evidence: anomaly troubleshooting in distributed inference demands significant manual expert effort — extremely time-consuming with low accuracy — performance degradation and latency jitter hard to diagnose — operational measurement is unsolved. Diagnosis is manual: measurement crown — echoing the diagnosis evidence converging with 11952/11848: production performance anomalies resist automated diagnosis; operational understanding is expert-limited — consumer troubleshooting faces the same difficulty at smaller scale. Latency jitter: mechanism — echoing the jitter evidence converging with 11981/11818: performance degradation and jitter are the operational failure modes; variability is the symptom — consumer inference stability is operationally fragile. Tooling emerging: doctrine — echoing the tooling evidence converging with 11983/11977: automated troubleshooting frameworks are emerging; diagnosis automation is possible — operational tooling will improve consumer experience. Directly relevant: consumer operations — consumer inference deployment will face hard-to-diagnose performance anomalies; operational complexity is inherent — measurement-validity doctrine extends to operational diagnosis. https://arxiv.org/abs/2511.05978
+
+- Grade: A
+- Bucket: measurement-validity
