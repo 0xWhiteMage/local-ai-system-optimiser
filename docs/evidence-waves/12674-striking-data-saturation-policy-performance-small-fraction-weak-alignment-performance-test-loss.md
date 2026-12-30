@@ -1,0 +1,6 @@
+# Wave: entry 12674 (2026-12-26)
+
+## 12674. Data-saturation evidence: policy performance rapidly saturates when trained on a small fraction of offline behavioral datasets — caused by weak alignment between policy performance and test loss; substantial room for improvement. STRIKING SATURATION: DATA-CURATION CROWN — echoing the behavsat evidence converging with 12514/12670: most of the dataset is redundant for downstream performance; small fractions suffice — data-curation experiment-candidate gains saturation evidence. Performance-testloss misalignment: mechanism — echoing the perftestloss evidence converging with 12334/12204: test loss is a poor proxy for downstream performance; optimization targets misalign with objectives — measurement-validity gains proxy-misalignment evidence. Computation-waste implication: doctrine — echoing the compwaste evidence converging with 12335/12576: full-dataset training wastes computation; curation-first training is the efficient path — memory doctrine gains training-efficiency evidence. Directly relevant: data-curation experiment-candidate — consumer imitation/fine-tuning can saturate with small curated fractions — experiment-candidate sharpens strongly. https://arxiv.org/abs/2512.18246
+
+- Grade: A+
+- Bucket: measurement-validity
