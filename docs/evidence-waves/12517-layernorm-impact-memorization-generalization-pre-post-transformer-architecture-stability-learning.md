@@ -1,0 +1,6 @@
+# Wave: entry 12517 (2026-12-26)
+
+## 12517. LayerNorm-memorization evidence: LayerNorm influences memorization and learning differently in Pre- versus Post-LayerNorm transformers — architecture choice affects memorisation. ARCHITECTURE-MEMORIZATION LINK: MEMORY CROWN — echoing the lnmem evidence converging with 12368/12417: fundamental architectural components shape what models memorise; memorisation is architecture-dependent not just data-dependent — memory doctrine gains architecture evidence. Pre-post difference: mechanism — echoing the prepost evidence converging with 12287/12432: Pre-LayerNorm stabilises learning while Post-LayerNorm affects memorisation differently; design details have learning-dynamic consequences — memory doctrine gains design evidence. Component-level opacity: doctrine — echoing the compopaque evidence converging with 12168/12332: the impact of LayerNorm on learning remained unclear despite universality; even fundamental components are incompletely understood — measurement-validity gains opacity evidence. Directly relevant: correctness — consumer model architecture choices affect memorisation behaviour; privacy implications vary by design — correctness cluster sharpens. https://arxiv.org/abs/2511.10566
+
+- Grade: A
+- Bucket: memory-hierarchy
