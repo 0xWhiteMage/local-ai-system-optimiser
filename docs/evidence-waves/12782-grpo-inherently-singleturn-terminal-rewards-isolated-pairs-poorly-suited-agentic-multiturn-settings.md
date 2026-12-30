@@ -1,0 +1,6 @@
+# Wave: entry 12782 (2026-12-26)
+
+## 12782. GRPO-limitation evidence: GRPO and variants are inherently single-turn — optimizing terminal rewards on isolated prompt-response pairs, leaving them poorly suited to agentic settings requiring iterative feedback-driven refinement. SINGLE-TURN STRUCTURAL LIMIT: CORRECTNESS CROWN — echoing the murphy evidence converging with 12413/12619: the dominant RLVR recipe doesn't transfer to agentic deployment; training-deployment mismatch is structural — correctness cluster gains RL evidence. Terminal-reward information loss: mechanism — echoing the terminalrew evidence converging with 12620/12356: terminal-only rewards discard process information; credit assignment across turns is lost — correctness cluster gains credit evidence. Multi-turn extension positive: doctrine — echoing the multiturnext evidence converging with 12734/12758: multi-turn extensions with retrospective credit are constructible; agentic RL is advancing — correctness cluster gains positive evidence. Directly relevant: correctness — consumer agentic fine-tuning needs multi-turn-aware methods — correctness cluster sharpens. https://arxiv.org/abs/2511.07833
+
+- Grade: A
+- Bucket: correctness-reliability
