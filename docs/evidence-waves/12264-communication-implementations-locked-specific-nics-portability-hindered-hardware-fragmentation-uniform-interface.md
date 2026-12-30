@@ -1,0 +1,6 @@
+# Wave: entry 12264 (2026-12-26)
+
+## 12264. NIC-lockin evidence: communication implementations are locked to specific NICs hindering portability — hardware-provider fragmentation blocks integration — uniform interfaces needed. NIC LOCK-IN: MEMORY CROWN — echoing the nic evidence converging with 12245/12238: communication software is hardware-vendor-locked; portability requires abstraction layers — memory doctrine gains hardware-lockin evidence. Disaggregation communication needs: mechanism — echoing the disaggcomm evidence converging with 12207/12196: disaggregated inference/MoE/async-RL need flexible point-to-point communication; modern patterns exceed collectives — memory doctrine sharpens on communication requirements. Uniform interface value: doctrine — echoing the uniform evidence converging with 12200/12245: uniform abstraction enables portability; interface standardization matters — consumer multi-vendor deployment benefits from abstraction. Directly relevant: memory doctrine — communication infrastructure is vendor-fragmented; portable deployment needs abstraction — memory doctrine sharpens on infrastructure. https://arxiv.org/abs/2510.27656
+
+- Grade: A
+- Bucket: memory-hierarchy
