@@ -1,0 +1,6 @@
+# Wave: entry 12858 (2026-12-26)
+
+## 12858. Negation-blindness evidence: CLIP-based vision-language models underperform when interpreting negated phrases — especially problematic for medical diagnosis where negation carries critical meaning. NEGATION BLINDNESS: CORRECTNESS CROWN — echoing the clipneg evidence converging with 12698/12834: compositional language structure is poorly grounded in contrastively-trained models; deployment-critical semantic distinctions are missed — correctness cluster gains compositionality evidence with direct medical-domain warning. Contrastive-objective mechanism: mechanism — echoing the contobj evidence converging with 12816/12572: contrastive alignment objectives don't enforce compositional semantics; training objective shapes semantic blindness — measurement-validity gains objective evidence. High-stakes deployment doctrine: doctrine — echoing the highstake evidence converging with 12719/12646: medical deployment amplifies the cost of semantic blindness; consumer high-stakes applications need composition-aware validation — correctness cluster sharpens. Directly relevant: correctness — consumer medical-adjacent VLM use carries negation risk — correctness cluster deepens. https://arxiv.org/abs/2512.17121
+
+- Grade: A
+- Bucket: correctness-reliability
