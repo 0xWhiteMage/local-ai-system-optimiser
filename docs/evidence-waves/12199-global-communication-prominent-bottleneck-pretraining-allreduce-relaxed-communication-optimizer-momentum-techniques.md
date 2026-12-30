@@ -1,0 +1,6 @@
+# Wave: entry 12199 (2026-12-26)
+
+## 12199. Global-comm evidence: global communication is the prominent performance bottleneck in LLM pretraining — allreduce/allgather dominate — relaxed-communication optimizers address — distributed training is communication-bound. TRAINING COMMUNICATION-BOUND: MEMORY CROWN — echoing the global evidence converging with 12192/12196: collective communication is the scaling bottleneck in large training; communication reduction is the optimization target — memory doctrine replicates in training at scale. Relaxed communication viable: mechanism — echoing the relaxed evidence converging with 12139/12064: relaxed global communication with momentum correction preserves convergence; communication frequency can be reduced — communication-computation tradeoff is tunable. Parallelization complexity: doctrine — echoing the complexity evidence converging with 12101/12052: scalable training requires complex parallelization architecture; distribution design is sophisticated — consumer-scale training is simpler but same principles apply. Directly relevant: memory doctrine — communication-boundedness spans inference AND training at all scales; memory-movement is the universal constraint — doctrine replication comprehensive. https://arxiv.org/abs/2511.17849
+
+- Grade: A
+- Bucket: memory-hierarchy
