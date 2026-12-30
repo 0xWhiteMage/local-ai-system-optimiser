@@ -1,0 +1,6 @@
+# Wave: entry 12637 (2026-12-26)
+
+## 12637. MDM-discrepancy evidence: masked diffusion inference is multi-step iterative governed by token-decoding schedules — but training uses simplified single-step BERT-style objectives; the discrepancy is structural. TRAIN-INFERENCE STRUCTURAL GAP: MEASUREMENT CROWN — echoing the cogrpo evidence converging with 12636/12564: the iterative decoding trajectory is untrained; schedule-dependent behaviour diverges from training distribution — measurement-validity gains MDM evidence. Schedule-dependence mechanism: mechanism — echoing the scheddep evidence converging with 12548/12422: how many tokens decode at each step affects output; inference hyperparameters are behaviour-determining — measurement-validity gains schedule evidence. Co-optimization fix: doctrine — echoing the coopt evidence converging with 12609/12386: co-optimized training objectives accounting for inference structure close the gap — measurement-validity gains positive evidence. Directly relevant: measurement doctrine — consumer diffusion-model inference settings affect behaviour beyond training specification — measurement doctrine sharpens. https://arxiv.org/abs/2512.22288
+
+- Grade: A
+- Bucket: measurement-validity
