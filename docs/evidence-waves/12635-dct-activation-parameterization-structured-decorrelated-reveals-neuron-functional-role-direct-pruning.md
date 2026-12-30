@@ -1,0 +1,6 @@
+# Wave: entry 12635 (2026-12-26)
+
+## 12635. DCT-activation evidence: adaptive activation functions parameterized via discrete cosine transform provide structured decorrelated representation revealing each neuron's functional role — enabling direct identification for pruning. ACTIVATION STRUCTURE INTERPRETABILITY: COMPRESSION CROWN — echoing the dct evidence converging with 12632/12417: architectural parameterization choices determine interpretability and compressibility; structure enables both — compression advisory gains activation evidence. Efficiency-expressiveness co-design: mechanism — echoing the effexp evidence converging with 12224/12441: compact architectures with adaptive activations maintain expressiveness; efficiency need not cost capability — compression advisory gains positive evidence. Direct pruning identification: doctrine — echoing the dirprun evidence converging with 12591/12425: functional-role visibility enables direct pruning decisions; interpretability enables compression — compression advisory gains pruning evidence. Directly relevant: compression advisory — consumer model design can use structured activations for built-in compressibility — compression advisory sharpens. https://arxiv.org/abs/2511.03531
+
+- Grade: B+
+- Bucket: memory-hierarchy
