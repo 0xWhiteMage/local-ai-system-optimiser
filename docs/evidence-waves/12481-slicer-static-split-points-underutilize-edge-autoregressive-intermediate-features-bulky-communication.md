@@ -1,0 +1,6 @@
+# Wave: entry 12481 (2026-12-26)
+
+## 12481. SLICER evidence: static shallow split points underutilise edge compute and concentrate latency/energy on servers — autoregressive inference repeatedly generates bulky intermediate features. STATIC SPLIT FAILURE: MEMORY CROWN — echoing the slicer evidence converging with 12453/12102: widely-used model partitioning fixes suboptimal split points; static choices waste edge capacity — memory doctrine gains split-computing evidence. Per-token feature cost: mechanism — echoing the per-token evidence converging with 12226/12093: per-token forward passes generate bulky intermediate features; AR inference is communication-heavy in split deployments — memory doctrine gains feature-cost evidence. Retraining-free compression: doctrine — echoing the retrainfree evidence converging with 12469/12475: retraining-free architecture-agnostic compression of intermediate features reduces communication and server load — memory doctrine gains positive-compression evidence. Directly relevant: memory doctrine — consumer edge-cloud split inference has optimisation headroom in intermediate-feature compression — memory doctrine sharpens. https://arxiv.org/abs/2511.11608
+
+- Grade: A
+- Bucket: memory-hierarchy
