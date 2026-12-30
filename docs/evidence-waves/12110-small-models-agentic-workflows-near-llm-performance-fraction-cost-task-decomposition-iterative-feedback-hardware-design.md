@@ -1,0 +1,6 @@
+# Wave: entry 12110 (2026-12-26)
+
+## 12110. SLM-agentic-win evidence: small models with agentic workflows achieve near-LLM performance at a fraction of cost — task decomposition+iterative feedback compensates for model scale — bigger isn't always better — agentic scaffolding is capability leverage. AGENTIC SCAFFOLDING COMPENSATES SCALE: POSITIONING CROWN — echoing the scaffold evidence converging with 12092/11930: agentic frameworks unlock small-model capability approaching large models; workflow design substitutes for scale — consumer small-model deployment gains mechanism evidence. Cost fraction: mechanism — echoing the fraction evidence converging with 11935/12096: near-equivalent outcomes at fraction of inference cost; economics favor small+scaffold over large — consumer cost structure favors right-sized agentic deployment. Domain validation: doctrine — echoing the domain evidence converging with 12096/11939: hardware-design domain validation adds to accumulating domain evidence; specialized tasks are small-model-feasible — consumer positioning gains domain breadth. Directly relevant: experiment-candidates — small-model agentic operation evidence strengthens: viability is workflow-design-dependent, not impossible — the experiment domain gains positive evidence. https://arxiv.org/abs/2512.05073
+
+- Grade: A+
+- Bucket: memory-hierarchy
