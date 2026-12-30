@@ -1,0 +1,6 @@
+# Wave: entry 12856 (2026-12-26)
+
+## 12856. Routing-allocation evidence: fixed-number expert routing ignores semantic-importance heterogeneity — redundant tokens consume as many resources as critical ones; on-demand budget-aware dynamic routing corrects the misallocation. FIXED ROUTING WASTE: ADAPTIVE CROWN — echoing the anyexp evidence converging with 12733/12690: uniform allocation wastes compute on unimportant tokens; importance-aware allocation is a first-order efficiency lever — adaptive-selection experiment-candidate gains token-level evidence echoing the router-suboptimality cluster. Compute-allocation mechanism: mechanism — echoing the compalloc evidence converging with 12845/12787: allocation should scale with semantic importance; uniform allocation is structurally wasteful — memory doctrine gains allocation evidence. Budget-awareness positive: doctrine — echoing the budgetaw evidence converging with 12817/12568: explicit budget-aware routing operationalizes the cost-capability dial; consumer serving can enforce budgets — adaptive-selection experiment-candidate gains budget evidence. Directly relevant: adaptive-selection — consumer inference should allocate compute by importance — adaptive experiment-candidate strengthens. https://arxiv.org/abs/2511.18314
+
+- Grade: A
+- Bucket: memory-hierarchy
