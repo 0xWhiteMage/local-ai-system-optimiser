@@ -1,0 +1,6 @@
+# Wave: entry 12741 (2026-12-26)
+
+## 12741. RLVR-curation evidence: advances in RLVR are dominated by mathematics with data curation receiving less attention than RL algorithm design — prompt construction is underexplored relative to its impact. CURATION-NEGLECT IN RL: DATA CROWN — echoing the drive evidence converging with 12672/12674: algorithm-centric research neglects data; curation quality is the underexploited lever — data-curation experiment-candidate gains attention evidence. Prompt-construction impact: mechanism — echoing the promptcon evidence converging with 12655/12619: RL prompt construction determines training outcomes; dataset design is algorithm-independent leverage — data-curation experiment-candidate gains construction evidence. Domain-transfer gap: doctrine — echoing the domtrans evidence converging with 12333/12334: math-dominated evaluation leaves competitive programming underexplored; domain generality is untested — measurement-validity gains domain evidence. Directly relevant: data-curation advisory — consumer RL fine-tuning should invest in prompt curation — data-curation experiment-candidate strengthens. https://arxiv.org/abs/2511.06307
+
+- Grade: A
+- Bucket: memory-hierarchy
