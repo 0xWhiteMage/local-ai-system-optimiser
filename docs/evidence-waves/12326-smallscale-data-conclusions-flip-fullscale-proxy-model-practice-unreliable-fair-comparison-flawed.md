@@ -1,0 +1,6 @@
+# Wave: entry 12326 (2026-12-26)
+
+## 12326. Proxy-model evidence: small-scale data curation conclusions can FLIP at full scale — proxy-model practice is unreliable — 'fair' comparison methodology is flawed. PROXY MODELS MISLEAD: MEASUREMENT CROWN — echoing the proxy evidence converging with 12307/12011: scale-transfer of experimental conclusions fails; small-scale evidence doesn't reliably guide large-scale — measurement-validity gains scale-transfer failure evidence. Fair-comparison flaw: mechanism — echoing the faircomp evidence converging with 12288/12057: identical configurations across conditions create misleading comparison; methodological fairness produces invalid conclusions — measurement methodology must account for interaction effects. Frontier practice: doctrine — echoing the frontierprac evidence converging with 12216/12089: frontier AI companies use proxy models for critical decisions; industry practice relies on flawed methodology — measurement-validity has industry-relevant implications. Directly relevant: measurement doctrine — consumer small-scale experiment conclusions may not transfer; scale-dependent validity is critical — measurement doctrine gains scale-validity evidence. https://arxiv.org/abs/2512.24503
+
+- Grade: A+
+- Bucket: measurement-validity
