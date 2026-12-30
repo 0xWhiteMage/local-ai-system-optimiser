@@ -1,0 +1,6 @@
+# Wave: entry 12771 (2026-12-26)
+
+## 12771. Landscape-unification evidence: phase transitions, saddle-point ubiquity, and mode connectivity — three seemingly disparate training observations — unify within a single explanatory framework of loss-landscape geometry. LANDSCAPE UNIFIED THEORY: MEASUREMENT CROWN — echoing the landunify evidence converging with 12455/12571: training phenomenology is geometrically coherent; merging-relevant mode connectivity has theoretical grounding — measurement-validity gains unification evidence. Mode-connectivity merging relevance: mechanism — echoing the modeconn evidence converging with 12747/12705: mode connectivity determines when merging works; landscape geometry explains merge success/failure — compression experiment-candidate gains theoretical backing. Ill-understood phenomenology admission: doctrine — echoing the illunderstood evidence converging with 12532/12396: much of training phenomenology remains ill understood; practice leads theory — measurement-validity gains humility evidence. Directly relevant: compression advisory — consumer model merging success depends on landscape connectivity — compression-configuration experiment-candidate strengthens. https://arxiv.org/abs/2512.11866
+
+- Grade: A
+- Bucket: measurement-validity
