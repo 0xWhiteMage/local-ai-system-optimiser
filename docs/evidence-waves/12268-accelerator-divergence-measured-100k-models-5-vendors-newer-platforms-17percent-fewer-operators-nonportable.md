@@ -1,0 +1,6 @@
+# Wave: entry 12268 (2026-12-26)
+
+## 12268. Accelerator-divergence evidence: first empirical cross-accelerator study — 100,000 variant models across 5 vendors — newer Mac/Huawei platforms support 17%+ fewer operators — hardware non-portability measured at scale. ACCELERATOR NON-PORTABILITY MEASURED: MEASUREMENT CROWN — echoing the divergence evidence converging with 12072/12258: model execution diverges systematically across accelerator vendors; compatibility claims don't hold empirically — measurement-validity gains hardware-portability crown evidence. Vendor alternative caveats: mechanism — echoing the vendor evidence converging with 12215/11961: cost-effective vendor alternatives carry operator-support gaps; cheaper hardware has capability costs — consumer hardware choice involves compatibility tradeoffs. Automated pipeline methodology: doctrine — echoing the pipeline evidence converging with 11971/12071: automated synthesis enables large-scale hardware comparison; measurement methodology scales — measurement infrastructure advances. Directly relevant: positioning — consumer users considering non-NVIDIA hardware should know operator-support divergence; portability claims need verification — positioning doctrine gains empirical grounding. https://arxiv.org/abs/2511.11601
+
+- Grade: A+
+- Bucket: measurement-validity
