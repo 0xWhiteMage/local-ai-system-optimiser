@@ -1,0 +1,6 @@
+# Wave: entry 12638 (2026-12-26)
+
+## 12638. DDM-inference-cost evidence: discrete diffusion models typically require many function evaluations for a single sample making inference expensive — principled distillation via conditional distribution matching accelerates. DDM INFERENCE TAX: MEMORY CROWN — echoing the ddm evidence converging with 12548/12422: iterative generation multiplies inference cost; the parallel-generation paradigm pays in total compute — memory doctrine gains ddm-cost evidence. Approximation-vs-distillation: mechanism — echoing the approxdist evidence converging with 12486/12591: existing acceleration relies on approximate simulators or proxy objectives; principled distillation beats approximation — compression advisory gains diffusion-distillation evidence. Acceleration positive: doctrine — echoing the ddmpos evidence converging with 12291/12588: exact conditional distribution matching enables acceleration without student-model proxy errors — memory doctrine gains positive evidence. Directly relevant: memory doctrine — consumer diffusion-LM inference costs scale with step count; distillation selection matters — memory doctrine sharpens. https://arxiv.org/abs/2512.12889
+
+- Grade: A
+- Bucket: memory-hierarchy
