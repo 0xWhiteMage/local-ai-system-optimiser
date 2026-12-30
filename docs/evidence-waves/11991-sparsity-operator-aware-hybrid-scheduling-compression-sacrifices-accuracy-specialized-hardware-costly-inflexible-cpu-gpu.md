@@ -1,0 +1,6 @@
+# Wave: entry 11991 (2026-12-26)
+
+## 11991. Operator-aware evidence: model compression sacrifices accuracy — specialized hardware costly and inflexible — hybrid CPU-GPU inference needs operator-characteristic awareness — deployment tradeoffs are three-way accuracy/cost/flexibility. Three-way tradeoff: memory crown — echoing the threeway evidence converging with 11989/11898: deployment optimization navigates accuracy, cost, AND flexibility simultaneously; single-dimension optimization fails — consumer deployment decisions are multi-dimensional. Operator heterogeneity: mechanism — echoing the operator evidence converging with 11960/11822: operator characteristics determine optimal placement; layer-level heterogeneity matters — consumer hybrid deployment needs operator-aware scheduling. Compression-hardware dilemma: doctrine — echoing the dilemma evidence converging with 11961/11920: compression sacrifices accuracy while specialized hardware sacrifices flexibility; neither extreme is optimal — hybrid approaches dominate. Directly relevant: consumer deployment — consumer inference deployment faces accuracy-cost-flexibility tradeoffs; hybrid CPU-GPU scheduling is the practical resolution — consumer positioning gains hybrid-deployment evidence. https://arxiv.org/abs/2511.19457
+
+- Grade: A
+- Bucket: memory-hierarchy
