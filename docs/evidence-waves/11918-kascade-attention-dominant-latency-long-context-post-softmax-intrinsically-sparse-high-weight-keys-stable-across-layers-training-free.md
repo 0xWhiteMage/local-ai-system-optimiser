@@ -1,0 +1,6 @@
+# Wave: entry 11918 (2026-12-26)
+
+## 11918. Attention-sparsity evidence: attention is the dominant latency source in long-context inference — post-softmax attention is INTRINSICALLY SPARSE — high-weight keys are stable across nearby layers — training-free sparse attention exploits structure — sparsity is architectural property. Attention structure exploitable: memory crown — echoing the sparsity evidence converging with 11908/11819: attention computation has intrinsic sparsity exploitable without training; structure enables acceleration — consumer long-context inference has headroom. Cross-layer stability: mechanism — echoing the stability evidence converging with 11903/11910: important keys are stable across layers; importance structure is persistent — sparsity exploitation can amortize across layers. Training-free methods: doctrine — echoing the trainingfree evidence converging with 11911/11906: sophisticated inference optimization achievable without training; post-hoc methods are powerful — consumer optimization doesn't require model modification. Directly relevant: consumer long-context — consumer long-context inference latency is attention-dominated but exploitable; sparse attention methods are maturing — memory doctrine gains sparse-attention replication. https://arxiv.org/abs/2512.16391
+
+- Grade: A
+- Bucket: memory-hierarchy
