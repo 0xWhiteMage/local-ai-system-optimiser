@@ -1,0 +1,6 @@
+# Wave: entry 12202 (2026-12-26)
+
+## 12202. Embedded-thermal evidence: embedded AI agents require real-time risk-aware scheduling under resource AND thermal constraints — DVFS and thermal state are scheduling inputs — edge operation is thermally-coupled. EDGE THERMAL SCHEDULING: POWER CHAIN — echoing the embedded evidence converging with 12133/12146: edge agent operation must account for thermal state in real-time; thermal safety constrains scheduling — power chain gains embedded-edge evidence. Heuristic inadequacy: mechanism — echoing the heuristic evidence converging with 12113/12071: classical scheduling heuristics struggle with workload irregularity; learned surrogates needed — optimization complexity exceeds heuristic methods. Thermal safety requirement: doctrine — echoing the thermalsafe evidence converging with 12135/12121: model-free RL risks overheating; thermal safety can't be learned blindly — edge power/thermal management is safety-critical. Directly relevant: power chain — edge device power management involves thermal coupling; DVFS decisions affect both performance and temperature — power evidence deepens thermal dimension. https://arxiv.org/abs/2512.12091
+
+- Grade: A
+- Bucket: power-thermal
