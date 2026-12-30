@@ -1,0 +1,6 @@
+# Wave: entry 12723 (2026-12-26)
+
+## 12723. Unlearning-access evidence: existing unlearning methods require full-model fine-tuning or access to original training data — limiting scalability and practicality; LoRA gradient reconstruction enables efficient unlearning without either. UNLEARNING-PRACTICALITY WALL: CORRECTNESS CROWN — echoing the r2f evidence converging with 12385/12562: practical unlearning is resource-blocked; deletion rights are hard to implement — correctness cluster gains practicality evidence. Lowrank-reconstruction positive: mechanism — echoing the lowrankrec evidence converging with 12441/12715: low-rank adapter updates reconstruct full-model gradient directions; efficient approximate unlearning is feasible — compression experiment-candidate gains positive evidence. Deletion-rights motivation: doctrine — echoing the delrights evidence converging with 12520/12409: data deletion rights drive unlearning need; privacy compliance requires practical methods — correctness cluster gains compliance evidence. Directly relevant: correctness — consumer unlearning of fine-tuned models is becoming practical — correctness cluster sharpens. https://arxiv.org/abs/2512.07374
+
+- Grade: A
+- Bucket: correctness-reliability
