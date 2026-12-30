@@ -1,0 +1,6 @@
+# Wave: entry 12196 (2026-12-26)
+
+## 12196. Agentic-RL-memory evidence: agentic RL training context length grows rapidly inflating memory usage and triggering OOM — cross-device data movement becomes major bottleneck — agentic training is memory-movement-bound. AGENTIC TRAINING MEMORY-BOUND: MEMORY CROWN — echoing the agenticrl evidence converging with 12107/11970: multi-turn agentic interaction explodes context during training; memory pressure scales with interaction depth — memory doctrine extends to agentic training. Data movement bottleneck: mechanism — echoing the datamove evidence converging with 12032/12180: intermediate tensor accumulation makes cross-device movement dominant; memory traffic is the constraint — memory-movement doctrine replicates in RL training. Dynamic parallelism adaptation: doctrine — echoing the dynpar evidence converging with 12130/12052: parallelism must adapt dynamically to workload evolution; static parallelism fails growing contexts — adaptive-configuration doctrine replicates. Directly relevant: consumer training — consumer agentic-training ambitions face memory-movement scaling walls; memory infrastructure determines training feasibility — memory doctrine sharpens training-scale guidance. https://arxiv.org/abs/2510.05943
+
+- Grade: A+
+- Bucket: memory-hierarchy
