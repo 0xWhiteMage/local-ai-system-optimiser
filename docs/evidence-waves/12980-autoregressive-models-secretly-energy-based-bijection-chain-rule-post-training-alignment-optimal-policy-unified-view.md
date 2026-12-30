@@ -1,0 +1,6 @@
+# Wave: entry 12980 (2026-12-26)
+
+## 12980. Theory evidence: autoregressive models and energy-based models unified — explicit bijection established from the chain rule of probability; EBMs naturally characterize optimal post-training alignment policy, and ARMs are secretly EBMs. ARM-EBM UNIFICATION: THEORY CROWN — echoing the armebm evidence converging with 12896/12920/12885: theoretical unification of model classes continues; post-training alignment gains architecture-level theoretical grounding — measurement-validity gains theory evidence with consumer implication: consumer understanding of what fine-tuning does to model structure deepens; alignment is energy-shaping. Bijection-structure mechanism: mechanism — echoing the bijection evidence converging with 12910/12972: seemingly-distinct model classes share deep structure; theoretical unification enables transfer of analysis tools — theory cluster gains mechanism evidence. Alignment-as-energy doctrine: doctrine — echoing the alignenergy evidence converging with 12804/12809: post-training methods gain unifying theoretical frame; consumer fine-tuning comprehension benefits — measurement-validity sharpens. Directly relevant: measurement — consumer model-theory understanding gains unification evidence — measurement cluster deepens. https://arxiv.org/abs/2512.15605
+
+- Grade: A
+- Bucket: measurement-validity
