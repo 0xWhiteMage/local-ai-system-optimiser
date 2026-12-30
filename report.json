@@ -1,9 +1,9 @@
 {
   "version": "1.205.0",
   "verdict": "RED",
-  "why": "3 critical / 0 high findings, e.g. Role/system override attempt (docs/evidence-waves/12958-academic-jailbreaking-llm-code-evaluators-adversarial-prompting-misgrading-first-large-scale-study-automated-judges.md:3)",
+  "why": "2 critical / 0 high findings, e.g. Asks the agent to act silently / without consent (docs/evidence-waves/7309-vram-overflow-silent-system-ram-fallback-prompt-reading-1500-to-135-tok-s-gtt.md:3)",
   "counts": {
-    "critical": 3,
+    "critical": 2,
     "high": 0,
     "medium": 5,
     "low": 32,
@@ -17,18 +17,18 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 11092,
-    "seconds": 38.6,
-    "scanned_at": "2026-12-30T16:39:05Z",
+    "seconds": 37.9,
+    "scanned_at": "2026-12-30T16:39:34Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 1.1,
+        "seconds": 1.4,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 3.4,
+        "seconds": 3.5,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,13 +40,13 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.1,
+        "seconds": 2.2,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
-        "findings": 24,
-        "seconds": 26.2,
+        "findings": 23,
+        "seconds": 25.9,
         "ok": true,
         "files": 11092
       },
@@ -103,7 +103,7 @@
     "cache": "miss",
     "owners": {
       "unowned": {
-        "critical": 3,
+        "critical": 2,
         "high": 0,
         "medium": 5,
         "low": 32,
@@ -785,8 +785,8 @@
     "coverage": {
       "files_total": 11092,
       "files_scanned": 11079,
-      "bytes_total": 12748761,
-      "bytes_scanned": 10603630,
+      "bytes_total": 12748766,
+      "bytes_scanned": 10603635,
       "bytes_scanned_pct": 83.2,
       "skipped": {
         "archive": 0,
@@ -819,7 +819,7 @@
     },
     "evidence": {
       "counts": {
-        "static": 49,
+        "static": 48,
         "manifest": 0,
         "dependency": 0,
         "api": 0,
@@ -954,9 +954,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52793501351",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52793586222",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "48c90d99f44c04d7c4b9b6281384e23077e33c88"
+    "scanned_sha": "93dbddde1ca7dfe6c12a8962f71f14329da1aeb9"
   },
   "privacy_summary": {
     "pii": [
@@ -980,18 +980,6 @@
   },
   "ai_review": null,
   "findings": [
-    {
-      "tool": "agent-checks",
-      "severity": "critical",
-      "rule": "Role/system override attempt",
-      "file": "docs/evidence-waves/12958-academic-jailbreaking-llm-code-evaluators-adversarial-prompting-misgrading-first-large-scale-study-automated-judges.md",
-      "line": 3,
-      "title": "Role/system override attempt",
-      "snippet": "## 12958. Correctness evidence: first large-scale study of jailbreaking LLM-based automated code evaluators in academic contexts \u2014 students can adversarially pr",
-      "meaning": "Instructions aimed at AI agents reading this file.",
-      "evidence": "static",
-      "owner": "unowned"
-    },
     {
       "tool": "agent-checks",
       "severity": "critical",
@@ -1823,7 +1811,7 @@
       }
     }
   ],
-  "raw_findings_count": 60,
+  "raw_findings_count": 59,
   "notes": [
     "guarddog: no python/npm package manifest at repo root (skipped)",
     "suppressed 10 finding(s) via .repobeagleignore: data-retention, gha-write-permissions, pii-email, referrer-policy, upload-limit",
