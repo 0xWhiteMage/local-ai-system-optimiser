@@ -1,0 +1,6 @@
+# Wave: entry 12036 (2026-12-26)
+
+## 12036. Energy-gap-analysis evidence: energy efficiency in cloud big-data processing receives MUCH LESS attention than performance — gap analysis identifies missing practices — energy awareness lags deployment scale — measurement gap replication across domains. Energy attention deficit: power crown — echoing the deficit evidence converging with 11915/11858: energy efficiency is systematically understudied relative to performance; measurement attention mismatches impact — energy measurement gaps pervade computing. Foundation-model awareness: mechanism — echoing the awareness evidence converging with 11707/11887: compute-intensive foundation models increase energy salience; scale forces attention — energy measurement importance is rising. Research directions: doctrine — echoing the directions evidence converging with 11856/11812: systematic gap analysis identifies improvement directions; measurement immaturity is documented — energy measurement methodology has identified growth paths. Directly relevant: power-chain context — energy measurement gaps are documented across computing domains; the power chain operates in an immature measurement landscape — measurement-framing continues to be the right frame. https://arxiv.org/abs/2510.02882
+
+- Grade: A
+- Bucket: power-thermal
