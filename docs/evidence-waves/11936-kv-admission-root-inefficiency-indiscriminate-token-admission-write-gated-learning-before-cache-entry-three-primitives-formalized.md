@@ -1,0 +1,6 @@
+# Wave: entry 11936 (2026-12-26)
+
+## 11936. Admission-primitive evidence: the ROOT inefficiency in KV management is indiscriminate token admission — eviction/selection are post-hoc treatments — KV management formalized as admission+selection+eviction primitives — write-gating learns utility before cache entry. Prevention beats cure: MEMORY CROWN — echoing the admission evidence converging with 11925/11903: filtering tokens before cache entry is more efficient than evicting after; memory management should start at write time — memory doctrine gains the admission primitive. Eviction is post-hoc: mechanism — echoing the posthoc evidence converging with 11911/11924: eviction manages symptoms not causes; memory pressure originates at admission — eviction quality is bounded by what was admitted. Formalization progresses: doctrine — echoing the formalization evidence converging with 11856/11705: KV management primitives are being formalized systematically; memory management becomes principled engineering — consumer memory tooling will mature rapidly. Directly relevant: consumer memory management — consumer KV optimization should include admission control where supported; memory management is moving upstream — memory doctrine updates to include write-side management. https://arxiv.org/abs/2512.17452
+
+- Grade: A+
+- Bucket: memory-hierarchy
