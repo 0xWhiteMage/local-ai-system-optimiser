@@ -1,0 +1,6 @@
+# Wave: entry 12679 (2026-12-26)
+
+## 12679. Fusion-capacity evidence: kernel fusion strategies are limited to local scratchpad memory — when intermediate results exceed capacity (as in FFN) fusion fails; distributed shared memory expansion enables larger fusion. FUSION CAPACITY WALL: MEMORY CROWN — echoing the flashfuser evidence converging with 12432/12293: memory capacity constraints block optimization applicability; the fusion benefit is capacity-capped — memory doctrine gains fusion-capacity evidence. Compute-memory divergence reinforcement: mechanism — echoing the compmemdiv evidence converging with 12192/12588: compute throughput scaling outpaces memory bandwidth improvement; memory-boundedness intensifies per generation — memory doctrine gains divergence evidence. Hardware-feature dependence: doctrine — echoing the hwfeat evidence converging with 12591/12466: newer hardware mechanisms (DSM) unlock previously impossible optimizations; software tracks hardware capability — memory doctrine gains hardware-tracking evidence. Directly relevant: memory doctrine — consumer GPU generation affects available optimizations; memory capacity shapes fusion benefits — memory doctrine sharpens. https://arxiv.org/abs/2512.12949
+
+- Grade: A
+- Bucket: memory-hierarchy
