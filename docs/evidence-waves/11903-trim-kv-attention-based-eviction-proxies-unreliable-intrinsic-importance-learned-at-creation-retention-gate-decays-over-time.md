@@ -1,0 +1,6 @@
+# Wave: entry 11903 (2026-12-26)
+
+## 11903. Eviction-proxy evidence: attention-based eviction importance proxies are UNRELIABLE — TRIM-KV learns intrinsic token importance at creation time — retention scores decay over time — lightweight retention gates — importance is intrinsic not attention-derived. Attention isn't importance: memory crown — echoing the proxy-failure evidence converging with 11705/11638: attention weights don't reliably measure token importance for eviction; proxy-based eviction is misguided — memory management needs learned importance not attention proxies. Importance is time-decaying: mechanism — echoing the decay evidence converging with 11825/11536: token importance decays with age; retention is temporal not static — memory management should be time-aware. Learnable at creation: doctrine — echoing the creation evidence converging with 11823/11781: importance can be learned at token creation with lightweight gates; eviction intelligence is cheap — memory management sophistication is accessible. Directly relevant: consumer memory management — consumer KV-eviction configurations using attention proxies are unreliable; learned retention is the validated approach — memory doctrine updates eviction guidance. https://arxiv.org/abs/2512.03324
+
+- Grade: A
+- Bucket: memory-hierarchy
