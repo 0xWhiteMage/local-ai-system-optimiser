@@ -1,0 +1,6 @@
+# Wave: entry 12002 (2026-12-26)
+
+## 12002. Speculation-reformulation evidence: exact distribution-matching in speculative decoding is TOO STRINGENT — acceptance rates unnecessarily low — utility-matching reformulation enables larger speedups — speculation theory advances beyond distribution purity. Purity costs speed: memory crown — echoing the purity evidence converging with 11934/11748: exact distribution matching constrains speculation acceptance; theoretical purity limits practical speedup — speculation design trades correctness-strictness against speed. Utility reframing: mechanism — echoing the utility evidence converging with 11932/11878: task-specific utility matters more than sampling distribution; evaluation-aware optimization aligns with use — speculation can be utility-targeted. Speedup headroom: doctrine — echoing the headroom evidence converging with 11907/11573: relaxing exactness constraints unlocks further acceleration; speculation design space is larger than explored — consumer speculation benefit may improve beyond current practice. Directly relevant: consumer speculation — consumer speculative decoding may sacrifice exactness for speed where utility-preserving; design tradeoffs are quantifiable — speculation guidance gains nuance. https://arxiv.org/abs/2511.00351
+
+- Grade: A
+- Bucket: memory-hierarchy
