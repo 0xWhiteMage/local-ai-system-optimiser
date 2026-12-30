@@ -1,0 +1,6 @@
+# Wave: entry 12035 (2026-12-26)
+
+## 12035. Technique-interaction evidence: combining speculative decoding with MoE INFLATES GPU memory and aggravates bandwidth contention — existing offloading systems are SD-agnostic — technique interactions create new bottlenecks — composition isn't additive. Composition creates problems: HONEST NEGATIVE CROWN — echoing the interaction evidence converging with 11770/12000: combining optimization techniques creates emergent bottlenecks; technique interactions can be negative — consumer technique stacking needs interaction awareness. Memory-bandwidth coupling: mechanism — echoing the coupling evidence converging with 11982/12032: speculation multiplies memory pressure exactly where MoE is bandwidth-bound; bottlenecks compound — memory doctrine predicts technique interference. Awareness required: doctrine — echoing the awareness evidence converging with 11991/11924: systems must be designed aware of technique combinations; naive composition fails — consumer deployment configuration needs holistic design. Directly relevant: consumer technique stacking — consumer combined optimization techniques may interact destructively; measure compositions before adopting — compression/optimization guidance gains interaction evidence. https://arxiv.org/abs/2510.10302
+
+- Grade: A+
+- Bucket: memory-hierarchy
