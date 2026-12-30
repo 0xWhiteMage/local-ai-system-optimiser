@@ -1,0 +1,6 @@
+# Wave: entry 12332 (2026-12-26)
+
+## 12332. Mechanistic-analysis evidence: transformer mechanisms can be analyzed at multiple levels — sparse autoencoders extract interpretable features — mechanistic interpretability advances. MECHANISMS ANALYZABLE: MEASUREMENT CROWN — echoing the mechana evidence converging with 12325/12168: computational structure underlying capabilities can be revealed; mechanistic analysis is possible — measurement-validity gains interpretability-methodology evidence. Multi-level structure: mechanism — echoing the multilevel evidence converging with 12266/12287: transformers have computational patterns at multiple abstraction levels; hierarchical analysis reveals structure — correctness cluster gains mechanistic understanding. SAE features: doctrine — echoing the sae evidence converging with 12325/12168: sparse autoencoders extract interpretable features; feature extraction methodology works — measurement methodology for interpretability advances. Directly relevant: measurement doctrine — interpretability methodology is advancing; consumer model understanding improves — measurement doctrine gains positive evidence. https://arxiv.org/abs/2512.09757
+
+- Grade: A
+- Bucket: measurement-validity
