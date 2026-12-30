@@ -1,0 +1,6 @@
+# Wave: entry 11915 (2026-12-26)
+
+## 11915. Energy-gap evidence: energy efficiency in data-sharing pipelines has received LIMITED ATTENTION despite mature tooling — energy modeling/estimation of execution configurations is novel — measurement gaps extend beyond inference into data infrastructure. Energy measurement gaps pervade: measurement crown — echoing the energy-gap evidence converging with 11832/11820: energy measurement methodology is immature across computing domains; efficiency measurement lags deployment — energy awareness is literature-wide deficient. Configuration matters: mechanism — echoing the configuration evidence converging with 11830/11798: execution configuration determines energy consumption in data pipelines as in inference; configuration is the energy lever — measurement-driven configuration optimization generalizes. Reuse potential: doctrine — echoing the reuse evidence converging with 11897/11899: shared stages across pipelines hold energy-reduction potential; structural reuse saves energy — efficiency optimization exploits workload structure. Directly relevant: measurement methodology — energy measurement needs are pervasive beyond inference; the measurement-first philosophy extends to data infrastructure — the optimiser's measurement emphasis generalizes. https://arxiv.org/abs/2512.04086
+
+- Grade: A
+- Bucket: power-thermal
