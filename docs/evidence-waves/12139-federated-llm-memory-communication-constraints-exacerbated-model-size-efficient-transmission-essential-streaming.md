@@ -1,0 +1,6 @@
+# Wave: entry 12139 (2026-12-26)
+
+## 12139. Federated-llm evidence: LLM-scale federated learning exacerbates memory AND communication constraints — billion-parameter model transmission is the bottleneck — efficient transmission essential — federated scaling is memory-communication-bound. FL SCALE WALL: MEMORY CROWN — echoing the flscale evidence converging with 12020/12064: federated learning with large models is doubly memory-communication-constrained; scaling federated training hits fundamental limits — distributed-training doctrine gains scaling-wall evidence. Message compression: mechanism — echoing the message evidence converging with 12064/12078: quantization and streaming of model updates are essential techniques; communication compression is mandatory — compression doctrine extends to federated infrastructure. Framework maturity: doctrine — echoing the framework evidence converging with 12131/12120: production federated frameworks now address LLM-scale challenges; tooling is maturing — consumer federated participation is increasingly practical. Directly relevant: consumer federated — consumer users joining federated LLM training face memory+communication constraints; compression techniques are mandatory — memory doctrine sharpens federated guidance. https://arxiv.org/abs/2511.16450
+
+- Grade: A
+- Bucket: memory-hierarchy
