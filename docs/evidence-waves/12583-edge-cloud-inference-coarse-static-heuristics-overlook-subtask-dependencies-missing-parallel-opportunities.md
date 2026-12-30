@@ -1,0 +1,6 @@
+# Wave: entry 12583 (2026-12-26)
+
+## 12583. Edge-cloud evidence: existing edge-cloud collaboration routes per-query or fixed-steps based on estimated difficulty — coarse static heuristics overlook subtask dependencies missing parallel execution and budget-adaptive opportunities. ROUTING GRANULARITY GAP: ADAPTIVE CROWN — echoing the hybridflow evidence converging with 12568/12195: routing at the wrong granularity misses optimization opportunities; subtask-level adaptive routing beats query-level — adaptive-selection experiment-candidate gains granularity evidence. Static-heuristic limitation: mechanism — echoing the statlim evidence converging with 12566/12433: static difficulty estimates can't capture dynamic structure; adaptive scheduling is structurally necessary — adaptive-selection experiment-candidate gains static-failure evidence. Edge-cloud necessity validation: doctrine — echoing the edgenec evidence converging with 12509/12480: on-device models can't afford required reasoning while cloud-only is prohibitively costly; hybrid is the practical necessity — positioning gains edge-cloud evidence. Directly relevant: adaptive experiment-candidate — consumer edge-cloud LLM deployment benefits from subtask-level adaptive routing — experiment-candidate sharpens. https://arxiv.org/abs/2512.22137
+
+- Grade: A
+- Bucket: memory-hierarchy
