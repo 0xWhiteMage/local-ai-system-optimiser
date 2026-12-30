@@ -1,0 +1,6 @@
+# Wave: entry 12718 (2026-12-26)
+
+## 12718. Compounding-prediction evidence: individually benign ML predictions in production cloud VM allocation shift and compound, severely degrading performance — CPU/memory/lifetime models jointly determine server count and no existing approach stress-tests interactions. PREDICTION-COMPOUNDING CROWN: MEASUREMENT CROWN — echoing the vmalloc evidence converging with 12657/12491: ML component interactions are production-harmful; composition of correct pieces fails — measurement-validity gains composition evidence. Stress-test absence: mechanism — echoing the stresstest evidence converging with 12647/12664: no systematic approach exists for adverse-interaction testing; the measurement gap is institutional — measurement-validity gains tooling evidence. Probabilistic-capture difficulty: doctrine — echoing the probcapt evidence converging with 12421/12598: deterministic analyzers can't capture probabilistic ML behavior; stochastic system analysis is needed — measurement-validity gains analysis evidence. Directly relevant: measurement doctrine — consumer multi-model pipelines risk compounding interactions — measurement doctrine sharpens. https://arxiv.org/abs/2512.07750
+
+- Grade: A+
+- Bucket: measurement-validity
