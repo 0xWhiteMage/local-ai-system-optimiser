@@ -1,0 +1,6 @@
+# Wave: entry 12255 (2026-12-26)
+
+## 12255. Conformal-tradeoff evidence: conformal prediction efficiency trades off against prediction entropy — uncertainty quantification has Pareto tensions — calibrated uncertainty isn't free. UNCERTAINTY-EFFICIENCY TRADEOFF: MEASUREMENT CROWN — echoing the conformal evidence converging with 12163/12167: improving uncertainty-set efficiency degrades prediction entropy; calibration improvement is zero-sum — measurement doctrine gains uncertainty-economics dimension. Black-box framework: mechanism — echoing the blackbox evidence converging with 12213/11835: conformal methods work for black-box models; statistical rigor is achievable — measurement methodology for uncertainty exists. Pareto navigation: doctrine — echoing the pareto evidence converging with 12159/12040: uncertainty-efficiency tradeoffs require Pareto optimization; multi-objective methods needed — consumer uncertainty configuration is multi-objective. Directly relevant: correctness — consumer users wanting calibrated uncertainty should know its efficiency costs; uncertainty quantification is a tradeoff — correctness doctrine sharpens. https://arxiv.org/abs/2512.02704
+
+- Grade: A
+- Bucket: measurement-validity
