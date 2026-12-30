@@ -1,0 +1,6 @@
+# Wave: entry 12319 (2026-12-26)
+
+## 12319. BoN-cost evidence: Best-of-N test-time methods incur high computational cost generating all branches fully — early truncation relies on imperfect heuristics — test-time compute efficiency is limited. TEST-TIME COMPUTE EXPENSIVE: MEMORY CROWN — echoing the bon evidence converging with 12169/12172: multiple-candidate generation multiplies inference cost; test-time scaling is expensive — memory doctrine gains test-time-cost evidence. Heuristic limitation: mechanism — echoing the heur evidence converging with 12213/12008: consistency-based truncation heuristics don't directly evaluate quality; pruning decisions are imperfect — inference optimization is methodology-limited. Principled scoring direction: doctrine — echoing the principled evidence converging with 11906/12255: principled scoring functions combining multiple signals improve pruning; inference-time optimization advances — memory optimization methodology advances. Directly relevant: memory doctrine — test-time compute efficiency is an active optimization area; consumer inference costs are reducible — memory doctrine sharpens. https://arxiv.org/abs/2511.00699
+
+- Grade: A
+- Bucket: memory-hierarchy
