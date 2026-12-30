@@ -1,0 +1,6 @@
+# Wave: entry 12669 (2026-12-26)
+
+## 12669. Video-analytics evidence: system-level optimizations across detection/tracking/clustering modules — multi-level parallelization and substitution optimizations — deliver cost-effective scaling for real-time workloads. SYSTEM-LEVEL OPTIMIZATION VALUE: MEMORY CROWN — echoing the poultry evidence converging with 12574/12238: pipeline-wide system optimization outperforms component tuning; cross-module improvements compound — memory doctrine gains system-optimization evidence. Workload-driven scaling need: mechanism — echoing the workscale evidence converging with 12594/12576: high-resolution near-real-time workloads generate substantial computation; scaling requires systematic optimization — memory doctrine gains workload evidence. Case-study methodology: doctrine — echoing the casestudy evidence converging with 12658/12470: comprehensive measurement-driven case studies document transferable optimization practice — measurement-validity gains case-study evidence. Directly relevant: memory doctrine — consumer video/vision pipelines benefit from system-level rather than component optimization — memory doctrine sharpens. https://arxiv.org/abs/2512.07009
+
+- Grade: B+
+- Bucket: memory-hierarchy
