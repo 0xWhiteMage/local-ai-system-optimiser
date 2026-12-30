@@ -1,0 +1,6 @@
+# Wave: entry 12117 (2026-12-26)
+
+## 12117. Quantization-objective evidence: weight-matching quantization objectives are misaligned with output-behavior preservation — 1-bit quantization remains particularly challenging — compression objective design matters — quantization science gap documented. OBJECTIVE MISALIGNMENT: COMPRESSION CROWN — echoing the objective evidence converging with 12084/12090: minimizing weight error doesn't minimize behavior error; compression criteria are proxy objectives — compression quality depends on objective design. Output-driven alternative: mechanism — echoing the output evidence converging with 12077/12088: output-behavior-driven quantization aligns with deployment objectives; behavioral criteria outperform weight criteria — compression methodology is objective-sensitive. Extreme compression hard: doctrine — echoing the extreme evidence converging with 12088/11940: 1-bit compression remains an open challenge; extreme compression is research-frontier — consumer extreme-compression expectations should be calibrated. Directly relevant: compression experiment-candidate — the advisory notes compression method quality varies with objective design; method selection matters beyond bit-width — evidence depth compounding. https://arxiv.org/abs/2512.21651
+
+- Grade: A
+- Bucket: memory-hierarchy
