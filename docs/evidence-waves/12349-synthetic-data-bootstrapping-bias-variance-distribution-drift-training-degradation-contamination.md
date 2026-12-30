@@ -1,0 +1,6 @@
+# Wave: entry 12349 (2026-12-26)
+
+## 12349. Synthetic-bootstrap evidence: repeated training on synthetic data introduces significant bias and variance — distribution drift degrades performance — bootstrapping is harmful. SYNTHETIC BOOTSTRAP DEGRADES: CORRECTNESS CROWN — echoing the synboot evidence converging with 12270/12274: synthetic data contamination weakens training reliability; iterative generation degrades — correctness cluster gains synthetic-data-hazard evidence. Bias-variance introduction: mechanism — echoing the biasvar evidence converging with 12325/12278: synthetic data introduces statistical bias and variance; training objectives are corrupted — measurement-validity gains synthetic-data evidence. Generative replay connection: doctrine — echoing the genreplay evidence converging with 12109/12278: bootstrapping connects to continual learning failure; generation-replay cycles degrade — correctness doctrine gains continual-learning evidence. Directly relevant: correctness — consumer users training on synthetic data should know bootstrapping degrades; data provenance matters — correctness doctrine sharpens. https://arxiv.org/abs/2512.11867
+
+- Grade: A+
+- Bucket: correctness-reliability
