@@ -1,0 +1,6 @@
+# Wave: entry 12726 (2026-12-26)
+
+## 12726. Length-penalty evidence: fixed length penalties are hard to tune and fail to adapt to evolving reasoning abilities — leading to suboptimal accuracy-conciseness trade-offs; adaptive Lagrangian adjustment is the fix. STATIC-PENALTY FAILURE: MEMORY CROWN — echoing the leash evidence converging with 12687/12376: static control parameters mismatch dynamic model behavior; adaptive control is needed for efficiency — memory doctrine gains control evidence echoing adaptive-selection. Constrained-optimization formulation: mechanism — echoing the lagrange evidence converging with 12571/12630: length control as constrained optimization with primal-dual adjustment; principled methods beat tuned heuristics — memory doctrine gains formulation evidence. Accuracy-conciseness tradeoff: doctrine — echoing the accconc evidence converging with 12386/12471: reasoning efficiency trades accuracy against conciseness; the frontier is navigable — compression experiment-candidate gains reasoning evidence. Directly relevant: memory doctrine — consumer reasoning efficiency benefits from adaptive length control — memory doctrine sharpens. https://arxiv.org/abs/2512.21540
+
+- Grade: A
+- Bucket: memory-hierarchy
