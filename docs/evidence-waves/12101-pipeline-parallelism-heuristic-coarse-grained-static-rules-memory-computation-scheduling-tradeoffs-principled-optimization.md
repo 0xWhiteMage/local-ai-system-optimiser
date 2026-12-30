@@ -1,0 +1,6 @@
+# Wave: entry 12101 (2026-12-26)
+
+## 12101. Pipeline-principled evidence: pipeline parallelism memory management remains heuristic and coarse-grained — static rules or aggressive offloading miss fine-grained memory-computation-scheduling tradeoffs — principled optimization needed. Heuristics dominate practice: memory crown — echoing the heuristic evidence converging with 12050/11971: production training memory management is heuristic rather than optimized; common practice leaves performance on the table — measurement-driven principled optimization outperforms rules of thumb. Tradeoff coupling: mechanism — echoing the coupling evidence converging with 12079/12095: memory, computation, and scheduling latency interact; single-objective optimization misleads — training optimization is multi-objective. Static rules fail: doctrine — echoing the static evidence converging with 12093/12056: static configuration rules can't capture workload-dependent tradeoffs; adaptive principled methods win — measure-first doctrine extends to training scheduling. Directly relevant: consumer training — consumer multi-device training setups benefit from principled memory/scheduling configuration; default frameworks use crude heuristics — memory doctrine sharpens distributed-training guidance. https://arxiv.org/abs/2510.05186
+
+- Grade: A
+- Bucket: memory-hierarchy
