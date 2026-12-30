@@ -1,0 +1,6 @@
+# Wave: entry 12131 (2026-12-26)
+
+## 12131. Fedfinetune evidence: federated fine-tuning faces heterogeneous data AND varying computation resources across edge clients — resource heterogeneity shapes federated system design — edge federated training is heterogeneity-dominated. Resource heterogeneity binds: memory crown — echoing the fedfin evidence converging with 12120/12107: federated participant resources vary widely; system design must accommodate heterogeneity — consumer federated participation is resource-diverse. Privacy-driven federation: mechanism — echoing the privacy evidence converging with 12099/12080: data confidentiality drives federated approaches; privacy requirements shape architecture — privacy-driven distributed computing replicates. Adapter mixture solution: doctrine — echoing the adapter evidence converging with 12066/12046: mixture-of-adapters handles resource heterogeneity; modular adaptation matches resources — memory doctrine gains federated-adaptation dimension. Directly relevant: consumer federated — consumer users in federated systems face resource-heterogeneity-driven design; participation capability varies — positioning doctrine gains federated-reality framing. https://arxiv.org/abs/2510.14054
+
+- Grade: A
+- Bucket: memory-hierarchy
