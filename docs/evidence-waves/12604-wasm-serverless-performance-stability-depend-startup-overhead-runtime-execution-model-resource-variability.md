@@ -1,0 +1,6 @@
+# Wave: entry 12604 (2026-12-26)
+
+## 12604. Wasm-serverless evidence: performance and stability depend heavily on startup overhead, runtime execution model (AOT vs JIT compilation), and resource variability across deployment contexts — portability doesn't imply uniform performance. PORTABILITY-PERFORMANCE GAP: MEASUREMENT CROWN — echoing the wasm evidence converging with 12268/12566: portable execution formats don't erase deployment-context performance differences; measurement per deployment is required — measurement-validity gains portability evidence. Compilation-model effect: mechanism — echoing the compmod evidence converging with 12592/12245: AOT vs JIT choices determine performance character; compilation strategy is a first-order variable — measurement-validity gains compilation evidence. Heterogeneous-context variability: doctrine — echoing the hetvar evidence converging with 12576/12601: resource variability across contexts dominates stability; edge deployment is variance-prone — measurement-validity gains variability evidence. Directly relevant: measurement doctrine — consumer portable-runtime deployment needs per-context measurement — measurement doctrine sharpens. https://arxiv.org/abs/2512.04089
+
+- Grade: B+
+- Bucket: measurement-validity
