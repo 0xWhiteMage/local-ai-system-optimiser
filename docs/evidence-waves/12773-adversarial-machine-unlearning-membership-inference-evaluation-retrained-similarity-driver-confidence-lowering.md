@@ -1,0 +1,6 @@
+# Wave: entry 12773 (2026-12-26)
+
+## 12773. Adversarial-unlearning evidence: unlearning quality is driven by prediction similarity to a retrained model on forget and remain samples — adversarial methods lower forget-sample confidence achieving state-of-the-art membership-inference resistance. RETRAINED-REFERENCE STANDARD: MEASUREMENT CROWN — echoing the amun evidence converging with 12769/12409: retrained-model similarity is the unlearning gold standard; evaluation measures distance to true removal — measurement-validity gains unlearning evidence. MIA-resistance validation: mechanism — echoing the miaresist evidence converging with 12374/12520: membership-inference resistance validates unlearning; attack-based evaluation is the meaningful test — correctness cluster gains validation evidence. Confidence-lowering mechanism: doctrine — echoing the conflower evidence converging with 12721/12465: forget-sample confidence reduction is the operational signature; behavioral change demonstrates removal — correctness cluster gains mechanism evidence. Directly relevant: correctness — consumer unlearning verification should use attack-based tests — correctness cluster sharpens. https://arxiv.org/abs/2512.06993
+
+- Grade: A
+- Bucket: correctness-reliability
