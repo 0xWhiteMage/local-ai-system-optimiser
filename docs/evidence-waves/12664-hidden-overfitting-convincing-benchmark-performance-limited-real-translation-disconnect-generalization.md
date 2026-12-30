@@ -1,0 +1,6 @@
+# Wave: entry 12664 (2026-12-26)
+
+## 12664. Hidden-overfitting evidence: despite convincing benchmark performance, translation to real applications is limited — the frequent disconnect between controlled benchmark performance and practical generalization indicates hidden overfitting problems. HIDDEN OVERFITTING DISCONNECT: MEASUREMENT CROWN — echoing the eegd3 evidence converging with 12333/12274: benchmark success coexists with deployment failure; overfitting can hide beneath convincing metrics — measurement-validity gains hidden-overfitting evidence. Cross-dataset diagnosis: mechanism — echoing the crossdiag evidence converging with 12411/12373: training across datasets exposes hidden overfitting; evaluation methodology reveals what single-dataset tests conceal — measurement-validity gains diagnosis evidence. Claims-vs-translation gap: doctrine — echoing the claimtrans evidence converging with 12447/12216: state-of-the-art claims outpace translation; the literature inflates deployability — measurement-validity gains inflation evidence. Directly relevant: measurement doctrine — consumer model selection should distrust single-benchmark claims — measurement doctrine sharpens. https://arxiv.org/abs/2512.13806
+
+- Grade: A
+- Bucket: measurement-validity
