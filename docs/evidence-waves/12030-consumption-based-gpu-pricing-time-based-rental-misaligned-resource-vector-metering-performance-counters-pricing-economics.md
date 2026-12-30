@@ -1,0 +1,6 @@
+# Wave: entry 12030 (2026-12-26)
+
+## 12030. Pricing-measurement evidence: GPU rental pricing by time misaligns with resource consumption — consumption-based pricing metered from performance counters — measurement infrastructure enables pricing innovation — resource accounting is measurable. Time-pricing misaligned: measurement crown — echoing the pricing evidence converging with 11655/11831: time-based pricing doesn't reflect actual resource consumption; pricing structures misalign incentives — consumer cloud cost doesn't track value received. Counter-metering possible: mechanism — echoing the metering evidence converging with 11957/11959: commodity performance counters enable resource consumption metering; measurement infrastructure supports accounting — resource consumption is practically measurable. Revenue dynamics: doctrine — echoing the revenue evidence converging with 11760/11872: pricing structure changes affect utilization patterns; economics and measurement interact — consumer inference economics are pricing-structure-dependent. Directly relevant: consumer cloud economics — consumer cloud GPU costs reflect pricing structure not just consumption; measurement-driven pricing is emerging — measurement doctrine extends to resource economics. https://arxiv.org/abs/2510.05111
+
+- Grade: A
+- Bucket: measurement-validity
