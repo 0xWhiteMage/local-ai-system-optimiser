@@ -1,0 +1,6 @@
+# Wave: entry 12304 (2026-12-26)
+
+## 12304. Deployment-measurement evidence: models deployed in practical measurement scenarios risk poor performance — training-deployment measurement conditions differ — reliable uncertainty is essential for deployment. DEPLOYMENT CONDITIONS DIFFER: MEASUREMENT CROWN — echoing the deploymeas evidence converging with 12067/11959: practical deployment measurement differs from evaluation; real-world performance degrades — measurement-validity gains deployment-condition evidence. Uncertainty-guidance value: mechanism — echoing the uncert evidence converging with 12255/12167: reliable uncertainty estimates guide interpretation trustworthiness; uncertainty information is protective — consumer deployment benefits from uncertainty. Outcome consequences: doctrine — echoing the outcome evidence converging with 12276/12249: poor deployment performance causes negative outcomes in high-stakes domains; measurement failure has real costs — correctness stakes are concrete. Directly relevant: measurement doctrine — consumer deployment measurement conditions are challenging; laboratory performance doesn't transfer — measurement doctrine sharpens. https://arxiv.org/abs/2511.00301
+
+- Grade: A
+- Bucket: measurement-validity
