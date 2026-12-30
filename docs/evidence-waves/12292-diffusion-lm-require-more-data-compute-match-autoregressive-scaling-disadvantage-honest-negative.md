@@ -1,0 +1,6 @@
+# Wave: entry 12292 (2026-12-26)
+
+## 12292. DLM-scaling evidence: diffusion language models require more data and compute to match autoregressive performance — scaling disadvantage documented — honest negative for parallel architectures. DLM SCALING PENALTY: MEASUREMENT CROWN — echoing the dlmscale evidence converging with 12291/12224: parallel-generation advantages come with training scaling costs; architecture choice is tradeoff — memory doctrine gains honest DLM evidence. Noise-type dependence: mechanism — echoing the noise evidence converging with 12022/12017: scaling behavior depends on diffusion noise type; architectural details matter — compression/architecture reality is detail-dependent. Hyperparameter sensitivity: doctrine — echoing the hyper evidence converging with 12158/12008: scaling conclusions depend on hyperparameter attention; evaluation methodology affects conclusions — measurement-validity gains hyperparameter dimension. Directly relevant: memory doctrine — parallel-generation architectures have training-cost tradeoffs; consumer architecture expectations should be balanced — memory doctrine sharpens honestly. https://arxiv.org/abs/2512.10858
+
+- Grade: A
+- Bucket: memory-hierarchy
