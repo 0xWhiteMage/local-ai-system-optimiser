@@ -1,0 +1,6 @@
+# Wave: entry 12688 (2026-12-26)
+
+## 12688. Low-rank-parallelism evidence: low-rank bottleneck architectures scale poorly under standard tensor parallelism — applying 3D parallelism designed for full-rank methods causes excessive communication and poor GPU utilization. PARALLELISM-ARCHITECTURE MISMATCH: COMPRESSION CROWN — echoing the boost evidence converging with 12591/12486: compressed architectures need matching parallelism strategies; full-rank infrastructure doesn't transfer — compression advisory gains parallelism evidence. Communication-utilization compounding: mechanism — echoing the commutil evidence converging with 12437/12576: mismatched parallelism amplifies communication and degrades utilization simultaneously; structure determines scaling — memory doctrine gains mismatch evidence. Bottleneck-aware parallelism positive: doctrine — echoing the bottaware evidence converging with 12677/12631: bottleneck-aware training frameworks restore scaling; co-design fixes the mismatch — compression advisory gains positive evidence. Directly relevant: compression advisory — consumer low-rank training/compression needs parallelism-aware infrastructure — compression advisory sharpens. https://arxiv.org/abs/2512.12131
+
+- Grade: A
+- Bucket: memory-hierarchy
