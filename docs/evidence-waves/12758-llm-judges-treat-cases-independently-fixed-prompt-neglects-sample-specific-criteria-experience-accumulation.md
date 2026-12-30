@@ -1,0 +1,6 @@
+# Wave: entry 12758 (2026-12-26)
+
+## 12758. Judge-limitations evidence: LLM-as-a-judge evaluators treat each case independently missing experience accumulation, and rely on single fixed prompts neglecting sample-specific evaluation criteria — learning-while-evaluating improves sequentially. JUDGE AMNESIA: MEASUREMENT CROWN — echoing the lwe evidence converging with 12618/12286: current judge practice is structurally limited; independent fixed evaluation wastes deployment experience — measurement-validity gains judge evidence. Sample-specific criteria need: mechanism — echoing the samplespec evidence converging with 12713/12753: uniform evaluation criteria mismatch sample diversity; adaptive judgment is needed — adaptive-selection experiment-candidate gains evaluation evidence. Sequential-improvement positive: doctrine — echoing the seqimp evidence converging with 12615/12672: evaluators can improve during deployment; accumulation beats independence — memory doctrine gains positive evidence. Directly relevant: measurement doctrine — consumer LLM-judge usage should incorporate experience — measurement doctrine sharpens. https://arxiv.org/abs/2512.06751
+
+- Grade: A
+- Bucket: measurement-validity
