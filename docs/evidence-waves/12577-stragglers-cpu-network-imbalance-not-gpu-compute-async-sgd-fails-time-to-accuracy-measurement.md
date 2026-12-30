@@ -1,0 +1,6 @@
+# Wave: entry 12577 (2026-12-26)
+
+## 12577. Straggler evidence: trace-driven measurement finds stragglers primarily induced by CPU and network-bandwidth imbalances rather than GPU compute — asynchronous SGD often fails to reduce time-to-accuracy. STRAGGLER MISDIAGNOSIS: MEASUREMENT CROWN — echoing the stragcpu evidence converging with 12482/12196: the bottleneck is data feeding not GPU compute; CPU/network imbalance dominates — memory doctrine gains straggler-mechanism evidence. ASGD-fix failure honest negative: mechanism — echoing the asgdfail evidence converging with 12184/12292: the standard mitigation often fails on time-to-accuracy; asynchronous training has hidden costs — measurement-validity gains mitigation-failure evidence. Measurement-driven diagnosis value: doctrine — echoing the measdiag evidence converging with 12470/12491: trace-driven measurement overturned the folk diagnosis; assumption-driven mitigation fails — measurement-first doctrine gains validation. Directly relevant: measurement doctrine — consumer distributed training slowdowns should be diagnosed at CPU/network first not GPU — measurement doctrine sharpens. https://arxiv.org/abs/2512.09685
+
+- Grade: A+
+- Bucket: memory-hierarchy
