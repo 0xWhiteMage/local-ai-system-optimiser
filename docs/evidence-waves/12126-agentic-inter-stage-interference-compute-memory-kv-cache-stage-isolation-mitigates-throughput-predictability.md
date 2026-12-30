@@ -1,0 +1,6 @@
+# Wave: entry 12126 (2026-12-26)
+
+## 12126. Agentic-interference evidence: agentic workflow stages interfere in compute AND memory — stage isolation improves KV cache utilization, throughput, and predictability — agentic serving is interference-structured — memory contention across workflow stages documented. AGENTIC INTERFERENCE IN MEMORY: MEMORY CROWN — echoing the agentinter evidence converging with 12111/12038: multi-stage agentic workloads contend for memory resources across stages; interference degrades cache utilization — memory doctrine extends to workflow-internal contention. Isolation mitigation: mechanism — echoing the isolation evidence converging with 12086/12055: dedicated resource pools per stage eliminate interference; memory partitioning is the fix — consumer multi-stage deployment benefits from resource isolation. Predictability gain: doctrine — echoing the predict evidence converging with 12057/12125: predictable performance requires interference management; variance reduction is architectural — consumer serving reliability is design-dependent. Directly relevant: consumer agentic — consumer users running multi-stage agentic workflows face memory interference; stage-wise resource allocation improves performance — memory doctrine sharpens agentic-deployment guidance. https://arxiv.org/abs/2510.14126
+
+- Grade: A+
+- Bucket: memory-hierarchy
