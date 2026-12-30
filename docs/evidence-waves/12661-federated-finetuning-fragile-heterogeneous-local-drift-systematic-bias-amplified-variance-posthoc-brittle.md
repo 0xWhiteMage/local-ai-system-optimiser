@@ -1,0 +1,6 @@
+# Wave: entry 12661 (2026-12-26)
+
+## 12661. Federated-fragility evidence: federated fine-tuning remains fragile under heterogeneous client distributions — local drift induces systematic bias and amplified variance; post-hoc correction proves brittle under extreme non-IID conditions. LOCAL-DRIFT FRAGILITY: CORRECTNESS CROWN — echoing the ovalp evidence converging with 12415/12599: client heterogeneity structurally degrades federated training; the failure is systematic not random — correctness cluster gains drift evidence. Post-hoc brittleness: mechanism — echoing the posthoc evidence converging with 12607/12433: correcting drift after the fact is brittle; prevention at the source beats correction — correctness cluster gains prevention evidence. Suppression-at-source positive: doctrine — echoing the suppossrc evidence converging with 12609/12550: minimalist designs suppressing drift at its source exist; architectural prevention works — correctness cluster gains positive evidence. Directly relevant: correctness — consumer federated/collaborative fine-tuning inherits heterogeneity fragility — correctness cluster sharpens. https://arxiv.org/abs/2511.05028
+
+- Grade: A
+- Bucket: correctness-reliability
