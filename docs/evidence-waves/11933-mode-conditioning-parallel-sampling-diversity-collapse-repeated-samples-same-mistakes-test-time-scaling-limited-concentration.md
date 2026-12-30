@@ -1,0 +1,6 @@
+# Wave: entry 11933 (2026-12-26)
+
+## 11933. Diversity-collapse evidence: parallel test-time scaling is sharply limited by DIVERSITY COLLAPSE — models concentrate on few modes — repeated samples produce the same mistakes — sampling multiplicity doesn't equal exploration. Parallel sampling limited: memory crown — echoing the sampling evidence converging with 11875/11932: more samples don't help when they're correlated; test-time scaling faces diminishing returns through mode collapse — inference scaling has structural limits. Correlated errors: mechanism — echoing the correlation evidence converging with 11799/11800: repeated samples share failure modes; ensemble diversity is illusory within one model — sample-based verification has correlated-error structure. Mode-conditioning helps: doctrine — echoing the mode evidence converging with 11822/11891: explicit mode diversification improves scaling; structural intervention needed — naive parallelism is insufficient. Directly relevant: consumer scaling expectations — consumer test-time scaling via parallel sampling delivers less than naive calculation; correlation limits the benefit — measurement-validity doctrine extends to scaling claims. https://arxiv.org/abs/2512.01127
+
+- Grade: A
+- Bucket: correctness-validation
