@@ -1,0 +1,6 @@
+# Wave: entry 12245 (2026-12-26)
+
+## 12245. Compiler-lockin evidence: scheduling languages are locked into specific compiler ecosystems — no unified interface for scheduling specification — fragmentation prevents fair comparison and reuse. COMPILER FRAGMENTATION: MEASUREMENT CROWN — echoing the compilerlock evidence converging with 11920/12072: optimization tooling is fragmented across incompatible ecosystems; cross-framework comparison is impossible — measurement-validity gains fragmentation evidence. Measurement decoupling need: mechanism — echoing the decouple evidence converging with 12213/12216: measurement methodology is coupled to specific tools; portable measurement doesn't exist — measurement infrastructure is immature. Unified platform value: doctrine — echoing the unified evidence converging with 12200/12147: unified interfaces enable reproducible comparison; standardization advances measurement — measurement infrastructure is improving. Directly relevant: measurement doctrine — optimization comparison requires unified measurement infrastructure; consumer evidence quality depends on tooling — measurement doctrine sharpens. https://arxiv.org/abs/2512.16512
+
+- Grade: A
+- Bucket: measurement-validity
