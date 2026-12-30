@@ -1,0 +1,6 @@
+# Wave: entry 12518 (2026-12-26)
+
+## 12518. PFT evidence: personalized fine-tuning overfits skewed client distributions or fails under domain shifts — feature distortion is the mechanism — LP-FT mitigates. PERSONALIZATION FAILURE: CORRECTNESS CROWN — echoing the pft evidence converging with 12476/12415: naive fine-tuning for personalisation backfires; feature distortion degrades the pretrained representation — correctness cluster gains personalization-hazard evidence. Skewed-distribution overfitting: mechanism — echoing the skewover evidence converging with 12266/12467: fine-tuning on skewed local distributions overfits; the global-local tension is structural — correctness cluster gains skew evidence. LP-FT mitigation principle: doctrine — echoing the lpft evidence converging with 12476/12257: linear probing before full fine-tuning alleviates feature distortion; principled ordering protects representations — correctness cluster gains mitigation evidence. Directly relevant: correctness — consumer personalisation fine-tuning risks destroying pretrained features; mitigation strategies exist — correctness cluster sharpens. https://arxiv.org/abs/2511.12695
+
+- Grade: A
+- Bucket: correctness-reliability
