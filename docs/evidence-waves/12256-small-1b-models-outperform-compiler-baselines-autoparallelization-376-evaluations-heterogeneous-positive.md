@@ -1,0 +1,6 @@
+# Wave: entry 12256 (2026-12-26)
+
+## 12256. SLM-compiler evidence: ~1B-parameter small language models outperform LLVM Polly, TVM, and Triton at auto-parallelization — 376 evaluations across 11 kernels — small-model capability is domain-positive. SMALL MODELS BEAT COMPILERS: MEMORY CROWN — echoing the slmcomp evidence converging with 12234/12110: small models outperform specialized traditional systems in compiler optimization; SLM capability is practically competitive — experiment-candidate evidence strengthens further. Heuristic inadequacy: mechanism — echoing the heuristic evidence converging with 11977/12041: rigid compiler heuristics struggle with heterogeneous complexity; learned methods outperform — optimization methodology continues shifting. Reasoning-strategy dependence: doctrine — echoing the reasoning evidence converging with 12173/12127: performance depends on reasoning strategy; method of use matters — consumer small-model deployment is usage-sensitive. Directly relevant: experiment-candidates — small-model agentic operation gains strong positive evidence: SLMs solve real systems problems — the experiment domain is increasingly validated. https://arxiv.org/abs/2512.19250
+
+- Grade: A+
+- Bucket: memory-hierarchy
