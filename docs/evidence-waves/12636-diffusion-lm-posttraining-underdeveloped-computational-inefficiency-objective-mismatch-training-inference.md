@@ -1,0 +1,6 @@
+# Wave: entry 12636 (2026-12-26)
+
+## 12636. dLLM-posttraining evidence: diffusion language model post-training landscape is underdeveloped — existing methods suffer computational inefficiency and objective mismatches between training and inference, limiting complex reasoning performance. DLLM POST-TRAINING GAP: MEASUREMENT CROWN — echoing the dirl evidence converging with 12548/12422: diffusion LM inference-training mismatch mirrors the autoregressive mismatch; the new paradigm inherits alignment problems — measurement-validity gains diffusion-mismatch evidence. Objective-mismatch compounding: mechanism — echoing the dllmmis evidence converging with 12564/12291: training and inference objectives diverge structurally in iterative generation; efficiency and alignment both suffer — measurement-validity gains compounding evidence. Reasoning-limitation consequence: doctrine — echoing the reaslim evidence converging with 12294/12292: the mismatch severely limits complex reasoning performance; post-training quality determines capability — correctness cluster gains diffusion-limitation evidence. Directly relevant: measurement doctrine — consumer diffusion-LM deployment inherits immature post-training — measurement doctrine sharpens. https://arxiv.org/abs/2512.22234
+
+- Grade: A
+- Bucket: measurement-validity
