@@ -1,0 +1,6 @@
+# Wave: entry 11931 (2026-12-26)
+
+## 11931. Refusal-measurement evidence: global refusal scores MISS LOCAL INCONSISTENCY — models accept one phrasing but reject close paraphrases — safety boundaries are semantically unstable — aggregate safety metrics hide inconsistency. Safety metrics insufficient: measurement crown — echoing the safety-measurement evidence converging with 11863/11801: aggregate refusal metrics hide paraphrase-level inconsistency; safety behavior is locally unstable — safety evaluation needs finer granularity. Paraphrase instability: mechanism — echoing the instability evidence converging with 11588/11568: semantically-equivalent inputs produce different safety behavior; safety boundaries are ill-defined — safety behavior is input-sensitive. Measurement granularity: doctrine — echoing the granularity evidence converging with 11921/11824: evaluation granularity determines what measurement can see; aggregate scores are blind to local structure — measurement methodology must match phenomenon scale. Directly relevant: consumer safety expectations — consumer reliance on safety-benchmark scores is misplaced; safety behavior is inconsistent at the input level — correctness doctrine extends to safety-measurement validity. https://arxiv.org/abs/2512.01037
+
+- Grade: A
+- Bucket: correctness-validation
