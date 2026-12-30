@@ -1,0 +1,6 @@
+# Wave: entry 12219 (2026-12-26)
+
+## 12219. Semantic-laziness evidence: hallucinated RAG responses remain angularly proximate to questions rather than engaging retrieved contexts — hallucination has geometric signature — semantic laziness is measurable. HALLUCINATION IS LAZY: CORRECTNESS CROWN — echoing the laziness evidence converging with 11942/12211: hallucinated outputs don't semantically engage evidence; generation shortcuts context — consumer RAG verification gains geometric detection. Large effect sizes: mechanism — echoing the effect evidence converging with 12134/12057: hallucination detection shows Cohen's d 0.92-1.28 across embedding models; the signal is robust — measurement-validated detection exists. Context engagement measurable: doctrine — echoing the engage evidence converging with 11937/12166: response-context engagement is geometrically quantifiable; grounding quality is measurable — correctness verification gains quantitative methods. Directly relevant: correctness — consumer RAG users gain a measurable hallucination-detection approach; geometric verification is practical — correctness doctrine gains operational methods. https://arxiv.org/abs/2512.13771
+
+- Grade: A+
+- Bucket: correctness-reliability
