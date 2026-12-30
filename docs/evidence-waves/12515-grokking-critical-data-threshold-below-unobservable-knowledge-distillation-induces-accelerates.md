@@ -1,0 +1,6 @@
+# Wave: entry 12515 (2026-12-26)
+
+## 12515. Grokking-threshold evidence: grokking requires a critical data threshold — below it generalization doesn't emerge — but knowledge distillation from a grokked model can induce it. DATA THRESHOLD: MEASUREMENT CROWN — echoing the grokthresh evidence converging with 12514/12368: generalization phenomena have data-quantity thresholds; insufficient data prevents emergence entirely — measurement-validity gains threshold evidence. KD cross-distribution transfer: mechanism — echoing the kdtransfer evidence converging with 12152/12341: distillation transfers grokking across distributions; teacher state affects student learning dynamics — correctness cluster gains distillation-mechanism evidence. Distribution-shift practicality: doctrine — echoing the distshift evidence converging with 12333/12373: practical scenarios involve distribution shift; lab phenomena need shift-aware validation — measurement-validity gains shift evidence. Directly relevant: correctness — consumer small-data fine-tuning may never generalise without distillation support — correctness cluster sharpens. https://arxiv.org/abs/2511.04760
+
+- Grade: A
+- Bucket: measurement-validity
