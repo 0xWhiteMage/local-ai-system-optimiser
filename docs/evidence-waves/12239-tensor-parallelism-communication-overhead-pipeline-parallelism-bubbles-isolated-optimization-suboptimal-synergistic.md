@@ -1,0 +1,6 @@
+# Wave: entry 12239 (2026-12-26)
+
+## 12239. Parallelism-isolation evidence: tensor parallelism introduces communication overhead while pipeline parallelism suffers bubbles — existing works address these in isolation — synergistic optimization needed. ISOLATED OPTIMIZATION SUBOPTIMAL: MEMORY CROWN — echoing the isolation evidence converging with 12108/12104: parallelism dimensions are optimized independently despite interaction; isolated improvement is incomplete — memory doctrine gains parallelism-interaction evidence. TP-PP coupling: mechanism — echoing the tppp evidence converging with 12130/12052: tensor and pipeline parallelism interact through shared resources; decomposition is artificial — parallelization requires joint optimization. Synergy value: doctrine — echoing the synergy evidence converging with 12144/12217: synergistic optimization outperforms isolated approaches; joint methods are superior — optimization methodology doctrine replicates. Directly relevant: memory doctrine — parallelism configuration is jointly interacting; consumer multi-GPU setup is multi-dimensional — memory doctrine sharpens parallelization guidance. https://arxiv.org/abs/2510.27257
+
+- Grade: A
+- Bucket: memory-hierarchy
