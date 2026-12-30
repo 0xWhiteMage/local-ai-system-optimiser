@@ -1,0 +1,6 @@
+# Wave: entry 12124 (2026-12-26)
+
+## 12124. Edge-categorization evidence: enhancing edge AI serving on existing hardware requires task categorization by latency/frequency sensitivity and GPU requirements — workload-aware resource allocation — edge capacity is allocation-determined. Workload-aware allocation: memory crown — echoing the categor evidence converging with 12114/12055: task heterogeneity demands sensitivity-aware allocation; uniform scheduling wastes capacity — consumer edge serving benefits from workload classification. Existing hardware objective: mechanism — echoing the existing evidence converging with 12044/11961: maximizing existing hardware capacity is the deployment objective; utilization optimization precedes hardware expansion — consumer edge economics favor optimization-first. Multi-level allocation: doctrine — echoing the multilevel evidence converging with 12052/12107: request-level and service-level allocation both needed; resource management is multi-layered — consumer serving optimization has structural depth. Directly relevant: consumer edge serving — consumer edge deployments can increase capacity through workload-aware allocation without hardware upgrades — memory doctrine sharpens edge-capacity guidance. https://arxiv.org/abs/2511.00603
+
+- Grade: A
+- Bucket: memory-hierarchy
