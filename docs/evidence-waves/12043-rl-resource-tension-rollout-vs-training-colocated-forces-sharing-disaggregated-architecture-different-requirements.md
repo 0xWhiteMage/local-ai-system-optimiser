@@ -1,0 +1,6 @@
+# Wave: entry 12043 (2026-12-26)
+
+## 12043. Resource-tension evidence: rollout and training have fundamentally different resource requirements — co-located architectures force harmful sharing — rollout scales independent instances while training needs tight coupling — infrastructure mismatch structural. Stages conflict: memory crown — echoing the tension evidence converging with 12005/11966: pipeline stages with different resource profiles conflict when co-located; infrastructure sharing is harmful — consumer multi-stage workloads face resource tension. Scaling asymmetry: mechanism — echoing the asymmetry evidence converging with 11970/11972: rollout scales embarrassingly while training requires coupling; parallelizability differs by stage — infrastructure should match stage structure. Architecture evolution: doctrine — echoing the evolution evidence converging with 11981/11980: disaggregated architectures resolve resource tension; infrastructure is adapting to workload structure — consumer infrastructure options are improving. Directly relevant: consumer fine-tuning — consumer RL fine-tuning infrastructure faces rollout-training resource tension; simple co-location is inefficient — memory doctrine extends to training infrastructure. https://arxiv.org/abs/2510.19225
+
+- Grade: A
+- Bucket: memory-hierarchy
