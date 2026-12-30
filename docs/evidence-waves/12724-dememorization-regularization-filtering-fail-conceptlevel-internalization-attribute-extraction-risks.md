@@ -1,0 +1,6 @@
+# Wave: entry 12724 (2026-12-26)
+
+## 12724. Dememorization-failure evidence: conventional dememorization techniques (regularization, data filtering) limit overfitting to specific examples but fail to systematically prevent internalization of prohibited concept-level features. CONCEPT-LEVEL MEMORIZATION: CORRECTNESS CROWN — echoing the sellearn evidence converging with 12343/12520: memorization operates at concept level beyond example level; filtering specific instances doesn't remove concepts — correctness cluster gains concept evidence. Attribute-extraction adversarial: mechanism — echoing the attrextr evidence converging with 12374/12409: adversarial attribute extraction reproduces sensitive/proprietary features; memorization is an attack surface — correctness cluster gains extraction evidence. Selective-learning positive: doctrine — echoing the selpos evidence converging with 12621/12514: selective learning rather than blanket discarding is the mitigation direction; surgical approaches preserve utility — correctness cluster gains positive evidence. Directly relevant: correctness — consumer fine-tuning on proprietary data risks concept-level reproduction — correctness cluster sharpens. https://arxiv.org/abs/2512.11194
+
+- Grade: A
+- Bucket: correctness-reliability
