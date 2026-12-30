@@ -1,0 +1,6 @@
+# Wave: entry 12309 (2026-12-26)
+
+## 12309. Bandwidth-illusion evidence: provisioned bandwidth doesn't equal sustainable throughput — suboptimal rates occur even on 10Gbps links — faster networks magnify the issue — network-centric view misleads. BANDWIDTH ISN'T THROUGHPUT: MEMORY CROWN — echoing the bwillusion evidence converging with 12238/12053: raw bandwidth specifications don't predict application throughput; end-to-end factors dominate — memory doctrine gains network-bandwidth replication. Paradigm interaction: mechanism — echoing the paradigm evidence converging with 12259/12244: latency, congestion control, CPU, virtualization all critically impact transfer; throughput is systems-determined — memory doctrine gains systems-coupling. Procurement misleading: doctrine — echoing the procurement evidence converging with 12268/11961: bandwidth-driven procurement decisions miss real bottlenecks; specification-driven purchasing fails — consumer infrastructure decisions need measurement. Directly relevant: memory doctrine — memory/network specifications don't determine delivered performance; end-to-end measurement is essential — measurement-first doctrine replicates in networking. https://arxiv.org/abs/2512.15028
+
+- Grade: A+
+- Bucket: memory-hierarchy
