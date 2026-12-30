@@ -1,0 +1,6 @@
+# Wave: entry 12520 (2026-12-26)
+
+## 12520. LLM4Code-PII evidence: commercial code models reproduce sensitive PII from training repositories — risks are heterogeneous across PII types — causal training-dynamics relationship. PII TYPE HETEROGENEITY: CORRECTNESS CROWN — echoing the llm4code evidence converging with 12374/12451: different PII types vary in learnability and leakability; privacy risk is not uniform — correctness cluster gains PII-type evidence. Open-repository exposure: mechanism — echoing the openrepo evidence converging with 12278/12459: open-source training repositories contain abundant PII; training data provenance is a privacy surface — correctness cluster gains provenance evidence. Causal methodology advance: doctrine — echoing the causalmeth evidence converging with 12511/12326: causal analysis of training dynamics reveals leakability mechanisms; correlation-level study insufficient — measurement-validity gains causal evidence. Directly relevant: correctness — consumer code-model use involves PII exposure; local deployment keeps generation private but training-data leakage persists in shared models — correctness cluster sharpens. https://arxiv.org/abs/2512.07814
+
+- Grade: A+
+- Bucket: correctness-reliability
