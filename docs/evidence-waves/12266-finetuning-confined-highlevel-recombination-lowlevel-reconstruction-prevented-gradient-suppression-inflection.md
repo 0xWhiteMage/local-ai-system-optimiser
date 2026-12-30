@@ -1,0 +1,6 @@
+# Wave: entry 12266 (2026-12-26)
+
+## 12266. Saturation evidence: fine-tuning pre-trained transformers is confined to high-level recombination of existing features — low-level reconstruction is prevented by gradient suppression — transfer learning is mechanistically shallow. FINE-TUNING IS SHALLOW: CORRECTNESS CROWN — echoing the saturation evidence converging with 12242/12152: fine-tuning can't deeply rewrite learned representations; adaptation is surface-level — consumer fine-tuning expectations should be mechanistically calibrated. Gradient suppression mechanism: mechanism — echoing the suppression evidence converging with 12232/12090: output saturation suppresses gradients at inflection layers; adaptation blockage is mathematically characterized — correctness science gains mechanism. Diagnostic metrics exist: doctrine — echoing the diagnostic evidence converging with 12168/11922: layer-wise diagnostics identify adaptation limitations; fine-tuning behavior is measurable — measurement methodology extends to training. Directly relevant: consumer training — consumer fine-tuning users should know adaptation is representationally shallow; deep modification is hard — positioning doctrine sharpens on training reality. https://arxiv.org/abs/2511.00797
+
+- Grade: A+
+- Bucket: correctness-reliability
