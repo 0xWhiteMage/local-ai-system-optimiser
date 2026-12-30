@@ -1,0 +1,6 @@
+# Wave: entry 12228 (2026-12-26)
+
+## 12228. Orchestration-measurement evidence: model descriptions given to LLM orchestrators don't reflect true capabilities — suboptimal selection, reduced accuracy, increased cost result — orchestration is measurement-limited. ORCHESTRATION NEEDS MEASUREMENT: MEASUREMENT CROWN — echoing the orch evidence converging with 12128/12195: qualitative model descriptions mislead orchestration decisions; selection requires measured characteristics — measurement-first doctrine extends to model orchestration. Cost-accuracy coupling: mechanism — echoing the costacc evidence converging with 12159/12195: poor orchestration both reduces accuracy AND increases cost; selection quality is doubly important — consumer multi-model deployment has orchestration stakes. Empirical analysis value: doctrine — echoing the empir evidence converging with 12186/12057: empirical analysis of orchestration limitations reveals systematic problems; measurement uncovers hidden failures — measurement doctrine replicates. Directly relevant: experiment-candidates — adaptive model/config selection evidence strengthens: orchestration quality is measurement-determined — the experiment domain has mechanistic validation. https://arxiv.org/abs/2512.01099
+
+- Grade: A+
+- Bucket: measurement-validity
