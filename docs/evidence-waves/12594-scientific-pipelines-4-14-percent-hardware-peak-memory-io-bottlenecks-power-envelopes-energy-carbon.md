@@ -1,0 +1,6 @@
+# Wave: entry 12594 (2026-12-26)
+
+## 12594. Utilization evidence: radio-interferometric pipelines achieve only 4-14% of hardware peak utilization due to memory and I/O bottlenecks — high energy, operational, carbon costs under strict power envelopes. 4-14-PERCENT UTILIZATION: MEMORY CROWN — echoing the astrocamp evidence converging with 12576/12335: memory and I/O bottlenecks cap utilization at a fraction of peak even in optimized scientific pipelines; provisioned compute massively overstates delivered compute — memory doctrine gains extreme-utilization evidence. Power-envelope compounding: mechanism — echoing the powcomp evidence converging with 12281/12421: strict power envelopes plus memory-bound operation multiply energy cost per unit science; utilization and power interact — power chain gains interaction evidence. Cross-layer metrics absence: doctrine — echoing the crossmet evidence converging with 12245/12217: absence of standardized cross-layer metrics blocks principled co-design; measurement infrastructure is the prerequisite — measurement-validity gains infrastructure evidence. Directly relevant: memory doctrine — consumer workloads likely achieve small fractions of peak when memory-bound; utilization measurement precedes hardware upgrades — measurement doctrine sharpens. https://arxiv.org/abs/2512.13591
+
+- Grade: A+
+- Bucket: memory-hierarchy
