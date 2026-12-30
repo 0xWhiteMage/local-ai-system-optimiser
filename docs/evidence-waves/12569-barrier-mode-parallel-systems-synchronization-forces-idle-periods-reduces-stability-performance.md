@@ -1,0 +1,6 @@
+# Wave: entry 12569 (2026-12-26)
+
+## 12569. Barrier-synchronization evidence: barrier execution mode necessarily results in idle periods on some workers reducing stability and performance — constraints force synchronized start/departure in many parallelized ML workloads. BARRIER IDLE TAX: MEMORY CROWN — echoing the barrier evidence converging with 12482/12356: synchronization requirements create structural idle compute; parallelism costs are coordination-dominated — memory doctrine gains barrier evidence. Asynchrony-synchrony spectrum: mechanism — echoing the asyncsync evidence converging with 12196/12480: fully asynchronous execution avoids idle periods but many ML workloads have synchronization constraints; the coordination structure determines waste — memory doctrine gains coordination evidence. Stability-performance coupling: doctrine — echoing the stabperf evidence converging with 12421/12324: idle periods reduce both stability and performance; utilization and reliability are coupled — memory doctrine gains stability evidence. Directly relevant: memory doctrine — consumer multi-device parallelism pays synchronization idle taxes; asynchronous designs earn their complexity — memory doctrine sharpens. https://arxiv.org/abs/2512.14445
+
+- Grade: A
+- Bucket: memory-hierarchy
