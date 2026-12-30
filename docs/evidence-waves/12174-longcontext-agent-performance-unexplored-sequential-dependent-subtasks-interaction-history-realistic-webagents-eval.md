@@ -1,0 +1,6 @@
+# Wave: entry 12174 (2026-12-26)
+
+## 12174. Agent-longcontext evidence: agent performance in long-context realistic scenarios remains largely unexplored — sequentially dependent subtasks over extended interaction histories untested — long-context agent capability unknown. AGENT LONG-CONTEXT UNKNOWN: MEASUREMENT CROWN — echoing the agentlong evidence converging with 12018/11994: realistic long-horizon agent performance is unevaluated; benchmark coverage gaps persist — consumer long-horizon agent expectations are unvalidated. Sequential dependency: mechanism — echoing the seqdep evidence converging with 12136/12132: real agent tasks have sequential dependencies requiring long-history retrieval; isolated-task evaluation misses the challenge — evaluation methodology must capture dependency structure. Realistic environments: doctrine — echoing the realistic evidence converging with 12074/12089: realistic web environments differ from controlled benchmarks; deployment-valid evaluation is needed — measurement validity requires environment realism. Directly relevant: consumer agents — consumer users deploying long-horizon agents should validate on realistic sequential tasks; benchmark performance may not transfer — measurement doctrine sharpens agent-evaluation guidance. https://arxiv.org/abs/2512.04307
+
+- Grade: A
+- Bucket: measurement-validity
