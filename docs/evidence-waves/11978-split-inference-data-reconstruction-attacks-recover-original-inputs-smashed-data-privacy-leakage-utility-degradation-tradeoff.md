@@ -1,0 +1,6 @@
+# Wave: entry 11978 (2026-12-26)
+
+## 11978. Split-inference-privacy evidence: split inference does NOT protect privacy — data reconstruction attacks recover original inputs from smashed intermediate data — defenses cause substantial utility degradation — privacy-utility tradeoff in distributed inference. Split inference leaks: SECURITY CROWN — echoing the split-leak evidence converging with 11761/11838: intermediate representations in distributed inference leak input data; splitting computation doesn't split privacy — distributed inference privacy is structurally hard. Reconstruction practical: mechanism — echoing the reconstruction evidence converging with 11831/11828: reconstruction attacks practically recover inputs; the attack surface is real not theoretical — consumer distributed inference exposes data. Defense costs utility: doctrine — echoing the defense-cost evidence converging with 11842/11780: privacy defenses degrade utility substantially; the privacy-utility tradeoff binds — consumer privacy protection has performance costs. Directly relevant: consumer distributed inference — consumer split/distributed inference doesn't inherently protect privacy; intermediate data is attackable — security doctrine extends to split inference. https://arxiv.org/abs/2511.13365
+
+- Grade: A+
+- Bucket: security-privacy
