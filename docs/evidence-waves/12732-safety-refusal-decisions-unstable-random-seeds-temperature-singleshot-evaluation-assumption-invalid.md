@@ -1,0 +1,6 @@
+# Wave: entry 12732 (2026-12-26)
+
+## 12732. Safety-instability evidence: safety evaluations rely on single-shot testing assuming deterministic representative responses, but refusal decisions are unstable across random seeds and temperature settings — 876 harmful prompts × 20 sampling configurations across consumer-scale models (7B-12B). SAFETY NONDETERMINISM: CORRECTNESS CROWN — echoing the safelottery evidence converging with 12607/12720: safety alignment is a probability distribution not a property; single-shot certification is meaningless — correctness cluster gains stability evidence. Evaluation-assumption invalidation: mechanism — echoing the evalassum evidence converging with 12429/12719: the determinism assumption underlying safety evaluation is false; sampling configuration determines measured safety — measurement-validity gains assumption evidence. Consumer-scale coverage: doctrine — echoing the conscover evidence converging with 12485/12705: Llama/Qwen/Gemma 7B-12B coverage is exactly the consumer deployment range; instability is consumer-relevant — correctness cluster gains coverage evidence. Directly relevant: correctness — consumer model safety varies run-to-run; repeated sampling reveals true rates — correctness cluster sharpens. https://arxiv.org/abs/2512.12066
+
+- Grade: A+
+- Bucket: correctness-reliability
