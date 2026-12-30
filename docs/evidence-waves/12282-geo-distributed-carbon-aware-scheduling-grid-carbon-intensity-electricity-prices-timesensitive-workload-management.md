@@ -1,0 +1,6 @@
+# Wave: entry 12282 (2026-12-26)
+
+## 12282. Carbon-aware evidence: geo-distributed scheduling must account for time-varying grid carbon intensity and electricity prices — workload management is carbon-economic — environmental scheduling is multi-factor. CARBON SCHEDULING MULTI-FACTOR: POWER CHAIN — echoing the carbon evidence converging with 12194/12031: carbon-aware computing requires grid-intensity timing; environmental impact is time-and-location-dependent — power chain gains carbon-scheduling evidence. Benchmark absence: mechanism — echoing the absence evidence converging with 12147/12245: realistic sustainability benchmarks are absent; research progress is tooling-limited — measurement infrastructure for sustainability is needed. Physics-network interplay: doctrine — echoing the interplay evidence converging with 12259/12036: datacenter physics and network dynamics interact; scheduling is jointly constrained — power chain gains systems-coupling evidence. Directly relevant: consumer environmental — environmentally-conscious consumer deployment should consider temporal carbon intensity; scheduling affects footprint — positioning doctrine gains environmental scheduling. https://arxiv.org/abs/2511.00117
+
+- Grade: A
+- Bucket: power-thermal
