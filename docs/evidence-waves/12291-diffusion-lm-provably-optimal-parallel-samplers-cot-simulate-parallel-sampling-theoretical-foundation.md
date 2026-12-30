@@ -1,0 +1,6 @@
+# Wave: entry 12291 (2026-12-26)
+
+## 12291. DLM-optimal evidence: diffusion language models are provably optimal parallel samplers — polynomial CoT enables simulation of any parallel sampling algorithm — parallel generation has theoretical foundation. PARALLEL GENERATION THEORIZED: MEMORY CROWN — echoing the dlmopt evidence converging with 12224/12184: parallel token generation has rigorous theoretical backing; non-autoregressive inference is principled — memory doctrine gains parallel-generation foundation. Sequential-step optimality: mechanism — echoing the seqopt evidence converging with 12177/12002: DLMs achieve optimal sequential steps for parallel generation; the parallelism-sequential tradeoff is optimal — inference architecture theory advances. CoT requirement: doctrine — echoing the cotreq evidence converging with 12223/12173: the optimality requires chain-of-thought augmentation; parallel capability needs reasoning scaffolding — parallel generation has structural requirements. Directly relevant: memory doctrine — autoregressive inference has theoretically-grounded parallel alternatives; memory-movement doctrine gains architecture direction. https://arxiv.org/abs/2512.25014
+
+- Grade: A+
+- Bucket: memory-hierarchy
