@@ -1,0 +1,6 @@
+# Wave: entry 11980 (2026-12-26)
+
+## 11980. System-integration evidence: end-to-end serving efficiency requires integrated optimization across placement, compression, AND scheduling — complementary components compose — system-level optimization outperforms component-level — integration doctrine replication. Integration required: memory crown — echoing the integration evidence converging with 11913/11966: serving efficiency is system-determined not component-determined; integrated optimization necessary — consumer optimization should be system-aware. Components complementary: mechanism — echoing the complementary evidence converging with 11891/11847: optimization techniques interact; composition quality determines end-to-end benefit — consumer technique stacking needs integration awareness. Fine-grained control: doctrine — echoing the finegrained evidence converging with 11936/11972: fine-grained optimization of multiple subsystems outperforms coarse optimization; control granularity matters — sophisticated optimization is increasingly accessible. Directly relevant: consumer optimization — consumer inference efficiency depends on system-level integration not individual techniques; the optimiser's whole-system approach is validated — positioning evidence for integrated optimization. https://arxiv.org/abs/2511.22481
+
+- Grade: A
+- Bucket: memory-hierarchy
