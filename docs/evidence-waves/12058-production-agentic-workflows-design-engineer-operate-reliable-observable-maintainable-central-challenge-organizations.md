@@ -1,0 +1,6 @@
+# Wave: entry 12058 (2026-12-26)
+
+## 12058. Production-agentic evidence: production-grade agentic workflows require reliability, observability, maintainability, and safety alignment — organizations face a central engineering challenge — agentic deployment is engineering-heavy beyond model capability. Engineering dominates: deployment crown — echoing the engineering evidence converging with 11953/11928: production agentic deployment difficulty is organizational/engineering not model capability; operational maturity gates adoption — consumer agentic expectations should include engineering cost. Observability required: mechanism — echoing the observability evidence converging with 11948/11848: production agents need observability infrastructure; silent failures dominate without it — consumer agentic deployments need monitoring investment. Multi-agent complexity: doctrine — echoing the complexity evidence converging with 11945/11926: multi-agent orchestration adds pipeline complexity; integration effort multiplies — consumer multi-agent ambitions face structural complexity. Directly relevant: consumer agentic deployment — consumer users should expect substantial engineering beyond model selection for production agentic use — positioning doctrine gains honest engineering-cost framing. https://arxiv.org/abs/2512.08769
+
+- Grade: A
+- Bucket: measurement-validity
