@@ -1,0 +1,6 @@
+# Wave: entry 12623 (2026-12-26)
+
+## 12623. Streaming-RAG evidence: agents transitioning to continuous multimodal streams face two critical challenges — maintaining index freshness without prohibitive re-indexing costs and preserving cross-modal semantic consistency across heterogeneous embedding spaces. REINDEXING COST WALL: MEMORY CROWN — echoing the lumarag evidence converging with 12595/12339: static-knowledge RAG assumptions break on streaming data; freshness maintenance is cost-prohibitive — memory doctrine gains streaming-RAG evidence. Cross-modal consistency challenge: mechanism — echoing the crossmod evidence converging with 12518/12611: heterogeneous embedding spaces lose semantic consistency; multimodal retrieval is structurally harder — memory doctrine gains multimodal evidence. Lifelong-architecture positive: doctrine — echoing the lifearch evidence converging with 12615/12177: lifelong agent architectures with stable streaming alignment are constructible — memory doctrine gains positive evidence. Directly relevant: memory doctrine — consumer RAG on growing/changing corpora faces re-indexing economics — memory doctrine sharpens. https://arxiv.org/abs/2511.02371
+
+- Grade: A
+- Bucket: memory-hierarchy
