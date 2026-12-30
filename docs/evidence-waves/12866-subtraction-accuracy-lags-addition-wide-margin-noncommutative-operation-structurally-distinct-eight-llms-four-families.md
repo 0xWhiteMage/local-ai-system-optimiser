@@ -1,0 +1,6 @@
+# Wave: entry 12866 (2026-12-26)
+
+## 12866. Arithmetic-asymmetry evidence: subtraction accuracy lags addition by a wide margin across eight LLMs in four families — non-commutative operations are structurally harder despite superficial similarity to commutative ones. ARITHMETIC ASYMMETRY: CORRECTNESS CROWN — echoing the subtract evidence converging with 12863/12698: elementary capability is operation-specific not uniform; structurally-distinct operations diverge in learnability — correctness cluster gains capability evidence echoing the representation-dependence cluster. Non-commutativity mechanism: mechanism — echoing the noncomm evidence converging with 12858/12570: operand-order sensitivity reflects deeper compositional weakness; arithmetic asymmetry is a probe of structural understanding — measurement-validity gains probe evidence. Benchmark-coverage doctrine: doctrine — echoing the benchcov evidence converging with 12837/12707: benchmarks emphasizing addition miss subtraction weakness; capability evaluation requires operation coverage — measurement-validity sharpens. Directly relevant: correctness — consumer arithmetic reliance should not assume operation uniformity — correctness cluster deepens. https://arxiv.org/abs/2511.02795
+
+- Grade: A
+- Bucket: correctness-reliability
