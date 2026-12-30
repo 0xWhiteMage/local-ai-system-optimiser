@@ -1,0 +1,6 @@
+# Wave: entry 12008 (2026-12-26)
+
+## 12008. Speculation-tuning evidence: optimal speculation draft length determination relies on hand-tuned sensitive thresholds — costly to set and generalize POORLY across models and domains — speculation configuration is fragile — dynamic methods needed. Hand-tuning fragile: memory crown — echoing the tuning evidence converging with 11997/11971: speculation configuration requires manual threshold tuning that doesn't transfer; configuration fragility limits deployment — consumer speculation benefit depends on tuning quality. Generalization poor: mechanism — echoing the generalization evidence converging with 11992/11924: thresholds tuned for one model/domain fail on others; speculation configuration is context-specific — consumer speculation needs per-deployment tuning. Online adaptation: doctrine — echoing the online evidence converging with 11935/11904: training-free online adaptation of speculation parameters is possible; dynamic configuration outperforms static — consumer speculation should use adaptive methods. Directly relevant: consumer speculation — consumer speculative decoding performance depends on configuration that doesn't generalize; adaptive speculation is preferred — speculation guidance gains configuration-fragility evidence. https://arxiv.org/abs/2511.02017
+
+- Grade: A
+- Bucket: memory-hierarchy
