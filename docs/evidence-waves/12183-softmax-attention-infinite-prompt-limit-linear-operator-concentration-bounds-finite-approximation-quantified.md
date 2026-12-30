@@ -1,0 +1,6 @@
+# Wave: entry 12183 (2026-12-26)
+
+## 12183. Softmax-limit evidence: softmax attention converges to a linear operator in the infinite-prompt limit — finite-prompt approximation rates quantified — attention behavior is length-dependent mathematically — long-context attention structure characterized. ATTENTION LINEARIZES AT LENGTH: MEMORY CROWN — echoing the softmax evidence converging with 12094/12004: attention behavior changes characteristically with context length; long-context attention approaches linear structure — memory doctrine gains length-behavior theory. Concentration quantified: mechanism — echoing the concentration evidence converging with 12179/11918: finite-prompt attention approximation error has non-asymptotic bounds; length effects are calculable — attention analysis is mathematically mature. Length-dependent behavior: doctrine — echoing the lengthdep evidence converging with 12004/12013: attention's effective behavior is context-length-dependent; scaling behavior is predictable — consumer long-context expectations have theoretical grounding. Directly relevant: memory doctrine — long-context attention behavior is theoretically characterizable; memory requirements scale predictably — doctrine gains length-scaling theory. https://arxiv.org/abs/2512.11784
+
+- Grade: A
+- Bucket: memory-hierarchy
