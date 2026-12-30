@@ -1,0 +1,6 @@
+# Wave: entry 12581 (2026-12-26)
+
+## 12581. Distributed-inference evidence: distributing model blocks across internet-connected low-end GPUs is faster than swapping parameters between GPU memory and slower local storage — geographically distributed inference lowers deployment barriers. DISTRIBUTED INFERENCE ALTERNATIVE: MEMORY CROWN — echoing the petals evidence converging with 12480/12509: model parallelism across commodity hardware beats local swap-based approaches; collective inference is viable — memory doctrine gains distributed-inference evidence. Swap-vs-distribute comparison: mechanism — echoing the swapdist evidence converging with 12561/12573: swapping to cheaper storage is slower than network distribution; the memory hierarchy position determines the right strategy — memory doctrine gains hierarchy-position evidence. Consumer deployment barrier: doctrine — echoing the condep evidence converging with 12526/12463: high-end GPU requirement is the consumer barrier; distributed low-end approaches lower it — positioning gains accessibility evidence. Directly relevant: positioning — consumer large-model deployment has a validated distributed-inference path on commodity hardware — positioning sharpens. https://arxiv.org/abs/2512.21884
+
+- Grade: B+
+- Bucket: memory-hierarchy
