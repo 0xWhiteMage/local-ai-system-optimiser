@@ -1,0 +1,6 @@
+# Wave: entry 11927 (2026-12-26)
+
+## 11927. Faithfulness-metrics evidence: unsupervised faithfulness evaluation metrics from information theory and thermodynamics — LLM as bipartite information engine — entropy production measures — evaluation methodology advancing toward principled unsupervised measurement. Evaluation principled: measurement crown — echoing the evaluation evidence converging with 11894/11922: faithfulness evaluation can be grounded in information-theoretic principles; measurement methodology mathematizes — consumer verification benefits from principled metrics. Unsupervised measurement: mechanism — echoing the unsupervised evidence converging with 11901/11840: evaluation without reference answers is possible through structural analysis; measurement doesn't need ground truth — consumer verification can scale. Hidden-state information: doctrine — echoing the hiddenstate evidence converging with 11840/11810: internal model states carry evaluable information; mechanistic measurement complements behavioral — verification can look inside the model. Directly relevant: consumer verification — consumer output verification benefits from unsupervised principled metrics; evaluation science is advancing — correctness expectations should track measurement methodology. https://arxiv.org/abs/2512.05156
+
+- Grade: A
+- Bucket: correctness-validation
