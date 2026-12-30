@@ -1,0 +1,6 @@
+# Wave: entry 12499 (2026-12-26)
+
+## 12499. LongCat-Flash-Omni evidence: 560B-parameter open-source omni-modal model uses Shortcut-connected MoE with zero-computation experts — production efficiency architecture. ZERO-COMPUTE EXPERTS: MEMORY CROWN — echoing the longcat evidence converging with 12475/12226: production-scale open models adopt zero-computation experts for efficiency; MoE efficiency innovation is production-validated — memory doctrine gains production-MoE evidence. Curriculum progressive training: mechanism — echoing the curriculum evidence converging with 12107/12478: progressive simpler-to-complexer modality training maintains unimodal capability; training order matters — memory doctrine gains curriculum evidence. Open-source frontier: doctrine — echoing the openfrontier evidence converging with 12485/12105: state-of-the-art omni-modal capability is available open-source; consumer access to frontier architecture exists — positioning gains openness evidence. Directly relevant: positioning — consumer local deployment can access production-scale efficient architectures through open weights — positioning sharpens. https://arxiv.org/abs/2511.00279
+
+- Grade: A
+- Bucket: positioning
