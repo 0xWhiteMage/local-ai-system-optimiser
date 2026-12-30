@@ -1,0 +1,6 @@
+# Wave: entry 12794 (2026-12-26)
+
+## 12794. MCP-vulnerability evidence: MCP deployments treat tool descriptors as trusted metadata despite direct integration into LLM reasoning context — a previously underexplored semantic attack surface; current defenses target prompt injection while neglecting descriptor-level manipulation. DESCRIPTOR ATTACK SURFACE: CORRECTNESS CROWN — echoing the mcpsem evidence converging with 12328/12408: the tool-integration layer is itself attackable metadata; trust assumptions in protocols create vulnerabilities — correctness cluster gains supply-chain evidence directly relevant to consumer MCP deployment. Defense-coverage gap: mechanism — echoing the defgap evidence converging with 12611/12607: defenses cover prompt injection but not descriptor manipulation; attack surface exceeds defense coverage — correctness cluster gains defense evidence. Trusted-metadata fallacy: doctrine — echoing the trustmeta evidence converging with 12484/12642: treating integrated content as trusted metadata is a category error; everything in context is potentially adversarial — correctness cluster gains trust evidence. Directly relevant: correctness — consumer MCP/agent tool use carries descriptor-injection risk — correctness cluster sharpens. https://arxiv.org/abs/2512.06556
+
+- Grade: A+
+- Bucket: correctness-reliability
