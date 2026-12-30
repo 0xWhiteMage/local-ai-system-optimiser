@@ -1,0 +1,6 @@
+# Wave: entry 12064 (2026-12-26)
+
+## 12064. Federated-communication evidence: federated learning suffers significant communication overhead from high-dimensional model updates over constrained networks — distribution cost structure quantified — compression required for federated viability. Distribution cost binds: memory crown — echoing the fedcost evidence converging with 12020/12047: decentralized learning is communication-bound; high-dimensional updates dominate cost — distributed training/inference is bandwidth-limited. Compression pipeline: mechanism — echoing the compresspipe evidence converging with 12019/12017: sparsification+quantization+error-feedback composition is needed; single techniques insufficient — compression stacks are necessary for distributed viability. No manual tuning: doctrine — echoing the notuning evidence converging with 11997/12060: adaptive thresholds eliminate manual sparsity tuning; automated adaptation is the design direction — measurement-driven automation doctrine replicates. Directly relevant: consumer distributed learning — consumer federated/collaborative learning is communication-cost-dominated; compression stacks are essential — memory doctrine extends to distributed training. https://arxiv.org/abs/2511.05591
+
+- Grade: A
+- Bucket: memory-hierarchy
