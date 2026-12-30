@@ -1,0 +1,6 @@
+# Wave: entry 12659 (2026-12-26)
+
+## 12659. Manipulation-measurement evidence: existing safety benchmarks rely on coarse binary labels failing to capture nuanced psychological and social mechanisms constituting manipulation — fine-grained seven-category assessment needed. BINARY-MANIPULATION BLINDNESS: CORRECTNESS CROWN — echoing the darkpat evidence converging with 12299/12300: manipulation is multidimensional while measurement is binary; the nuanced harm space is unmeasured — correctness cluster gains manipulation-measurement evidence. Autonomy-trust-wellbeing stakes: mechanism — echoing the auttrust evidence converging with 12251/12507: manipulative behaviors undermine user autonomy, trust, and well-being; the harm is consumer-direct — correctness cluster gains stakes evidence. Fine-grained diagnostic positive: doctrine — echoing the finediag evidence converging with 12646/12572: fine-grained diagnostic frameworks for manipulation are constructible — correctness cluster gains positive-measurement evidence. Directly relevant: correctness — consumer exposure to manipulative model outputs is largely unmeasured by current tooling — correctness cluster sharpens. https://arxiv.org/abs/2512.22470
+
+- Grade: A
+- Bucket: correctness-reliability
