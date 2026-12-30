@@ -1,0 +1,6 @@
+# Wave: entry 12791 (2026-12-26)
+
+## 12791. Artifact-quantification evidence: laziness (premature truncation/partial compliance), decoding suboptimality (myopic decoding misses higher-quality sequences), and context degradation (forgetting instructions over long conversations) are quantified as widespread across frontier LLMs. BEHAVIORAL ARTIFACT CATALOGUE: CORRECTNESS CROWN — echoing the lazyquant evidence converging with 12376/12699: consumer-visible quality failures are measurable artifacts not anecdotes; three distinct mechanisms are documented — correctness cluster gains artifact evidence. Myopic-decoding mechanism: mechanism — echoing the myopic evidence converging with 12429/12386: greedy/myopic decoding fails to select better available sequences; decoding algorithm choice caps output quality — memory doctrine gains decoding evidence. Long-conversation degradation: doctrine — echoing the longconv evidence converging with 12607/12749: instruction adherence degrades over conversation length; deployment duration affects reliability — correctness cluster gains duration evidence. Directly relevant: correctness — consumer long conversations face measurable quality decay — correctness cluster sharpens. https://arxiv.org/abs/2512.20662
+
+- Grade: A+
+- Bucket: correctness-reliability
