@@ -1,0 +1,6 @@
+# Wave: entry 12684 (2026-12-26)
+
+## 12684. Steering-transfer evidence: high-level concepts extracted as steering vectors from larger models transfer to smaller language models during inference — improving small-model performance without retraining. STEERING TRANSFERABILITY: SMALL-MODEL CROWN — echoing the slmsteer evidence converging with 12550/12613: inference-time steering transfers across model scales; small models inherit large-model conceptual structure — small-model experiment-candidate gains strong positive evidence. Compression-alternative path: mechanism — echoing the compalt evidence converging with 12486/12627: steering avoids the experimentation and infrastructure demands of quantization/pruning/distillation; concept injection is a cheaper lever — compression advisory gains steering evidence. Resource-constrained deployment: doctrine — echoing the rescondep evidence converging with 12629/12509: deployment on constrained devices drives method selection; inference-time methods fit where training-time don't — small-model experiment-candidate gains deployment evidence. Directly relevant: small-model experiment-candidate — consumer small-model deployment can import large-model concepts at inference — experiment-candidate sharpens strongly. https://arxiv.org/abs/2512.19069
+
+- Grade: A
+- Bucket: correctness-reliability
