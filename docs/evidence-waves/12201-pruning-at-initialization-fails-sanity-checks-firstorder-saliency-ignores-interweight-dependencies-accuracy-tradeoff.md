@@ -1,0 +1,6 @@
+# Wave: entry 12201 (2026-12-26)
+
+## 12201. Pruning-validation evidence: pruning-at-initialization methods fail basic sanity checks — first-order saliency metrics ignore inter-weight dependencies — accuracy-sparsity tradeoff significant — compression method quality is heterogeneous. COMPRESSION METHOD VALIDATION NEEDED: MEMORY CROWN — echoing the prunvalid evidence converging with 12155/12084: efficient compression methods can fail basic validation; compression quality claims need scrutiny — compression reality gains method-validation dimension. Inter-weight dependencies: mechanism — echoing the interweight evidence converging with 12090/12091: weight interactions matter for compression correctness; independent-weight analysis misses structure — compression requires dependency-aware methods. Lottery ticket cost: doctrine — echoing the lottery evidence converging with 12071/11997: high-quality sparse subnetworks are computationally prohibitive to find; quality-cost tradeoff in compression itself — compression deployment is cost-bounded. Directly relevant: experiment-candidates — compression-configuration advisory gains method-quality dimension: efficient methods may fail validation — compression method selection must be evidence-based. https://arxiv.org/abs/2512.07142
+
+- Grade: A
+- Bucket: memory-hierarchy
