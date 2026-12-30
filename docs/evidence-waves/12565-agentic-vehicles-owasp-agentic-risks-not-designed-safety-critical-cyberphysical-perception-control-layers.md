@@ -1,0 +1,6 @@
+# Wave: entry 12565 (2026-12-26)
+
+## 12565. Agentic-vehicle evidence: existing agentic-AI security frameworks aren't designed for safety-critical cyber-physical platforms — reasoning-layer risks interact with perception/communication/control layers. FRAMEWORK-DOMAIN MISMATCH: CORRECTNESS CROWN — echoing the agv evidence converging with 12236/12249: general agentic security frameworks miss safety-critical domain interactions; each deployment domain needs its own analysis — correctness cluster gains domain-transfer evidence. Layer-interaction threats: mechanism — echoing the agvlayer evidence converging with 12240/12484: reasoning vulnerabilities compound across cyber-physical layers; the threat surface is systemic, not single-layer — correctness cluster gains layer evidence. Memory-personalisation attack surface: doctrine — echoing the agvmem evidence converging with 12212/12507: agent memory-based personalisation in vehicles adds the documented discrimination/privacy hazards to safety-critical settings — correctness cluster gains deployment evidence. Directly relevant: correctness — consumer agent deployment in physical-world settings inherits layer-interaction risks absent from general guidance — correctness cluster sharpens. https://arxiv.org/abs/2512.17041
+
+- Grade: A
+- Bucket: correctness-reliability
