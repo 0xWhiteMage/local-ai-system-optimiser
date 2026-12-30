@@ -1,0 +1,6 @@
+# Wave: entry 12214 (2026-12-26)
+
+## 12214. Scaling-theory evidence: neural scaling laws and double-descent derive from gradient descent structure — macroscopic behavior has microscopic explanation — scaling is theoretically grounded. SCALING LAWS THEORIZED: MEASUREMENT CROWN — echoing the scaling evidence converging with 12182/12183: scaling behavior follows from optimization dynamics mathematically; empirical scaling has theoretical foundation — measurement-validity gains theoretical grounding. Function-space analysis: mechanism — echoing the function evidence converging with 11906/12022: training dynamics are analyzable in function space; deep learning is mathematically tractable — optimization science is maturing. Predictive power: doctrine — echoing the predict evidence converging with 11879/12009: theoretical understanding enables prediction; scaling behavior becomes derivable — measurement-validity gains predictive methodology. Directly relevant: measurement doctrine — scaling behavior is increasingly understood theoretically; consumer capability projection gains foundation — measurement doctrine deepens theoretically. https://arxiv.org/abs/2512.10427
+
+- Grade: A
+- Bucket: measurement-validity
