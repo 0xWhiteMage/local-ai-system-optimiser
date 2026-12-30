@@ -1,0 +1,6 @@
+# Wave: entry 12715 (2026-12-26)
+
+## 12715. Sparsity-allocation evidence: optimal non-uniform layer-wise sparsity allocation is a key challenge — heuristics are suboptimal while RL search is prohibitively expensive on large models. ALLOCATION-COMPLEXITY WALL: COMPRESSION CROWN — echoing the fastfwd evidence converging with 12714/12640: per-layer allocation is the compression difficulty; neither heuristic nor exhaustive search suffices — compression-configuration experiment-candidate gains allocation evidence. Single-step decoupling positive: mechanism — echoing the decouple evidence converging with 12638/12548: decoupling policy optimization from evaluation overcomes efficiency barriers; structured search becomes feasible — memory doctrine gains positive evidence. Cost-quality tradeoff: doctrine — echoing the costqual evidence converging with 12580/12217: compression method cost determines accessibility; consumer-feasible methods are constrained — compression experiment-candidate gains cost evidence. Directly relevant: compression advisory — consumer pruning benefits from allocation-aware methods — compression-configuration experiment-candidate strengthens. https://arxiv.org/abs/2511.18977
+
+- Grade: B+
+- Bucket: memory-hierarchy
