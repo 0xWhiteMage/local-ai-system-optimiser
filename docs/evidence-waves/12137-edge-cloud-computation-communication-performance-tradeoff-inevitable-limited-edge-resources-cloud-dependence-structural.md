@@ -1,0 +1,6 @@
+# Wave: entry 12137 (2026-12-26)
+
+## 12137. Edge-cloud-tradeoff evidence: edge devices' limited computation makes cloud dependence inevitable in most cases — computation, communication, and performance trade off structurally — edge-cloud balance is a fundamental deployment tension. Tradeoff structural: memory crown — echoing the tradeoff evidence converging with 12102/12133: edge-only deployment is capability-limited; cloud dependence is structural for demanding workloads — consumer deployment positioning is inherently hybrid-tiered. Communication cost scaling: mechanism — echoing the commscale evidence converging with 12047/12064: cloud reliance costs scale with edge device count; distribution costs grow with deployment — consumer scale-out faces communication-cost scaling. Knowledge distillation mitigation: doctrine — echoing the kd evidence converging with 12110/12096: capability transfer to edge models reduces cloud dependence; model-rightsizing mitigates structural tension — consumer deployment has capability-transfer options. Directly relevant: consumer positioning — consumer deployment planning should treat edge-cloud balance as a fundamental design dimension; pure-edge has capability ceilings — positioning doctrine gains structural-tension framing. https://arxiv.org/abs/2511.11719
+
+- Grade: A
+- Bucket: memory-hierarchy
