@@ -1,0 +1,6 @@
+# Wave: entry 12643 (2026-12-26)
+
+## 12643. Merging-direction evidence: model merging treats integration as a parameter-space problem — but directional alignment rather than coefficient optimization is the better frame; merging avoids expensive joint retraining. MERGING FRAME SHIFT: COMPRESSION CROWN — echoing the dirmerge evidence converging with 12439/12625: merging effectiveness depends on geometric treatment; direction alignment beats coefficient tuning — compression advisory gains merging evidence. Retraining-avoidance value: mechanism — echoing the retrainavoid evidence converging with 12527/12615: merging integrates independently-trained models without joint retraining; composition economics favor merging — compression advisory gains composition evidence. Empirical-strong-theory-weak: doctrine — echoing the empstrong evidence converging with 12585/12491: merging works empirically while theory lags; practice precedes understanding — measurement-validity gains theory-lag evidence. Directly relevant: compression advisory — consumer model merging should consider directional alignment methods — compression advisory sharpens. https://arxiv.org/abs/2512.00391
+
+- Grade: A
+- Bucket: memory-hierarchy
