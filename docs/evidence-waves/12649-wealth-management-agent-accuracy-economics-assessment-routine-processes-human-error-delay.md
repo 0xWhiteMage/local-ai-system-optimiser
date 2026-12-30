@@ -1,0 +1,6 @@
+# Wave: entry 12649 (2026-12-26)
+
+## 12649. Finance-agent evidence: routine financial processes suffer human error and delay — general-purpose LLM agents are being assessed for representative wealth-management tasks on both accuracy and economics. AGENT ECONOMICS ASSESSMENT: MEASUREMENT CROWN — echoing the wealthbench evidence converging with 12195/12568: agent viability is an accuracy-economics joint question; cost-aware evaluation is the methodology — measurement-validity gains economics evidence. Domain-workflow realism: mechanism — echoing the domainwork evidence converging with 12370/12369: domain-specific workflow evaluation reveals what generic benchmarks miss; vertical measurement matters — measurement-validity gains domain evidence. Simulated-colleague methodology: doctrine — echoing the simcoll evidence converging with 12321/12344: colleague simulation enables realistic multi-party evaluation; synthetic environments support measurement — measurement-validity gains methodology evidence. Directly relevant: measurement doctrine — consumer agent adoption decisions need accuracy-plus-economics evaluation — measurement doctrine sharpens. https://arxiv.org/abs/2512.02230
+
+- Grade: B+
+- Bucket: measurement-validity
