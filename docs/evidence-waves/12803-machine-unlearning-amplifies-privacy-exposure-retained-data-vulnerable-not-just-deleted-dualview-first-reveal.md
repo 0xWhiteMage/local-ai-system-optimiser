@@ -1,0 +1,6 @@
+# Wave: entry 12803 (2026-12-26)
+
+## 12803. Unlearning-privacy evidence: machine unlearning amplifies privacy exposure of RETAINED data, not merely the deleted data — first dual-view inference attack revealing vulnerabilities introduced by unlearning under retained-data focus. RETAINED-DATA EXPOSURE: CORRECTNESS CROWN — echoing the dualview evidence converging with 12774/12772: the privacy-remediation operation harms the population that didn't request deletion; unlearning redistributes rather than eliminates privacy risk — correctness cluster gains unlearning evidence sharpening the remediation-is-attack-surface doctrine. Compliance-risk paradox: mechanism — echoing the compara evidence converging with 12520/12521: deletion compliance creates new attack surface for retained users; privacy protection is not a zero-sum redistribution — correctness cluster gains compliance evidence. Defense-design requirement: doctrine — echoing the dualdef evidence converging with 12640/12751: unlearning implementations must defend both deleted and retained distributions; single-sided defenses are insufficient — correctness cluster gains design evidence. Directly relevant: correctness — consumer unlearning features carry hidden privacy costs — correctness cluster deepens. https://arxiv.org/abs/2512.16126
+
+- Grade: A+
+- Bucket: correctness-reliability
