@@ -1,0 +1,6 @@
+# Wave: entry 12593 (2026-12-26)
+
+## 12593. Spiking-simulation evidence: simulating large spiking neural systems at scale demands efficient communication and memory management — cortex-inspired sparse spike communication scales to thousands of GPUs. SPARSE-COMMUNICATION SCALES: MEMORY CROWN — echoing the snn evidence converging with 12591/12177: sparse event-driven communication scales better than dense synchronous; sparsity structure determines scalability — memory doctrine gains sparsity-scaling evidence. Communication-memory co-management: mechanism — echoing the commmem evidence converging with 12457/12382: large-scale simulation is communication and memory management-bound; compute is not the bottleneck — memory doctrine gains co-management evidence. Bio-inspired efficiency direction: doctrine — echoing the bioinsp evidence converging with 12460/12224: cortex-style sparse spiking communication is the efficiency direction; architectural alternatives to dense transformers exist — memory doctrine gains alternative-architecture evidence. Directly relevant: memory doctrine — consumer neuromorphic/sparse approaches have scaling evidence — memory doctrine sharpens. https://arxiv.org/abs/2512.09502
+
+- Grade: B+
+- Bucket: memory-hierarchy
