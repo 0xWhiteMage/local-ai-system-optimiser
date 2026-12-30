@@ -1,0 +1,6 @@
+# Wave: entry 11979 (2026-12-26)
+
+## 11979. GEMV-transform evidence: KV cache memory-bound nature causes GPU UNDER-UTILIZATION — shared sequences transform memory-bound GEMV into compute-bound GEMM — context heterogeneity exploitable — memory doctrine mechanism replication. Memory-bound underutilizes: MEMORY CROWN — echoing the underutilization evidence converging with 11807/11917: memory-bound operations leave compute idle; the memory wall wastes compute investment — memory doctrine confirms compute-memory imbalance. Shared-structure exploitable: mechanism — echoing the shared evidence converging with 11897/11899: shared context sequences enable operation transformation; workload structure is exploitable — consumer repeated-context workloads have optimization headroom. Compute-bound conversion: doctrine — echoing the conversion evidence converging with 11846/11876: converting memory-bound to compute-bound operations recovers utilization; algorithmic transformation beats hardware scaling — memory doctrine includes transformation techniques. Directly relevant: consumer inference optimization — consumer inference under-utilizes hardware when memory-bound; batching shared context recovers utilization — memory doctrine guides utilization optimization. https://arxiv.org/abs/2511.06010
+
+- Grade: A
+- Bucket: memory-hierarchy
