@@ -1,0 +1,6 @@
+# Wave: entry 12288 (2026-12-26)
+
+## 12288. Introspection-artifact evidence: prior introspection detection results were methodological artifacts — binary detection conflated introspection with logit-shift bias — but partial real introspection exists. INTROSPECTION MEASUREMENT CORRECTED: MEASUREMENT CROWN — echoing the introspect evidence converging with 12175/12128: apparent introspective capability was measurement artifact; careful methodology separates real from artifact — measurement-validity gains self-correction evidence. Methodological artifact exposure: mechanism — echoing the artifact evidence converging with 12272/12061: global logit shifts biased affirmative responses creating false detection; measurement design determines conclusions — measurement methodology must control confounds. Partial genuine capability: doctrine — echoing the partial evidence converging with 12163/12167: models show partial genuine introspection on differential tasks; capability is real but limited — correctness cluster gains calibrated introspection evidence. Directly relevant: measurement doctrine — capability claims require confound-controlled measurement; prior results may be artifactual — measurement doctrine self-corrects. https://arxiv.org/abs/2512.12411
+
+- Grade: A+
+- Bucket: measurement-validity
