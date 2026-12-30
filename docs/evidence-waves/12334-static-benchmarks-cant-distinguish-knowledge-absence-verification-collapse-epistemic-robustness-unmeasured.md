@@ -1,0 +1,6 @@
+# Wave: entry 12334 (2026-12-26)
+
+## 12334. Epistemic-robustness evidence: static benchmarks can't distinguish knowledge absence from verification collapse — epistemic robustness is unmeasured — evaluation misses degradation failure modes. VERIFICATION COLLAPSE UNMEASURED: MEASUREMENT CROWN — echoing the verifcol evidence converging with 12211/12221: benchmarks measure ideal-condition knowledge not robustness under stress; verification failure modes are invisible — measurement-validity gains robustness-gap evidence. Adversarial probing: mechanism — echoing the adversarial evidence converging with 12290/12262: adversarial fabrication exposes verification collapse; robustness requires adversarial testing — measurement methodology for robustness advances. Two-system model: doctrine — echoing the twosys evidence converging with 12273/12299: generation and verification are separable systems; capability and robustness are distinct — correctness cluster gains architectural understanding. Directly relevant: measurement doctrine — consumer users should know benchmark performance doesn't measure robustness; deployment conditions differ from evaluation — measurement doctrine sharpens. https://arxiv.org/abs/2512.23850
+
+- Grade: A+
+- Bucket: measurement-validity
