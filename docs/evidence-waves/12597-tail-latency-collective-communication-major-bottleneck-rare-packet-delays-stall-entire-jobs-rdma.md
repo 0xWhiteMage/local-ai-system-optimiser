@@ -1,0 +1,6 @@
+# Wave: entry 12597 (2026-12-26)
+
+## 12597. Tail-latency evidence: tail latency in collective communication is a major bottleneck at thousand-GPU scale — even rare packet delays can stall entire jobs; strict reliability and in-order delivery introduce complexity scaling poorly for ML. TAIL-STALL AMPLIFICATION: MEMORY CROWN — echoing the optinic evidence converging with 12192/12457: rare network delays amplify into job-scale stalls through collective synchronization; the tail determines the mean — memory doctrine gains tail-amplification evidence. Reliability-design mismatch: mechanism — echoing the relmis evidence converging with 12591/12264: general-purpose RDMA reliability mechanisms are wrong for ML collectives; workload-specific transport design is needed — memory doctrine gains transport evidence. Scale-dependent bottleneck: doctrine — echoing the scalebot evidence converging with 12215/12199: at scale the network tail becomes the bottleneck; scaling shifts the constraint — memory doctrine gains scale-shift evidence. Directly relevant: memory doctrine — consumer multi-device setups inherit tail-latency amplification in synchronized workloads — memory doctrine sharpens. https://arxiv.org/abs/2512.22743
+
+- Grade: A
+- Bucket: memory-hierarchy
