@@ -1,0 +1,6 @@
+# Wave: entry 11890 (2026-12-26)
+
+## 11890. Serverless-MoE evidence: MoE memory-intensive parameter caching incurs high inference costs — input-dependent expert activation defeats simple partitioning — serverless elasticity suits bursty MoE but memory costs dominate — heterogeneous design required. MoE memory costs dominate: memory crown — echoing the memory-cost evidence converging with 11885/11750: MoE serving cost is memory-driven not compute-driven; caching requirements determine economics — memory is the cost dimension for MoE. Input-dependency defeats static: mechanism — echoing the input-dependence evidence converging with 11575/11819: expert activation depends on inputs; static partitioning can't match dynamic demand — memory provisioning for MoE must be dynamic. Serverless mismatch: doctrine — echoing the mismatch evidence converging with 11751/11872: serverless pay-per-use conflicts with memory-resident requirements; elasticity doesn't suit memory-bound workloads — memory-resident models resist serverless economics. Directly relevant: consumer MoE economics — consumer MoE deployment costs are memory-driven; sparse activation doesn't reduce memory bills — memory capacity provisioning is the consumer MoE decision. https://arxiv.org/abs/2512.18674
+
+- Grade: A
+- Bucket: memory-hierarchy
