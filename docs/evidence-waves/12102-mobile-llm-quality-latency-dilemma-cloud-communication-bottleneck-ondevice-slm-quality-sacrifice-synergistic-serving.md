@@ -1,0 +1,6 @@
+# Wave: entry 12102 (2026-12-26)
+
+## 12102. Mobile-dilemma evidence: mobile LLM deployment faces quality-latency dilemma — cloud offloading is communication-bottlenecked, on-device SLMs sacrifice quality — synergistic device-cloud serving emerges — neither extreme is sufficient. NEITHER EXTREME WORKS: POSITIONING CROWN — echoing the dilemma evidence converging with 12051/12062: pure cloud offloading hits communication walls; pure on-device hits quality walls; hybrid architectures are the answer — consumer mobile AI is structurally hybrid. Communication binds cloud: mechanism — echoing the comm evidence converging with 12047/12063: cloud offloading latency is communication-dominated; network is the constraint — consumer mobile inference economics are network-sensitive. SLM quality sacrifice: doctrine — echoing the slmqual evidence converging with 11996/12092: on-device small models sacrifice generation quality under resource constraints; capability-cost tradeoff is explicit — consumer mobile deployment requires measured hybrid design. Directly relevant: consumer mobile — consumer mobile AI deployment should expect hybrid device-cloud architectures; neither pure approach is sufficient — positioning doctrine sharpens mobile guidance. https://arxiv.org/abs/2511.07423
+
+- Grade: A
+- Bucket: memory-hierarchy
