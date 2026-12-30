@@ -1,0 +1,6 @@
+# Wave: entry 12775 (2026-12-26)
+
+## 12775. Emergent-Bayesian evidence: LLMs exhibit near-optimal Bayesian cue-combination behaviour in perceptual integration tasks without explicit training or instruction — implicit computational strategies parallel human psychophysics. IMPLICIT-COMPUTATION EMERGENCE: CORRECTNESS CROWN — echoing the bayesemerge evidence converging with 12396/12648: trained models develop principled implicit strategies; emergence includes rational computation not just capability — correctness cluster gains positive emergence evidence. Psychophysics methodology transfer: mechanism — echoing the psycho evidence converging with 12648/12730: psychophysics paradigms infer computational principles from behavior; human-comparison methodology reveals implicit strategies — measurement-validity gains methodology evidence. Explicit-implicit distinction: doctrine — echoing the explimpl evidence converging with 12368/12699: explicit reasoning and implicit computation differ; behavioral analysis reveals what training objectives miss — measurement-validity gains distinction evidence. Directly relevant: measurement doctrine — consumer models have implicit capabilities beyond explicit instruction — measurement doctrine sharpens. https://arxiv.org/abs/2512.02719
+
+- Grade: A
+- Bucket: measurement-validity
