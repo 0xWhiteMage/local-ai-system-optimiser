@@ -1,0 +1,6 @@
+# Wave: entry 11874 (2026-12-26)
+
+## 11874. Edge-MoE evidence: expert caching underutilizes GPU memory compared to dense LLMs — OD-MoE eliminates expert caches via fully on-demand loading — distributed edge MoE inference under tight memory constraints — memory-constrained MoE deployment restructured. Expert caching wastes memory: memory crown — echoing the expert-memory evidence converging with 11750/11819: cached experts underutilize limited memory; static caching mismatches dynamic routing — consumer MoE memory efficiency needs on-demand approaches. Edge MoE feasible: mechanism — echoing the edge-feasibility evidence converging with 11795/11471: low-cost edge devices can serve MoE through careful memory management; constraint-driven design enables deployment — consumer MoE inference is memory-engineering. On-demand beats cache: doctrine — echoing the ondemand evidence converging with 11811/11575: on-demand loading can beat caching under tight budgets; memory pressure inverts the caching logic — consumer memory-constrained inference favors streaming over caching. Directly relevant: consumer MoE deployment — consumer memory-constrained MoE inference should consider on-demand loading; expert caching isn't optimal at tight budgets — memory-doctrine extends to MoE-specific management. https://arxiv.org/abs/2512.03927
+
+- Grade: A
+- Bucket: memory-hierarchy
