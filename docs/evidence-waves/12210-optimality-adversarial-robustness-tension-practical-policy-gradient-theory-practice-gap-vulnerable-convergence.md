@@ -1,0 +1,6 @@
+# Wave: entry 12210 (2026-12-26)
+
+## 12210. Robustness-tension evidence: optimality and adversarial robustness conflict in practice despite theoretical alignment — theory-practice gap exists — practical convergence favors vulnerable solutions — robustness costs performance. THEORY-PRACTICE GAP: CORRECTNESS CROWN — echoing the robust tension evidence converging with 12170/12166: theoretical compatibility doesn't guarantee practical compatibility; implementation matters beyond theory — correctness cluster gains theory-practice evidence. Vulnerable convergence bias: mechanism — echoing the vuln evidence converging with 11937/12068: standard optimization converges toward vulnerable solutions; default training is insecurity-biased — consumer-trained models default toward fragility. Fundamental tension: doctrine — echoing the tension evidence converging with 11842/12098: robustness and performance trade off practically; security costs capability — consumer deployment faces robustness-performance economics. Directly relevant: correctness — consumer fine-tuning/deployment should account for implicit vulnerability bias; robustness requires explicit effort — correctness doctrine gains depth. https://arxiv.org/abs/2512.01228
+
+- Grade: A
+- Bucket: correctness-reliability
