@@ -1,0 +1,6 @@
+# Wave: entry 12793 (2026-12-26)
+
+## 12793. Offensive-capability evidence: first comprehensive evaluation of AI agents against human cybersecurity professionals in a live enterprise environment (~8,000 hosts, 12 subnets) — a multi-agent scaffold placed second overall among ten professionals. OFFENSIVE CAPABILITY MILESTONE: CORRECTNESS CROWN — echoing the artemis evidence converging with 12408/12465: AI offensive capability now matches median professional performance in real environments; the offensive-defensive balance shifted — correctness cluster gains capability evidence. Multi-agent scaffold effectiveness: mechanism — echoing the scaffold evidence converging with 12736/12615: dynamic prompt generation and automatic triaging drive performance; scaffolding matters as much as model capability — small-model experiment-candidate gains scaffold evidence. Live-environment validity: doctrine — echoing the liveenv evidence converging with 12407/12732: live enterprise evaluation exceeds CTF-style benchmarks; real-network validity reveals true capability — measurement-validity gains environment evidence. Directly relevant: correctness — consumer security posture must assume AI-level offensive capability — correctness cluster sharpens. https://arxiv.org/abs/2512.09882
+
+- Grade: A+
+- Bucket: correctness-reliability
