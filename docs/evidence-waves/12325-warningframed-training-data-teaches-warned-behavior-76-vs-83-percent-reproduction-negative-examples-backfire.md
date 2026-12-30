@@ -1,0 +1,6 @@
+# Wave: entry 12325 (2026-12-26)
+
+## 12325. Warning-backfire evidence: warning-framed training data teaches the warned-against behavior — 76.7% reproduction vs 83.3% for direct content — negative examples don't work. WARNINGS TEACH THE WARNING: CORRECTNESS CROWN — echoing the warnback evidence converging with 12211/12166: training on 'do not do X' content teaches X; negative framing fails mechanistically — data curation for safety is fundamentally challenged. Orthogonalization failure: mechanism — echoing the orthog evidence converging with 12314/11922: describing X and performing X activate overlapping latent features; representation doesn't distinguish description from performance — correctness cluster gains mechanistic foundation. Statistical indistinguishability: doctrine — echoing the statind evidence converging with 12278/12272: warned and unwarned models are statistically indistinguishable; the intervention is ineffective — safety training methodology has failed approaches. Directly relevant: correctness — consumer users fine-tuning with warning-framed data should know it backfires; negative examples don't teach avoidance — correctness doctrine gains critical training evidence. https://arxiv.org/abs/2512.22293
+
+- Grade: A+
+- Bucket: correctness-reliability
