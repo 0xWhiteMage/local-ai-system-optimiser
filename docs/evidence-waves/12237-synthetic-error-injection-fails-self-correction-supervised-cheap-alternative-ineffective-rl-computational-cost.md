@@ -1,0 +1,6 @@
+# Wave: entry 12237 (2026-12-26)
+
+## 12237. Self-correction evidence: supervised synthetic error injection fails to induce self-correction — cheap alternatives to RL are ineffective — self-correction capability is training-method-dependent. SELF-CORRECTION HARD TO TRAIN: CORRECTNESS CROWN — echoing the selfcorr evidence converging with 12211/12225: self-correction can't be cheaply induced; capability requires expensive training — consumer expectations for self-correcting models should be calibrated. Intuitive methods fail: mechanism — echoing the intuitive evidence converging with 12211/12187: intuitively appealing training approaches fail empirically; method effectiveness is counterintuitive — measurement-first doctrine replicates in training. RL cost justified: doctrine — echoing the rlcost evidence converging with 12196/11970: RL computational expense is partly necessary; capability has real training costs — consumer training economics are capability-determined. Directly relevant: correctness — consumer users hoping for self-correcting models should know the capability is expensive to train; cheap alternatives don't work — correctness doctrine sharpens. https://arxiv.org/abs/2512.02389
+
+- Grade: A
+- Bucket: correctness-reliability
