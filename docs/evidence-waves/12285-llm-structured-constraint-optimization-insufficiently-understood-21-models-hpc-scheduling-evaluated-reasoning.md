@@ -1,0 +1,6 @@
+# Wave: entry 12285 (2026-12-26)
+
+## 12285. LLM-optimization evidence: LLM ability for structured constraint-based optimization is insufficiently understood — 21 models evaluated on HPC scheduling — systems reasoning capability measured. LLM SYSTEMS REASONING MEASURED: MEASUREMENT CROWN — echoing the llmopt evidence converging with 11977/12256: LLMs are increasingly used for systems optimization but capability is unclear; systematic evaluation is needed — measurement-validity gains systems-reasoning evidence. Constraint-based limitation: mechanism — echoing the constraint evidence converging with 12280/12165: constraint-satisfaction reasoning is distinctively hard; structured optimization is challenging — correctness cluster gains constraint-reasoning dimension. Explainability requirement: doctrine — echoing the explain evidence converging with 12168/12266: models must explain reasoning for systems use; black-box optimization is insufficient — consumer LLM-systems use requires verification. Directly relevant: measurement doctrine — LLM systems-optimization capability is being systematically measured; deployment should be evidence-based — measurement doctrine sharpens. https://arxiv.org/abs/2511.11612
+
+- Grade: A
+- Bucket: measurement-validity
