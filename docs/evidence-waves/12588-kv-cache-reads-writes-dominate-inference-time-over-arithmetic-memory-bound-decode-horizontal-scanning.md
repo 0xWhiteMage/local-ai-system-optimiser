@@ -1,0 +1,6 @@
+# Wave: entry 12588 (2026-12-26)
+
+## 12588. KV-dominance evidence: KV-cache reads and writes dominate inference time over arithmetic operations — the horizontal token-by-token access pattern increases prefill latency and makes long-context decoding memory-bound. KV-DOMINANCE CONFIRMED: MEMORY CROWN — echoing the photon evidence converging with 12293/12578: attention's memory access pattern not its arithmetic is the inference cost; the memory-bound nature is architectural — memory doctrine gains dominance-confirmation evidence. Hierarchical-scanning alternative: mechanism — echoing the hierarch evidence converging with 12224/12177: multi-resolution vertical context scanning replaces ever-growing horizontal scans; architectural alternatives to linear attention exist — memory doctrine gains architecture-positive evidence. Memory-bound-structure doctrine: doctrine — echoing the memboundstr evidence converging with 12432/12548: as compute accelerates the memory-access share grows; inference optimization is memory optimization — memory doctrine gains structural evidence. Directly relevant: memory doctrine — consumer long-context inference is memory-access-dominated; bandwidth and cache management are the levers — memory doctrine sharpens. https://arxiv.org/abs/2512.20687
+
+- Grade: A
+- Bucket: memory-hierarchy
