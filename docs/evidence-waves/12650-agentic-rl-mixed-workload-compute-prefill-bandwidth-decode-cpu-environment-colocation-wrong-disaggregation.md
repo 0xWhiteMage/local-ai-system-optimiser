@@ -1,0 +1,6 @@
+# Wave: entry 12650 (2026-12-26)
+
+## 12650. Agentic-RL-infrastructure evidence: multi-turn agentic RL mixes compute-bound prefill, bandwidth-bound decoding, CPU-heavy environment execution, bursty reward evaluation — colocating all stages or coarse-grained decoupling incurs substantial synchronization overhead. WORKLOAD HETEROGENEITY STRUCTURAL: MEMORY CROWN — echoing the rollart evidence converging with 12482/12196: agentic RL is inherently heterogeneous across four dimensions; single-cluster colocation is structurally wrong — memory doctrine gains RL-infrastructure evidence. Disaggregation-matching positive: mechanism — echoing the dismatch evidence converging with 12573/12581: hardware-matched disaggregation across workload types improves utilization; heterogeneity is an opportunity when matched — memory doctrine gains positive evidence. Synchronization-overhead cost: doctrine — echoing the syncover evidence converging with 12569/12596: cross-stage synchronization overhead dominates naive colocation; coordination costs are first-order — memory doctrine gains sync evidence. Directly relevant: memory doctrine — consumer agentic RL fine-tuning infrastructure has a disaggregated design path — memory doctrine sharpens. https://arxiv.org/abs/2512.22560
+
+- Grade: A
+- Bucket: memory-hierarchy
