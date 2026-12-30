@@ -1,0 +1,6 @@
+# Wave: entry 12478 (2026-12-26)
+
+## 12478. World-model evidence: explicit world-model pretraining improves post-training performance — data-budget split between pretraining and fine-tuning matters — state prediction shapes latent representations. WORLD MODEL VALUE: MEMORY CROWN — echoing the worldmod evidence converging with 12295/12396: explicit world-modelling objectives change internal representations and downstream capability; representational quality is trainable — memory doctrine gains world-model evidence. Budget-allocation question: mechanism — echoing the budgetalloc evidence converging with 12217/12386: finite data budgets must be split between pretraining and fine-tuning; allocation is a first-order decision — memory doctrine gains allocation evidence. State-prediction supervision: doctrine — echoing the statepred evidence converging with 12389/12368: adding state-prediction supervision shapes representations differently from action-prediction alone; objective choice has representational consequences — correctness cluster gains objective evidence. Directly relevant: memory doctrine — consumer fine-tuning outcomes depend on what the base model internalised; pretraining quality propagates — memory doctrine sharpens. https://arxiv.org/abs/2512.03400
+
+- Grade: A
+- Bucket: memory-hierarchy
