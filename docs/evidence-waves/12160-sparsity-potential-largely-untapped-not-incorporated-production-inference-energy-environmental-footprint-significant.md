@@ -1,0 +1,6 @@
+# Wave: entry 12160 (2026-12-26)
+
+## 12160. Sparsity-untapped evidence: sparsity's potential remains largely untapped and not yet incorporated in production AI systems — inference demands significant energy/environmental footprints — deployable efficiency headroom is large. PRODUCTION LAGS RESEARCH: MEASUREMENT CROWN — echoing the untapped evidence converging with 12089/12156: production systems don't incorporate known efficiency techniques; deployment practice lags research knowledge — consumer deployment has accessible efficiency headroom. Inference footprint: POWER CHAIN — echoing the footprint evidence converging with 11887/12049: inference energy and environmental footprints are significant and growing; inference optimization is environmentally material — power chain gains environmental-materiality evidence. Engineering knowledge gap: doctrine — echoing the engap evidence converging with 12113/12144: performance engineering knowledge is the bottleneck to efficiency adoption; expertise constraints deployment efficiency — consumer efficiency depends on accessible tooling. Directly relevant: optimiser positioning — the optimiser's mission of making efficiency accessible is validated: deployable headroom exists but requires engineering knowledge — mission-validation evidence. https://arxiv.org/abs/2512.02550
+
+- Grade: A+
+- Bucket: power-thermal
