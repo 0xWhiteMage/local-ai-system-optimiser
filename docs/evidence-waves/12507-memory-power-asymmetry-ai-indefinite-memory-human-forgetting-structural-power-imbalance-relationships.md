@@ -1,0 +1,6 @@
+# Wave: entry 12507 (2026-12-26)
+
+## 12507. Memory-power-asymmetry evidence: AI systems record, store, and recombine interaction histories indefinitely while human relationships rely on mutual forgetting — a structural power imbalance emerges. MEMORY POWER ASYMMETRY: CORRECTNESS CROWN — echoing the mpa evidence converging with 12212/12423: asymmetric memory capabilities create power imbalance; AI-enabled firms gain structural advantage over users — correctness cluster gains power-asymmetry evidence. Mutual-forgetting foundation: mechanism — echoing the mutualforget evidence converging with 12389/12368: mutual forgetting is a foundation of psychological safety, forgiveness, and identity change; its removal has psychological consequences — correctness cluster gains forgetting-value evidence. Indefinite retention reality: doctrine — echoing the indefinite evidence converging with 12278/12451: AI systems retain interaction histories indefinitely; consumer interactions are permanent records — correctness cluster gains retention evidence. Directly relevant: correctness — consumer AI relationships carry memory asymmetry; local deployment without telemetry reduces the imbalance — correctness cluster sharpens. https://arxiv.org/abs/2512.06616
+
+- Grade: A+
+- Bucket: correctness-reliability
