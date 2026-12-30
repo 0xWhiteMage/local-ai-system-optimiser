@@ -1,0 +1,6 @@
+# Wave: entry 12571 (2026-12-26)
+
+## 12571. Grokking-mechanism evidence: post-memorization learning is constrained optimization — gradient descent effectively minimizes weight norm on the zero-loss manifold, formally proven. GROKKING MECHANISM SOLVED: MEASUREMENT CROWN — echoing the grokgeom evidence converging with 12461/12368: delayed generalization after memorization has a rigorous optimization-theoretic explanation; puzzling training phenomena yield to mechanistic analysis — measurement-validity gains training-dynamics evidence. Norm-minimization driver: mechanism — echoing the normmin evidence converging with 12532/12384: implicit optimization bias drives generalization; weight-decay-linked representation learning is the mechanism — measurement-validity gains implicit-bias evidence. Memorize-then-generalize structure: doctrine — echoing the memgen evidence converging with 12467/12461: memorization precedes generalization structurally; training duration past zero-loss matters — measurement-validity gains duration evidence. Directly relevant: measurement doctrine — consumer fine-tuning benefits from training past memorization with appropriate regularization — measurement doctrine sharpens. https://arxiv.org/abs/2511.01938
+
+- Grade: A
+- Bucket: measurement-validity
