@@ -1,0 +1,6 @@
+# Wave: entry 12646 (2026-12-26)
+
+## 12646. Psychosocial-safety evidence: LLMs mediate mental-health, crisis, and emotionally sensitive services — yet psychosocial safety remains poorly understood and weakly evaluated; five high-severity risk dimensions exist. PSYCHOSOCIAL MEASUREMENT GAP: CORRECTNESS CROWN — echoing the dialogguard evidence converging with 12606/12212: the highest-stakes consumer use case is the least evaluated; sensitive-domain safety measurement lags deployment — correctness cluster gains psychosocial evidence. Five-dimension structure: mechanism — echoing the fivedim evidence converging with 12236/12408: privacy, discrimination, manipulation, psychological harm, insults are distinct assessable dimensions — correctness cluster gains structure evidence. Multi-agent assessment positive: doctrine — echoing the massess evidence converging with 12572/12611: multi-agent evaluation frameworks can assess psychosocial risk at scale — correctness cluster gains positive-methodology evidence. Directly relevant: correctness — consumer mental-health-adjacent LLM use operates in the least-measured risk territory — correctness cluster sharpens. https://arxiv.org/abs/2512.02282
+
+- Grade: A
+- Bucket: correctness-reliability
