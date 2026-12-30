@@ -1,0 +1,6 @@
+# Wave: entry 12738 (2026-12-26)
+
+## 12738. On-premise-SLM evidence: evaluation of 21 locally-executed models (1B-20B) finds temperature has little influence on categorization performance while parameter count matters — cloud LLM costs/latency/confidentiality risks are avoidable. CONSUMER TEMPERATURE NULL: MEMORY CROWN — echoing the slmtemp evidence converging with 12732/12535: hyperparameter influence is task-dependent; consumer tuning effort may be wasted on temperature — memory doctrine gains consumer-direct evidence. Local-deployment viability positive: mechanism — echoing the localviab evidence converging with 12526/12581: local SLMs meet production security-operations needs; cloud dependency is optional for structured tasks — small-model experiment-candidate gains deployment evidence. Parameter-dominance: doctrine — echoing the paramdom evidence converging with 12671/12543: parameter count dominates sampling hyperparameters for capability; scale is the primary lever — small-model experiment-candidate gains scaling evidence. Directly relevant: small-model advisory — consumer on-premise small models viable for structured classification — small-model experiment-candidate strengthens. https://arxiv.org/abs/2511.19464
+
+- Grade: A
+- Bucket: memory-hierarchy
