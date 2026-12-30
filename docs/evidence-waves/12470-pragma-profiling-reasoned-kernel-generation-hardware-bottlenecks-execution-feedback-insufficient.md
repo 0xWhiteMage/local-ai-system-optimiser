@@ -1,0 +1,6 @@
+# Wave: entry 12470 (2026-12-26)
+
+## 12470. PRAGMA evidence: kernel generation relying solely on correctness/execution-time feedback lacks bottleneck reasoning — fine-grained hardware profiling in the reasoning loop identifies performance bottlenecks. PROFILING NECESSITY: MEASUREMENT CROWN — echoing the pragma evidence converging with 12128/12071: execution feedback alone is informationally insufficient for optimisation; hardware-level measurement must enter the loop — measurement-first doctrine gains kernel-generation evidence. Expert-tuning cost: mechanism — echoing the expertcost evidence converging with 12103/12113: high-performance kernels require expert-level tuning and deep hardware understanding; automation must replace it — measurement-validity gains automation evidence. Profiling-guided reasoning: doctrine — echoing the profguide evidence converging with 12256/12321: LLMs can reason about low-level bottlenecks when given profiling data; measurement makes automation effective — measurement doctrine gains profiling evidence. Directly relevant: measurement doctrine — consumer optimisation needs profiling-level measurement, not just timing — measurement doctrine sharpens. https://arxiv.org/abs/2511.06345
+
+- Grade: A+
+- Bucket: measurement-validity
