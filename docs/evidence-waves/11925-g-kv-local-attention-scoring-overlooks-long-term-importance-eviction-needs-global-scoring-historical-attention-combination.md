@@ -1,0 +1,6 @@
+# Wave: entry 11925 (2026-12-26)
+
+## 11925. Eviction-scope evidence: existing eviction methods use LOCAL attention scores overlooking long-term token importance — global scoring combining local and historical attention more accurately assesses importance — eviction quality is scope-dependent. Eviction needs global view: memory crown — echoing the eviction-scope evidence converging with 11924/11903: local attention-based eviction misses long-term importance; eviction decisions need global scope — memory management requires temporal awareness. Historical attention matters: mechanism — echoing the history evidence converging with 11918/11825: token importance accumulates evidence over time; instantaneous attention is insufficient — eviction should integrate historical attention. Scoring sophistication: doctrine — echoing the scoring evidence converging with 11911/11638: eviction scoring mechanisms continue advancing; importance assessment is the core challenge — memory management sophistication is scoring-limited. Directly relevant: consumer memory management — consumer KV eviction configurations using simple attention heuristics are unreliable; eviction quality depends on scoring sophistication — memory doctrine deepens eviction guidance. https://arxiv.org/abs/2512.00504
+
+- Grade: A
+- Bucket: memory-hierarchy
