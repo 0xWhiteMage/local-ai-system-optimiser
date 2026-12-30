@@ -1,0 +1,6 @@
+# Wave: entry 12692 (2026-12-26)
+
+## 12692. Distillation-misalignment evidence: high-quality original datasets do not necessarily yield superior synthetic datasets — the original-distilled relationship is misaligned; training loss and performance have counterintuitive structure. QUALITY NON-PRESERVATION: MEASUREMENT CROWN — echoing the obd evidence converging with 12691/12674: dataset quality doesn't transfer through distillation linearly; curation of source doesn't guarantee curation of product — measurement-validity gains non-preservation evidence. State-diversity importance: mechanism — echoing the statediv evidence converging with 12672/12614: diversity in the distilled data matters more than source quality; coverage beats polish — data-curation experiment-candidate gains diversity evidence. Compression paradox implication: doctrine — echoing the comppara evidence converging with 12486/12522: compression processes have their own quality logic; input-output quality relationships are nonlinear — compression advisory gains paradox evidence. Directly relevant: data-curation experiment-candidate — consumer data curation for distillation needs diversity-first thinking — experiment-candidate sharpens. https://arxiv.org/abs/2512.06692
+
+- Grade: A
+- Bucket: measurement-validity
