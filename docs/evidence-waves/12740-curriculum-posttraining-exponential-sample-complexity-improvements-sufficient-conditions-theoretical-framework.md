@@ -1,0 +1,6 @@
+# Wave: entry 12740 (2026-12-26)
+
+## 12740. Curriculum-theory evidence: curriculum post-training yields exponential improvements in sample complexity under identified sufficient conditions — principled theoretical framework for empirically-observed curriculum benefits. CURRICULUM EXPONENTIAL BENEFIT: DATA CROWN — echoing the curriculumprov evidence converging with 12672/12570: data ordering is not marginal but exponential in sample efficiency; curriculum design is first-order — data-curation experiment-candidate gains theoretical backing. Principled-framework gap closed: mechanism — echoing the principled evidence converging with 12514/12541: empirical curriculum observations lacked theory; sufficient conditions now identify when it works — measurement-validity gains theory evidence. Post-training stage relevance: doctrine — echoing the posttrain evidence converging with 12671/12670: post-training is the consumer-accessible stage; curriculum benefits apply where consumers operate — data-curation experiment-candidate gains stage evidence. Directly relevant: data-curation advisory — consumer fine-tuning benefits exponentially from curriculum ordering — data-curation experiment-candidate strengthens. https://arxiv.org/abs/2511.07372
+
+- Grade: A+
+- Bucket: memory-hierarchy
