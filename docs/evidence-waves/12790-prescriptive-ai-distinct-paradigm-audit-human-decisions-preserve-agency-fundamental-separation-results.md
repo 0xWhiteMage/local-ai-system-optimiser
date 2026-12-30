@@ -1,0 +1,6 @@
+# Wave: entry 12790 (2026-12-26)
+
+## 12790. Prescriptive-paradigm evidence: prescriptive AI is formally distinct from predictive AI — auditing human decisions under uncertainty with normative guidance while preserving human agency and accountability; fundamental separation results are proven. PARADIGM SEPARATION PROVEN: CORRECTNESS CROWN — echoing the prescriptive evidence converging with 12423/12719: decision-support is not prediction; the audit-preserving-agency paradigm is formally separable — correctness cluster gains paradigm evidence. Agency-preservation design: mechanism — echoing the agencypres evidence converging with 12507/12767: preserving human agency and accountability requires deliberate design; automation default erodes both — correctness cluster gains agency evidence. Axiom-driven methodology: doctrine — echoing the axioms evidence converging with 12617/12473: domain-independent axioms enable separation proofs; formal paradigms clarify deployment choice — measurement-validity gains formal evidence. Directly relevant: correctness — consumer decision-support should preserve user agency — correctness cluster sharpens. https://arxiv.org/abs/2512.04480
+
+- Grade: B+
+- Bucket: correctness-reliability
