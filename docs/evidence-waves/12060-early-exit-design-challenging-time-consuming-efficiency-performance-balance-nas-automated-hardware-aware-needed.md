@@ -1,0 +1,6 @@
+# Wave: entry 12060 (2026-12-26)
+
+## 12060. Earlyexit-design evidence: early-exit network design is challenging and time-consuming — efficiency-performance balance is difficult — hardware-aware NAS automation is emerging — adaptive-computation design needs automation. Design difficulty: honest negative — echoing the earlyexit evidence converging with 11883/11740: early-exit benefits don't come free; architecture design cost is significant — consumer expectations for adaptive computation should include design complexity. Balance tradeoff: mechanism — echoing the balance evidence converging with 12022/12023: efficiency and performance trade off in exit placement; optimization is multi-objective — adaptive inference requires careful tuning. Automation emerging: doctrine — echoing the automation evidence converging with 11997/11977: hardware-aware neural architecture search automates early-exit design; automated search replaces manual tuning — measurement-driven automated design methodology extends to adaptive architectures. Directly relevant: consumer adaptive inference — consumer users shouldn't expect easy adaptive-computation wins; automated design tooling is the path — experiment-candidate methodology evidence. https://arxiv.org/abs/2512.10671
+
+- Grade: A
+- Bucket: measurement-validity
