@@ -1,0 +1,6 @@
+# Wave: entry 12165 (2026-12-26)
+
+## 12165. Implicit-tracking evidence: chain-of-thought and ReAct rely on implicit state tracking that fails complex multi-step planning — high constraint violation rates — explicit problem representation required — reasoning structure limitation. IMPLICIT REASONING FAILS: CORRECTNESS CROWN — echoing the implicit evidence converging with 12094/11922: implicit state accumulation in reasoning chains is error-prone; lack of explicit representation causes failures — consumer complex-task use hits reasoning-structure limits. Explicit modeling fix: mechanism — echoing the explicit evidence converging with 12163/11894: explicit problem modeling before solution generation reduces violations; structure-first reasoning works — consumer complex reasoning benefits from structured prompting. Planning heritage: doctrine — echoing the planning evidence converging with 12127/12058: classical AI planning techniques inform LLM reasoning improvement; symbolic-neural hybrid methods help — reasoning methodology is hybridizing. Directly relevant: consumer agents — consumer users deploying planning agents should use explicit-modeling frameworks; naive chain-of-thought fails complex planning — correctness doctrine sharpens agent-design guidance. https://arxiv.org/abs/2512.14474
+
+- Grade: A
+- Bucket: measurement-validity
