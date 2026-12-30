@@ -1,0 +1,6 @@
+# Wave: entry 12641 (2026-12-26)
+
+## 12641. Privacy-architecture evidence: distributed ML needs strong privacy guarantees with verifiable compliance — federated learning plus differential privacy plus zero-knowledge proofs enables cryptographically verifiable policy enforcement. VERIFIABLE-COMPLIANCE ARCHITECTURE: CORRECTNESS CROWN — echoing the privarch evidence converging with 12451/12547: privacy claims can be cryptographically verified rather than trusted; verification infrastructure exists — correctness cluster gains verification evidence. Multi-cloud heterogeneous complexity: mechanism — echoing the multicloud evidence converging with 12480/12509: heterogeneous multi-cloud deployment complicates privacy; architecture must span environments — memory doctrine gains deployment-complexity evidence. Local-deployment alternative: doctrine — echoing the localalt evidence converging with 12526/12507: the complexity of verifiable cloud privacy strengthens the local-deployment value proposition; consumer local inference avoids the problem — positioning gains contrast evidence. Directly relevant: positioning — consumer local deployment sidesteps the cloud privacy-verification burden — positioning sharpens. https://arxiv.org/abs/2512.10341
+
+- Grade: B+
+- Bucket: correctness-reliability
