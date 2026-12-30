@@ -1,0 +1,6 @@
+# Wave: entry 12007 (2026-12-26)
+
+## 12007. Entity-privacy evidence: existing membership inference detects whole documents but FAILS at fine granularity — entity-level risk (PII, credit cards) needs finer auditing — privacy risk assessment granularity matters — privacy measurement advancing. Granularity matters: security crown — echoing the granularity evidence converging with 11902/11893: privacy risk varies within documents at entity level; coarse assessment misses concentrated risks — consumer privacy exposure assessment needs entity-level granularity. Sensitive entities concentrate: mechanism — echoing the concentration evidence converging with 11922/11810: sensitive information risk is localized; privacy exposure is non-uniform — consumer data memorization risk concentrates in specific entities. Auditing frameworks: doctrine — echoing the audit evidence converging with 11901/11840: privacy auditing frameworks enable measurement; privacy assessment is practicable — consumer fine-tuning privacy can be audited. Directly relevant: consumer fine-tuning privacy — consumer fine-tuned model privacy risk concentrates in sensitive entities; document-level assessment understates risk — privacy doctrine gains granularity evidence. https://arxiv.org/abs/2511.00192
+
+- Grade: A
+- Bucket: security-privacy
