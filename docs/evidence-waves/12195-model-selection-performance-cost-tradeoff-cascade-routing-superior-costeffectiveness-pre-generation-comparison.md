@@ -1,0 +1,6 @@
+# Wave: entry 12195 (2026-12-26)
+
+## 12195. Routing-comparison evidence: model selection entails performance-cost tradeoff — cascade routing offers superior cost-effectiveness over pre-generation routing — routing strategy comparison measured — adaptive model selection evidence deepens. CASCADE ROUTING WINS: MEMORY CROWN — echoing the cascade evidence converging with 11935/12157: cascade routing outperforms upfront routing for cost-effectiveness; adaptive escalation beats static selection — adaptive model selection methodology validated comparatively. SLM capability constraints: mechanism — echoing the slmcon evidence converging with 12092/11996: budget-friendly small models are capability-constrained; cheap options have quality ceilings — consumer cost optimization is capability-bounded. Commercial API dependence: doctrine — echoing the api evidence converging with 12099/11778: performance frequently depends on costly commercial APIs; cloud dependence is economic — consumer deployment economics are provider-shaped. Directly relevant: experiment-candidates — adaptive model/config selection evidence strengthens: cascade architectures validated as cost-effective — the experiment domain has positive comparative evidence. https://arxiv.org/abs/2510.05164
+
+- Grade: A
+- Bucket: memory-hierarchy
