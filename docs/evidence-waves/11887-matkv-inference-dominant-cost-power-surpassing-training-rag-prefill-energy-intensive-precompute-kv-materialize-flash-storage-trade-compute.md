@@ -1,0 +1,6 @@
+# Wave: entry 11887 (2026-12-26)
+
+## 11887. Storage-compute-trade evidence: inference surpassing training as dominant cost/power — RAG prefill energy-intensive even on high-end GPUs — precomputing and materializing KV to flash storage trades storage for compute — prefill cost avoidable through materialization. Inference dominance confirmed: positioning crown — echoing the inference-dominance evidence converging with 11707/11815: inference is the dominant cost and power factor surpassing training; the shift is broadly recognized — consumer inference optimization is the right target. Prefill is expensive: mechanism — echoing the prefill evidence converging with 11545/11635: prefill computation is energy-intensive; long inputs cost heavily — consumer long-context use carries prefill costs. Storage can replace compute: doctrine — echoing the substitution evidence converging with 11876/11795: materialized storage can substitute for repeated computation; memory hierarchy enables compute avoidance — memory-first doctrine includes storage-compute substitution. Directly relevant: consumer RAG cost — consumer RAG workloads can use precomputation to avoid repeated prefill; storage investment pays compute savings — the optimiser's memory-storage guidance extends to KV materialization. https://arxiv.org/abs/2512.22195
+
+- Grade: A
+- Bucket: memory-hierarchy
