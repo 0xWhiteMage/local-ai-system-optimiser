@@ -1,0 +1,6 @@
+# Wave: entry 12757 (2026-12-26)
+
+## 12757. Distillation-history evidence: distillation focus has oscillated between logit-based and feature-based approaches — decoupled methods re-emphasize logits but their mechanisms merit deeper exploration. METHOD-OSCILLATION: COMPRESSION CROWN — echoing the dkdpersp evidence converging with 12548/12714: distillation method preferences are fashion-driven; mechanism understanding lags method adoption — compression experiment-candidate gains history evidence. Decoupling-mechanism gap: mechanism — echoing the decgap evidence converging with 12756/12628: advanced weighting strategies work without understood mechanisms; empirical advancement outpaces theory — measurement-validity gains mechanism evidence. Distribution-perspective positive: doctrine — echoing the distpersp evidence converging with 12727/12689: predictive-distribution analysis unifies understanding; probabilistic framing clarifies mechanism — measurement-validity gains theory evidence. Directly relevant: compression advisory — consumer distillation method choice lacks mechanistic guidance — compression-configuration experiment-candidate strengthens. https://arxiv.org/abs/2512.04625
+
+- Grade: B+
+- Bucket: memory-hierarchy
