@@ -1,0 +1,6 @@
+# Wave: entry 12189 (2026-12-26)
+
+## 12189. Agent-threat evidence: agent systems introduce prompt injection, context poisoning, model manipulation, and opaque agent-to-agent communication threats — traditional threat modeling inadequate — agentic security landscape novel. AGENTIC THREATS NOVEL: SECURITY CROWN — echoing the asthreat evidence converging with 12098/11806: agent architectures create threat categories traditional frameworks miss; agent-specific security analysis required — consumer agentic deployment has novel attack surface. Opaque communication: mechanism — echoing the opaque evidence converging with 12126/12085: agent-to-agent communication is opaque and unmonitorable; inter-agent channels are uncontrolled — multi-agent systems have observability gaps. Automated threat modeling: doctrine — echoing the threatmod evidence converging with 12167/12097: automated agentic threat modeling tooling is emerging; security analysis is systematizing — consumer security assessment has tooling support arriving. Directly relevant: consumer agents — consumer users deploying multi-agent systems face novel security categories; traditional security review insufficient — security doctrine sharpens agentic-deployment guidance. https://arxiv.org/abs/2512.04785
+
+- Grade: A
+- Bucket: measurement-validity
