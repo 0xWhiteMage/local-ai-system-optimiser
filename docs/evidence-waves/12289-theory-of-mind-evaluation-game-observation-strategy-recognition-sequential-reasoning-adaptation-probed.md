@@ -1,0 +1,6 @@
+# Wave: entry 12289 (2026-12-26)
+
+## 12289. ToM-eval evidence: theory-of-mind evaluation through game observation probes strategy recognition and sequential reasoning — understanding evaluation is methodology-dependent — mind-like reasoning is testable. TOM MEASUREMENT: MEASUREMENT CROWN — echoing the tom evidence converging with 12288/12204: strategic understanding requires interactive evaluation; static benchmarks miss mind-like reasoning — measurement-validity gains evaluation-methodology evidence. Observer framing: mechanism — echoing the observer evidence converging with 12213/12186: observer-position evaluation tests recognition not performance; understanding measurement is role-dependent — measurement methodology for cognition advances. Adaptation requirement: doctrine — echoing the adapt evidence converging with 12235/12187: genuine understanding requires adaptation and sequential reasoning; static knowledge insufficient — correctness cluster gains understanding-definition evidence. Directly relevant: measurement doctrine — evaluating LLM understanding requires interactive adaptive tests; consumer capability assessment is methodology-dependent — measurement doctrine sharpens. https://arxiv.org/abs/2512.19210
+
+- Grade: B+
+- Bucket: measurement-validity
