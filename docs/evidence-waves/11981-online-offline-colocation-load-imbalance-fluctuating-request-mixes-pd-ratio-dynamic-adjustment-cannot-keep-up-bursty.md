@@ -1,0 +1,6 @@
+# Wave: entry 11981 (2026-12-26)
+
+## 11981. Colocation-imbalance evidence: co-locating latency-sensitive and cost-sensitive workloads introduces severe load imbalance — fluctuating request mixes alter intrinsic ratios — dynamic adjustment can't keep up with bursty traffic — workload mixing is hard. Bursty traffic defeats adjustment: memory crown — echoing the bursty evidence converging with 11966/11963: bursty workload patterns outpace dynamic rebalancing; reactive management lags reality — consumer serving under variable load is hard to balance. Workload mixing complex: mechanism — echoing the mixing evidence converging with 11965/11945: heterogeneous workload co-location creates management complexity; sharing isn't free — resource pooling has management costs. Latency-tiered architecture: doctrine — echoing the tiered evidence converging with 11968/11885: separating resources by latency requirements simplifies management; architectural separation beats dynamic adjustment — consumer mixed workloads benefit from separation. Directly relevant: consumer serving — consumer mixed latency-sensitive/batch workloads need architectural separation; naive co-location underperforms — memory doctrine extends to workload architecture. https://arxiv.org/abs/2511.21862
+
+- Grade: A
+- Bucket: memory-hierarchy
