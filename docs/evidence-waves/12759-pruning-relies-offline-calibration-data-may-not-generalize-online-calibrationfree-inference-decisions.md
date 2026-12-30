@@ -1,0 +1,6 @@
+# Wave: entry 12759 (2026-12-26)
+
+## 12759. Calibration-dependence evidence: pruning approaches suffer instability relying on offline calibration data that may not generalize across inputs — online calibration-free pruning during inference is the alternative. CALIBRATION GENERALIZATION GAP: COMPRESSION CROWN — echoing the tokenfilter evidence converging with 12714/12640: calibration-data dependence is a compression fragility; deployment inputs diverge from calibration — compression experiment-candidate gains calibration evidence. Online-decision positive: mechanism — echoing the onlinepos evidence converging with 12621/12734: inference-time decisions without calibration are feasible; redundancy measurement is self-contained — compression experiment-candidate gains positive evidence. Token-redundancy measurement: doctrine — echoing the tokenred evidence converging with 12687/12578: joint key-value similarity measures redundancy; attention computation is partially skippable — memory doctrine gains redundancy evidence. Directly relevant: compression advisory — consumer pruning should prefer calibration-free methods — compression-configuration experiment-candidate strengthens. https://arxiv.org/abs/2512.07090
+
+- Grade: A
+- Bucket: memory-hierarchy
