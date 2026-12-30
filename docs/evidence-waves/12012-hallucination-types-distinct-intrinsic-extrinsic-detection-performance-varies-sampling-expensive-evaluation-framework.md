@@ -1,0 +1,6 @@
+# Wave: entry 12012 (2026-12-26)
+
+## 12012. Hallucination-typology evidence: hallucination types are DISTINCT — intrinsic vs extrinsic differ in detection — detection performance varies by type — expensive sampling strategies dominate detection — detection methodology is type-dependent. Detection is type-dependent: correctness crown — echoing the typedetection evidence converging with 11949/11943: hallucination detection effectiveness varies by hallucination type; detection evaluation must stratify — consumer detection tool efficacy varies by error type. Sampling cost: mechanism — echoing the samplingcost evidence converging with 11901/11894: reliable detection often requires expensive sampling; detection has compute costs — consumer real-time detection is cost-limited. Typology framework: doctrine — echoing the typology evidence converging with 11952/11856: principled typology frameworks improve detection evaluation; classification enables measurement — hallucination science is maturing methodologically. Directly relevant: consumer detection — consumer hallucination detection tool performance depends on error type; detection coverage is non-uniform — correctness doctrine gains typology evidence. https://arxiv.org/abs/2511.10837
+
+- Grade: A
+- Bucket: correctness-validation
