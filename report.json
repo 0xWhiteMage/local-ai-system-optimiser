@@ -17,18 +17,18 @@
     "mode": "docker (--network none, read-only)",
     "profile": "balanced",
     "files": 12332,
-    "seconds": 57.5,
-    "scanned_at": "2026-12-31T03:21:14Z",
+    "seconds": 67.6,
+    "scanned_at": "2026-12-31T03:21:45Z",
     "tools": {
       "gitleaks": {
         "findings": 0,
-        "seconds": 2.1,
+        "seconds": 2.3,
         "ok": true,
         "version": "8.30.1"
       },
       "semgrep": {
         "findings": 0,
-        "seconds": 4.1,
+        "seconds": 5.4,
         "ok": true,
         "version": "1.188.0"
       },
@@ -40,19 +40,19 @@
       },
       "bandit": {
         "findings": 36,
-        "seconds": 2.7,
+        "seconds": 3.7,
         "ok": true,
         "version": "1.9.4"
       },
       "agent-checks": {
         "findings": 24,
-        "seconds": 42.5,
+        "seconds": 53.7,
         "ok": true,
         "files": 12332
       },
       "osv-scanner": {
         "findings": 0,
-        "seconds": 0.1,
+        "seconds": 0.2,
         "ok": true,
         "version": "2.7.0"
       }
@@ -785,8 +785,8 @@
     "coverage": {
       "files_total": 12332,
       "files_scanned": 12319,
-      "bytes_total": 14998693,
-      "bytes_scanned": 12853562,
+      "bytes_total": 14998741,
+      "bytes_scanned": 12853610,
       "bytes_scanned_pct": 85.7,
       "skipped": {
         "archive": 0,
@@ -954,9 +954,9 @@
     "image_ref": "ghcr.io/javierbits/repobeagle:v1.205.0",
     "image_digest": "ghcr.io/javierbits/repobeagle@sha256:3c8d2d88be8508a71d4c941e9fcf4b911150b5bd13423e9f95b361ec6f0528f2",
     "toolchain_ref": "04f272460f6c36b5debb90ce8a03b927800a9bae",
-    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52892932600",
+    "run_url": "https://github.com/0xWhiteMage/local-ai-system-optimiser/actions/runs/52892970446",
     "scanned_repo": "0xWhiteMage/local-ai-system-optimiser",
-    "scanned_sha": "d1bb080ccd4efd97f1c1f29d26e0e51d107c6377"
+    "scanned_sha": "66e8f675f018aa6775142702481e5e291b342652"
   },
   "privacy_summary": {
     "pii": [
