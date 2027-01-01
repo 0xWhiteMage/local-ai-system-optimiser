@@ -135,7 +135,7 @@ MANAGED_UNITS = {
 
 SETUP = ["time", "cpu", "gpu", "memory", "memmap", "storage", "display", "headless", "services"]
 INTERACTIVE_SETUP = ["time", "cpu", "gpu", "memory", "memmap", "oom", "storage", "display", "headless", "services"]
-EXPERIMENTAL_TARGETS = ["thp", "driver", "cppc", "cppcepp", "power", "macpower", "amdpower", "amdpowercap", "linuxpower", "intelpowercap", "cpugov"]
+EXPERIMENTAL_TARGETS = ["thp", "driver", "cppc", "power", "amdpower", "amdpowercap", "linuxpower", "intelpowercap", "cpugov"]
 TUI_TARGET_ORDER = ["time", "cpu", "gpu", "memory", "memmap", "thp", "oom", "storage", "display", "headless", "services", "wifi", "persistence", "driver", "cppc", "cppcepp", "power", "macgpu", "macpower", "macheadless", "amdpower", "amdpowercap", "amdmem", "linuxpower", "intelpowercap", "cpugov"]
 CORE = ["time", "cpu", "gpu", "memory", "storage", "display"]
 SIMPLE_TWEAKS = {"time", "cpu", "gpu", "memory", "memmap", "thp", "oom", "storage", "display", "headless", "services", "firmware", "docker", "wifi", "persistence", "kdump", "protect", "driver", "cppc", "cppcepp", "power", "macgpu", "macpower", "macheadless", "amdpower", "amdpowercap", "amdmem", "linuxpower", "intelpowercap", "cpugov"}
@@ -1629,8 +1629,8 @@ def recommendation_profile(args=None):
     if kind == "apple-silicon":
         return {
             "label": "Apple Silicon",
-            "compact": "No automatic tuning\nOptional headless; rec GPU ceiling; macpower experiment",
-            "detail": "Vendor-documented always-on headless power behaviour is optional and capability-gated; the Apple-MLX-documented GPU wired-memory ceiling is a recommended explicit opt-in, and charger power remains a validation-limited experiment.",
+            "compact": "No automatic tuning\nOptional headless; rec GPU ceiling + charger power",
+            "detail": "Vendor-documented always-on headless power behaviour is optional and capability-gated; the Apple-MLX-documented GPU wired-memory ceiling and the Apple-documented charger power mode are recommended explicit opt-ins.",
         }
     return {
         "label": "Unrecognised / unsupported",
@@ -10000,6 +10000,24 @@ def choice_specs(args):
                     "default": False,
                 }
             )
+        macpower_available = bool(remote_info.get("mac_pmset")) if getattr(args, "host", None) else platform.system() == "Darwin" and bool(shutil.which("pmset"))
+        if macpower_available:
+            mac_mode = parse_mac_power(getattr(args, "mac_power", "high"))
+            mac_benefit, mac_tradeoff = mac_power_mode_copy(mac_mode)
+            rows.append(
+                {
+                    "key": "macpower",
+                    "title": "Mac Charger Power Mode",
+                    "tier": "Recommended",
+                    "tier_icon": "\u25cf",
+                    "why": "Apple-documented power mode; measured large throughput differences; opt-in",
+                    "benefit": mac_benefit,
+                    "tradeoff": mac_tradeoff,
+                    "question": f"Set charger power mode to {getattr(args, 'mac_power', 'high')} (battery unchanged)?",
+                    "value": str(getattr(args, "mac_power", "high")),
+                    "default": False,
+                }
+            )
         available = bool(remote_info.get("mac_headless")) if getattr(args, "host", None) else mac_headless_supported()
         if available:
             rows.append(
@@ -10019,7 +10037,25 @@ def choice_specs(args):
         return rows
     if kind != "gb10":
         return []
-    return specs + [memmap_choice_spec()]
+    remote_info = getattr(args, "remote_probe_info", {}) if getattr(args, "host", None) else {}
+    cppcepp_rows = []
+    cppcepp_available = bool(remote_info.get("cppc_epp")) if getattr(args, "host", None) else cppc_epp_available()
+    if cppcepp_available:
+        cppcepp_rows.append(
+            {
+                "key": "cppcepp",
+                "title": "GB10 CPPC Energy Preference",
+                "tier": "Optional efficiency",
+                "tier_icon": "\u25cb",
+                "why": "NVIDIA-documented energy/performance preference; runtime-only",
+                "benefit": "Lets autonomous CPPC prefer energy-efficient CPU frequencies, especially at idle or light load",
+                "tradeoff": "Higher values can reduce CPU/inference responsiveness; runtime-only and depends on active autonomous CPPC",
+                "question": f"Set GB10 CPPC energy_perf to {getattr(args, 'cppc_epp', '1')} until reboot?",
+                "value": str(getattr(args, "cppc_epp", "1")),
+                "default": False,
+            }
+        )
+    return specs + cppcepp_rows + [memmap_choice_spec()]
 
 
 def thp_mode_copy(mode):
@@ -10195,31 +10231,10 @@ def experimental_choice_specs(args):
     remote_info = getattr(args, "remote_probe_info", {}) if getattr(args, "host", None) else {}
     linuxpower_available = capabilities["linuxpower"]
     intelpowercap_available = capabilities["intelpowercap"]
-    cppcepp_available = capabilities["cppcepp"]
     amd_power_available = capabilities["amd_power"]
     amd_powercap_available = capabilities["amd_powercap"]
-    macpower_available = capabilities["macpower"]
     if kind == "apple-silicon":
-        apple_specs = []
-        if macpower_available:
-            mac_mode = parse_mac_power(getattr(args, "mac_power", "high"))
-            mac_benefit, mac_tradeoff = mac_power_mode_copy(mac_mode)
-            apple_specs.append(
-                {
-                    "key": "macpower",
-                    "title": "Mac Charger Power Mode",
-                    "benefit": mac_benefit,
-                    "tradeoff": mac_tradeoff,
-                    "question": f"Set charger power mode to {getattr(args, 'mac_power', 'high')} (battery unchanged)?",
-                    "value": str(getattr(args, "mac_power", "high")),
-                    "default": False,
-                    "experimental": True,
-                    "evidence": "Apple-documented power mode; independent local-LLM measurements show large low-versus-high power differences on supported hardware",
-                    "short_evidence": "Vendor + measured",
-                    "risk": "Persistent charger power preference; rollback restores the recorded mode",
-                }
-            )
-        return apple_specs
+        return []
     if kind == "nvidia-pcie":
         gpu_uncapped = str(args.gpu).lower() == "uncapped"
         gpu_clock = {
@@ -10250,22 +10265,6 @@ def experimental_choice_specs(args):
     else:
         chosen = []
     linux_kind = kind in {"gb10", "nvidia-pcie", "linux-generic"}
-    if kind == "gb10" and cppcepp_available:
-        chosen.append(
-            {
-                "key": "cppcepp",
-                "title": "GB10 CPPC Energy Preference",
-                "benefit": "Lets autonomous CPPC prefer energy-efficient CPU frequencies, especially at idle or light load",
-                "tradeoff": "Higher values can reduce CPU/inference responsiveness; runtime-only and depends on active autonomous CPPC",
-                "question": f"Set GB10 CPPC energy_perf to {getattr(args, 'cppc_epp', '1')} until reboot?",
-                "value": str(getattr(args, "cppc_epp", "1")),
-                "default": False,
-                "experimental": True,
-                "evidence": "NVIDIA kernel patches expose energy_perf as a performance/energy-saving preference; independent idle-power measurements are still limited",
-                "short_evidence": "Vendor mechanism, limited measurement",
-                "risk": "Immediate CPU frequency-policy change; rollback restores recorded per-CPU values but reboot also resets them",
-            }
-        )
     if linux_kind and capabilities.get("cpugov"):
         chosen.append(
             {
@@ -14472,7 +14471,7 @@ def linux_idle_power_lines():
     if cppc_epp_paths():
         values = sorted({str(row.get("value")) for row in cppc_epp_rows()})
         if cppc_auto_selection_enabled():
-            lines.append(f"GB10 CPPC energy_perf is {','.join(values)}; explicit experimental `cppcepp` can prefer energy efficiency until reboot")
+            lines.append(f"GB10 CPPC energy_perf is {','.join(values)}; explicit `cppcepp` can prefer energy efficiency until reboot")
         else:
             lines.append("GB10 CPPC energy_perf exists but autonomous selection is inactive; the cppc boot experiment must be active before cppcepp is useful")
     profile = linux_power_profile()

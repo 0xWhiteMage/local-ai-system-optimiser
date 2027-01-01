@@ -37,6 +37,8 @@ _Includes all work merged since v0.4.0: the evidence-hunt ledger grew to 1068 gr
 
 ### Changed
 
+- **Promoted `macpower` and `cppcepp` to recommended opt-in** — both graduate from the experimental tier into the main menu (still user-selected, never automatic). `macpower` is Apple-documented with independent M4 Max/M5 Pro local-LLM measurements reporting about 1.4×–3.8× throughput in High versus Low power; `cppcepp` rests on the NVIDIA kernel-patch `energy_perf` mechanism with autonomous CPPC as the vendor-intended DGX OS configuration. Both keep exact rollback (recorded charger mode; exact per-CPU `energy_perf` values), both stay out of default `setup`, and the PCIe `power`/clock-ceiling targets deliberately remain experimental because their measurement evidence is conflicting. Documentation, the agent verification guide, and the evidence matrix now reflect the new tiers.
+
 - **AMD shared-memory ceiling promoted** — `amdmem` moves from experimental to recommended opt-in (never default-on) on the strength of AMD's official ROCm Strix Halo documentation prescribing exactly the implemented mechanism; the mixed-topology harm case is actively refused.
 - **THP tiering strengthened** — upstream A/B evidence shows the hugepage serving wins live in engine-directed madvise, not system-wide `always`, which correctly stays experimental.
 
