@@ -4272,7 +4272,7 @@ autorestartatconnect
         self.assertIn("NVIDIA persistence", pcie["compact"])
         self.assertIn("no universal", generic["compact"])
         self.assertIn("No automatic tuning", apple["compact"])
-        self.assertIn("experiment", apple["compact"])
+        self.assertIn("charger power", apple["compact"])
         self.assertNotIn("proven across", gb10["compact"])
         self.assertNotIn("\n", mod.recommendation_profile_text(self.wizard_args(remote_hardware_kind="gb10")))
 
@@ -4599,11 +4599,16 @@ autorestartatconnect
                 mod.validate_targets_for_platform(["storage"], args)
         with mock.patch.object(mod.platform, "system", return_value="Darwin"), mock.patch.object(mod, "mac_wired_limit_mb", return_value=0), mock.patch.object(mod.shutil, "which", return_value="/usr/bin/pmset"):
             specs = mod.experimental_choice_specs(args)
-        self.assertEqual([spec["key"] for spec in specs], ["macpower"])
-        self.assertTrue(all(spec["experimental"] for spec in specs))
-        with mock.patch.object(mod.platform, "system", return_value="Darwin"), mock.patch.object(mod, "mac_wired_limit_mb", return_value=0):
+        self.assertEqual([spec["key"] for spec in specs], [])
+        with mock.patch.object(mod.platform, "system", return_value="Darwin"), mock.patch.object(mod, "mac_wired_limit_mb", return_value=0), mock.patch.object(mod.shutil, "which", return_value="/usr/bin/pmset"):
             choice_keys = [spec["key"] for spec in mod.choice_specs(args)]
         self.assertIn("macgpu", choice_keys)
+        self.assertIn("macpower", choice_keys)
+        with mock.patch.object(mod.platform, "system", return_value="Darwin"), mock.patch.object(mod, "mac_wired_limit_mb", return_value=0), mock.patch.object(mod.shutil, "which", return_value="/usr/bin/pmset"):
+            macpower_spec = next(spec for spec in mod.choice_specs(args) if spec["key"] == "macpower")
+        self.assertEqual(macpower_spec["tier"], "Recommended")
+        self.assertFalse(macpower_spec.get("default", True))
+        self.assertNotIn("experimental", macpower_spec)
         with mock.patch.object(mod.platform, "system", return_value="Darwin"), mock.patch.object(mod, "mac_wired_limit_mb", return_value=0):
             macgpu_spec = next(spec for spec in mod.choice_specs(args) if spec["key"] == "macgpu")
         self.assertEqual(macgpu_spec["tier"], "Recommended")
@@ -4612,9 +4617,11 @@ autorestartatconnect
     def test_remote_apple_probe_capabilities_shape_experimental_choices(self):
         args = self.wizard_args(host="user@mac", remote_hardware_kind="apple-silicon")
         args.remote_probe_info = {"mac_wired": False, "mac_pmset": True}
-        keys = [spec["key"] for spec in mod.experimental_choice_specs(args)]
+        keys = [spec["key"] for spec in mod.choice_specs(args)]
         self.assertNotIn("macgpu", keys)
         self.assertIn("macpower", keys)
+        experimental_keys = [spec["key"] for spec in mod.experimental_choice_specs(args)]
+        self.assertNotIn("macpower", experimental_keys)
 
     def test_ssh_probe_nvidia_power_capability_requires_min_and_max_constraints(self):
         self.assertIn("power.min_limit,power.max_limit", mod.SSH_PROBE_SCRIPT)
@@ -5387,7 +5394,7 @@ Memory Device
         amd_specs = {spec["key"]: spec for spec in mod.experimental_choice_specs(amd_args)}
         self.assertIn("reduce energy", amd_specs["amdpower"]["benefit"])
         mac_args = self.wizard_args(host="user@mac", remote_hardware_kind="apple-silicon", remote_probe_info={"mac_pmset": True}, mac_power="low")
-        mac_specs = {spec["key"]: spec for spec in mod.experimental_choice_specs(mac_args)}
+        mac_specs = {spec["key"]: spec for spec in mod.choice_specs(mac_args)}
         self.assertIn("Reduces charger energy use", mac_specs["macpower"]["benefit"])
 
     def test_experimental_copy_tracks_uncapped_gpu_and_default_macgpu(self):
@@ -5407,10 +5414,14 @@ Memory Device
     def test_gb10_cppc_epp_spec_is_capability_gated(self):
         args = self.wizard_args()
         with mock.patch.object(mod, "cppc_epp_available", return_value=True):
-            specs = {spec["key"]: spec for spec in mod.experimental_choice_specs(args)}
+            specs = {spec["key"]: spec for spec in mod.choice_specs(args)}
         self.assertIn("cppcepp", specs)
         self.assertIn("energy-efficient CPU frequencies", specs["cppcepp"]["benefit"])
-        self.assertTrue(specs["cppcepp"]["experimental"])
+        self.assertNotIn("experimental", specs["cppcepp"])
+        self.assertFalse(specs["cppcepp"].get("default", True))
+        with mock.patch.object(mod, "cppc_epp_available", return_value=True):
+            experimental_keys = {spec["key"] for spec in mod.experimental_choice_specs(args)}
+        self.assertNotIn("cppcepp", experimental_keys)
 
     def test_tui_experimental_selection_still_honours_skip(self):
         args = self.wizard_args(skip="thp,oom")
